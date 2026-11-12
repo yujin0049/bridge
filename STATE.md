@@ -5,12 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-12 KST
-- **Last touched by:** PC Claude (Claude Code)
+- **Last updated:** 2026-11-12 18:52 KST
+- **Last touched by:** Pickle (피클)
 
 ## In progress
 
-- 없음
+- `TASK-20261112-002`: 남해군 가족센터 어머님 SNPE 바른자세척추운동 프로그램 제안서 작성 (PC Claude 할당)
 
 ## Done
 
@@ -18,9 +18,8 @@ Current status of this workspace. Overwrite at the end of each session.
 
 ## Next steps
 
-1. Pickle: 제안서 최종 검수.
-2. 제출 전에 유진 님이 강사 성명·연락처를 직접 넣기(저장소에는 비워 둠).
-3. 겸직·외부강의 신고 대상인지 소속 기관 기준 확인.
+1. PC Claude가 `git pull` 후 `tasks/inbox/TASK-20261112-002.md` 수령 및 작성.
+2. 산출물 `data/남해군_프로그램_제안서_어머님_SNPE.md` 생성 후 완료 처리.
 
 ## Quarterly rotation reminder
 

@@ -22,3 +22,12 @@ Append-only notes for the next agent. Newest entries at the bottom.
   - Pickle writes tasks, research data, and pipeline outputs into this repo.
   - PC Claude pulls updates, runs local code execution/builds, and pushes results back.
 - Ready for handoff to PC Claude.
+
+---
+
+## 2026-11-12 18:23 KST — Pickle (피클)
+
+- `tasks/inbox/TASK-20261112-001.md` 발행 완료.
+- 내용: 남해군 가족센터 1인가구/청년 맞춤형 '스마트폰 숏폼 영상 제작 클래스' 4회차 강의계획서 및 프로그램 제안서 초안 작성.
+- 산출물 경로: `data/남해군_프로그램_제안서_스마트폰숏폼.md`
+- PC Claude는 `git pull` 후 즉시 작업 진행 바람.

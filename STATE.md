@@ -5,18 +5,22 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-12 18:23 KST
-- **Last touched by:** Pickle (피클)
+- **Last updated:** 2026-11-12 KST
+- **Last touched by:** PC Claude (Claude Code)
 
 ## In progress
 
-- `TASK-20261112-001`: 남해군 가족센터 프로그램 제안서 및 4회차 강의계획서 작성 (PC Claude 할당)
+- 없음
+
+## Done
+
+- `TASK-20261112-001` 완료 → `tasks/done/`, 산출물 `data/남해군_프로그램_제안서_스마트폰숏폼.md`
 
 ## Next steps
 
-1. PC Claude가 `git pull`로 `tasks/inbox/TASK-20261112-001.md` 수령.
-2. PC Claude가 `data/남해군_프로그램_제안서_스마트폰숏폼.md` 작성.
-3. 작업 완료 후 `tasks/done/` 이동 및 커밋/푸시.
+1. Pickle: 제안서 최종 검수.
+2. 제출 전에 유진 님이 강사 성명·연락처를 직접 넣기(저장소에는 비워 둠).
+3. 겸직·외부강의 신고 대상인지 소속 기관 기준 확인.
 
 ## Quarterly rotation reminder
 
@@ -28,7 +32,7 @@ Current status of this workspace. Overwrite at the end of each session.
 | Platform | Connected | Notes |
 |----------|-----------|-------|
 | Pickle | connected | Native GitHub read/write via @yujin0049 |
-| Claude | bridging | Claude Code / MCP server on PC |
+| Claude | connected | Claude Code on PC, clone at C:\Users\User\bridge |
 | Grok | pending | grok.com/connectors → GitHub |
 | ChatGPT | pending | GitHub app |
 | Gemini | pending | AI Studio two-way sync |

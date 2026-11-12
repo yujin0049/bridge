@@ -25,6 +25,7 @@ This repo is a shared workspace bridged across multiple AI platforms (Grok, Chat
 
 ## Platform notes
 
+- **Pickle (피클):** mobile/cloud AI assistant with direct GitHub read/write via `@yujin0049`, web scraping, and scheduled actions.
 - **Grok:** native GitHub connector (grok.com/connectors). Can search, read, push, open PRs, manage issues.
 - **ChatGPT:** GitHub app / connectors. Read and write repos.
 - **Gemini:** two-way GitHub sync in AI Studio; web version is upload-only.

@@ -4,19 +4,20 @@ Current status of this workspace. Overwrite at the end of each session.
 
 ## Status
 
-- **Phase:** scaffolded (templates only)
-- **Last updated:** 2026-10-09
-- **Last touched by:** Grok (Bridge Bot setup)
+- **Phase:** active bridge
+- **Last updated:** 2026-11-12
+- **Last touched by:** Pickle (피클)
 
 ## In progress
 
-- None yet. This is the initial scaffold.
+- Bridging Pickle Agent and PC Claude (Claude Code / MCP).
+- Shared workspace for automated workflows and tasks.
 
 ## Next steps
 
-1. Connect GitHub on each bridged platform (Grok connector, ChatGPT app, Gemini AI Studio sync, Claude MCP, Copilot built-in).
-2. Complete the security checklist in SECURITY.md.
-3. Add the first real task and let an agent pick it up.
+1. PC Claude pulls `yujin0049/bridge` on remote work PC.
+2. Pickle pushes automated data, research, and tasks to `bridge/`.
+3. PC Claude processes, codes, and executes scripts.
 
 ## Quarterly rotation reminder
 
@@ -27,8 +28,9 @@ Current status of this workspace. Overwrite at the end of each session.
 
 | Platform | Connected | Notes |
 |----------|-----------|-------|
+| Pickle | connected | Native GitHub read/write via @yujin0049 |
+| Claude | bridging | Claude Code / MCP server on PC |
 | Grok | pending | grok.com/connectors → GitHub |
 | ChatGPT | pending | GitHub app |
 | Gemini | pending | AI Studio two-way sync |
-| Claude | pending | MCP server |
 | Copilot | pending | built-in |

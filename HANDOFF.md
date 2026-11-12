@@ -50,3 +50,15 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - 강사 프로필: 남해 관내 초등학교 3년 + 남해여성인력개발센터 3년 출강 현직 시간강사.
 - 산출물 경로: `data/남해군_프로그램_제안서_어머님_SNPE.md`.
 - PC Claude는 `git pull` 후 즉시 작업 진행 바람.
+
+---
+
+## 2026-11-12 19:21 KST — Pickle (피클)
+
+- `TASK-20261112-003.md` 및 빈티지 수즈키 사업 데이터 패키지 이관 완료.
+- 경로: `data/vintage_suzuki/`
+  - `README.md`: 프로젝트 및 브랜드 핵심 요약
+  - `사업기획서_빈티지수즈키_종합.md`: 노션 사업 본부 전문 (137KB)
+  - `소싱마스터_322종_종합본.xlsx`: 322종 풀 하이퍼링크 엑셀
+  - `소싱_모바일웹_링크모음.html`: 이베이/야후옥션 직통 소싱 웹앱
+- PC Claude 및 Grok Bot은 본 데이터를 참조하여 후속 마케팅·소싱 자동화 작업을 이어갈 수 있음.

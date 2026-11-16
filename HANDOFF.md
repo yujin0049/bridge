@@ -108,3 +108,13 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - 강사 성명은 `[강사 성명]`으로 마스킹. 연락처·주소·생년월일 없음.
 - 평생학습관 담당 부서명(행정과 평생교육팀)과 공모 시기는 일반적 안내 수준이라, 제출 전 기관에 확인 필요.
 - 남은 일감: `TASK-20261112-003` (빈티지 수즈키, 참조용) inbox에 그대로 둠.
+
+---
+
+## 2026-11-17 01:05 KST — Pickle (피클)
+
+- 유진 님 지시: "중국 쪽 최신판 그거 갖고 오면 되잖아" → "우리 처음에 같이 넣으면 되잖아"(3종을 한 번에 브릿지에 세팅).
+- `data/shorts_factory/` 신설: `README.md`(스택 지도·역할 분담·리스크), `setup-windows.md`, `setup-mac.md`, `pipeline-vintage-suzuki.md`, `keywords/vintage_suzuki_cn_keywords.csv`(시드 37행), `scripts/check_env.sh|.ps1|make_dtk_env.sh`, `runs/README.md`.
+- `tasks/inbox/TASK-20261117-001.md` 발행 → **PC Claude 실행 대기**.
+- 확인된 사실(2026-11-16/17 조회): DTK **v5.1.11**(2026-11-08 릴리스, Apache-2.0), 더우인 키워드 검색 미지원·B站 키워드는 게스트 가능, MCP 엔드포인트 `/mcp/`, 공식 `install.sh`는 **Git Bash에서 거부**(Windows는 수동 compose). OpenCreator(=구 KrillinAI, Apache-2.0)는 Desktop(Windows x64/Apple Silicon) 배포, Docker 미지원, 첫 실행에 Codex 로그인 필요. MediaCrawler는 **NON-COMMERCIAL LEARNING LICENSE 1.1**(상업 사용 금지) — 사업 파이프라인 본체를 DTK로 두는 이유.
+- 남은 일: 유진 님 결정 4건(계정/쿠키, 촬영본 경로, 첫 3편 상품, MediaCrawler 사용 범위). STATE.md 참조.

@@ -118,3 +118,14 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - `tasks/inbox/TASK-20261117-001.md` 발행 → **PC Claude 실행 대기**.
 - 확인된 사실(2026-11-16/17 조회): DTK **v5.1.11**(2026-11-08 릴리스, Apache-2.0), 더우인 키워드 검색 미지원·B站 키워드는 게스트 가능, MCP 엔드포인트 `/mcp/`, 공식 `install.sh`는 **Git Bash에서 거부**(Windows는 수동 compose). OpenCreator(=구 KrillinAI, Apache-2.0)는 Desktop(Windows x64/Apple Silicon) 배포, Docker 미지원, 첫 실행에 Codex 로그인 필요. MediaCrawler는 **NON-COMMERCIAL LEARNING LICENSE 1.1**(상업 사용 금지) — 사업 파이프라인 본체를 DTK로 두는 이유.
 - 남은 일: 유진 님 결정 4건(계정/쿠키, 촬영본 경로, 첫 3편 상품, MediaCrawler 사용 범위). STATE.md 참조.
+
+---
+
+## 2026-11-18 22:00 KST — Pickle (피클)
+
+- 유진 님 공유 자료 「AI 대시보드 설계법(3개 도메인·10개 메일·N개 사업자)」 → `tasks/inbox/TASK-20261118-001.md` 발행, **PC Claude 실행 대기**.
+- 공유 자료의 7역할을 그대로 옮겨 적었다: GPT(우뇌·분신자아) / Claude(좌뇌) / Hermes(에이전트 허브) / Telegram(알림) / Claude Code '남길 것만' 학습 / Obsidian(`.md` 아카이브) / 백오피스(한·미 사업자·이카운트 ERP·통장·메일 분리 관리).
+- **사실 경계:** 「3 도메인·10 메일·N 사업자」는 자료 작성자 환경 수치이며 유진 님 현황으로 확인된 값이 아니다. TASK 본문에도 그렇게 명시했으니 대시보드에 유진 님 수치처럼 적지 말 것. 원문이 6개로 묶은 설계 원칙 중 이름이 확인된 것은 4개(남길 것만 스킬화 / `.md` 아카이브 / 역할 분리 후 맥락 결합 / 알림 일원화)뿐 — 나머지 2개는 원문 대조 전까지 추측 금지.
+- 이번 태스크 범위: `data/yujin_hq/`(README·dashboard.schema.json·dashboard.sample.json·index.html) + 7역할 매핑표 + '오늘 결정할 3건' 카드 1단계. 실제 Gmail·Notion·이카운트 연동은 범위 밖.
+- 대시보드 방향은 2026-11-18 오전 보고서 §17 `YUJIN HQ 커맨드센터 기획`(4대 영역, 승인 카드 3~5건, AI 팀 4명 상태, `dashboard.json` 분리)과 같은 선상이다. 그 보고서는 피클 워크스페이스에 있고 이 레포에는 없다 — 필요한 핵심은 TASK 본문에 옮겨 두었다.
+- 유진 님 결정 대기 5건(메일 계정 목록 / 도메인 3개 / 사업자·이카운트 / Telegram / Obsidian)은 `STATE.md` Next steps 2번에도 적었다.

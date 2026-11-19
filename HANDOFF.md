@@ -182,3 +182,18 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - **기존 트랙 연결:** 빈티지 수즈키(첫 예시 1건, 단 **판매 채널 미확정** — 기획서에 인스타 판매 전략만 있음), B2B 릴스 대행(SMOL DESIGN — 릴스 단품 → **릴스+상세 묶음 업셀**, 영업은 유진 님 결정), 매경 AI 공모전(프레임·인코딩·ffprobe 검증 재사용, 출품물은 MP4라 WebP 아님).
 - **경계:** 유진 님 계정에 실제 상품 등록·블로그 임시글 테스트 **금지**(승인 후 별도). 캔바·미캔 템플릿/번들 폰트 추출 금지. 폰트는 OFL 확인된 것만(Pretendard·Noto Sans KR·IBM Plex Sans KR). 유료 구독 금지.
 - **유진 님 결정 대기 8건:** ① 첫 적용 상품(실물 vs 가상) ② 주 판매 채널 ③ 톤 ④ 릴스+상세 묶음 가격 ⑤ 안티그래비티 설치·Google 계정 ⑥ 폰트 1종 ⑦ 실제 업로드 테스트 승인 ⑧ 스마트스토어·쿠팡 판매자 계정 보유 여부.
+
+---
+
+## 2026-11-19 18:20 KST — Pickle (피클)
+
+- 유진 님 지시(18:05, "클로드랑 토론해") → `tasks/inbox/TASK-20261119-004.md` 발행. **실행 발주가 아니라 토론 안건(Discussion)** 이며, 요청 산출물은 코드가 아니라 **PC Claude의 판단문 1개**(`data/stitch_loop/DISCUSSION-20261119.md`).
+- **맥락:** 유진 님이 17:02~17:06에 `@jangfolk` '내가 없는 세상'과 `head77x/grokbotos`를 보며 "우리 피클처럼 그런 os 만들어서 m1 max에서 영원히 돌아가는거야"라고 하셨고, 17:35에 jangfolk 검토보고서를 요청하셨다. 그 보고서(`docs/jangfolk-autonomous-ai-review-20261119.md`)의 **L1 읽기 → L2 승인형 → L3 제한 자율** 3단계가 이 태스크의 기준선이다.
+- **피클이 2026-11-19 확인한 Stitch Loop 사실(공식 블로그 원문 + 보도 2건, TASK 2절 표):** 2026-11-18 Google Labs **실험**(Justin Toupin). GitHub 저장소 + 제품 컨텍스트를 **180+ 연동·커스텀 MCP·로컬 CLI 업로드**로 붙여 24/7 도는 **장기 실행 제품 에이전트**. 기본 루프 3종 = **cybersecurity / latency / accessibility(WCAG)**, 커스텀 가능(예: checkout 전환율). 4단계 = **Suggestions → Solutions → Build(격리된 클라우드 샌드박스에서 코드 작성 → GitHub PR, 필요 시 스크린샷·영상) → Reflect(라이브 지표 감시·결과 학습, 목표 달성 후에도 감시)**. 병합은 반드시 **사람이 PR 리뷰**해야 일어남("Nothing merges until you review the PR"). 보안 루프 = **Gemini 4 Carbon + CodeMender**(DeepMind). **Antigravity 등 코딩 에이전트의 서비스 레이어**로 사용 가능, **Stitch CLI + MCP**로 컨텍스트 제공, **Slack `@stitch`** 다이제스트. 접근은 **대기자 명단만**, 전 세계 공개, **Google AI Ultra 우선**.
+- **미공개로 남긴 것(추정 금지, TASK 2-2):** 가격·정식 출시일·대기자 규모·선정 기준·지원 언어/프레임워크·**루프 자체 성능 결과**·**Stitch Loop의 데이터 보존/학습/기업 통제 정책**. Sulat AI 보도(2026-11-18)가 같은 항목을 미공개로 짚었다.
+- **오독 방지 한 줄:** CodeMender 문서의 "로컬 CLI 중개·전체 저장소 미업로드·학습 미사용·7일 보존·VPC-SC"는 **Gemini Enterprise Agent Platform의 Pre-GA 제품 문서**이고 그 제품은 "상업·운영 목적 사용 불가"다. **Stitch Loop가 같은 정책이라는 근거는 없다** — 이 구분이 판단의 핵심이라 TASK에 못 박았다.
+- **`bridge` 실측(오늘 `git ls-files`):** 추적 파일 **36개**, md 28, 코드는 `data/shorts_factory/scripts/` 3개뿐, CI·테스트·패키지 매니페스트·배포 제품·지표 **전부 없음**, 민감 정보(교수 실명·기관 연락처·자소서 초안·계정 경로)가 문서 본문에 섞여 있음. → Stitch Loop가 요구하는 3요소(GitHub 저장소 / 라이브 지표 / 배포된 코드) 중 **저장소 하나만** 충족.
+- **피클 잠정 입장(반론 대상으로 명시):** ① 데몬 대체 **0~10%** — Stitch Loop는 "배포된 제품 코드" 단위라 브리핑·공문·정부24·로컬 파일을 못 건드림. `bridge`·공공 데이터 저장소는 **연결 금지**. ② `TASK-003`과는 **서비스 결합 아님, 문법만** — `data/detail_page_kit/loops/` 4종(accessibility·fact-lock·asset-budget·channel-spec)으로 로컬 루프화(비용 0·외부 전송 0). ③ **PR 리뷰어 전환은 diff를 읽을 수 있을 때만 성립** — 못 읽으면 게이트가 "도장"이 되고, 감사 기록만 남아 책임이 뒤집힌다. ④ L1엔 자리 없음, **L2는 "제안 소스"로만**, L3는 선행 조건 4개 미충족.
+- **유진 님 결정 대기 2건:** ① 대기자 신청 여부(무료·의무 없음, 그러나 유진 님 Google 계정 사용 + **Ultra 우선권** = 월 ₩119,000/₩300,000. 현재 **Free 플랜**) ② Stitch Loop를 제안 소스로만 쓸지. **피클·PC 클로드 모두 대신 신청하지 않는다.**
+- **금지(TASK 9절):** 대기자 신청·계정 생성·결제·구독, 저장소 OAuth 연결, Stitch Loop/Antigravity/CodeMender 설치·실행, `TASK-003` 파일 수정, 가격·정책 추정 채우기.
+- 이 태스크는 **급한 2건(재직증명서 11/20 09:00, 공모전 11/30)의 순서를 바꾸지 않는다.** 시간이 없으면 30분짜리 판단문으로 짧게 써도 되고, 분량보다 **반론의 정확도**가 중요하다고 적었다.

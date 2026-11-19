@@ -5,11 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-19 17:55 KST
+- **Last updated:** 2026-11-19 18:20 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 
 ## In progress
 
+- `TASK-20261119-004`: **[토론]** Google Stitch Loop vs 자체 M1 Max 데몬 — 4개 쟁점에 대한 PC Claude 의견 요청 (실행 발주 아님, 마감 없음). 산출물은 `data/stitch_loop/DISCUSSION-20261119.md` 문서 1개. **대기자 신청·결제·저장소 연결 금지**
 - `TASK-20261119-003`: 상세페이지 표준 Animated WebP 전환 + 재사용 에셋팩·자체제작 파이프라인 스캐폴딩 (PC Claude 실행 대기, 마감 없음). 산출물 위치 `data/detail_page_kit/`. 유진 님 결정 대기 8건은 TASK 10절
 - `TASK-20261119-002`: 황덕연 교수님 재직증명서 발급 이력 확인 + 코러스 5회 잠금 대안 (PC Claude 실행 대기). **11/20 09:00 전 결과 필요**(아침에 총무과·코러스센터 전화 여부 결정). 산출물 위치 `data/korus-cert/`
 - `TASK-20261119-001`: 제3회 매경 AI 광고 공모전(2026) 제작·출품 계획 수립 (PC Claude 실행 대기). 마감 11/30 24:00, 사전 제출 목표 11/29(일). 산출물 위치 `data/aimk2026/`
@@ -39,6 +40,8 @@ Current status of this workspace. Overwrite at the end of each session.
 8. Pickle: `TASK-20261113-004` 클로드 검수보고서 피드백을 유진 님과 대조하여 SK하이닉스 v03 반영 준비.
 9. **PC Claude:** `tasks/inbox/TASK-20261119-003.md` 실행 — `data/detail_page_kit/`(인테이크 12문·토큰·컴포넌트 14종·템플릿 3종·모션 인코딩·`export.py`) + 수즈키 예시 상세 1건. 마감 없음(공모전·재직증명서 뒤).
 10. **유진 님 결정 대기(상세페이지 에셋팩, 8건):** ① 첫 적용 상품(실물 vs 가상) ② 주 판매 채널(자사몰/스마트스토어/쿠팡/인스타 DM) ③ 톤(뉴트로/미니멀/감성) ④ 릴스+상세 묶음 상품화·가격 ⑤ 안티그래비티 설치·Google 계정 ⑥ 폰트 1종 ⑦ 실제 업로드 테스트 승인 ⑧ 스마트스토어·쿠팡 판매자 계정 보유 여부.
+11. **PC Claude:** `tasks/inbox/TASK-20261119-004.md` — **토론 안건, 코드 작업 없음.** Stitch Loop(2026-11-18 Google Labs 공개) vs 자체 M1 Max 데몬 4개 쟁점에 대한 **반론 우선 판단문**(`data/stitch_loop/DISCUSSION-20261119.md`). 마감 없음, 위 0~1번 뒤.
+12. **유진 님 결정 대기(Stitch Loop, 2건):** ① 대기자 신청 여부(무료·의무 없음이나 유진 님 Google 계정 사용, **Ultra 우선권** = 월 ₩119,000/₩300,000) ② Stitch Loop를 **제안 소스로만** 쓸지 여부. **현재 Free 플랜이라 우선권은 없음.**
 
 ## Quarterly rotation reminder
 

@@ -5,11 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-19 18:20 KST
+- **Last updated:** 2026-11-20 00:40 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 
 ## In progress
 
+- `TASK-20261120-001`: **[검토]** 산단 150억·50과제 운영 3원리(고정 체크리스트·질문/반려 자동 컷·배치)를 남해 교육원 행정과 로컬 에이전트 5단계 장부에 적용할 수 있는지 검토. 산출물은 `data/sandan_ops/REVIEW-20261120.md` 문서 1개. **마감 없음(재직증명서·공모전 뒤)**, 실행 발주 아님
 - `TASK-20261119-004`: **[토론]** Google Stitch Loop vs 자체 M1 Max 데몬 — 4개 쟁점에 대한 PC Claude 의견 요청 (실행 발주 아님, 마감 없음). 산출물은 `data/stitch_loop/DISCUSSION-20261119.md` 문서 1개. **대기자 신청·결제·저장소 연결 금지**
 - `TASK-20261119-003`: 상세페이지 표준 Animated WebP 전환 + 재사용 에셋팩·자체제작 파이프라인 스캐폴딩 (PC Claude 실행 대기, 마감 없음). 산출물 위치 `data/detail_page_kit/`. 유진 님 결정 대기 8건은 TASK 10절
 - `TASK-20261119-002`: 황덕연 교수님 재직증명서 발급 이력 확인 + 코러스 5회 잠금 대안 (PC Claude 실행 대기). **11/20 09:00 전 결과 필요**(아침에 총무과·코러스센터 전화 여부 결정). 산출물 위치 `data/korus-cert/`
@@ -42,6 +43,8 @@ Current status of this workspace. Overwrite at the end of each session.
 10. **유진 님 결정 대기(상세페이지 에셋팩, 8건):** ① 첫 적용 상품(실물 vs 가상) ② 주 판매 채널(자사몰/스마트스토어/쿠팡/인스타 DM) ③ 톤(뉴트로/미니멀/감성) ④ 릴스+상세 묶음 상품화·가격 ⑤ 안티그래비티 설치·Google 계정 ⑥ 폰트 1종 ⑦ 실제 업로드 테스트 승인 ⑧ 스마트스토어·쿠팡 판매자 계정 보유 여부.
 11. **PC Claude:** `tasks/inbox/TASK-20261119-004.md` — **토론 안건, 코드 작업 없음.** Stitch Loop(2026-11-18 Google Labs 공개) vs 자체 M1 Max 데몬 4개 쟁점에 대한 **반론 우선 판단문**(`data/stitch_loop/DISCUSSION-20261119.md`). 마감 없음, 위 0~1번 뒤.
 12. **유진 님 결정 대기(Stitch Loop, 2건):** ① 대기자 신청 여부(무료·의무 없음이나 유진 님 Google 계정 사용, **Ultra 우선권** = 월 ₩119,000/₩300,000) ② Stitch Loop를 **제안 소스로만** 쓸지 여부. **현재 Free 플랜이라 우선권은 없음.**
+13. **PC Claude:** `tasks/inbox/TASK-20261120-001.md` — **검토 요청, 코드 작업 없음.** 산단 실무자 사례의 3원리(① 건별 고정 체크리스트 ② 질문·서류 반려 자동 컷 ③ 배치)를 ① 교육원 행정(강사료·근로장학·글로컬 예산·KORUS) ② 로컬 5단계 장부 ③ 공식 양식·규정·이해충돌·개인정보 선에 어떻게 적용할지 판단문(`data/sandan_ops/REVIEW-20261120.md`). 마감 없음, 위 0~1번 뒤.
+14. **유진 님 확인 필요(원문 출처):** 산단 사례 원문의 **작성자·기관·링크가 미확인**이다(글만 붙여넣음). 인용·재사용하려면 출처 확보 필요.
 
 ## Quarterly rotation reminder
 

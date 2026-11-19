@@ -1,0 +1,5 @@
+# 브랜드 제공 원본 리소스·렌더 결과물은 레포에 커밋하지 않는다 (AGENTS.md 규칙 4·TASK-20261119-001 7-5)
+data/aimk2026/assets/
+data/aimk2026/renders/
+data/aimk2026/*.mp4
+data/aimk2026/**/*.mp4

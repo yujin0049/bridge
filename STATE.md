@@ -5,11 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-19
+- **Last updated:** 2026-11-19 17:55 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 
 ## In progress
 
+- `TASK-20261119-003`: 상세페이지 표준 Animated WebP 전환 + 재사용 에셋팩·자체제작 파이프라인 스캐폴딩 (PC Claude 실행 대기, 마감 없음). 산출물 위치 `data/detail_page_kit/`. 유진 님 결정 대기 8건은 TASK 10절
 - `TASK-20261119-002`: 황덕연 교수님 재직증명서 발급 이력 확인 + 코러스 5회 잠금 대안 (PC Claude 실행 대기). **11/20 09:00 전 결과 필요**(아침에 총무과·코러스센터 전화 여부 결정). 산출물 위치 `data/korus-cert/`
 - `TASK-20261119-001`: 제3회 매경 AI 광고 공모전(2026) 제작·출품 계획 수립 (PC Claude 실행 대기). 마감 11/30 24:00, 사전 제출 목표 11/29(일). 산출물 위치 `data/aimk2026/`
 - `TASK-20261118-001`: AI 대시보드 설계법 → `YUJIN HQ`/`bridge` 적용 설계 (PC Claude 실행 대기). 산출물 위치 `data/yujin_hq/`
@@ -24,7 +25,9 @@ Current status of this workspace. Overwrite at the end of each session.
 
 ## Next steps
 
-**먼저(짧은 건):** `tasks/inbox/TASK-20261119-002.md` — ① 황덕연 교수님 재직증명서를 저번에 뽑은 이력 ② `F:\한성진\2026학년도`의 증명서 발급 루트·'4단계/5단계' 메모 ③ 코러스 잠금 해제·대리 발급·유료 발급 가능성. 피클이 레포·드라이브·노션·Gmail에서 확인한 결과는 TASK 본문 3절에 표로 정리돼 있다(황덕연 건 흔적 없음). **유진 님이 11/20 09:00 전에 결과를 봐야 함.**
+**먼저(마감 있는 건 2개):** ① `TASK-20261119-002` — **11/20 09:00 전 결과 필요**, 짧음 ② `TASK-20261119-001` — **11/30 24:00 접수 마감**, 사전 제출 목표 11/29. 아래 1번이 공모전 작업이고, 그 앞에 0번(재직증명서)을 둔다.
+
+**0. PC Claude(급함·짧음):** `tasks/inbox/TASK-20261119-002.md` — ① 황덕연 교수님 재직증명서를 저번에 뽑은 이력 ② `F:\한성진\2026학년도`의 증명서 발급 루트·'4단계/5단계' 메모 ③ 코러스 잠금 해제·대리 발급·유료 발급 가능성. 피클이 레포·드라이브·노션·Gmail에서 확인한 결과는 TASK 본문 3절에 표로 정리돼 있다(황덕연 건 흔적 없음). **유진 님이 11/20 09:00 전에 결과를 봐야 함.**
 
 1. **PC Claude:** `tasks/inbox/TASK-20261119-001.md` 실행 — 14개 브랜드+MV 과제 전수 조사(`brands.md`) → 학생부/일반부 판단표 → 다작 전략·11/19~11/29 타임라인 → 우선 브랜드 3~4곳 콘셉트·스토리보드 → 탈락 방지 체크리스트. 결과는 보고 형식 A~G로. **마감이 있는 건이라 이 태스크를 먼저 처리.**
 2. **PC Claude:** `tasks/inbox/TASK-20261118-001.md` 실행 — `data/yujin_hq/`(README·schema·sample JSON·index.html) + 원문 7역할 → 유진 님 환경 매핑표 + '오늘 결정할 3건' 카드 1단계. 결과는 Pickle 보고 형식(A~E)으로.
@@ -34,6 +37,8 @@ Current status of this workspace. Overwrite at the end of each session.
 6. **유진 님 결정 대기(공모전, 7건):** ① 학생부 vs 일반부 ② 출품 편수·우선 브랜드 ③ 보유 AI 영상 툴·구독 목록 ④ 제작 가능 시간대 ⑤ MV(힛지스·제너스) 도전 여부 ⑥ 고지 문구 표기 ⑦ 촬영본 사용 여부.
 7. 유진 님/Pickle: SNPE 제안서 검토 → SNPE 2급 자격 갱신·유효 여부 확인(증서 유효기간 2025.12.31), 강사 실명·강사료·재료비 기입 후 기관 제출.
 8. Pickle: `TASK-20261113-004` 클로드 검수보고서 피드백을 유진 님과 대조하여 SK하이닉스 v03 반영 준비.
+9. **PC Claude:** `tasks/inbox/TASK-20261119-003.md` 실행 — `data/detail_page_kit/`(인테이크 12문·토큰·컴포넌트 14종·템플릿 3종·모션 인코딩·`export.py`) + 수즈키 예시 상세 1건. 마감 없음(공모전·재직증명서 뒤).
+10. **유진 님 결정 대기(상세페이지 에셋팩, 8건):** ① 첫 적용 상품(실물 vs 가상) ② 주 판매 채널(자사몰/스마트스토어/쿠팡/인스타 DM) ③ 톤(뉴트로/미니멀/감성) ④ 릴스+상세 묶음 상품화·가격 ⑤ 안티그래비티 설치·Google 계정 ⑥ 폰트 1종 ⑦ 실제 업로드 테스트 승인 ⑧ 스마트스토어·쿠팡 판매자 계정 보유 여부.
 
 ## Quarterly rotation reminder
 

@@ -5,11 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-20 00:40 KST
+- **Last updated:** 2026-11-20 01:05 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 
 ## In progress
 
+- `TASK-20261120-002`: **[실행 발주]** 텍스트→결과물 자동 조립 공장 1호기. LLM은 `spec.json`만 생성, 스크립트가 어댑터로 최종 파일 조립(문서·웹·영상·디자인 중 교체 가능). **1단계 어댑터는 PC Claude가 추천 2~3개 중 결정**(영상 한정 아님). 품질 검사(지침 준수·오탈자·수치 검산·사람 게이트 1개)를 **1단계에 먼저** 넣고 배치는 그 뒤. 산출물 위치 `data/assembly_factory/`. **유진 님 결정 대기 8건**(TASK 13절)
 - `TASK-20261120-001`: **[검토]** 산단 150억·50과제 운영 3원리(고정 체크리스트·질문/반려 자동 컷·배치)를 남해 교육원 행정과 로컬 에이전트 5단계 장부에 적용할 수 있는지 검토. 산출물은 `data/sandan_ops/REVIEW-20261120.md` 문서 1개. **마감 없음(재직증명서·공모전 뒤)**, 실행 발주 아님
 - `TASK-20261119-004`: **[토론]** Google Stitch Loop vs 자체 M1 Max 데몬 — 4개 쟁점에 대한 PC Claude 의견 요청 (실행 발주 아님, 마감 없음). 산출물은 `data/stitch_loop/DISCUSSION-20261119.md` 문서 1개. **대기자 신청·결제·저장소 연결 금지**
 - `TASK-20261119-003`: 상세페이지 표준 Animated WebP 전환 + 재사용 에셋팩·자체제작 파이프라인 스캐폴딩 (PC Claude 실행 대기, 마감 없음). 산출물 위치 `data/detail_page_kit/`. 유진 님 결정 대기 8건은 TASK 10절
@@ -44,7 +45,9 @@ Current status of this workspace. Overwrite at the end of each session.
 11. **PC Claude:** `tasks/inbox/TASK-20261119-004.md` — **토론 안건, 코드 작업 없음.** Stitch Loop(2026-11-18 Google Labs 공개) vs 자체 M1 Max 데몬 4개 쟁점에 대한 **반론 우선 판단문**(`data/stitch_loop/DISCUSSION-20261119.md`). 마감 없음, 위 0~1번 뒤.
 12. **유진 님 결정 대기(Stitch Loop, 2건):** ① 대기자 신청 여부(무료·의무 없음이나 유진 님 Google 계정 사용, **Ultra 우선권** = 월 ₩119,000/₩300,000) ② Stitch Loop를 **제안 소스로만** 쓸지 여부. **현재 Free 플랜이라 우선권은 없음.**
 13. **PC Claude:** `tasks/inbox/TASK-20261120-001.md` — **검토 요청, 코드 작업 없음.** 산단 실무자 사례의 3원리(① 건별 고정 체크리스트 ② 질문·서류 반려 자동 컷 ③ 배치)를 ① 교육원 행정(강사료·근로장학·글로컬 예산·KORUS) ② 로컬 5단계 장부 ③ 공식 양식·규정·이해충돌·개인정보 선에 어떻게 적용할지 판단문(`data/sandan_ops/REVIEW-20261120.md`). 마감 없음, 위 0~1번 뒤.
-14. **유진 님 확인 필요(원문 출처):** 산단 사례 원문의 **작성자·기관·링크가 미확인**이다(글만 붙여넣음). 인용·재사용하려면 출처 확보 필요.
+14. **PC Claude:** `tasks/inbox/TASK-20261120-002.md` — **실행 발주.** 텍스트→결과물 자동 조립 공장(1호기): ① LLM은 `spec.json`만 생성 ② 스크립트가 출력 어댑터로 최종 파일 조립(문서 HWPX/DOCX·웹·캡컷/AE·디자인 — **영상 납품 한정 아님**) ③ 업체·수신자 지침 프로파일 ④ **품질 자동 검사**(지침 준수·자막/텍스트·수치 검산) ⑤ 사람 검수 게이트 1개. **1단계 어댑터 1개를 PC Claude가 추천·구현**(추천 근거를 [A]에). 마감 없음(재직증명서·공모전 뒤).
+15. **유진 님 결정 대기(자동 조립 공장, TASK 13절 8건):** ① 1단계 출력물(문서/웹/영상) 선택 ② 첫 프로파일 대상 ③ 영상 어댑터 사용 여부·경로(캡컷/AE/FFmpeg) ④ Mac 실행 혈조(영상일 때 10분) ⑤ Mac 실제 사양·CapCut/AE 버전 ⑥ 업체 지침 원문 확보 경로 ⑦ 품질 게이트 엄격도 ⑧ 산출물 보관 위치.
+16. **유진 님 확인 필요(원문 출처):** 산단 사례 원문의 **작성자·기관·링크가 미확인**이다(글만 붙여넣음). 인용·재사용하려면 출처 확보 필요.
 
 ## Quarterly rotation reminder
 

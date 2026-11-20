@@ -5,11 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-20 11:08 KST
+- **Last updated:** 2026-11-20 11:56 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 
 ## In progress
 
+- `TASK-20261120-007`: **[검토]** 유진 님이 보낸 다크모드 B2B 제안서 레퍼런스 2장(`assets/references/b2b-proposal-dark-20261120/`, 슬라이드 분할본+전사·팔레트 README) → ① `TASK-20261120-002` 조립 공장의 **HTML→PDF `deck` 산출 타입**(문서 어댑터 하위) 스키마·품질검사 8항목 ② **GEO를 30~50만 원 상품 카드로 패키징** 가능 여부(범위·측정·팔지 말 것) 판정. ③ 첫 적용 대상·순서. 산출물 `data/proposal_kit/REVIEW-20261120.md`. **핵심 사실:** 슬라이드 수치·`+XX%`는 전부 가상·자리표시자(실적 전용 금지), `llms.txt`는 97% 미열람·구글 무시로 **상품에서 제외 권고**, 병원 대상은 **의료광고 규제 검토 선행**. 실행 발주 아님·기존 파일 수정 없음·마감 없음
 - `TASK-20261120-006`: **[검토]** X `@babbuedababba`(2026-11-20 01:47, 원문 확보) + 네이버 D2 〈Third Brain 구축기〉(2026-11-19, **본문은 영상·목차만 확인**) → 유진 님 1인 생태계(PC 클로드+피클+노션+`bridge`+`yujin-os`)의 **SSOT 지정**과 **상충·노후 지식 정리 루틴** 검토. 산출물은 판단문 1개(`data/third_brain/REVIEW-20261120.md`). **요구 3개**: ① SSOT·지식 종류별 정본표·자동 적재 최소 필드 ② R1 충돌·R2 만료·R3 무출처 + 충돌 대장 위치(자동 삭제 금지) ③ 프로토타입 1안 판정(`facts.md`·`conflicts.md`·`lint_brain.py` 읽기전용). **`TASK-20261120-005` ⑤ 검산과의 합침 여부 판정.** 실행 발주 아님·기존 파일 수정 없음·마감 없음(오늘 글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
 - `TASK-20261120-005`: **[검토]** `ChatGPT for Accounting` 워크플로우 패턴(취합→초안→대조→예외→사람 승인→원본 시스템에만 반영) + `@suh_sunaneko` 3D 메트로맵 업무 시각화를 **교육원 회계(강사료·KORUS·기숙사·근로장학)·5단계 장부 ⑤ 검산·승인**에 붙일 수 있는지 검토. 산출물은 판단문 1개(`data/accounting_flow/REVIEW-20261120.md`). **요구 3개**: ① ⑤에 먼저 붙일 1개 + 대조 규칙(확정/규정 확인/정의부터) + 예외 목록 3분 판독안 ② 시각화 **도입/대체/폐기 판정** + 대체 후보 4개 순위 ③ **⑤ 검산 = 단절 알람**이 되는지. **`TASK-20261120-004` 검증 규칙 3종 상호 참조.** 실행 발주 아님·코드 없음·마감 없음(오늘 글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
 - `TASK-20261120-004`: **[수집·분석 보고]** 스레드 `@jun_h520`(저자 함세준, 22직업 『클로드코드』 전자책 시리즈) 크롤링·구조 분석. 산출물: `tasks/inbox/TASK-20261120-004.md`(보고서) + `data/threads_jun_h520/raw_posts.md`(원문 27개 + 전자책 링크 답글 3개). **실행 발주 아님·코드 작업 없음·마감 없음.** PC Claude 요청은 보고서 8절 3건(급하지 않음)
@@ -58,6 +59,8 @@ Current status of this workspace. Overwrite at the end of each session.
 20. **유진 님 결정 대기(회계 자동화 적용, 검토 뒤):** ⑤에 먼저 붙일 영역 / 자동 반영 경계(KORUS 직접 입력은 유진 님) / 예외 목록 형식 / 시각화 유지·폐기.
 21. **PC Claude:** `tasks/inbox/TASK-20261120-006.md` — **검토 요청, 기존 파일·코드 수정 없음.** Third Brain·상충 지식 정리 → ① SSOT 판정(레포=지식 SSOT / 노션=파생 / 원본 시스템=업무 사실 SSOT, **업무 사실 레포 복제 금지**) ② 충돌 대장·만료·무출처 3규칙 + 저장 위치 1순위 ③ 프로토타입 1안 판정 + 첫 대상 1개(`data/third_brain/REVIEW-20261120.md`). **005 ⑤ 검산과 대장을 합칠지 판정.** 마감 없음, 위 0~1번·오늘 마감들 뒤.
 22. **유진 님 결정 대기(Third Brain 적용, 검토 뒤):** ① 만료 기준 일수(7일/14일) ② 충돌 대장 위치(레포/노션) ③ 회계 예외와 한 대장 vs 두 대장 ④ 프로토타입 착수 여부·첫 대상 ⑤ `AGENTS.md`에 R1~R3 규칙 추가 승인.
+23. **PC Claude:** `tasks/inbox/TASK-20261120-007.md` — **검토 요청, 기존 파일·코드 수정 없음(시험 HTML 1장만 예외).** 다크 제안서 레퍼런스 2종 → ① 002 조립 공장에 `spec.kind: "deck"` + `layout: kpi_funnel_2col` / `triad_problem_solution_kpi` 로 붙이는 자리·최소 계약·검사 8항목 ② GEO 상품 카드 패키징 판정(기본 ①~④ / 유지 ⑤ / 옵션 ⑥) ③ 첫 적용 대상 순서(`data/proposal_kit/REVIEW-20261120.md`). 이미지는 `assets/references/b2b-proposal-dark-20261120/`. 마감 없음, 위 0~1번·오늘 마감들 뒤.
+24. **유진 님 결정 대기(제안서 템플릿·GEO, 7건):** ① `deck` 타입 도입 여부 ② 다크 테마 기본/병행 ③ GEO를 30~50만 원 상품에 기본 포함/옵션/별도 ④ 4주 추적 유지비 ⑤ 첫 적용 대상(비의료/아는 업체/병원) ⑥ 병원 건 광고 심의 경로 ⑦ `data/proposal_kit/` 위치·이름.
 
 ## Quarterly rotation reminder
 

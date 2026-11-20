@@ -5,11 +5,13 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-20 15:05 KST
+- **Last updated:** 2026-11-20 18:30 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 - **Latest feed:** `data/inspiration/2026-11.md` **6호** — 로컬 LLM 실사용 4건(@programmingzombie·@twona486·@hoddukzoa·@autofrog.kr)으로 정리한 **2단 구조(대량 읽기=로컬/저가 · 설계·수정·판단=클로드)**. **발주 아님** — 진행 건수·Next steps 변화 없음
 
 ## In progress
+
+- `TASK-20261120-010`: **[검토]** 「개인 AI OS 총 계획」 — `@sfjujup` 원문(`https://www.threads.com/@sfjujup/post/Df4iGRlk6Bj`, 2026-11-19) **2~11번을 글자 그대로 인용**하고 **바로 밑에만** `[계획]`을 단 문서(유진 님 지시: *"내용 수정 거치지 말 만하면 … 거기 밑에다가 계획을 적어. 네가 마음대로 쓰지 마"* / *"형광펜 줄 긋고, 거기 밑에다가 나무위키처럼"*). 유진 님 검증 요구("맞는지 틀린지, 페르소나 검증도 고치고…")는 **3중 게이트(팩트 / 페르소나 / 비용 에스컬레이션)**. PC Claude 요청 4건: ① `data/yujin_hq/` 매핑표 1:1 행 ② **`PERSONA.md` 초안** ③ 3중 게이트를 `006`·`008`에 얹을 자리 ④ 1단계(텔레그램 봇 · 옵시디언 볼트=`bridge` 클론 · `PERSONA.md`) 상세화. 참고 오픈소스 `nanobot`·`OpenClaw`·`Letta`·`CowAgent`는 **언급만, 설치 금지**. 마감 없음(오늘 글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
 
 - `TASK-20261120-009`: **[검토]** 스레드 `@qjc.ai`(퀀텀점프클럽 정상록, 2026-10-21, 9파트) "2000만원 맥스튜디오 + 클로드코드·코덱스 조합" → 원문·답글 19건·교차검증 11행은 **`data/inspiration/2026-11.md` 5호**. 판정 3개만 요구: **[B] 실행환경**(cmux=**macOS 전용**·무료 / Orca=MIT·기능 많음 / 지금 그대로 + 30분 시험 절차, PC Windows 불가 명시) **[C] 모델·effort 분담**(계획=Opus 5.5 medium / 실행=GPT-6 Astra high → 태스크 9건 분류 + 비용 범위 + **코덱스 없이 같은 효과 내는 대안 1개**) **[D] 영상 위임 경계**(릴스·공모전 30초·수즈키 모션 3종을 코드/사람/도구 항목 수로, **"90%" 인용 금지**, Remotion 무료 범위 vs 자동화 제품 `$0.01/렌더·월 $100 최소`). **[E] 버릴 것 4개**(2000만 원 장비·계정 20개(월 $2,000~4,000 + 약관 회색지대)·체제론·"주니어 전부 대체"). **[F] QJC 판매 구조만**(007과 중복 금지). 산출물 `data/qjc_stack/REVIEW-20261120.md`. 설치·결제·계정 생성·맥 접근·002/007/008 본문 수정 금지. 실행 발주 아님·마감 없음
 
@@ -69,6 +71,8 @@ Current status of this workspace. Overwrite at the end of each session.
 26. **유진 님 결정 대기(테스트 무결성, 4건):** ① 테스트 파일 수정 차단 강도(① 선고정+기록 / ② 전면 차단 / **③ 좁은 범위 차단+기록** — 피클 권고 ③) ② 편법 탐지 시 동작(block / warn — 6번 '전부 mock'만 warn) ③ 적용 범위(phase1+002만 / 전체) ④ GitHub Actions CI 도입 여부(**이 태스크는 결정하지 않음, 로컬만**).
 27. **PC Claude:** `tasks/inbox/TASK-20261120-009.md` — **검토 요청, 설치·결제 없음.** `@qjc.ai`(QJC 정상록) 운영 스택 → ① 실행환경(cmux/Orca/현재, **cmux는 macOS 전용**) ② 모델·effort 분담(계획=Opus 5.5 medium·실행=GPT-6 Astra high) + **코덱스 없이 같은 효과 내는 대안** ③ 영상 위임 경계(3종 × 코드/사람/도구 항목 수) ④ 버릴 것 4개 ⑤ QJC 판매 구조에서 가져올 3·버릴 3(`data/qjc_stack/REVIEW-20261120.md`). **2-1 실측값(codex/node/ffmpeg·추적 파일 수)을 실제 출력으로.** 마감 없음, 위 0~1번·오늘 마감들 뒤.
 28. **유진 님 결정 대기(운영 스택, 6건):** ① 맥에서 cmux 30분 시험 여부 ② 코덱스(유료) 사용 여부 ③ 영상 3종 중 첫 적용 1개 ④ Remotion 무료 범위 유지 vs 자동화 제품 선 ⑤ 무료 진단서를 상품 앞단에 붙일지 ⑥ 가격 공개 여부.
+29. **PC Claude:** `tasks/inbox/TASK-20261120-010.md` — **검토 요청, 설치·가입·결제 없음.** `@sfjujup` 원문 2~11번을 고치지 않고 항목마다 계획을 단 「개인 AI OS 총 계획」 → ① `data/yujin_hq/` 매핑표 **1:1 행** ② `PERSONA.md` 초안 1장 ③ 3중 게이트를 `006`·`008` 판정문에 얹을 자리 ④ **1단계만** 상세화(텔레그램 봇 · 옵시디언 볼트=`bridge` 클론 · `PERSONA.md`). 반론 [E] 포함. 마감 없음, 위 0~1번·오늘 마감들 뒤.
+30. **유진 님 결정 대기(AI OS, 4건):** ① 텔레그램 봇 도입 여부 ② 옵시디언 볼트를 `bridge` 클론 폴더로 지정할지 ③ 메일 계정 목록·관리 도메인 수 ④ 원문 10·11번(사업자·이카운트·통장)은 4단계까지 placeholder로 둘지.
 
 ## Quarterly rotation reminder
 

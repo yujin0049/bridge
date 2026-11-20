@@ -1,0 +1,65 @@
+{
+  "spec_version": "0.1",
+  "job_id": "20261120-deck-geo-card-sample",
+  "profile_id": "b2b-proposal-kr",
+  "adapter": "deck",
+  "kind": "deck",
+  "theme": "dark_navy_neon",
+  "inputs": ["manuscript.md"],
+  "slides": [{
+    "id": "s01",
+    "layout": "triad_problem_solution_kpi",
+    "eyebrow": {"text": "상품 카드 초안 | 읽히는 상세페이지 세팅", "source": "input:manuscript.md#머리"},
+    "title": {"text": "AI 검색이 읽을 문장이 있는 상세페이지로 바꾸기", "source": "input:manuscript.md#머리"},
+    "footer": {"text": "초안 · 실적 수치 없음 · 고객사 미정", "source": "input:manuscript.md#머리"},
+    "cards": [
+      {"no": "01", "accent": "red",
+       "title": {"text": "지금 상세페이지의 한계", "source": "input:manuscript.md#카드01"},
+       "subtitle": {"text": "글이 그림 안에만 있습니다", "source": "input:manuscript.md#카드01"},
+       "boxes": [
+         {"title": {"text": "찾는 방식이 하나 늘었습니다", "source": "input:manuscript.md#카드01"},
+          "lines": [{"text": "AI에게 물어서 가게를 찾는 방식이 생겼습니다.", "source": "input:manuscript.md#카드01"}]},
+         {"title": {"text": "통이미지 상세의 약점", "source": "input:manuscript.md#카드01"},
+          "lines": [{"text": "그림 속 글자는 AI 검색에서 안정적으로 읽히지 않습니다.", "source": "input:manuscript.md#카드01"},
+                    {"text": "인용할 문장이 페이지에 없습니다.", "source": "input:manuscript.md#카드01"}]},
+         {"title": {"text": "그래서 생길 수 있는 일", "source": "input:manuscript.md#카드01"}, "emphasis": true,
+          "lines": [{"text": "AI 답변에 가게 정보가 빠질 수 있습니다.", "source": "input:manuscript.md#카드01"},
+                    {"text": "가격과 조건을 글로 확인할 곳이 없습니다.", "source": "input:manuscript.md#카드01"}]}
+       ]},
+      {"no": "02", "accent": "blue",
+       "title": {"text": "1회 세팅으로 하는 일", "source": "input:manuscript.md#카드02"},
+       "subtitle": {"text": "디자인은 그대로, 글을 읽히게", "source": "input:manuscript.md#카드02"},
+       "boxes": [
+         {"title": {"text": "텍스트 레이어", "source": "input:manuscript.md#카드02"},
+          "lines": [{"text": "상세 1건을 읽히는 글과 대체 텍스트로 다시 짭니다.", "source": "input:manuscript.md#카드02"}]},
+         {"title": {"text": "구조화 데이터", "source": "input:manuscript.md#카드02"},
+          "lines": [{"text": "화면에 보이는 정보만 상품·문답 형식으로 표시합니다.", "source": "input:manuscript.md#카드02"}]},
+         {"title": {"text": "문답 20쌍", "source": "input:manuscript.md#카드02"},
+          "lines": [{"text": "실제 문의에서 뽑아 질문과 답 20쌍을 씁니다.", "source": "input:manuscript.md#카드02"}]},
+         {"title": {"text": "측정 기준선", "source": "input:manuscript.md#카드02"},
+          "lines": [{"text": "고정 질문 20개를 AI 3곳에 주 1회 묻고 답을 글로 저장합니다.", "source": "input:manuscript.md#카드02"}]}
+       ]},
+      {"no": "03", "accent": "green",
+       "title": {"text": "받는 것과 확인하는 숫자", "source": "input:manuscript.md#카드03"},
+       "subtitle": {"text": "약속 대신 기록으로 확인합니다", "source": "input:manuscript.md#카드03"},
+       "boxes": [
+         {"title": {"text": "받는 것", "source": "input:manuscript.md#카드03"}, "emphasis": true,
+          "lines": [{"text": "읽히는 상세페이지 1건", "source": "input:manuscript.md#카드03"},
+                    {"text": "문답 20쌍과 구조화 데이터", "source": "input:manuscript.md#카드03"},
+                    {"text": "세팅 전 기록표 1부", "source": "input:manuscript.md#카드03"}]},
+         {"title": {"text": "확인하는 지표", "source": "input:manuscript.md#카드03"},
+          "lines": [{"text": "언급 수: 질문 20개 중 가게가 언급된 수", "source": "input:manuscript.md#카드03"},
+                    {"text": "인용 수: 답에 우리 페이지 링크가 붙은 수", "source": "input:manuscript.md#카드03"},
+                    {"text": "비교 기준: 세팅 전 우리 기록 (업계 평균과 비교하지 않음)", "source": "input:manuscript.md#카드03"}]},
+         {"title": {"text": "기록량", "source": "input:manuscript.md#카드03"},
+          "lines": [{"text": "주 60회 기록, 4주 추적을 고르면 240회", "source": "input:manuscript.md#카드03"}]}
+       ]}
+    ]
+  }],
+  "numbers": ["20", "3", "60", "4", "240"],
+  "derived": [
+    {"value": "60", "op": "product", "operands": ["20", "3"], "source": "input:manuscript.md#계산"},
+    {"value": "240", "op": "product", "operands": ["60", "4"], "source": "input:manuscript.md#계산"}
+  ],
+  "notes": ["원고에 없는 수치·고객사명은 넣지 않았다.", "레퍼런스의 브랜드명·문장·수치는 쓰지 않았다."]
+}

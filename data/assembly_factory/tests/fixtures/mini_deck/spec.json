@@ -1,0 +1,33 @@
+{
+  "spec_version": "0.1",
+  "job_id": "test-mini-deck",
+  "profile_id": "b2b-proposal-kr",
+  "adapter": "deck",
+  "kind": "deck",
+  "theme": "dark_navy_neon",
+  "inputs": ["manuscript.md"],
+  "slides": [{
+    "id": "s01",
+    "layout": "triad_problem_solution_kpi",
+    "eyebrow": {"text": "시험용 더미 덱", "source": "input:manuscript.md#눈썹글"},
+    "title": {"text": "더미 제목 가나다", "source": "input:manuscript.md#제목"},
+    "footer": {"text": "시험용 가짜 자료", "source": "input:manuscript.md#꼬리말"},
+    "cards": [
+      {"no": "01", "accent": "red", "title": {"text": "더미 문제", "source": "input:manuscript.md#카드01"},
+       "subtitle": {"text": "더미 문제 부제", "source": "input:manuscript.md#카드01"},
+       "boxes": [{"title": {"text": "문제 박스", "source": "input:manuscript.md#카드01"},
+                  "lines": [{"text": "더미 문제 문장입니다.", "source": "input:manuscript.md#카드01"}]}]},
+      {"no": "02", "accent": "blue", "title": {"text": "더미 해법", "source": "input:manuscript.md#카드02"},
+       "subtitle": {"text": "더미 해법 부제", "source": "input:manuscript.md#카드02"},
+       "boxes": [{"title": {"text": "해법 박스", "source": "input:manuscript.md#카드02"},
+                  "lines": [{"text": "더미 질문 5개를 씁니다.", "source": "input:manuscript.md#카드02"}]}]},
+      {"no": "03", "accent": "green", "title": {"text": "더미 지표", "source": "input:manuscript.md#카드03"},
+       "subtitle": {"text": "더미 지표 부제", "source": "input:manuscript.md#카드03"},
+       "boxes": [{"title": {"text": "지표 박스", "source": "input:manuscript.md#카드03"}, "emphasis": true,
+                  "lines": [{"text": "더미 기록 2건을 남깁니다. 합계 7건.", "source": "input:manuscript.md#카드03"}]}]}
+    ]
+  }],
+  "numbers": ["5", "2", "7"],
+  "derived": [{"value": "7", "op": "sum", "operands": ["5", "2"], "source": "input:manuscript.md#카드03"}],
+  "notes": ["시험용 더미. 실제 고객 소재 아님."]
+}

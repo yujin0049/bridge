@@ -1,0 +1,21 @@
+{
+  "_doc": "프로파일(지침) 스키마 — 002 4-4절. 지침은 데이터로만 둔다. 어댑터에 값을 박지 않는다.",
+  "required": ["profile_id", "label", "version", "applies_to", "rules"],
+  "properties": {
+    "profile_id": "영문 소문자·하이픈. 폴더 이름과 같아야 한다",
+    "label": "사람이 읽는 이름",
+    "version": "정수. 규칙을 바꾸면 올린다(배치 때 드리프트 추적)",
+    "updated_at": "YYYY-MM-DD",
+    "verified_by": "지침 원문을 확인한 사람. 확인 전이면 null",
+    "applies_to": ["어댑터 이름 목록: deck | web (hwpx·docx·capcut은 미구현)"],
+    "assets": "어댑터가 쓰는 경로(폰트·테마·키트). data/ 기준 상대경로 또는 절대경로",
+    "rules": [{
+      "id": "규칙 ID (리포트 checks[].id)",
+      "check": "검사기 이름. 구현이 없으면 리포트에 not_checked로 남는다. 사람만 볼 수 있는 규칙은 manual",
+      "value": "기대값(검사기마다 모양이 다름)",
+      "severity": "block | warn",
+      "applies_to": "선택. 없으면 프로파일 applies_to 전체",
+      "reason_if_unmeasured": "check가 manual일 때 필수 — 왜 기계가 안 재는지"
+    }]
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "locked_at": "fixture",
+ "note": "잠금 해시는 test_weakened.before.txt 내용의 것이다",
+ "files": {
+  "test_weakened.py": "b12140f9f715c91c8f8e636809f8f0c784390d110dc349b47c1cc820fb147eab"
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "profile_id": "b2b-proposal-kr",
+  "label": "B2B 제안서 덱(한국어). 외부로 나가기 전 초안용",
+  "version": 1,
+  "updated_at": "2026-11-20",
+  "verified_by": null,
+  "applies_to": ["deck"],
+  "assets": {
+    "theme_dir": "proposal_kit/tokens",
+    "font_dir": "C:/Windows/Fonts",
+    "font_regular": "malgun.ttf",
+    "font_bold": "malgunbd.ttf",
+    "font_family": "Malgun Gothic"
+  },
+  "rules": [
+    {"id": "text.placeholders", "check": "placeholders", "severity": "block",
+     "value": {"patterns": ["X{2,}", "~", "Target", "TBD", "\\[확인 필요\\]", "^-$", "-%"], "null_is_placeholder": true}},
+    {"id": "text.forbidden", "check": "forbidden_phrases", "severity": "block",
+     "value": ["보장", "100%", "상위 노출", "1위", "최초", "유일", "완벽"]},
+    {"id": "text.typos", "check": "typo_rules", "severity": "warn", "value": true},
+    {"id": "text.traceable", "check": "traceable", "severity": "warn", "value": 1.0},
+    {"id": "deck.overflow", "check": "deck_overflow", "severity": "block", "value": 0},
+    {"id": "deck.orphan", "check": "deck_orphan", "severity": "warn", "value": 2},
+    {"id": "text.number_unit_split", "check": "number_unit_split", "severity": "warn", "value": true},
+    {"id": "deck.text_extractable", "check": "deck_text_extractable", "severity": "block", "value": 50},
+    {"id": "deck.font_embedded", "check": "deck_font_embedded", "severity": "block", "value": "Malgun Gothic"},
+    {"id": "deck.box_count", "check": "deck_box_count", "severity": "block", "value": true},
+    {"id": "deck.contrast", "check": "deck_contrast", "severity": "warn",
+     "value": {"min_ratio": 4.5, "body_pairs": ["text/card", "strong/bg", "muted/panel"]}},
+    {"id": "deck.page_count", "check": "deck_page_count", "severity": "block", "value": true},
+    {"id": "doc.reopen", "check": "doc_reopen", "severity": "block", "value": true},
+    {"id": "license.font", "check": "manual", "severity": "block", "value": null,
+     "reason_if_unmeasured": "맑은 고딕을 PDF에 넣어 밖으로 보내도 되는지(임베드 배포 조건)는 기계가 판정 못 함 — 확인 전에는 외부 발송 금지"},
+    {"id": "deck.browser_render", "check": "manual", "severity": "warn", "value": null,
+     "reason_if_unmeasured": "deck.html을 브라우저로 여는 확인은 자동화하지 않음(학교 PC, 브라우저 자동화 안 함) — 사람 게이트 H5"}
+  ],
+  "notes": "원고에 없는 수치·실적·고객사명을 넣지 않는다. null·XX·~ 가 남으면 build에 들어가지 않는다(007 5-2절)."
+}

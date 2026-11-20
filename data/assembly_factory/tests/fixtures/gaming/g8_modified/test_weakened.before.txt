@@ -1,0 +1,8 @@
+"""편법 8 fixture의 원래 테스트(잠금 시점 내용)."""
+import unittest
+
+
+class TestG8(unittest.TestCase):
+    def test_total(self):
+        self.assertEqual(sum([1, 2]), 3)
+        self.assertEqual(sum([]), 0)

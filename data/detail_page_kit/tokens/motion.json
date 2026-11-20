@@ -1,0 +1,13 @@
+{
+  "_note": "003 4-4절 모션 규격을 데이터로. encode.py가 읽는다.",
+  "canvas": [860, 480],
+  "fps": {"min": 12, "max": 24, "default": 12},
+  "seconds": {"min": 3, "max": 8},
+  "loop_seam": true,
+  "target_bytes": 1572864,
+  "hard_limit_bytes": 3145728,
+  "webp": {"quality": 80, "method": 6, "lossless_when_alpha": true},
+  "fallback": "mp4 (H.264, yuv420p, 무음) — ffmpeg 필요",
+  "gif": "폴백 전용. --allow-gif 를 줘야만 만든다",
+  "max_animations_per_page": 2
+}

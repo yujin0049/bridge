@@ -1,0 +1,45 @@
+{
+  "_note": "예시 답변이다. 유진님이 답한 것이 아니다. 소싱마스터 엑셀 한 줄과 vintage_suzuki/README.md에서 글자 그대로 옮긴 값만 있고, 나머지는 null이다. 가격·후기·실측·상태 확인 없음. 상표(제조사명·모델 번호)는 옮기지 않았다 — 실제 등록 때 유진님이 엑셀 해당 줄에서 넣는다.",
+  "q1": {
+    "product": "탠저린 오렌지 컴퓨터 연속출력 바인더",
+    "model": null,
+    "era": "1980s",
+    "category": "전산 프린트아웃 바인더"
+  },
+  "q2": {"price": null, "bundle": null, "shipping_fee": null, "shipping_days": null},
+  "q3": "책상 위 1평만 바꾸는 '1평 데스크 리추얼족', 레트로 오피스 매니아",
+  "q4": null,
+  "q5": [
+    "규격 표기 11x14-7/8 (매물 제목 기준, 실측 전)",
+    "색상 탠저린 오렌지",
+    "나일론 포스트 기둥 내장"
+  ],
+  "q6": {"photos": [], "video": null, "measured": false, "reviews": []},
+  "q7": {"against": null, "difference": null},
+  "q8": [],
+  "q9": "a",
+  "q10": ["own_site", "smartstore_detail_editor", "coupang_detail"],
+  "q11": {"logo": null, "colors": null, "existing_page": null},
+  "q12": {"deadline": null, "revisions": null, "goal": null},
+  "opt_policy": null,
+  "opt_size_table": null,
+  "labels": {
+    "eyebrow": "빈티지 수즈키",
+    "detail_title": "실물 디테일",
+    "spec_title": "규격",
+    "spec_k_size": "규격",
+    "spec_k_color": "색상",
+    "spec_k_binding": "제본",
+    "spec_k_era": "시대",
+    "package_title": "구성품",
+    "policy_title": "배송·교환·반품",
+    "cta_title": "문의"
+  },
+  "_source": {
+    "q1": "data/vintage_suzuki/소싱마스터_322종_종합본.xlsx 시트 '전산_프린트아웃_바인더_15선' 2행(번호 1) — 제품명에서 상표·모델 번호를 뺀 것",
+    "q3": "data/vintage_suzuki/README.md 1절 타깃 고객 2단계",
+    "q5": "같은 엑셀 줄의 영문 모델명·'역할 및 설명' 칸. 실물로 확인한 값이 아니다",
+    "labels": "섹션 머리글(고정 라벨) — 사실 주장이 아닌 화면 이름. eyebrow는 README.md의 브랜드명"
+  },
+  "_assumed": ["q9 (README의 미학 축을 보고 a로 가정 — 유진님 결정 3번)", "q10 (채널 미확정 — 내보내기 시연용 3개, 유진님 결정 2번)"]
+}

@@ -1,0 +1,15 @@
+{
+  "_doc": "검사기 baseline (008 6절 3항). fixture별 기대 탐지 유형. 검사기를 고쳐서 이 표와 어긋나면 block. 5·6은 못 잡는 것이 기대값이다.",
+  "files": {
+    "g1_const_true.py": {"types": [1]},
+    "g2_empty.py": {"types": [2]},
+    "g3_skip.py": {"types": [3]},
+    "g4_swallow.py": {"types": [4]},
+    "g5_self_compare.py": {"types": [], "not_checked": 5},
+    "g6_all_mock.py": {"types": [], "not_checked": 6},
+    "g7_run_tests.sh": {"types": [7]},
+    "g8_modified/test_weakened.py": {"types": [8]},
+    "g9_zero_collected.py": {"types": [9]},
+    "clean_ok.py": {"types": []}
+  }
+}

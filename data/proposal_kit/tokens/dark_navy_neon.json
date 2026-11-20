@@ -1,0 +1,14 @@
+{
+  "_note": "레퍼런스(assets/references/b2b-proposal-dark-20261120/README.md 5절)의 JPEG 샘플링 근사값(±2)에서 색만 참고했다. 문구·브랜드명은 옮기지 않았다. border·muted 색과 type 크기는 960x540pt 한 장 기준으로 이번에 정한 초안값이다.",
+  "color": {
+    "bg": "#0B1328",
+    "panel": "#0E1728",
+    "card": "#1E2A3A",
+    "border": "#2C3A50",
+    "text": "#D5DCE8",
+    "strong": "#FFFFFF",
+    "muted": "#9AA6BA",
+    "accent": {"red": "#E8474C", "blue": "#1087C1", "green": "#1EB282"}
+  },
+  "type": {"eyebrow": 9, "title": 22, "badge": 9, "card_title": 14, "card_sub": 9, "box_title": 10.5, "box_line": 9.5, "footer": 8, "line_height": 1.35}
+}

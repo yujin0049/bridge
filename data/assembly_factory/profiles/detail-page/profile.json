@@ -1,0 +1,32 @@
+{
+  "profile_id": "detail-page",
+  "label": "상세페이지(웹·마켓). 규격은 data/detail_page_kit/export/channels.json에서만 온다(여기에 복사하지 않는다)",
+  "version": 1,
+  "updated_at": "2026-11-20",
+  "verified_by": null,
+  "applies_to": ["web"],
+  "assets": {"kit_dir": "detail_page_kit", "font_dir": "C:/Windows/Fonts", "font_regular": "malgun.ttf"},
+  "rules": [
+    {"id": "web.components_exist", "check": "web_components_exist", "severity": "block", "value": true},
+    {"id": "web.slots_filled", "check": "web_slots_filled", "severity": "block", "value": 0},
+    {"id": "web.text_in_output", "check": "web_text_in_output", "severity": "block", "value": true},
+    {"id": "web.open_questions", "check": "placeholders", "severity": "warn",
+     "value": {"patterns": ["\\[확인 필요\\]", "미정"], "null_is_placeholder": true}},
+    {"id": "web.image_slots_real", "check": "web_image_slots_real", "severity": "warn", "value": true},
+    {"id": "web.motion_limit", "check": "web_motion_limit", "severity": "block", "value": 2},
+    {"id": "web.export_check", "check": "web_export_check", "severity": "block", "value": true},
+    {"id": "web.channel_verified", "check": "web_channel_verified", "severity": "warn", "value": true},
+    {"id": "text.forbidden.absolute", "check": "forbidden_phrases", "severity": "block",
+     "value": ["최고", "1위", "유일", "최초", "100%", "부작용 없음", "완치"]},
+    {"id": "text.forbidden.claims", "check": "forbidden_phrases", "severity": "warn",
+     "value": ["미백", "주름개선", "주름 개선", "면역력", "다이어트 효과", "치료"]},
+    {"id": "text.typos", "check": "typo_rules", "severity": "warn", "value": true},
+    {"id": "text.other_brand", "check": "manual", "severity": "block", "value": null,
+     "reason_if_unmeasured": "남의 브랜드·로고·연예인 이미지가 들어갔는지는 기계가 판정 못 함(브랜드 목록·이미지 인식 없음) — 사람 게이트 H4"},
+    {"id": "web.screenshot", "check": "manual", "severity": "warn", "value": null,
+     "reason_if_unmeasured": "390px·1280px 화면 캡처는 브라우저 자동화가 필요해 하지 않음 — 사람 게이트 H5"},
+    {"id": "legal.claims_review", "check": "manual", "severity": "warn", "value": null,
+     "reason_if_unmeasured": "효능·표시광고 판단은 하지 않는다(003 5-3절 4항). 금지표현 검출까지만"}
+  ],
+  "notes": "인테이크에 없는 가격·후기·인증·수상은 만들지 않는다. 없으면 null로 두고 [확인 필요]로 내보낸다."
+}

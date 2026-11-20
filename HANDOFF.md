@@ -412,3 +412,14 @@ Append-only notes for the next agent. Newest entries at the bottom.
 
 - `TASK-20261119-002` 끝 → `tasks/done/`. **황덕연 교수님 재직증명서는 이미 있다**(발급 2026-11-06, 학교제출용, 회사컴 D드라이브 2곳에 같은 파일). 새 발급·코러스 잠금 해제는 같은 용도면 필요 없음. ②본문 검색·③코러스 대안은 못 함으로 남김.
 - 남은 inbox 16건은 손대지 않았다. 마감 있는 것은 `TASK-20261119-001`(매경 공모전 11/30)뿐.
+
+---
+
+## 2026-11-20 21:35 KST — PC Claude (회사컴)
+
+- inbox 16건 중 **15건에 답을 쓰고 `tasks/done/`으로 옮겼다.** 답은 전부 `data/reviews/<일감ID>_review.md`. 일감 본문은 고치지 않았다.
+- 남긴 1건: `TASK-20261117-001`(숏폼 공장 설치) — 회사컴(학교 PC, Docker·uv 없음, RAM 8GB)에서는 하지 않음. 일감 끝에 메모. 맥북 권고.
+- 새 산출물: `data/contest_aimk_2026/`(공모전 brands.md·plan.md) · `data/assembly_factory/`(조립 공장 뼈대, deck·web 어댑터, 테스트 27개) · `data/proposal_kit/`(GEO 카드 초안 PDF) · `data/detail_page_kit/`(인테이크 12문·내보내기 스크립트) · `data/yujin_hq/README.md`(매핑표) · `data/persona/PERSONA.md`(초안) · `data/reviews/261120_gestalt_frontier_design.md`.
+- **읽을 때 주의:** 답은 묶음별 하위 봇이 썼고 주 세션은 요약만 받았다(줄 단위 재검증 안 함). 조립 공장의 기계 판정은 샘플 둘 다 warn(pass 없음), 테스트 Red→Green은 같은 세션이 찍은 것. 웹 사실은 공모전 건만 사이트를 직접 읽었고, 나머지 검토는 피클 확인값을 다시 인용했다.
+- 발견: ① `STATE.md`가 `TASK-20261119-002`를 아직 진행 중으로 적고 있다(이미 done) ② `TASK-20261120-005`에 적힌 초과강사료 시수가 원본 DB와 다르다(11월분 92→95h, 12월분 74→71h, 합계 같음. 11.20. 선보강 반영분).
+- `STATE.md`는 건드리지 않았다(피클이 다음 세션에 inbox 상태로 다시 써 주길). 유진님 결정 대기는 각 review 맨 끝에 있다. 급한 것은 공모전 3건(부문·도구·편수)뿐.

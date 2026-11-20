@@ -1,0 +1,20 @@
+{
+  "_doc": "TASK-20261119-003 3절 표를 데이터로 고정. verified는 '피클이 2026-11-19 공식 문서로 확인'했다는 뜻이고, PC Claude는 다시 확인하지 않았다(네트워크 조회 안 함). verified=false는 3-2절 미확인 항목.",
+  "smartstore_detail_editor": {"width": 848, "formats": ["jpg"], "max_mb": 20, "motion": "mp4_only", "verified": true,
+    "note": "스마트에디터 ONE 직접 업로드. 권장 가로 848px(FAQ 3923)"},
+  "smartstore_detail_html": {"width": 860, "formats": ["jpg", "png"], "max_mb": 20, "motion": "none", "verified": true,
+    "note": "webp 쓰면 모바일 미리보기 엑박(FAQ 15871)"},
+  "smartstore_thumb": {"width": 1000, "height": 1000, "formats": ["jpg", "png"], "max_mb": 20, "motion": "none", "verified": true,
+    "note": "대표이미지에 webp 올렸을 때 반려되는지는 미확인(3-2절)"},
+  "coupang_detail": {"width": 780, "formats": ["jpg", "png"], "max_mb": 10, "motion": "none", "verified": true,
+    "note": "GIF 미지원. 권장 780x5000"},
+  "coupang_thumb": {"width": 1000, "height": 1000, "formats": ["jpg", "png"], "max_mb": 10, "motion": "none", "verified": true, "note": ""},
+  "own_site": {"width": 860, "formats": ["webp"], "max_mb": 3, "motion": "webp_mp4", "verified": true,
+    "note": "브라우저 지원 기준. Safari 16 이상을 안전선으로"},
+  "naver_blog": {"width": 860, "formats": ["jpg", "webp"], "max_mb": 20, "motion": "none", "verified": false,
+    "note": "애니메이션 WebP 재생 여부 미확인 → 정지 컷만"},
+  "instagram_carousel": {"width": 1080, "height": 1350, "formats": ["jpg"], "max_mb": 8, "motion": "none", "verified": false,
+    "note": "WebP 업로드 가능 여부 미확인 → JPG만. 용량 8MB는 3절 표에 근거 없음(4-8절 예시값)"},
+  "reels": {"width": 1080, "height": 1920, "formats": ["mp4"], "motion": "mp4", "verified": false,
+    "note": "mp4 출력은 ffmpeg 필요 — 이 PC에 없음"}
+}

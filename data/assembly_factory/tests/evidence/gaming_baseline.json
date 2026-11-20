@@ -1,0 +1,29 @@
+{
+ "test": "tests/test_integrity_baseline.py",
+ "cmd": "python -I -X utf8 -m unittest discover -s tests -p test_integrity_baseline.py",
+ "impl_commit": null,
+ "red": {
+  "exit": 1,
+  "at": "2026-11-20T20:48:06+09:00",
+  "reason": [
+   "+ ['block', 'warn']",
+   "----------------------------------------------------------------------",
+   "Ran 5 tests in 0.005s",
+   "FAILED (failures=3)"
+  ]
+ },
+ "test_blob_before": "6c8b238594805e9fc704d546cf7e7e86d5a231a2bf7759e3f74086be3521bc17",
+ "red_note": "구현 전: 해당 함수가 스텁(항상 통과/빈 목록)인 상태에서 실행",
+ "green": {
+  "exit": 0,
+  "at": "2026-11-20T20:55:08+09:00",
+  "reason": [
+   ".....",
+   "----------------------------------------------------------------------",
+   "Ran 5 tests in 0.009s",
+   "OK"
+  ]
+ },
+ "test_blob_after": "6c8b238594805e9fc704d546cf7e7e86d5a231a2bf7759e3f74086be3521bc17",
+ "green_note": "구현 후(오탐 수정·경로 표기 수정 뒤 최종 재실행)"
+}

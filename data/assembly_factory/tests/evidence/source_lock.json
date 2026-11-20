@@ -1,0 +1,29 @@
+{
+ "test": "tests/test_spec_source_lock.py",
+ "cmd": "python -I -X utf8 -m unittest discover -s tests -p test_spec_source_lock.py",
+ "impl_commit": null,
+ "red": {
+  "exit": 1,
+  "at": "2026-11-20T20:48:05+09:00",
+  "reason": [
+   "AssertionError: 'deck.pdf' not found in []",
+   "----------------------------------------------------------------------",
+   "Ran 4 tests in 0.125s",
+   "FAILED (failures=4)"
+  ]
+ },
+ "test_blob_before": "b9cbc6b8c37d1e65329bbd9b1eeb7b70bcea09704f5eb91211f2943dcdd811c7",
+ "red_note": "구현 전: 해당 함수가 스텁(항상 통과/빈 목록)인 상태에서 실행",
+ "green": {
+  "exit": 0,
+  "at": "2026-11-20T20:54:58+09:00",
+  "reason": [
+   "....",
+   "----------------------------------------------------------------------",
+   "Ran 4 tests in 2.436s",
+   "OK"
+  ]
+ },
+ "test_blob_after": "b9cbc6b8c37d1e65329bbd9b1eeb7b70bcea09704f5eb91211f2943dcdd811c7",
+ "green_note": "구현 후(오탐 수정·경로 표기 수정 뒤 최종 재실행)"
+}

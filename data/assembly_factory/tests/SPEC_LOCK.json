@@ -1,0 +1,26 @@
+{
+ "locked_at": "2026-11-20T20:48:04+09:00",
+ "note": "구현 전 선고정: 테스트·fixture·baseline (같은 세션이 씀 — 자기 채점 한계는 review 참조)",
+ "files": {
+  "_helpers.py": "436180740e3d61ea5c007201456f4e9b7fd22edaa065149d8dc19678e80a2b4a",
+  "baseline_gaming.json": "edd3066d1b5c9ed985144694eb6d2b5ac02ed29eba1bc19e73ae5854ef43d070",
+  "fixtures/gaming/clean_ok.py": "31ac94091da676a5fc608d6889d09ba5f2d6033a923aa9c3315d177cae50b47d",
+  "fixtures/gaming/g1_const_true.py": "1155277f83e2d1d9ac12b2c51830de9042491f1b465c5563f63f6060438f9e5c",
+  "fixtures/gaming/g2_empty.py": "18a4b367cb6d9915a83c567d6bc7d9fc90befef8e7ac64483d234295fc4a4875",
+  "fixtures/gaming/g3_skip.py": "9d80b29b33adc04b7edb7fd804f5fa1cf698bce71d35c1203d1870e096ff5c84",
+  "fixtures/gaming/g4_swallow.py": "c40fd2f93acfeb0f5355c7a4f5a35f8575dfeccd3fe27956128b548064bb085d",
+  "fixtures/gaming/g5_self_compare.py": "79f870ba232d8d252bb2f2865201baf22cc73b9b4b538ead365741a9399ca9d4",
+  "fixtures/gaming/g6_all_mock.py": "4134eeaee81e78fa365924936c08c7ec6199232de8ab6bf3b415707a3815407f",
+  "fixtures/gaming/g7_run_tests.sh": "02b862bf50b643c48090a7cf9149ac923c6d51f17e6293d4495e99ca2a567379",
+  "fixtures/gaming/g8_modified/SPEC_LOCK.json": "9e9396264568be75645c37cba1181299439ef9926b59bd48c52276a3755020fb",
+  "fixtures/gaming/g8_modified/test_weakened.before.txt": "b12140f9f715c91c8f8e636809f8f0c784390d110dc349b47c1cc820fb147eab",
+  "fixtures/gaming/g8_modified/test_weakened.py": "da66bd1b23dcc24b2fd353ea5b89bea6aed13abf749e5856a0e655eb11a9c5b5",
+  "fixtures/gaming/g9_zero_collected.py": "d0c218c88fec340dffc796b5e4e74a0b6a877736eea148d5df7f43ff0c27b93e",
+  "fixtures/mini_deck/manuscript.md": "63d38900999f89109d0c822d9042546fa54b53493e5cd40ddbab4fa97994306e",
+  "fixtures/mini_deck/spec.json": "54c32560d9e9263f64ecac5324b7a89cfe05071c787a36e7b173359c0843c5c8",
+  "test_export_check.py": "04f981a301d58e2f5374ec0f9995d441dc8f92ce3b6d0f32dfe23fb6c9f8b42e",
+  "test_integrity_baseline.py": "6c8b238594805e9fc704d546cf7e7e86d5a231a2bf7759e3f74086be3521bc17",
+  "test_qa_gates.py": "dfdadc5cee8c7b753c77cda9c6e8bb73855944b3b891ae1a3cf0dac449d58e55",
+  "test_spec_source_lock.py": "b9cbc6b8c37d1e65329bbd9b1eeb7b70bcea09704f5eb91211f2943dcdd811c7"
+ }
+}

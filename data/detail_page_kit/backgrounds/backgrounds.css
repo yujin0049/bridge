@@ -1,0 +1,9 @@
+/* 배경 프리셋 8종 — CSS만(이미지 파일 없음). spec의 "background": "bg-…" 한 줄로 고른다. 색은 초안값. */
+.bg-paper{background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:5px 5px}
+.bg-grid{background-image:linear-gradient(rgba(0,0,0,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.06) 1px,transparent 1px);background-size:40px 40px}
+.bg-dotgrid{background-image:radial-gradient(rgba(0,0,0,.18) 1.5px,transparent 1.5px);background-size:24px 24px}
+.bg-halftone{background-image:radial-gradient(rgba(0,0,0,.14) 28%,transparent 30%);background-size:10px 10px}
+.bg-scanline{background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.07) 0 1px,transparent 1px 4px)}
+.bg-abs-beige{background-image:linear-gradient(180deg,rgba(255,255,255,.35),rgba(0,0,0,.05))}
+.bg-stencil{background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.05) 0 14px,transparent 14px 28px)}
+.bg-offwhite{background-image:none}

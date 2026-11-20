@@ -1,0 +1,9 @@
+{
+  "_note": "860px 캔버스 기준(003 4-5절: 본문 30px 이상, 소제목 40px 이상). 글꼴 파일은 넣지 않았다 — fonts/README.md 참조. family는 PC에 깔린 것 순서로 떨어진다.",
+  "family": "'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif",
+  "h1": "56px",
+  "h2": "40px",
+  "body": "30px",
+  "small": "24px",
+  "leading": "1.5"
+}

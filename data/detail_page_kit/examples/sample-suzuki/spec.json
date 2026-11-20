@@ -1,0 +1,58 @@
+{
+  "spec_version": "0.1",
+  "job_id": "20261120-web-suzuki-sample",
+  "profile_id": "detail-page",
+  "adapter": "web",
+  "template": "t1-retro-resale",
+  "background": "bg-abs-beige",
+  "inputs": ["../../intake/example_answers_suzuki.json"],
+  "channels": ["own_site", "smartstore_detail_editor", "coupang_detail"],
+  "image_slots": [
+    {"id": "photo_01", "file": null, "w": 860, "h": 860, "alt": {"text": null}},
+    {"id": "photo_02", "file": null, "w": 860, "h": 640, "alt": {"text": null}},
+    {"id": "photo_03", "file": null, "w": 860, "h": 640, "alt": {"text": null}}
+  ],
+  "motion": [],
+  "sections": [
+    {"component": "C01-hero", "slots": {
+      "eyebrow": {"text": "빈티지 수즈키", "source": "intake:labels.eyebrow"},
+      "name": {"text": "탠저린 오렌지 컴퓨터 연속출력 바인더", "source": "intake:1"},
+      "promise": {"text": null},
+      "price": {"text": null},
+      "cta": {"text": null},
+      "images": [{"slot": "hero", "id": "photo_01"}]
+    }},
+    {"component": "C04-detail-grid", "slots": {
+      "title": {"text": "실물 디테일", "source": "intake:labels.detail_title"},
+      "caption": {"text": null},
+      "images": [{"slot": "d1", "id": "photo_02"}, {"slot": "d2", "id": "photo_03"}]
+    }},
+    {"component": "C05-spec-table", "slots": {
+      "title": {"text": "규격", "source": "intake:labels.spec_title"},
+      "rows": [
+        {"k": {"text": "규격", "source": "intake:labels.spec_k_size"}, "v": {"text": "규격 표기 11x14-7/8 (매물 제목 기준, 실측 전)", "source": "intake:5"}},
+        {"k": {"text": "색상", "source": "intake:labels.spec_k_color"}, "v": {"text": "색상 탠저린 오렌지", "source": "intake:5"}},
+        {"k": {"text": "제본", "source": "intake:labels.spec_k_binding"}, "v": {"text": "나일론 포스트 기둥 내장", "source": "intake:5"}},
+        {"k": {"text": "시대", "source": "intake:labels.spec_k_era"}, "v": {"text": "1980s", "source": "intake:1"}}
+      ]
+    }},
+    {"component": "C09-package", "slots": {
+      "title": {"text": "구성품", "source": "intake:labels.package_title"},
+      "items": [{"text": null}]
+    }},
+    {"component": "C12-policy", "slots": {
+      "title": {"text": "배송·교환·반품", "source": "intake:labels.policy_title"},
+      "shipping": {"text": null},
+      "returns": {"text": null},
+      "as": {"text": null}
+    }},
+    {"component": "C14-cta", "slots": {
+      "title": {"text": "문의", "source": "intake:labels.cta_title"},
+      "cta": {"text": null},
+      "channel": {"text": null}
+    }}
+  ],
+  "numbers": ["1980", "11", "14", "7", "8"],
+  "derived": [],
+  "notes": ["답에 없는 값은 전부 null — 지어내지 않았다.", "실물 컷이 없어 이미지 3장은 자리표시 그림이다."]
+}

@@ -1,0 +1,29 @@
+{
+ "test": "tests/test_qa_gates.py",
+ "cmd": "python -I -X utf8 -m unittest discover -s tests -p test_qa_gates.py",
+ "impl_commit": null,
+ "red": {
+  "exit": 1,
+  "at": "2026-11-20T20:48:05+09:00",
+  "reason": [
+   "AssertionError: 'block' == 'block'",
+   "----------------------------------------------------------------------",
+   "Ran 15 tests in 0.198s",
+   "FAILED (failures=7)"
+  ]
+ },
+ "test_blob_before": "dfdadc5cee8c7b753c77cda9c6e8bb73855944b3b891ae1a3cf0dac449d58e55",
+ "red_note": "구현 전: 해당 함수가 스텁(항상 통과/빈 목록)인 상태에서 실행",
+ "green": {
+  "exit": 0,
+  "at": "2026-11-20T20:55:08+09:00",
+  "reason": [
+   "...............",
+   "----------------------------------------------------------------------",
+   "Ran 15 tests in 9.159s",
+   "OK"
+  ]
+ },
+ "test_blob_after": "dfdadc5cee8c7b753c77cda9c6e8bb73855944b3b891ae1a3cf0dac449d58e55",
+ "green_note": "구현 후(오탐 수정·경로 표기 수정 뒤 최종 재실행)"
+}

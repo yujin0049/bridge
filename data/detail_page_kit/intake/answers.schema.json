@@ -1,0 +1,22 @@
+{
+  "_doc": "인테이크 답변 모양. 모르는 값은 null. 모든 답은 유진님이 준 값이거나 출처(_source)가 있는 값이어야 한다.",
+  "required": ["q1", "q4", "q5", "q9", "q10"],
+  "properties": {
+    "q1": {"product": "string", "model": "string|null", "era": "string|null", "category": "string|null"},
+    "q2": {"price": "string|null", "bundle": "string|null", "shipping_fee": "string|null", "shipping_days": "string|null"},
+    "q3": "string|null",
+    "q4": "string|null (15자 이내)",
+    "q5": ["string (사실 1개씩, 단위 포함)"],
+    "q6": {"photos": ["경로"], "video": "경로|null", "measured": "boolean", "reviews": ["경로"]},
+    "q7": {"against": "string|null", "difference": "string|null"},
+    "q8": ["string"],
+    "q9": "a|b|c",
+    "q10": ["own_site|smartstore_detail_editor|smartstore_detail_html|coupang_detail|instagram_carousel|…(export/channels.json의 키)"],
+    "q11": {"logo": "경로|null", "colors": "string|null", "existing_page": "경로|null"},
+    "q12": {"deadline": "string|null", "revisions": "number|null", "goal": "구매|문의|인지|null"},
+    "opt_policy": "string|null",
+    "opt_size_table": "object|null",
+    "_source": "값마다 어디서 왔는지(유진님 답 / 파일 경로). 예시 파일 참조",
+    "_assumed": ["가정으로 채운 키 목록 — 유진님 확인 전"]
+  }
+}

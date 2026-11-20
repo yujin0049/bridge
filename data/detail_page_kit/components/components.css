@@ -1,0 +1,20 @@
+/* 상세페이지 컴포넌트 공통 CSS. 860px 캔버스 기준. 값은 tokens/*.json에서 :root 변수로 들어온다(여기에 색·크기를 박지 않는다). */
+*{box-sizing:border-box}
+body{margin:0;background:var(--c-page);}
+.dp{width:860px;max-width:100%;margin:0 auto;background:var(--c-bg);color:var(--c-ink);font-family:var(--t-family);font-size:var(--t-body);line-height:var(--t-leading);word-break:keep-all}
+.dp section{padding:var(--s-section) var(--s-gutter);border-bottom:1px solid var(--c-line)}
+.dp h1{font-size:var(--t-h1);line-height:1.2;margin:0 0 var(--s-2)}
+.dp h2{font-size:var(--t-h2);line-height:1.25;margin:0 0 var(--s-3)}
+.dp p{margin:0 0 var(--s-2)}
+.dp img{display:block;width:100%;height:auto}
+.dp .todo{background:var(--c-warn);color:var(--c-ink);padding:0 8px}
+.dp .eyebrow{font-size:var(--t-small);letter-spacing:.08em;color:var(--c-accent)}
+.c01 .price{font-size:var(--t-h2);font-weight:700;margin-top:var(--s-3)}
+.c01 .cta,.c14 .cta{display:inline-block;margin-top:var(--s-3);padding:var(--s-2) var(--s-4);background:var(--c-ink);color:var(--c-bg);font-weight:700}
+.c04 .grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-2)}
+.c05 table{width:100%;border-collapse:collapse}
+.c05 th,.c05 td{text-align:left;padding:var(--s-2);border-top:1px solid var(--c-line);vertical-align:top}
+.c05 th{width:32%;color:var(--c-sub);font-weight:400}
+.c07 ol,.c09 ul,.c12 ul{margin:0;padding-left:1.2em}
+.c12{font-size:var(--t-small);color:var(--c-sub)}
+.c14{text-align:center}

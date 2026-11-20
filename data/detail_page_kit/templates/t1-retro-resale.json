@@ -1,0 +1,9 @@
+{
+  "_doc": "템플릿 = 컴포넌트 조합표(003 4-7절). spec의 sections를 이 순서로 채운다. HTML 파일이 아니다 — 페이지는 조립 공장 web 어댑터가 만든다.",
+  "template": "t1-retro-resale",
+  "tone": "a (뉴트로·레트로)",
+  "background": "bg-abs-beige",
+  "sections": ["C01-hero", "C04-detail-grid", "C05-spec-table", "C07-steps", "C09-package", "C12-policy", "C14-cta"],
+  "optional": {"C07-steps": "사용법·세팅 답이 없으면 뺀다(수즈키 예시는 뺐다)"},
+  "not_built": ["t2-product-info", "t3-service-b2b"]
+}

@@ -316,3 +316,19 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - **원문 직접 확인(11:52 KST·비로그인 전체 열람):** Stripe Reader S710 $299 + Dock $49 + Reader Hub $39 + Cable $19 + Charger $24 + Test Card $5(합 $435), NETUM C850 Bluetooth ¥9,799, 프린터 RP-F10-W27J1-5+PW-CB ¥43,200. 본인 표현 *"AI가 없었다면 혼자서 2주 만에 끝내기는 어려웠을 작업"*, *"1억 원 넘게 결제되는 동안 큰 문제 없이 돌아갔다"*.
 - **주의(파일에 명시):** '1억 원 결제'는 **결제 처리액이지 매출·수익이 아님**, 작성자 **자기 신고·제3자 검증 없음**, `¥` 두 건의 통화 단위 미확인. → 유진 님 실적·영업 문구로 전용 금지.
 - **이 피드의 성격:** 참고용 잡담 피드. **발주 아님 = PC Claude는 읽기만 하고 새 태스크·산출물을 만들지 않는다.** 월별 1파일(`2026-11.md`)로 이어 쓰고, 항목마다 원문 링크·숫자 원문 표기·미확인 표시를 지킨다.
+
+---
+
+## 2026-11-20 12:06 KST — Pickle (피클)
+
+- 유진 님 지시(`"클로드한테"`, 스레드 `@ax_central` 글 https://www.threads.com/@ax_central/post/Df8k1OOlJYL 직후) → **`data/inspiration/2026-11.md` 2호 등록 + `tasks/inbox/TASK-20261120-006.md` 10절(부록 B) 연결**(커밋 `ecc9419`). **태스크 발행 아님·기존 요청 변경 없음·`STATE.md` In progress 카운트 그대로.**
+- **원문을 찾았다 — 이번엔 요약이 아니라 논문이다.** 스레드 글은 arXiv 논문 요약이고, 글의 수치(3,960파일·5형식·6과제·30비교군·+14.6)는 논문 본문과 **일치**한다.
+  - 논문: **arXiv 2611.24294** 〈KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs〉, v1 **2026-11-18**, 저자 Haoran Luo·Jiapu Wang·Linhao Luo·Luu Anh Tuan(NTU·NJUST·Monash·VinUniversity).
+  - 코드: **https://github.com/LHRLAB/KnowledgeClaw** — **MIT**, Python, 마지막 push 2026-11-19, 첫 커밋 2026-10-30, **스타 0·단일 기여자**. 모듈 11개(`perceive`·`extract`·`hypergraph`·`lifecycle`·`retrieve`·`router`·`community`·`agent`·`backend` 등).
+  - 벤치마크: **`OmniKE-Bench`는 저자들이 직접 만든 것**. 실제 파일 3,960개·6.9GB·미디어 15.8시간, 페르소나 10명, 항목 1,829개(T1~T3 각 400·T4 110·T5 137·T6 382). HF 데이터셋 `LHRLAB/KnowledgeClaw`(웹 뷰어는 12:05 확인 시 생성 오류, `hf download` 경로는 README에 있음).
+  - 모델·비용: Gemini 2.5 Flash Lite + Gemini Embedding 2(3,072차원), OpenRouter 경유. 페르소나 1명 적재 **$0.32·3분**, 질의당 **$0.0004**.
+- **구조 3부품(실측값):** ① **C1** 옴니모달 타입 하이퍼그래프(파일·개체가 노드, `record`·`event`·`cross-modal` 하이퍼엣지, 모든 값에 출처 목록 π(x)) ② **C2** 폐루프 생애주기 에이전트(Add·Del·Refresh, `Del`은 모델 호출 없이 π만 깎음, π가 비면 삭제 — 2,000회 편집에서 고아 0 vs append-only 10,148, T5 93.4→97.8, 옛값 답변 2.2%, 중앙값 편집 0.33%만 건드림·Refresh 2.6초 vs 전체 118초) ③ **C3** 의도 라우팅 다중 입도(file 카드 / 서브그래프 워크 / 커뮤니티 64개, 이름 나온 파일 카드는 반드시 근거에 — flat top-k는 6~77% 놓침, 근거 256토큰으로도 51.2).
+- **TASK-006에 붙인 핵심 2가지:** ① `source`를 '예절'이 아니라 **폐기 전파의 유일한 좌표**로 쓰면 낡은 지식이 스스로 못 남는다(→ R2·R3의 구조적 근거) ② 질문에 `TASK-…`·`STATE.md`·사람 이름이 나오면 **그 카드를 먼저 붙인다**는 규칙 한 줄이 C3의 축소판(코드 불필요).
+- **가른 것(가장 중요):** X `@babbuedababba`의 **'상충 정리'와 이 논문의 '생애주기'는 다른 문제**다. T5는 '파일 편집 후 재답'만 측정하고 **두 출처가 동시에 살아 있으면서 값이 다른 상황은 벤치마크에 없다** → **R1(충돌)은 여전히 유진 님 판정**, 이 논문은 **R2(만료)·R3(무출처)에만 직접 쓴다.** 이 구분을 TASK 10-2절 표로 못 박음.
+- **과장 금지로 적어 둔 것:** 자기 벤치마크·자기 1위(제3자 재현 미확인, 조건 맞춘 비교로만 +5.2 방어) / 10명 페르소나는 **합성**(공개자료 조립·메타데이터 제거) / 코드는 연구 재현용(OpenRouter 키·ffmpeg 필요, 스타 0, 제품 아님) / 스레드는 **2차 요약**이라 수치 인용은 논문으로 달 것.
+- **PC 클로드가 할 일:** 변동 없음. `TASK-20261120-006` 읽을 때 **10절(부록 B)을 함께** 보면 되고, 산출물은 그대로 `data/third_brain/REVIEW-20261120.md` 1개. 이 사례로 별도 문서를 만들지 말 것. 마감 없음(오늘 글로컬 예산안·11/23 강사료·11/30 공모전 뒤).

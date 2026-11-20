@@ -5,10 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-20 12:45 KST
+- **Last updated:** 2026-11-20 14:58 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 
 ## In progress
+
+- `TASK-20261120-009`: **[검토]** 스레드 `@qjc.ai`(퀀텀점프클럽 정상록, 2026-10-21, 9파트) "2000만원 맥스튜디오 + 클로드코드·코덱스 조합" → 원문·답글 19건·교차검증 11행은 **`data/inspiration/2026-11.md` 5호**. 판정 3개만 요구: **[B] 실행환경**(cmux=**macOS 전용**·무료 / Orca=MIT·기능 많음 / 지금 그대로 + 30분 시험 절차, PC Windows 불가 명시) **[C] 모델·effort 분담**(계획=Opus 5.5 medium / 실행=GPT-6 Astra high → 태스크 9건 분류 + 비용 범위 + **코덱스 없이 같은 효과 내는 대안 1개**) **[D] 영상 위임 경계**(릴스·공모전 30초·수즈키 모션 3종을 코드/사람/도구 항목 수로, **"90%" 인용 금지**, Remotion 무료 범위 vs 자동화 제품 `$0.01/렌더·월 $100 최소`). **[E] 버릴 것 4개**(2000만 원 장비·계정 20개(월 $2,000~4,000 + 약관 회색지대)·체제론·"주니어 전부 대체"). **[F] QJC 판매 구조만**(007과 중복 금지). 산출물 `data/qjc_stack/REVIEW-20261120.md`. 설치·결제·계정 생성·맥 접근·002/007/008 본문 수정 금지. 실행 발주 아님·마감 없음
 
 - `TASK-20261120-008`: **[검토+반영]** 테스트 편법(가짜 PASS) 방지. X `@whendoyoucome` 글(원문 링크 403 — 문장은 전달받은 것) → 유진 님 `"중요해보이는데"`. **3요구**: ① 테스트 작성·수정 권한 분리(스펙 선고정) ② 더미 어서션 자동 탐지(편법 9종 중 정적 탐지 7종 — 5·6번은 `not_checked`로 정직 표기) ③ Red→Green 증거(테스트 blob 해시 불변 + 실패 선행). **넣을 자리는 `harness/phase1` 훅과 `TASK-20261120-002` QA 게이트 두 곳만**, 새 시스템·공통 도구 금지, 변이 테스트는 002 2단계 재검토. 산출물 `data/test_integrity/REVIEW-20261120.md`. **`phase1` 위치는 12:20 확인 시 `yujin0049` 레포에 없음**(로컬 추정 — PC Claude가 기재). **새 레포·CI·유료 구독 금지, 마감 없음**(글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
 - `TASK-20261120-007`: **[검토]** 유진 님이 보낸 다크모드 B2B 제안서 레퍼런스 2장(`assets/references/b2b-proposal-dark-20261120/`, 슬라이드 분할본+전사·팔레트 README) → ① `TASK-20261120-002` 조립 공장의 **HTML→PDF `deck` 산출 타입**(문서 어댑터 하위) 스키마·품질검사 8항목 ② **GEO를 30~50만 원 상품 카드로 패키징** 가능 여부(범위·측정·팔지 말 것) 판정. ③ 첫 적용 대상·순서. 산출물 `data/proposal_kit/REVIEW-20261120.md`. **핵심 사실:** 슬라이드 수치·`+XX%`는 전부 가상·자리표시자(실적 전용 금지), `llms.txt`는 97% 미열람·구글 무시로 **상품에서 제외 권고**, 병원 대상은 **의료광고 규제 검토 선행**. 실행 발주 아님·기존 파일 수정 없음·마감 없음
@@ -64,6 +66,8 @@ Current status of this workspace. Overwrite at the end of each session.
 24. **유진 님 결정 대기(제안서 템플릿·GEO, 7건):** ① `deck` 타입 도입 여부 ② 다크 테마 기본/병행 ③ GEO를 30~50만 원 상품에 기본 포함/옵션/별도 ④ 4주 추적 유지비 ⑤ 첫 적용 대상(비의료/아는 업체/병원) ⑥ 병원 건 광고 심의 경로 ⑦ `data/proposal_kit/` 위치·이름.
 25. **PC Claude:** `tasks/inbox/TASK-20261120-008.md` — **검토+반영 요청, 새 시스템 금지.** 테스트 편법(가짜 PASS) 방지를 ① `harness/phase1` 훅(`guard-write`·`stop-verify` 확장) ② `TASK-20261120-002` QA 게이트(`qa_report.json`에 `coverage`·`result: not_checked` — 측정 안 한 규칙이 있으면 `verdict: pass` 금지)에 **최소로** 얹고, `data/test_integrity/REVIEW-20261120.md` 1개를 낸다. **`phase1`이 로컬에만 있으면 [A]는 후속 커밋** — PR을 이 태스크 때문에 멈추지 말 것. 002 본문 수정 금지(참조는 `HANDOFF.md` 한 줄). 마감 없음.
 26. **유진 님 결정 대기(테스트 무결성, 4건):** ① 테스트 파일 수정 차단 강도(① 선고정+기록 / ② 전면 차단 / **③ 좁은 범위 차단+기록** — 피클 권고 ③) ② 편법 탐지 시 동작(block / warn — 6번 '전부 mock'만 warn) ③ 적용 범위(phase1+002만 / 전체) ④ GitHub Actions CI 도입 여부(**이 태스크는 결정하지 않음, 로컬만**).
+27. **PC Claude:** `tasks/inbox/TASK-20261120-009.md` — **검토 요청, 설치·결제 없음.** `@qjc.ai`(QJC 정상록) 운영 스택 → ① 실행환경(cmux/Orca/현재, **cmux는 macOS 전용**) ② 모델·effort 분담(계획=Opus 5.5 medium·실행=GPT-6 Astra high) + **코덱스 없이 같은 효과 내는 대안** ③ 영상 위임 경계(3종 × 코드/사람/도구 항목 수) ④ 버릴 것 4개 ⑤ QJC 판매 구조에서 가져올 3·버릴 3(`data/qjc_stack/REVIEW-20261120.md`). **2-1 실측값(codex/node/ffmpeg·추적 파일 수)을 실제 출력으로.** 마감 없음, 위 0~1번·오늘 마감들 뒤.
+28. **유진 님 결정 대기(운영 스택, 6건):** ① 맥에서 cmux 30분 시험 여부 ② 코덱스(유료) 사용 여부 ③ 영상 3종 중 첫 적용 1개 ④ Remotion 무료 범위 유지 vs 자동화 제품 선 ⑤ 무료 진단서를 상품 앞단에 붙일지 ⑥ 가격 공개 여부.
 
 ## Quarterly rotation reminder
 

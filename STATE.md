@@ -5,11 +5,12 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-20 11:56 KST
+- **Last updated:** 2026-11-20 12:45 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 
 ## In progress
 
+- `TASK-20261120-008`: **[검토+반영]** 테스트 편법(가짜 PASS) 방지. X `@whendoyoucome` 글(원문 링크 403 — 문장은 전달받은 것) → 유진 님 `"중요해보이는데"`. **3요구**: ① 테스트 작성·수정 권한 분리(스펙 선고정) ② 더미 어서션 자동 탐지(편법 9종 중 정적 탐지 7종 — 5·6번은 `not_checked`로 정직 표기) ③ Red→Green 증거(테스트 blob 해시 불변 + 실패 선행). **넣을 자리는 `harness/phase1` 훅과 `TASK-20261120-002` QA 게이트 두 곳만**, 새 시스템·공통 도구 금지, 변이 테스트는 002 2단계 재검토. 산출물 `data/test_integrity/REVIEW-20261120.md`. **`phase1` 위치는 12:20 확인 시 `yujin0049` 레포에 없음**(로컬 추정 — PC Claude가 기재). **새 레포·CI·유료 구독 금지, 마감 없음**(글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
 - `TASK-20261120-007`: **[검토]** 유진 님이 보낸 다크모드 B2B 제안서 레퍼런스 2장(`assets/references/b2b-proposal-dark-20261120/`, 슬라이드 분할본+전사·팔레트 README) → ① `TASK-20261120-002` 조립 공장의 **HTML→PDF `deck` 산출 타입**(문서 어댑터 하위) 스키마·품질검사 8항목 ② **GEO를 30~50만 원 상품 카드로 패키징** 가능 여부(범위·측정·팔지 말 것) 판정. ③ 첫 적용 대상·순서. 산출물 `data/proposal_kit/REVIEW-20261120.md`. **핵심 사실:** 슬라이드 수치·`+XX%`는 전부 가상·자리표시자(실적 전용 금지), `llms.txt`는 97% 미열람·구글 무시로 **상품에서 제외 권고**, 병원 대상은 **의료광고 규제 검토 선행**. 실행 발주 아님·기존 파일 수정 없음·마감 없음
 - `TASK-20261120-006`: **[검토]** X `@babbuedababba`(2026-11-20 01:47, 원문 확보) + 네이버 D2 〈Third Brain 구축기〉(2026-11-19, **본문은 영상·목차만 확인**) → 유진 님 1인 생태계(PC 클로드+피클+노션+`bridge`+`yujin-os`)의 **SSOT 지정**과 **상충·노후 지식 정리 루틴** 검토. 산출물은 판단문 1개(`data/third_brain/REVIEW-20261120.md`). **요구 3개**: ① SSOT·지식 종류별 정본표·자동 적재 최소 필드 ② R1 충돌·R2 만료·R3 무출처 + 충돌 대장 위치(자동 삭제 금지) ③ 프로토타입 1안 판정(`facts.md`·`conflicts.md`·`lint_brain.py` 읽기전용). **`TASK-20261120-005` ⑤ 검산과의 합침 여부 판정.** 실행 발주 아님·기존 파일 수정 없음·마감 없음(오늘 글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
 - `TASK-20261120-005`: **[검토]** `ChatGPT for Accounting` 워크플로우 패턴(취합→초안→대조→예외→사람 승인→원본 시스템에만 반영) + `@suh_sunaneko` 3D 메트로맵 업무 시각화를 **교육원 회계(강사료·KORUS·기숙사·근로장학)·5단계 장부 ⑤ 검산·승인**에 붙일 수 있는지 검토. 산출물은 판단문 1개(`data/accounting_flow/REVIEW-20261120.md`). **요구 3개**: ① ⑤에 먼저 붙일 1개 + 대조 규칙(확정/규정 확인/정의부터) + 예외 목록 3분 판독안 ② 시각화 **도입/대체/폐기 판정** + 대체 후보 4개 순위 ③ **⑤ 검산 = 단절 알람**이 되는지. **`TASK-20261120-004` 검증 규칙 3종 상호 참조.** 실행 발주 아님·코드 없음·마감 없음(오늘 글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
@@ -61,6 +62,8 @@ Current status of this workspace. Overwrite at the end of each session.
 22. **유진 님 결정 대기(Third Brain 적용, 검토 뒤):** ① 만료 기준 일수(7일/14일) ② 충돌 대장 위치(레포/노션) ③ 회계 예외와 한 대장 vs 두 대장 ④ 프로토타입 착수 여부·첫 대상 ⑤ `AGENTS.md`에 R1~R3 규칙 추가 승인.
 23. **PC Claude:** `tasks/inbox/TASK-20261120-007.md` — **검토 요청, 기존 파일·코드 수정 없음(시험 HTML 1장만 예외).** 다크 제안서 레퍼런스 2종 → ① 002 조립 공장에 `spec.kind: "deck"` + `layout: kpi_funnel_2col` / `triad_problem_solution_kpi` 로 붙이는 자리·최소 계약·검사 8항목 ② GEO 상품 카드 패키징 판정(기본 ①~④ / 유지 ⑤ / 옵션 ⑥) ③ 첫 적용 대상 순서(`data/proposal_kit/REVIEW-20261120.md`). 이미지는 `assets/references/b2b-proposal-dark-20261120/`. 마감 없음, 위 0~1번·오늘 마감들 뒤.
 24. **유진 님 결정 대기(제안서 템플릿·GEO, 7건):** ① `deck` 타입 도입 여부 ② 다크 테마 기본/병행 ③ GEO를 30~50만 원 상품에 기본 포함/옵션/별도 ④ 4주 추적 유지비 ⑤ 첫 적용 대상(비의료/아는 업체/병원) ⑥ 병원 건 광고 심의 경로 ⑦ `data/proposal_kit/` 위치·이름.
+25. **PC Claude:** `tasks/inbox/TASK-20261120-008.md` — **검토+반영 요청, 새 시스템 금지.** 테스트 편법(가짜 PASS) 방지를 ① `harness/phase1` 훅(`guard-write`·`stop-verify` 확장) ② `TASK-20261120-002` QA 게이트(`qa_report.json`에 `coverage`·`result: not_checked` — 측정 안 한 규칙이 있으면 `verdict: pass` 금지)에 **최소로** 얹고, `data/test_integrity/REVIEW-20261120.md` 1개를 낸다. **`phase1`이 로컬에만 있으면 [A]는 후속 커밋** — PR을 이 태스크 때문에 멈추지 말 것. 002 본문 수정 금지(참조는 `HANDOFF.md` 한 줄). 마감 없음.
+26. **유진 님 결정 대기(테스트 무결성, 4건):** ① 테스트 파일 수정 차단 강도(① 선고정+기록 / ② 전면 차단 / **③ 좁은 범위 차단+기록** — 피클 권고 ③) ② 편법 탐지 시 동작(block / warn — 6번 '전부 mock'만 warn) ③ 적용 범위(phase1+002만 / 전체) ④ GitHub Actions CI 도입 여부(**이 태스크는 결정하지 않음, 로컬만**).
 
 ## Quarterly rotation reminder
 

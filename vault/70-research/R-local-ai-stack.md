@@ -2,7 +2,7 @@
 type: research
 status: active
 module: M-unmanned-ai
-tags: [research, local-ai, apple-silicon, ane, inkling, anemll, vibevoice, subscription, hardware]
+tags: [research, local-ai, apple-silicon, ane, inkling, anemll, vibevoice, subscription, hardware, paperclip, control-plane, mini-tool, agent-orchestration]
 source: Thinking Machines `Inkling 2 Mini` 발표 스레드 · `@anemll` 스레드 1~7 · `VibeVoice` 저장소 · 2026-11-21 대화
 created: 2026-11-21
 ---
@@ -80,6 +80,32 @@ created: 2026-11-21
 | **3단계** | 리커링 3곳 유지 | `yujin-os`+`bridge` 볼트를 **B2B 패키지 역판매** | 개발 0 | 계약 1곳, 월 100만 이상 |
 
 - 순서의 이유: 1단계는 현금 0원 검증, 2단계는 **매출이 낸 돈으로만** 장비, 3단계는 채널이 죽어도 남는 구조([[R-logistics-5yr-b2b]]의 개발 선투자 금지).
+
+## 10. `Paperclip` — 에이전트 위의 컨트롤 플레인 (2026-11-21 저녁 편입)
+
+> 유진 님 지시: `@LearnerBR` X 글(*"요것도"*). 출처는 `[전달]` — 저장소를 직접 열어 확인하지 않았다.
+
+| 항목 | 내용 |
+|---|---|
+| 저장소 | `github.com/PaperclipAI/paperclip` · **MIT** · 스타 **11.5만+** `[전달]` |
+| 정체 | "OpenClaw가 **직원(Employee)** 이라면, Paperclip은 **회사(Company)**" — 에이전트를 짜는 게 아니라 **조직도·단일 담당자 할당·예산 상한·실행 승인 게이트·하트비트 스케줄러**를 묶는 층 |
+| 어댑터 | Claude Code · Codex · Grok · Hermes `[전달]` |
+| 원문 맥락 | Hermes·Azure VM 사고 후 **클로드 코드 순정**으로 돌아와 *"상시 머신 + 내 구조에 맞춘 오케스트레이션"* 이 추월차선이라 지목 |
+
+**우리 구조와의 거리** `[설계]`
+- 유진 님의 `맥 스튜디오 + yujin-os + bridge`는 이미 **스케줄·승인·보고**를 갖고 있다. 다른 것은 **여러 모델을 한 판에 놓고 예산·담당을 강제하는 층**이다.
+- **1단계(지금)**: 피클 스케줄 + 승인 게이트 + 볼트 보고로 같은 일을 한다. 설치·유지비가 새로 들고, 업무 정의 없이 설치하면 빈 회사 사무실을 빌리는 것이다.
+- **2단계(맥 스튜디오 상시 가동)**: 클라우드 의존 없이 **다중 에이전트를 한 화면에서** 돌릴 때 첫 후보. 특히 **예산 상한**은 "돈 나가면 확인" 규칙을 코드로 옮기는 것이라 값이 있다.
+
+**미확인**: 스타 수·최신 버전·예산 강제 방식(하드 리밋 vs 경고)·한국어 문서·유지보수 활성도. → 결정 **D24**(백과 12장, 기본값 **미도입**).
+
+## 11. `Allo Studio` — 범용 툴 대신 전용 미니툴
+
+`@joshpuckett`이 G2 곡선 폰트 `Allo` 작업기를 올리고, *"무슨 소프트웨어 쓰냐"* 는 댓글에 **"Glyphs 배우기 싫어서 나 쓰려고 `Allo Studio`를 직접 만들었다"** 고 답했다 `[전달]`.
+
+같은 계보가 하루에 셌다: `Allo Studio`(폰트) · `ReVault`(3D 프린팅 수납함, [[R-assembly-3d-manual-prior-art]] §7) · `selectbnbs`([[R-jun-hanok-selectbnbs]]) · **우리 2020 BOM 계산기**([[M-gov-modular-furniture]]).
+
+**법칙**: 범용 툴을 배우는 시간보다 **내 작업 하나에 맞춘 미니툴을 짜는 시간**이 짧아졌다. 단 **먼저 내가 써야 한다** — 안 쓰는 툴은 남에게도 안 팔린다(ReVault도 본인이 700개 STL을 고르다 빡쳐서 만들었다).
 
 ## 5. 부수 확인
 - **GTA 6**: 2026-11-19 기준 PS5·Xbox Series X|S 전용, PC판·PC 클라우드 스트리밍 없음. 구형 Xbox One 18~24만+구독 / Series S 25~31만 `[벤치마크]`.

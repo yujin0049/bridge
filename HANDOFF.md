@@ -653,4 +653,5 @@ Append-only notes for the next agent. Newest entries at the bottom.
   - **원문 이미지 커밋**: rednote 캡처는 타사 저작물이라 레포에 넣지 않고 워크스페이스 `browser/` 경로만 적었다(48시간 뒤 정리되므로 판단 근거는 글로 옮겨 적음).
   - **새 결정 번호(`F19`·`D25`) 발급**: 하지 않았다. 필요하면 `tasks/inbox/` 후보로 올린다(규칙 §5-3).
 - `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0(노트 41, `raw` 3)**.
+- **행동 연결 1건(레포 밖):** `scheduled-actions/🕷️-사업-실전-정보-자동-크롤링-bridge-적용/notes.md`(반영 대장) 맨 위에 「05-raw 수집함 — 다음 회차 판정 대상」 절을 추가했다 — raw 2건의 승격 후보·중복 제외 키워드를 적어 **09:00 회차가 재수집 없이 판정만** 하게 했다(다음 실행 `2026-11-22T00:00Z` = 09:00 KST).
 - **PC 클로드·크롤링 회차가 할 일:** `05-raw/`는 `scheduled-actions/🕷️-사업-실전-정보-자동-크롤링-bridge-적용/action.md` 1·3단계가 이미 읽도록 되어 있다. 다음 09:00 회차에서 raw 2건 판정 + 상태 도장 + §6 인덱스 표 갱신. **금지: `05-raw` 파일 삭제, `promoted`로 바꾸면서 대상 노트에 확정 결정 덮어쓰기.**

@@ -509,3 +509,25 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - **미확인 8건은 research 7절 표로 분리**(창원대 겸업·이해충돌 규정 원문 / 대학·지자체 자체 내규 / 도서관가구·문화재단 경쟁제품 여부 / 문화재단 공공기관 지정 여부 / 프로파일 조립 다리의 '구매 부분품' 인정 / 임가공 납품의 여성기업 실적 인정 / 2026 최저임금 / 매물·설비 시세). **하나도 사실로 쓰지 않았다.**
 - `vault/00-index.md`에 **「목표」 절 신설** + 상품 모듈 (6)→**(7)**, 조사 절에 근거 노트 1줄. `STATE.md`에 **「목표」 절**·Latest·**Next steps 32(F1~F5 결정)**. `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0(노트 32)**.
 - **PC 클로드가 할 일: 없음.** 이 건은 지금 **유진 님 결정 5건(F1~F5)** 과 **본인 신분 확인(겸업·이해충돌)** 전에는 실행 단계로 넘기지 않는다. 사업자등록·임대차·설비 구매·G2B/SMPP 등록은 전부 그 뒤다.
+
+---
+
+## 2026-11-21 18:30 KST — Pickle (피클)
+
+- 유진 님 지시 *"사업에쓰.자"* → 이어서 **캡처(`attachments/2026-11-21/IMG_3564-….jpg`) + `"ㄱㄱ역설계"`** 로 **조립 설명서·3D 조립 뷰어 파이프라인을 상향 확정**했다. **발주 아님** — 코드·결제·계정·외부 발송 0건, 문서만.
+- **바뀐 것:** 처음에는 ① Blender 단계별 렌더 ② BOM 번호 풍선 ③ PDF/GIF 2출력이었다. 캡처로 **원본이 종이 PDF가 아니라 웹 3D 뷰어**임이 확인돼, **데이터 계층(.glb + steps.json + bom.json) → 웹 뷰어(R3F) → 인쇄·영상 파생** 구조로 재편했다. PDF는 폐기가 아니라 **뷰어의 파생물**이다.
+- **신규/수정 파일**
+  - `vault/10-modules/M-gov-modular-furniture.md` — 「조립 문서·3D 뷰어 자동 생성 파이프라인 — 설명서가 움직인다」 절 추가(역설계·데이터 스키마·뷰어 UI 표·구현 3안·출력 3종·스크립트 체인·비즈니스 활용·선행 사례·비용·하지 말 것·검증 KPI). Phase 0-A 준비물·통과 기준에 **3D 매뉴얼 1건** 추가, 결정 **F6~F9** 신설.
+  - `vault/70-research/R-assembly-3d-manual-prior-art.md` — **신규.** 캡처에서 읽은 사실 / 정체 확인·미확인 / 선행 사례 4건(Easemble·ScrewYouIKEA·assembl3D·Assembly Expert) / glTF·model-viewer 기술 사실 / **미확인 6건 표**.
+- **확인한 것**
+  - 캡처: `ZHEN好玩` 「Step by Step Assembly · 原作者演示与原站实录」, IKEA **MALM 3단 서랍장**, `P16/`, **'可能有AI生成内容'** 라벨. `In the box` 부품 6종 — Cam lock 26·Wooden dowel 30·Cam screw 26·Nail 30·Screw 100365 18·Expansion dowel 12 = **142점**. 문구 "Know every part before you start." / 「拖转模型，看清装配方向」/「在同一页核零件清单」/「该型号另有原厂 PDF 入口」.
+  - **Easemble**(easemble.com): 모델 **.FBX/.GLB/.OBJ** 업로드 → 웹·모바일·태블릿·**인쇄 PDF**·**영상**, iOS·Android 앱, 임베드 위젯, 다국어, 애널리틱스, 대행 제작. **가격 미공개(Book a call)**.
+  - **ScrewYouIKEA**(HackHarvard 2025, `donaragalstyan/ScrewYouIkea`)·**assembl3D**(Cal Hacks 12.0, `rajshah6/assem3ly`): 둘 다 **PDF 도해 → Gemini → Scene JSON → Three.js/R3F**. 두 팀 모두 "LLM이 만든 Scene JSON의 일관성"과 "PDF 좌표→3D 좌표계"를 최대 난제로 적었다.
+- **판단 3개(문서에 근거와 함께 적음)**
+  1. **AI는 좌표·형상을 만들지 않는다.** 형상은 Blender/CAD 정본, AI는 BOM 초안·문구·검산만. (PDF에서 형상을 추정하면 치수 오류 = 설치 불가 = 하자)
+  2. **SaaS는 만들지 않는다.** 상용 선행이 이미 있으므로 파는 것은 기술이 아니라 **납품 묶음**(박스 QR 1장 + A4 1장 + 검수 PDF).
+  3. **1호 뷰어는 `model-viewer`로 1일 검증 → 납품본은 R3F.** `M-3d-minitool` 좌석 UI와 같은 스택이라 코드가 겹친다.
+- **원본 정체는 사실로 쓰지 않았다** — rednote 링크는 로그인 벽으로 미열람, 캡처에 'AI 생성 콘텐츠' 라벨이 있어 **화면 자체가 시안일 가능성**을 배제하지 못한다(`[미확인]`). 그래서 "원본 복제"가 아니라 "기능만 가져와 우리 치수로 재제작"으로 적었다.
+- `vault/00-index.md` — 모듈 줄에 3D 뷰어 요약, 조사 절에 근거 노트 1줄. `STATE.md` — Latest(3D 매뉴얼)·목표(납품 문서 축)·Next steps **33(F6~F9)**.
+- `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**.
+- **PC 클로드가 할 일: 없음.** 이 건은 **유진 님 결정 F6~F9** 전에는 구현 착수하지 않는다. 1호 샘플 제작은 F6(첫 SKU)이 정해진 뒤다.

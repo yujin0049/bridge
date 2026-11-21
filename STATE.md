@@ -5,8 +5,9 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-21 18:25 KST
+- **Last updated:** 2026-11-21 18:30 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
+- **Latest(3D 매뉴얼):** [[M-gov-modular-furniture]]에 **조립 문서·3D 뷰어 자동 생성 파이프라인** 절 신규 — 유진 님 캡처(`IMG_3564`, `ZHEN好玩` 「Step by Step Assembly」) 역설계. **정본 3개(`.glb` + `steps.json` + `bom.json`) → 파생 3개(QR 3D 뷰어 · A4 PDF 매뉴얼·규격서 · 릴스/상세 GIF)**. 캡처에서 확인한 UI 4요소: `In the box`(MALM 부품 6종 142점)·"Know every part before you start."·같은 화면 부품 체크·**원본 PDF 입구**. **뷰어 3안**: A `@google/model-viewer`(1일·AR 진입) → C R3F(납품본, [[M-3d-minitool]]과 같은 스택). **판단: SaaS 안 만든다** — 상용 선행(Easemble: FBX/GLB/OBJ → 웹·앱·PDF·영상, 가격 문의형)이 이미 있으므로 파는 건 기술이 아니라 **납품 묶음**(박스 QR 1장, 라벨 100~300원 `[가정]`, 호스팅 0원). AI는 BOM·문장만, **좌표·형상은 만들지 않는다**. 근거는 [[R-assembly-3d-manual-prior-art]]. 결정 **F6~F9**. `vault_index.py --strict` 깨진 링크 0·고아 0
 - **Latest(goal):** `vault/10-modules/M-gov-modular-furniture.md` + `vault/70-research/R-2026-gov-furniture-procurement.md` 신규 — **관공서·대학 하이엔드 모듈 가구 제조사(공장) 설립 로드맵을 목표로 정식 편입**(유진 님 09:15 *"기모띠하게 가구공장차리자"* → *"전문가형식으로 전부 고려해서 회사 차리도록 우리 목표에 집어넣어"*). **3단**: **0-A 재직 중 0원**(겸업·이해충돌 판정 → 매물·설비·자재·샘플) → **0-B 임가공 시드**(1,000만 원 미만은 직생 면제 → 공장 없이 2~3건) → **1 직생 취득**(500㎡ 미만 2종 근생 제조업소 + 설비 5종 자체 소유 + 생산직 2인 + 6~12개월 실적) → **2 MAS·쇼룸**. **검증된 조문**: 고시 제2025-116호 제8조(사업자등록증 갈음)·설비 5종(재단기·에찌밴딩기·볼링기·루터·콤프레샤)·**임차 불인정**·생산직 2인·여성기업 **5,000만 원 1인/1억 원 2인**·**5% 의무구매**·청년창업 39세 이하·2종 근생 제조업소는 **배출시설 신고 대상이 아니어야** 함(도장·샌딩 외주가 요건). **BEP 경고: 유급 2인 기준 월 매출 2,040만 원** → 가족 2인 구조가 첫해 생존 조건, 착수 비용 1,500~2,400만 + 운전자금 1,000만. **미확인 8건**(창원대 겸업규정·대학 자체 내규·도서관/문화재단 경쟁제품 여부·프로파일 부분품 인정·임가공 실적)은 research 7절 표로 분리. 결정 **F1~F5**. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 32)
 - **Latest(research):** `vault/70-research/R-jun-hanok-selectbnbs.md` 신규 — **사진 여러 장 + 영어 1줄 → 본인 첫 댓글 링크 카드 → 공공데이터 무료 조회기(`/verify/`) → 제휴 커미션 + 호스트 유료 노출**(운영사 **Sound Thought LLC**). 실측: `@jun_hanok` 팔로워 **734** vs 해당 글 조회 **1.6만**·좋아요 688·공유 129, 발행 1~2일 1건. 사이트는 여행자와 **AI 에이전트(`llms.txt`·`agents.json`·ChatGPT 플러그인·Claude 커넥터)** 를 동시에 겨냥. 복제 3안(A 스테이 제휴·B 데스크테리어 자체 큐레이션·C 무료 툴 단독)과 `K-REA-marketing` 1차 역설계 항목 5개를 붙였다. `00-index` 조사 절에 링크. `vault_index.py --strict` 깨진 링크 0·고아 0
 - **Latest:** `vault/70-research/R-20261121-master-synthesis.md` 신규 — **11/21 하루 마스터 지도(8축·걸러낸 5개·결정 D1~D12)**. 키보드 리셀 × 데스크테리어·메이커 커머스 축([[M-keyboard-desk]])·남해 픽업 카페([[M-namhae-cafe]])·로컬 AI([[R-local-ai-stack]])를 새 노드로 넣고 `00-index`·`O-pricing`(K/N 라인)·근거 5노트에 양방향 링크. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 27). **16:45 보강**: `Max+ 395` 3분할 영상 공장·Heretic 9B(훅 초안 전용)·**AI 인프라 3단계(0원→매출 후 장비→B2B 역판매)** 를 [[R-local-ai-stack]] 7~9절과 총정리 백과 6-7~6-9에 반영, 결정 D13·D14 추가
@@ -19,7 +20,7 @@ Current status of this workspace. Overwrite at the end of each session.
 ## 목표 (2026-11-21 편입)
 
 - **북극성:** 월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조.
-- **제조업 목표:** 관공서·대학·도서관·문화재단에 하이엔드 모듈 가구(알루미늄 프로파일 + 합성목재 + 컬러 아크릴 + 무광 월넛·스텐)를 **직접 생산·납품하는 여성기업 가구 제조사** 설립. 1차 관문 = **직접생산확인증명서 1장**(→ 5,000만 원 1인 견적). 진입 순서는 **0-A 0원 → 0-B 임가공 → 1 직생 → 2 확장**. 근거·미확인 항목은 [[M-gov-modular-furniture]] · `vault/70-research/R-2026-gov-furniture-procurement.md`.
+- **제조업 목표:** 관공서·대학·도서관·문화재단에 하이엔드 모듈 가구(알루미늄 프로파일 + 합성목재 + 컬러 아크릴 + 무광 월넛·스텐)를 **직접 생산·납품하는 여성기업 가구 제조사** 설립. 1차 관문 = **직접생산확인증명서 1장**(→ 5,000만 원 1인 견적). 진입 순서는 **0-A 0원 → 0-B 임가공 → 1 직생 → 2 확장**. **납품 문서 축**: 같은 3D·BOM 데이터에서 **QR 조립 뷰어 + A4 매뉴얼·규격서 + 릴스 컷**을 동시에 뽑아 견적·납품·검수에서 차별화. 근거·미확인 항목은 [[M-gov-modular-furniture]] · `vault/70-research/R-2026-gov-furniture-procurement.md` · [[R-assembly-3d-manual-prior-art]].
 
 ## In progress
 
@@ -98,6 +99,8 @@ Current status of this workspace. Overwrite at the end of each session.
 31. **유진 님 결정 대기(해외 큐레이션 복제, [[R-jun-hanok-selectbnbs]]):** ① C안(0원 규격·호환 조회기)부터 시작할지 ② B안(데스크테리어 영어 큐레이션) 해외 배송비·관세 확인 ③ A안(스테이 제휴)은 **호스트 사진 동의 1곳 전에는 보류** — 사진 라이선스가 이 모델의 유일한 병목이다.
 
 32. **유진 님 결정 대기(가구 공장, F1~F5):** ① **F1** Phase 0-A(0원 준비)를 지금 시작할지 — **겸업 판정이 '퇴직 후'로 나와도 0원 준비는 가능**(권고: 시작) ② **F2** 개인사업자 vs 법인(권고: 개인사업자 — 여성기업 요건·직생 재신청 회피) ③ **F3** 공간 남해 vs 사천·진주(매물 3곳 조건표 뒤) ④ **F4** 첫 SKU 2종(권고: 책상+회의탁자) ⑤ **F5** 자본 상한 2,400만 + 운전자금 1,000만. **최우선 확인 1건: 창원대 기간제 계약직 겸업·이해충돌 규정**(유진 님 본인 신분 확인 필요 — 피클이 대신 판정할 수 없다). 상세는 `vault/10-modules/M-gov-modular-furniture.md` F1~F5절.
+
+33. **유진 님 결정 대기(3D 조립 매뉴얼, F6~F9):** ① **F6** 1호 샘플 SKU(권고: 모듈 책상 1200 — 부품 적고 스텝 8~10) ② **F7** 뷰어 구현 경로(권고: A `model-viewer`로 1일 검증 → C R3F 납품본) ③ **F8** QR 라벨 납품 기본 포함(권고: 포함·'무상' 표기) ④ **F9** 외주 '3D 매뉴얼 제작' 가격 공개 여부(권고: 모델 보유 30~80만/SKU, 첫 문의 전 비공개). **재료는 이미 다 있다** — 유진 님 Blender 모델 + 발주표. 추가 지출 0원. 상세는 `vault/10-modules/M-gov-modular-furniture.md` 「조립 문서·3D 뷰어」 절과 [[R-assembly-3d-manual-prior-art]].
 
 ## Quarterly rotation reminder
 

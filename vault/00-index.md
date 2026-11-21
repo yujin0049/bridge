@@ -20,7 +20,7 @@ created: 2026-11-21
 - [[M-3d-minitool]] — 3D 미니툴 · 트래픽→B2B 3D 제작 리드 (툴 매출 0으로 계산)
 - [[M-keyboard-desk]] — **키보드 리셀 × 데스크테리어·메이커 커머스** (재고형/주문형/콘텐츠형, 간판 9~15만·티 세트 9~19만)
 - [[M-namhae-cafe]] — **남해 6~8평 픽업 카페** (시그니처 3+계절 2, BEP 일 25.7잔, 배달 1잔 -814원)
-- [[M-gov-modular-furniture]] — **관공서·대학 하이엔드 모듈 가구 제조사** (프로파일+합성목재+아크릴, 직생 1장 → 5,000만 원 1인 수의계약, Phase 0-A 0원 → 0-B 임가공 → 1 직생)
+- [[M-gov-modular-furniture]] — **관공서·대학 하이엔드 모듈 가구 제조사** (프로파일+합성목재+아크릴, 직생 1장 → 5,000만 원 1인 수의계약, Phase 0-A 0원 → 0-B 임가공 → 1 직생) + **조립 문서·3D 뷰어 자동 생성 파이프라인**(GLB+steps.json 정본 → QR 뷰어·A4 PDF·릴스 컷, 박스에 QR 1장)
 
 ## 가격·계약
 - [[O-pricing-2026Q4]] — 단가표·원가·마진·할인 규칙
@@ -41,6 +41,7 @@ created: 2026-11-21
 - [[R-jun-hanok-selectbnbs]] — **사진 여러 장 + 영어 1줄 → 첫 댓글 링크 카드 → 공공데이터 무료 조회기 → 제휴·호스트 유료 노출**(Sound Thought LLC): 팔로워 734로 조회 1.6만, 복제 3안(A 스테이·B 데스크테리어·C 툴 단독) + `K-REA-marketing` 1차 역설계 후보
 - [[R-2026-gov-furniture-procurement]] — **관공서 가구 조달·직생 요건 사실 확인**: 1,000만 원 문턱·고시 제2025-116호 제8조(500㎡ 미만 근생 갈음)·설비 5종·생산직 2인·여성기업 5,000만 원/1억 원·2종 근생 제조업소·S2B·MAS. **미확인 8건 표 분리**
 - [[R-visual-photo-game-aesthetic-20261121]] — **촬영·AI 이미지 레퍼런스 3공식**: `@bish.op` 게임 컷신(초광각 16~24mm·하드 스트로보·B급 혼돈 구도·Clarity 극대) / `@eddieshafo` 2000년대 PS3 톤(육교 하이 앵글·직광·Cold Teal·Clarity +40~60, `Kromoss` 키워드) / `@absolutesstudio` `the inspiration:` 비교 릴스(92 베르사체·98 디올 → 내 컷)
+- [[R-assembly-3d-manual-prior-art]] — **「설명서가 움직인다」 역설계 근거**: MALM 캡처(부품 6종 142점·`In the box`·AI 생성 라벨) / Easemble(상용·모델 FBX·GLB·OBJ → 웹·앱·PDF·영상, 가격 문의형) / ScrewYouIKEA·assembl3D(해커톤, PDF→Gemini→Scene JSON) / glTF·model-viewer AR 사실 / **미확인 6건**
 
 ## 운영
 - **3D 이정표 푸터 데모(승인 완료·편입)**: `tasks/inbox/TASK-20261121-005.md` — D19 실행. `demo/3d-signpost-footer/` 로컬 데모, CSS 3D 우선·폴백·접근성 5항목 검수. `APPROVAL: write-only`(외부 배포 금지)

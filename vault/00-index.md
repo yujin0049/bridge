@@ -22,7 +22,7 @@ created: 2026-11-21
 - [[O-contract-clauses]] — 수정/책임/데이터 조항
 
 ## 조사(근거)
-- [[R-20261121-master-synthesis]] — **오늘(11/21) 하루 마스터 지도**: 8개 축·걸러낸 5개·결정 D1~D17(16:45 절)·**D18 후보**(13-8)·산출물 13종·**이미지 낚시 퍼널 + K-REA-marketing** + **무검수 3단 게이트·한국형 4단 아키텍처(피클·Kromoss·ego(lite)·nanocode)**
+- [[R-20261121-master-synthesis]] — **오늘(11/21) 하루 마스터 지도**: 8개 축·걸러낸 5개·결정 **D1~D20**(16:45 D16·D17, 13-8 D18, 17:40 D19·D20)·산출물 20여 종·**이미지 낚시 퍼널 + K-REA-marketing** + **무검수 3단 게이트·한국형 4단 아키텍처(피클·Kromoss·ego(lite)·nanocode)** + **17:40 절: rednote 14건 실물(17·18장, PDF 55쪽)·`songe`·포터블 맥 스튜디오 190만·공구 6종·실리콘밸리 4대 해자**
 - [[R-local-ai-stack]] — 로컬 AI: Inkling 2 Mini(26.4B·16GB)·Anemll-Forge(ANE+GPU 700 tok/s)·VibeVoice(CPU 60분) + **Max+395 3분할·Heretic 9B·3단계 인프라(0원→매출 후 장비→B2B 역판매)**
 - [[R-marc-oschoi]] — 경쟁 해부(더마르콩) · 상세페이지 5블록 원본
 - [[R-keke-guga-unmanned]] — 무인매장 AI 실사례 2명

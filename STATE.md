@@ -5,14 +5,18 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-21 16:55 KST
+- **Last updated:** 2026-11-21 17:00 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 - **Latest:** `vault/70-research/R-20261121-master-synthesis.md` 신규 — **11/21 하루 마스터 지도(8축·걸러낸 5개·결정 D1~D12)**. 키보드 리셀 × 데스크테리어·메이커 커머스 축([[M-keyboard-desk]])·남해 픽업 카페([[M-namhae-cafe]])·로컬 AI([[R-local-ai-stack]])를 새 노드로 넣고 `00-index`·`O-pricing`(K/N 라인)·근거 5노트에 양방향 링크. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 27). **16:45 보강**: `Max+ 395` 3분할 영상 공장·Heretic 9B(훅 초안 전용)·**AI 인프라 3단계(0원→매출 후 장비→B2B 역판매)** 를 [[R-local-ai-stack]] 7~9절과 총정리 백과 6-7~6-9에 반영, 결정 D13·D14 추가
-- **Latest(task):** `tasks/inbox/TASK-20261121-003.md` 신규 — **성경책 분량 마스터 사업계획서(6부 60장·20만 자) 집필 + 옵시디언 자동확장 규칙**(`scripts/vault_autolink.py`). `APPROVAL: write-only`(설치·결제·외부 발송 금지). 5절 '1,000만 원·12개월' 검산 장이 핵심. **16:50 13절 추가** — **무검수 3단 자동 품질 게이트**(Gate 1 자동 컴·Gate 2 1탬 결제·Gate 3 72시간 도태) + **한국형 1인 회사 4부서·4단 아키텍처**(피클·`Kromoss`·`bridge`+`ego(lite)`·유진 님 1탬, `nanocode`/`Code Mode`/`Durable`/`Inbox`). 실사례 5건 규칙 포함: 자기 채점 금지(16.7% `[확인/사례]`)·부정형+동결·합본 1장·종료코드 2·계층 쪼개기 금지(`BK-HQ` 14명 실패)·실행 감사(파일·링크·수치 역검증)
+- **Latest(지침):** **`CLAUDE.md` 신규(레포 루트)** — PC 클로드 세션 지침. ① **대시보드 재탐색 금지**: 세션 시작에 `STATE.md` + `vault/00-index.md`만 읽고 우선순위 1건만 ② **플랜 선승인·재촉 금지**: 3줄 플랜(무엇·총액/비용·산출물) → 유진 님 수락 후 실행, 답변 재촉 금지 ③ **같은 유형 2회 → "`SKILL.md` 스킬로 지정할까요?"** 제안, 승인 시 `skills/<slug>/SKILL.md` 등록. `AGENTS.md` 7개 규칙과 충돌 없음(우선순위: 대화 지시 > `CLAUDE.md` > `AGENTS.md`)
+- **Latest(task):** `tasks/inbox/TASK-20261121-004.md` 신규 — **스킬화 후보 총집합(10/25~11/21, 15종)**. `APPROVAL: confirm-first`, 승인 전 `skills/` 일괄 생성 금지. A등급 9(SK-01 공문서 HWPX·02 시간표·강사료 대조·03 현장 STT 보고서·05 고졸 공고 스캔·06 자소서 팩트 검수·07 X/스레드 심층 분석·08 중국 소싱 마진·13 B2B 릴스/상세·15 경품·체험단 자동 응모) / B 3(04 사인물 견적·09 `K-REA-marketing`·11 메이커 브이로그) / C 3(10 썰 블렌딩·12 `Kromoss` 이미지 낚시·14 무검수 3단 게이트). **이 레포 `skills/` 폴더는 아직 없음 → 기등록 0종**
+- **Latest(TASK-003):** **성경책 분량 마스터 사업계획서(6부 60장·20만 자) 집필 + 옵시디언 자동확장 규칙**(`scripts/vault_autolink.py`). `APPROVAL: write-only`(설치·결제·외부 발송 금지). 5절 '1,000만 원·12개월' 검산 장이 핵심. **16:50 13절 추가** — **무검수 3단 자동 품질 게이트**(Gate 1 자동 컴·Gate 2 1탬 결제·Gate 3 72시간 도태) + **한국형 1인 회사 4부서·4단 아키텍처**(피클·`Kromoss`·`bridge`+`ego(lite)`·유진 님 1탬, `nanocode`/`Code Mode`/`Durable`/`Inbox`). 실사례 5건 규칙 포함: 자기 채점 금지(16.7% `[확인/사례]`)·부정형+동결·합본 1장·종료코드 2·계층 쪼개기 금지(`BK-HQ` 14명 실패)·실행 감사(파일·링크·수치 역검증)
 - `tasks/inbox/TASK-20261121-001.md` — 릴스 공장 — 릴스 공장 3갈래(Ootto content-skills·OpenMontage·모션 엔진 5종)를 **명령형**으로 넘김. 북극성 = **월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조**. `APPROVAL: plan-first`(설치 금지). 썰 블렌딩 팩토리 포함
 - **Latest feed:** `data/inspiration/2026-11.md` **6호** — 로컬 LLM 실사용 4건(@programmingzombie·@twona486·@hoddukzoa·@autofrog.kr)으로 정리한 **2단 구조(대량 읽기=로컬/저가 · 설계·수정·판단=클로드)**. **발주 아님** — 진행 건수·Next steps 변화 없음
 
 ## In progress
+
+- `TASK-20261121-004`: **[승인 대기]** 스킬화 후보 총집합 15종 — 유진 님이 ID로 지목한 것만 `skills/<slug>/SKILL.md`로 생성(`CLAUDE.md` §4 규격). **A등급 9·B 3·C 3**, `SK-10`·`SK-14`는 `TASK-20261121-001` 9절·`003` 13절 산출물이 나온 뒤로 보류 권고
 
 - `TASK-20261121-002`: **[신규·실행가능]** B2B 3상품 거미줄 런칭 — 상품 A 일본 큐텐 고전환 상세페이지(39/89/189만), B 경남·부산 릴스 리커링(39/69/119만), C 무인매장 AI 매니저(99만+29만/월) + 옵시디언 볼트 `vault/`(모듈 4·가격 2·조사 3·템플릿 4) + 점검 `scripts/vault_index.py`(`--strict` 깨진 링크 0). 설계서는 유진 님 워크스페이스 `docs/b2b-qoo10-unmanned-store-playbook-20261121.md`. **유진 님 결정 5건 대기.**
 - `TASK-20261121-001`: **[신규·명령형·plan-first]** 릴스·숏폼 공장 3갈래 — ①`Ootto-AI/claude-content-skills`(MIT·★536·`skills/`55개·`agent-reach`만 설치 제외) ②`OpenMontage`(AGPL-3.0·★81,980·`pipeline_defs/clip-factory.yaml` 실재·78MB·ffmpeg+Node 22.23.4) ③모션 엔진 5종(`pixelfx`·`huashu-motion`·`huashu-art-motion`·`motion-prompt`·`mg-styles-15` + `remotion-dev/skills`=라이선스 없음). **요구:** 보안 42칸 점검 → 6축 3안 → 승인 즉시 실행되는 스크립트 5종(dry-run 기본) → **watcher/wake 분리** 폴링 루프 실측 → 1호 샘플 → **썰 블렌딩 스킬**(미씨USA·네이트판·보배드림 2~3개 교묘히 믹스). **매출은 `[실측]/[가정]/[미확인]` 태그만**(6-1: 월 4편 40만×25곳=1인 유지 불가). 승인 게이트 G1~G10. 1차 마감(피클 제안) 11/23 12:00
@@ -43,6 +47,8 @@ Current status of this workspace. Overwrite at the end of each session.
 - `TASK-20261112-001` 완료 → PC Claude 작성 완료 (`tasks/done/`, 산출물 `data/남해군_프로그램_제안서_스마트폰숏폼.md`)
 
 ## Next steps
+
+**먼저(유진 님 결정 1건):** **스킬화 15종 중 몇 개를 만들지** — `TASK-20261121-004` 3절 표. 권고는 **A등급 중 다음에 또 쓸 3~5개**. 답 없으면 아무것도 만들지 않는다(일괄 생성 금지).
 
 **먼저(마감 있는 건 2개):** ① `TASK-20261119-002` — **11/20 09:00 전 결과 필요**, 짧음 ② `TASK-20261119-001` — **11/30 24:00 접수 마감**, 사전 제출 목표 11/29. 아래 1번이 공모전 작업이고, 그 앞에 0번(재직증명서)을 둔다.
 

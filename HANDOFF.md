@@ -442,3 +442,18 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - 4부서 매핑: 전략·기획(피클) / 제작(`Kromoss`+`Blender`) / 영업·발행(`bridge`+`ego(lite)` 로컬 IP) / 대표(유진 님 1탭). `nanocode`는 하네스 후보, **미도입 기본값**(D18).
 - **다음 작업자(PC Claude)가 할 일**: 13-8 표의 산출물 6종(`gate1_lint.py`·`gate1_reviewer.md`·`frozen.json`·`contact_sheet.py`·`run_audit.py`·`perf_prune.py`). `bridge`의 `write-only` 등급은 그대로 — 이 절은 발행·결제·설치를 자동화하지 않는다.
 - 링크: 볼트 `R-20261121-master-synthesis` 16:50 절(요약), `vault_index.py --strict` → 깨진 링크 0·고아 0.
+
+---
+
+## 2026-11-21 17:00 KST — Pickle (피클)
+
+- 유진 님 지시(*"CLAUDE.md 스킬화 규칙"* + *"총집합 … 10/25~11/21 누적 반복 작업 전체를 총집합으로"*)로 두 파일을 만들었다. **스킬 파일은 하나도 만들지 않았다**(승인 전 생성 금지).
+- **`CLAUDE.md` 신규(레포 루트)** — PC 클로드 세션 지침 3개 규칙: ① **대시보드 재탐색 금지**: 세션 시작에 `STATE.md` + `vault/00-index.md`만 읽고 **우선순위 1건**만. `git log` 20줄 이상·`data/` 전수 열람·`HANDOFF.md` 통독 금지 ② **플랜 선승인·재촉 금지**: 3줄 플랜(무엇 / 총액·비용 / 예상 산출물) → 유진 님 수락 후 실행. 같은 질문 반복·하루 2회 넘는 리마인드 금지, 기다리는 동안 승인 불필요한 조사·초안은 먼저 ③ **같은 유형 2회 → "이 과정을 `SKILL.md` 스킬로 지정할까요?"**, 승인 시 `skills/<slug>/SKILL.md`(§4 규격: name/description/version/updated/owner + 언제·입력·절차·출력·게이트·하지 말 것·검증). 스킬은 권한을 늘리지 않는다.
+- **`AGENTS.md`와 충돌 없음** — 우선순위를 `대화 지시 > CLAUDE.md > AGENTS.md`로 명시하고, `AGENTS.md` 7개 규칙(세션 종료 `STATE.md` 갱신·`HANDOFF.md` 추가·시크릿 금지·파괴적 작업 금지 등)은 그대로 유효하다고 적었다. `AGENTS.md` 1번(읽고 쓰기)은 `CLAUDE.md` §1이 **실행 방법**을 정한다.
+- **`tasks/inbox/TASK-20261121-004.md` 신규** — 스킬화 후보 **15종 총집합**, `APPROVAL: confirm-first`. A등급 9(`SK-01` 공문서 HWPX · `SK-02` 시간표·강사료 대조 · `SK-03` 현장 STT 구조화 보고서 · `SK-05` 고졸·학력무관 공고 스캔 · `SK-06` 자소서 팩트 검수 · `SK-07` X·스레드 심층 분석 · `SK-08` 중국 소싱 마진 · `SK-13` B2B 릴스·상세페이지 · `SK-15` 경품·체험단 자동 응모) / B 3(`SK-04` 사인물 견적 · `SK-09` `K-REA-marketing` · `SK-11` 메이커 브이로그) / C 3(`SK-10` 썰 블렌딩 · `SK-12` `Kromoss` 이미지 낚시 · `SK-14` 무검수 3단 게이트).
+- **기등록 판정:** 이 레포에 **`skills/` 폴더가 없다**(`find . -name SKILL.md` → 0건, `40a56bd` 기준) → **기등록 0종, 15종 전부 신규 후보**. `TASK-20261121-001` 9-4의 `~/.claude/skills/썰-블렌더/`는 PC 로컬 **계획분**(레포 정본 아님), `Ootto-AI/claude-content-skills` 55개는 **외부 것**이라 후보에서 제외했다.
+- 각 후보에 ⑴ 언제 쓰나 ⑵ 입력 ⑶ 절차 ⑷ 출력(실제 파일 경로) ⑸ 사람 게이트 ⑹ 하지 말 것 ⑺ 검증을 붙였다. 근거는 날짜·산출물로 적었다(예: `SK-02` 11/12 11월분 92→95h·12월분 74→71h 불일치, `SK-06` 11/14 어머님 SNPE '3년차' 과장 적발, `SK-07` 11/21 `@angna02` 5일·`@classbinu` 3개월, `SK-15` 11/19 문화포털 26/26쪽).
+- **`SK-10`·`SK-14`는 보류 권고** — `TASK-20261121-001`·`003`이 산출물을 내기 전에 스킬로 굳히면 그 태스크 요구와 중복된다.
+- **유진 님 결정 대기 1건:** 15종 중 무엇을 만들지(ID 지목 또는 "A등급만"). **답 없으면 아무것도 만들지 않는다.**
+- `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**. `00-index` 운영 절에 `CLAUDE.md`·`TASK-20261121-004`를 **plain path로만** 가리켰다(볼트 밖 문서라 `[[ ]]` 링크를 만들면 깨진 링크가 된다).
+- **PC 클로드가 할 일:** 다음 세션부터 `CLAUDE.md`를 먼저 읽고 §1 순서(`STATE.md` → `vault/00-index.md` → 1건)로 시작. 스킬 생성은 유진 님이 지목한 것만.

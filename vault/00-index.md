@@ -35,6 +35,7 @@ created: 2026-11-21
 - [[R-classbinu-genogram]] — 무료 가계도 미니툴 MAU 150→2,500(8주): 가입·광고·수익 0원, 가이드 4장 + AI 크롤러 허용 → [[M-3d-minitool]] 가정 실증
 
 ## 운영
+- **스킬 후보 총집합(유진 님 승인 대기)**: `tasks/inbox/TASK-20261121-004.md` — 10/25~11/21 반복 작업 15종, 규격은 `CLAUDE.md` §3~4. 승인 전 `skills/` 생성 금지
 - [[T-lead]] · [[T-client]] · [[T-case]] · [[T-content]] — 노트 템플릿
 - 30-leads / 40-clients / 50-cases / 60-assets / 80-content / 90-daily
 

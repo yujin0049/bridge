@@ -22,7 +22,7 @@ created: 2026-11-21
 - [[O-contract-clauses]] — 수정/책임/데이터 조항
 
 ## 조사(근거)
-- [[R-20261121-master-synthesis]] — **오늘(11/21) 하루 마스터 지도**: 8개 축·걸러낸 5개·결정 D1~D12·산출물 12종
+- [[R-20261121-master-synthesis]] — **오늘(11/21) 하루 마스터 지도**: 8개 축·걸러낸 5개·결정 D1~D17(16:45 절)·산출물 13종·**이미지 낚시 퍼널 + K-REA-marketing**
 - [[R-local-ai-stack]] — 로컬 AI: Inkling 2 Mini(26.4B·16GB)·Anemll-Forge(ANE+GPU 700 tok/s)·VibeVoice(CPU 60분) + **Max+395 3분할·Heretic 9B·3단계 인프라(0원→매출 후 장비→B2B 역판매)**
 - [[R-marc-oschoi]] — 경쟁 해부(더마르콩) · 상세페이지 5블록 원본
 - [[R-keke-guga-unmanned]] — 무인매장 AI 실사례 2명
@@ -32,6 +32,7 @@ created: 2026-11-21
 - [[R-tactile-scrapbook-promo]] — 아날로그 스크랩북·팝업 홍보물: 팝업 +44.9%·문구 팝업 +352.9%, 영수증/티켓/아코디언/ASMR, 상품 4종(D-1~D-4) 단가·마진
 - [[R-taobao-fan-songbo]] — 은박 태우기(烧箔) 부채: 재료 2,469원·완제품 0건 → 팔 것은 부채가 아니라 체험(20,000~25,000/인, BEP 8.3명)
 - [[R-china-cafe-experiences]] — 중국 카페 점주 41명(실패 24 — 폐업 21·적자 3 / 생존 17): 13개 열면 12개 닫힘, 죽는 건 고정비·사는 건 단골·원두 소매, 남해 5함정
+- [[R-classbinu-genogram]] — 무료 가계도 미니툴 MAU 150→2,500(8주): 가입·광고·수익 0원, 가이드 4장 + AI 크롤러 허용 → [[M-3d-minitool]] 가정 실증
 
 ## 운영
 - [[T-lead]] · [[T-client]] · [[T-case]] · [[T-content]] — 노트 템플릿

@@ -462,7 +462,7 @@ Append-only notes for the next agent. Newest entries at the bottom.
 
 ## 2026-11-21 17:30 KST — Pickle (피클)
 
-- 유진 님 지시(16:04 링크 `threads.com/share/BAYQl8CaGr` + *"오시발색스"* → 16:05 *"ㅇ"* 로 볼트 반영 승인) → **`vault/70-research/R-jun-hanok-selectbnbs.md`** 신규. **발주 아님**(`tasks/inbox/` 그대로, 외부 발송·결제·설치 없음).
+- 유진 님 지시(17:04 링크 `threads.com/share/BAYQl8CaGr` + *"오시발색스"* → 17:05 *"ㅇ"* 로 볼트 반영 승인) → **`vault/70-research/R-jun-hanok-selectbnbs.md`** 신규. **발주 아님**(`tasks/inbox/` 그대로, 외부 발송·결제·설치 없음).
 - **직접 확인한 것**(2026-11-21 17:10~17:25, 비로그인):
   - 글 `threads.com/@jun_hanok/post/Df9nRpXAMbO` — *"A hanok in Seoul with an outdoor hot bath. 📍 Cheongsudang Stay"*, 20시간 전, **조회 1.6만 · 좋아요 688 · 리포스트 7 · 댓글 49 · 공유 129**. 사진 여러 장(영상 아님). **작성자 첫 댓글이 `selectbnbs.com/kr…` 링크 카드**(제목 `Cheongsudang Stay in Seoul | SelectBNBs`) — 브리프의 '첫 댓글 랜딩'이 사실로 확인됐다.
   - 계정 `@jun_hanok` = 표시명 **Seoul Hanok Stays**, **팔로워 734**, 소개문 *"Every place is real. Every place you can book."*, 링크 `selectbnbs.com`. **독립 창작자가 아니라 사이트의 직영 계정**이다(about: *"Our Korea collection's official Instagram account is @jun_hanok"*).

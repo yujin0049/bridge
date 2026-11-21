@@ -10,7 +10,7 @@ created: 2026-11-21
 # R-jun-hanok-selectbnbs — 사진 1장 + 영어 1줄 → 무료 툴 → 제휴 커미션 (한국 숙소 큐레이션)
 
 > 태그: `[확인]` 직접 열어 확인 / `[벤치마크]` 공개 시세 / `[설계]` 우리 제안 / `[가정]` 계산 변수 / `[미확인]`.
-> 확인 시각: 2026-11-21 17:10~17:25 KST(스레드 화면·사이트 7개 페이지 직접 열람). 유진 님이 16:04에 보낸 링크(`threads.com/share/BAYQl8CaGr`)에서 시작.
+> 확인 시각: 2026-11-21 17:10~17:25 KST(스레드 화면·사이트 7개 페이지 직접 열람). 유진 님이 17:04에 보낸 링크(`threads.com/share/BAYQl8CaGr`)에서 시작.
 
 ## 한 줄
 **영상 0초.** 사진 여러 장 + 영어 한 줄(`A hanok in Seoul with an outdoor hot bath. 📍 Cheongsudang Stay`)로 조회 1.6만을 만들고, **본인 첫 댓글의 링크 카드**로 자기 사이트(`selectbnbs.com`)에 외국인 트래픽을 붙인 뒤, **공공데이터로 만든 무료 조회기**로 검색·체류·AI 인용을 잡고 **숙소 예약 제휴 커미션**(+호스트 유료 노출)으로 받는다. 운영사는 **Sound Thought LLC** `[확인]`.
@@ -133,4 +133,4 @@ created: 2026-11-21
 - 글: https://www.threads.com/@jun_hanok/post/Df9nRpXAMbO (2026-11-21 17:1x 열람)
 - 계정: https://www.threads.com/@jun_hanok
 - 사이트: https://selectbnbs.com/ · https://selectbnbs.com/about.html · https://selectbnbs.com/disclosure.html · https://selectbnbs.com/verify/ · https://selectbnbs.com/press/ · https://selectbnbs.com/guides/
-- 원 링크(유진 님 전달, 2026-11-21 16:04): https://www.threads.com/share/BAYQl8CaGr
+- 원 링크(유진 님 전달, 2026-11-21 17:04 KST): https://www.threads.com/share/BAYQl8CaGr

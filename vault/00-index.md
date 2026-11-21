@@ -24,6 +24,7 @@ created: 2026-11-21
 - [[R-keke-guga-unmanned]] — 무인매장 AI 실사례 2명
 - [[R-qoo10-spec]] — 큐텐 규격·메가와리 일정
 - [[R-logistics-5yr-b2b]] — 물류 5년차 구조: 자본잠식 → B2B 올인 → 연장률 100% (개발 선투자 금지·리커링 원칙)
+- [[R-threads-crossborder-hikama]] — 스레드 직수입 히카마 해부: 퍼널은 진짜(1.5만→45건), 상품은 아님(항공운임 산수 불가·관세 20%)
 
 ## 운영
 - [[T-lead]] · [[T-client]] · [[T-case]] · [[T-content]] — 노트 템플릿

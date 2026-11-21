@@ -1,0 +1,37 @@
+---
+type: module
+status: active
+tags: [index, moc]
+created: 2026-11-21
+---
+
+# 유진 님 사업 볼트 — 지도(MOC)
+
+> 규칙: 새 노트는 **모듈 링크 1개 + 근거 링크 1개**를 반드시 갖는다. 점검은 `python3 scripts/vault_index.py`.
+
+## 상품 모듈 (4)
+- [[M-qoo10-detail]] — 상품 A · 일본 큐텐 고전환 상세페이지 (39 / 89 / 189만)
+- [[M-b2b-reels]] — 상품 B · 경남·부산 B2B 릴스 월 리커링 (39 / 69 / 119만)
+- [[M-unmanned-ai]] — 상품 C · 무인매장·스터디카페 AI 매니저 (99만 + 29만/월)
+- [[M-3d-minitool]] — 3D 미니툴 · 트래픽→B2B 3D 제작 리드 (툴 매출 0으로 계산)
+
+## 가격·계약
+- [[O-pricing-2026Q4]] — 단가표·원가·마진·할인 규칙
+- [[O-contract-clauses]] — 수정/책임/데이터 조항
+
+## 조사(근거)
+- [[R-marc-oschoi]] — 경쟁 해부(더마르콩) · 상세페이지 5블록 원본
+- [[R-keke-guga-unmanned]] — 무인매장 AI 실사례 2명
+- [[R-qoo10-spec]] — 큐텐 규격·메가와리 일정
+
+## 운영
+- [[T-lead]] · [[T-client]] · [[T-case]] · [[T-content]] — 노트 템플릿
+- 30-leads / 40-clients / 50-cases / 60-assets / 80-content / 90-daily
+
+## 순환 (한 바퀴)
+조사 → [[M-qoo10-detail]] 정의 갱신 → [[O-pricing-2026Q4]] → [[80-content/00-content]] 초안 → 리드(30) → 고객(40) → 케이스(50) → 자산(60) → 다시 콘텐츠
+
+## 연결 원칙
+1. 리드·고객·케이스는 `module` 프론트매터 필수.
+2. 콘텐츠는 근거(리서치/케이스) 링크 필수 — 근거 없으면 status: draft.
+3. 자산은 사용처를 역링크(재사용 = 추가 원가 0).

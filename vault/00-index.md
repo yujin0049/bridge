@@ -34,6 +34,7 @@ created: 2026-11-21
 - [[R-china-cafe-experiences]] — 중국 카페 점주 41명(실패 24 — 폐업 21·적자 3 / 생존 17): 13개 열면 12개 닫힘, 죽는 건 고정비·사는 건 단골·원두 소매, 남해 5함정
 - [[R-classbinu-genogram]] — 무료 가계도 미니툴 MAU 150→2,500(8주): 가입·광고·수익 0원, 가이드 4장 + AI 크롤러 허용 → [[M-3d-minitool]] 가정 실증
 - [[R-jun-hanok-selectbnbs]] — **사진 여러 장 + 영어 1줄 → 첫 댓글 링크 카드 → 공공데이터 무료 조회기 → 제휴·호스트 유료 노출**(Sound Thought LLC): 팔로워 734로 조회 1.6만, 복제 3안(A 스테이·B 데스크테리어·C 툴 단독) + `K-REA-marketing` 1차 역설계 후보
+- [[R-visual-photo-game-aesthetic-20261121]] — **촬영·AI 이미지 레퍼런스 3공식**: `@bish.op` 게임 컷신(초광각 16~24mm·하드 스트로보·B급 혼돈 구도·Clarity 극대) / `@eddieshafo` 2000년대 PS3 톤(육교 하이 앵글·직광·Cold Teal·Clarity +40~60, `Kromoss` 키워드) / `@absolutesstudio` `the inspiration:` 비교 릴스(92 베르사체·98 디올 → 내 컷)
 
 ## 운영
 - **3D 이정표 푸터 데모(승인 완료·편입)**: `tasks/inbox/TASK-20261121-005.md` — D19 실행. `demo/3d-signpost-footer/` 로컬 데모, CSS 3D 우선·폴백·접근성 5항목 검수. `APPROVAL: write-only`(외부 배포 금지)

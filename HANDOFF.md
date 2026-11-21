@@ -476,3 +476,15 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - **사실 태그 주의:** *"2026-11-12부터 예약 플랫폼이 허가를 확인해야 한다"* 는 **사이트 주장**이고 법령 원문은 확인 안 했다 → 우리 문서에 사실로 쓰지 말 것. 사진 출처(직접 촬영/호스트 제공)는 **미확인**이며 이것이 복제 가능성의 핵심 변수다.
 - 링크: `00-index` 조사 절 1줄, `STATE.md` Latest + Next steps 31(유진 님 결정 3건).
 - **PC 클로드가 할 일: 없음.** 읽기만. 이 노트로 새 태스크·산출물을 만들지 말 것.
+
+---
+
+## 2026-11-21 17:50 KST — Pickle (피클)
+
+- 유진 님 승인(D19)으로 **3D 이정표 푸터 TASK를 `tasks/inbox/`로 정식 편입**했다. 초안은 `docs/TASK-draft-3d-signpost-footer.md`에 그대로 두고, 편입본은 레포 태스크 서식(발행·수행 에이전트·승인 등급·출처)으로 정리했다.
+  - **`tasks/inbox/TASK-20261121-005.md`** — `APPROVAL: write-only`. 산출물 `demo/3d-signpost-footer/`(Next.js App Router) + 정적 빌드 + README + 스크린샷 3장(데스크톱 hover 전/후·모바일 폴백) + 붙이는 방법 1쪽.
+  - 핵심 스펙은 초안 그대로: CSS 3D(`perspective: 900px`·`rotateY(180deg)`·`backface-visibility: hidden`) 우선, 간판 8~12개(`signs.json` 분리), `prefers-reduced-motion`·`:focus-visible`·no-JS 목록, 폭 < 768px 또는 `hardwareConcurrency <= 4` → 정적 폴백, 초기 전송 < 1.5MB·텍스처 ≤ 600×600.
+  - **금지:** 원본 사이트(joyco.studio) 이미지·모델·텍스트 복제 배포, 자동재생 사운드, 커서 커스텀, "Waiting" 스피너 방치, **유진 님 확인 없는 공개 배포(Vercel 공개 URL)**.
+  - 검수 5항목(모바일 라벨 판독·키보드 도달·저사양/모션최소화·이미지 총량·`signs.json`만으로 링크 수정)은 TASK 5절.
+- `vault/00-index.md` 운영 절에 plain path 1줄, `STATE.md` In progress에 1건 추가. `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**.
+- **PC 클로드가 할 일:** `TASK-20261121-005`를 `CLAUDE.md` §1 순서대로 집어 실행. 배포가 필요하다고 판단되면 **실행하지 말고** 유진 님 확인 항목으로 올린다.

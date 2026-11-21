@@ -5,7 +5,7 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-21 17:30 KST
+- **Last updated:** 2026-11-21 17:50 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
 - **Latest(research):** `vault/70-research/R-jun-hanok-selectbnbs.md` 신규 — **사진 여러 장 + 영어 1줄 → 본인 첫 댓글 링크 카드 → 공공데이터 무료 조회기(`/verify/`) → 제휴 커미션 + 호스트 유료 노출**(운영사 **Sound Thought LLC**). 실측: `@jun_hanok` 팔로워 **734** vs 해당 글 조회 **1.6만**·좋아요 688·공유 129, 발행 1~2일 1건. 사이트는 여행자와 **AI 에이전트(`llms.txt`·`agents.json`·ChatGPT 플러그인·Claude 커넥터)** 를 동시에 겨냥. 복제 3안(A 스테이 제휴·B 데스크테리어 자체 큐레이션·C 무료 툴 단독)과 `K-REA-marketing` 1차 역설계 항목 5개를 붙였다. `00-index` 조사 절에 링크. `vault_index.py --strict` 깨진 링크 0·고아 0
 - **Latest:** `vault/70-research/R-20261121-master-synthesis.md` 신규 — **11/21 하루 마스터 지도(8축·걸러낸 5개·결정 D1~D12)**. 키보드 리셀 × 데스크테리어·메이커 커머스 축([[M-keyboard-desk]])·남해 픽업 카페([[M-namhae-cafe]])·로컬 AI([[R-local-ai-stack]])를 새 노드로 넣고 `00-index`·`O-pricing`(K/N 라인)·근거 5노트에 양방향 링크. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 27). **16:45 보강**: `Max+ 395` 3분할 영상 공장·Heretic 9B(훅 초안 전용)·**AI 인프라 3단계(0원→매출 후 장비→B2B 역판매)** 를 [[R-local-ai-stack]] 7~9절과 총정리 백과 6-7~6-9에 반영, 결정 D13·D14 추가
@@ -16,6 +16,8 @@ Current status of this workspace. Overwrite at the end of each session.
 - **Latest feed:** `data/inspiration/2026-11.md` **6호** — 로컬 LLM 실사용 4건(@programmingzombie·@twona486·@hoddukzoa·@autofrog.kr)으로 정리한 **2단 구조(대량 읽기=로컬/저가 · 설계·수정·판단=클로드)**. **발주 아님** — 진행 건수·Next steps 변화 없음
 
 ## In progress
+
+- `TASK-20261121-005`: **[신규·실행가능]** 3D 이정표 푸터 컴포넌트 — 유진 님 승인(D19)으로 `docs/TASK-draft-3d-signpost-footer.md` 초안을 `tasks/inbox/`로 편입. `demo/3d-signpost-footer/`(Next.js App Router) CSS 3D 우선, 모바일·저사양·no-JS 폴백, 키보드 접근성, 초기 전송 < 1.5MB. `APPROVAL: write-only` — 로컬 빌드·스크린샷 3장까지, **외부 배포(Vercel 공개 URL)는 유진 님 확인 후**. 검수 5항목은 TASK 5절
 
 - `TASK-20261121-004`: **[승인 대기]** 스킬화 후보 총집합 15종 — 유진 님이 ID로 지목한 것만 `skills/<slug>/SKILL.md`로 생성(`CLAUDE.md` §4 규격). **A등급 9·B 3·C 3**, `SK-10`·`SK-14`는 `TASK-20261121-001` 9절·`003` 13절 산출물이 나온 뒤로 보류 권고
 

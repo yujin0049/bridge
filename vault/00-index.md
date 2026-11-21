@@ -36,6 +36,7 @@ created: 2026-11-21
 - [[R-jun-hanok-selectbnbs]] — **사진 여러 장 + 영어 1줄 → 첫 댓글 링크 카드 → 공공데이터 무료 조회기 → 제휴·호스트 유료 노출**(Sound Thought LLC): 팔로워 734로 조회 1.6만, 복제 3안(A 스테이·B 데스크테리어·C 툴 단독) + `K-REA-marketing` 1차 역설계 후보
 
 ## 운영
+- **3D 이정표 푸터 데모(승인 완료·편입)**: `tasks/inbox/TASK-20261121-005.md` — D19 실행. `demo/3d-signpost-footer/` 로컬 데모, CSS 3D 우선·폴백·접근성 5항목 검수. `APPROVAL: write-only`(외부 배포 금지)
 - **스킬 후보 총집합(유진 님 승인 대기)**: `tasks/inbox/TASK-20261121-004.md` — 10/25~11/21 반복 작업 15종, 규격은 `CLAUDE.md` §3~4. 승인 전 `skills/` 생성 금지
 - [[T-lead]] · [[T-client]] · [[T-case]] · [[T-content]] — 노트 템플릿
 - 30-leads / 40-clients / 50-cases / 60-assets / 80-content / 90-daily

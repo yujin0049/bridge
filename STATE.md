@@ -5,12 +5,14 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-20 18:30 KST
+- **Last updated:** 2026-11-21 15:00 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
+- **Latest:** `tasks/inbox/TASK-20261121-001.md` 신규 — 릴스 공장 3갈래(Ootto content-skills·OpenMontage·모션 엔진 5종)를 **명령형**으로 넘김. 북극성 = **월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조**. `APPROVAL: plan-first`(설치 금지). 썰 블렌딩 팩토리 포함
 - **Latest feed:** `data/inspiration/2026-11.md` **6호** — 로컬 LLM 실사용 4건(@programmingzombie·@twona486·@hoddukzoa·@autofrog.kr)으로 정리한 **2단 구조(대량 읽기=로컬/저가 · 설계·수정·판단=클로드)**. **발주 아님** — 진행 건수·Next steps 변화 없음
 
 ## In progress
 
+- `TASK-20261121-001`: **[신규·명령형·plan-first]** 릴스·숏폼 공장 3갈래 — ①`Ootto-AI/claude-content-skills`(MIT·★536·`skills/`55개·`agent-reach`만 설치 제외) ②`OpenMontage`(AGPL-3.0·★81,980·`pipeline_defs/clip-factory.yaml` 실재·78MB·ffmpeg+Node 22.23.4) ③모션 엔진 5종(`pixelfx`·`huashu-motion`·`huashu-art-motion`·`motion-prompt`·`mg-styles-15` + `remotion-dev/skills`=라이선스 없음). **요구:** 보안 42칸 점검 → 6축 3안 → 승인 즉시 실행되는 스크립트 5종(dry-run 기본) → **watcher/wake 분리** 폴링 루프 실측 → 1호 샘플 → **썰 블렌딩 스킬**(미씨USA·네이트판·보배드림 2~3개 교묘히 믹스). **매출은 `[실측]/[가정]/[미확인]` 태그만**(6-1: 월 4편 40만×25곳=1인 유지 불가). 승인 게이트 G1~G10. 1차 마감(피클 제안) 11/23 12:00
 - `TASK-20261120-010`: **[검토]** 「개인 AI OS 총 계획」 — `@sfjujup` 원문(`https://www.threads.com/@sfjujup/post/Df4iGRlk6Bj`, 2026-11-19) **2~11번을 글자 그대로 인용**하고 **바로 밑에만** `[계획]`을 단 문서(유진 님 지시: *"내용 수정 거치지 말 만하면 … 거기 밑에다가 계획을 적어. 네가 마음대로 쓰지 마"* / *"형광펜 줄 긋고, 거기 밑에다가 나무위키처럼"*). 유진 님 검증 요구("맞는지 틀린지, 페르소나 검증도 고치고…")는 **3중 게이트(팩트 / 페르소나 / 비용 에스컬레이션)**. PC Claude 요청 4건: ① `data/yujin_hq/` 매핑표 1:1 행 ② **`PERSONA.md` 초안** ③ 3중 게이트를 `006`·`008`에 얹을 자리 ④ 1단계(텔레그램 봇 · 옵시디언 볼트=`bridge` 클론 · `PERSONA.md`) 상세화. 참고 오픈소스 `nanobot`·`OpenClaw`·`Letta`·`CowAgent`는 **언급만, 설치 금지**. 마감 없음(오늘 글로컬 예산안·11/23 강사료·11/30 공모전 뒤)
 
 - `TASK-20261120-009`: **[검토]** 스레드 `@qjc.ai`(퀀텀점프클럽 정상록, 2026-10-21, 9파트) "2000만원 맥스튜디오 + 클로드코드·코덱스 조합" → 원문·답글 19건·교차검증 11행은 **`data/inspiration/2026-11.md` 5호**. 판정 3개만 요구: **[B] 실행환경**(cmux=**macOS 전용**·무료 / Orca=MIT·기능 많음 / 지금 그대로 + 30분 시험 절차, PC Windows 불가 명시) **[C] 모델·effort 분담**(계획=Opus 5.5 medium / 실행=GPT-6 Astra high → 태스크 9건 분류 + 비용 범위 + **코덱스 없이 같은 효과 내는 대안 1개**) **[D] 영상 위임 경계**(릴스·공모전 30초·수즈키 모션 3종을 코드/사람/도구 항목 수로, **"90%" 인용 금지**, Remotion 무료 범위 vs 자동화 제품 `$0.01/렌더·월 $100 최소`). **[E] 버릴 것 4개**(2000만 원 장비·계정 20개(월 $2,000~4,000 + 약관 회색지대)·체제론·"주니어 전부 대체"). **[F] QJC 판매 구조만**(007과 중복 금지). 산출물 `data/qjc_stack/REVIEW-20261120.md`. 설치·결제·계정 생성·맥 접근·002/007/008 본문 수정 금지. 실행 발주 아님·마감 없음
@@ -40,6 +42,8 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Next steps
 
 **먼저(마감 있는 건 2개):** ① `TASK-20261119-002` — **11/20 09:00 전 결과 필요**, 짧음 ② `TASK-20261119-001` — **11/30 24:00 접수 마감**, 사전 제출 목표 11/29. 아래 1번이 공모전 작업이고, 그 앞에 0번(재직증명서)을 둔다.
+
+**★ PC Claude(신규·북극성 직결):** `tasks/inbox/TASK-20261121-001.md` — **`APPROVAL: plan-first`라 설치 금지.** 보안 점검표·1순위 판정·스크립트 5종(dry-run)·폴링 루프 실측·썰 블렌딩 시연까지 → `data/reviews/TASK-20261121-001_review.md`. 해석이 갈리는 지점은 12절 [G]에 적는다.
 
 **0. PC Claude(급함·짧음):** `tasks/inbox/TASK-20261119-002.md` — ① 황덕연 교수님 재직증명서를 저번에 뽑은 이력 ② `F:\한성진\2026학년도`의 증명서 발급 루트·'4단계/5단계' 메모 ③ 코러스 잠금 해제·대리 발급·유료 발급 가능성. 피클이 레포·드라이브·노션·Gmail에서 확인한 결과는 TASK 본문 3절에 표로 정리돼 있다(황덕연 건 흔적 없음). **유진 님이 11/20 09:00 전에 결과를 봐야 함.**
 

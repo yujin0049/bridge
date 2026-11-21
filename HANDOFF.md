@@ -457,3 +457,22 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - **유진 님 결정 대기 1건:** 15종 중 무엇을 만들지(ID 지목 또는 "A등급만"). **답 없으면 아무것도 만들지 않는다.**
 - `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**. `00-index` 운영 절에 `CLAUDE.md`·`TASK-20261121-004`를 **plain path로만** 가리켰다(볼트 밖 문서라 `[[ ]]` 링크를 만들면 깨진 링크가 된다).
 - **PC 클로드가 할 일:** 다음 세션부터 `CLAUDE.md`를 먼저 읽고 §1 순서(`STATE.md` → `vault/00-index.md` → 1건)로 시작. 스킬 생성은 유진 님이 지목한 것만.
+
+---
+
+## 2026-11-21 17:30 KST — Pickle (피클)
+
+- 유진 님 지시(16:04 링크 `threads.com/share/BAYQl8CaGr` + *"오시발색스"* → 16:05 *"ㅇ"* 로 볼트 반영 승인) → **`vault/70-research/R-jun-hanok-selectbnbs.md`** 신규. **발주 아님**(`tasks/inbox/` 그대로, 외부 발송·결제·설치 없음).
+- **직접 확인한 것**(2026-11-21 17:10~17:25, 비로그인):
+  - 글 `threads.com/@jun_hanok/post/Df9nRpXAMbO` — *"A hanok in Seoul with an outdoor hot bath. 📍 Cheongsudang Stay"*, 20시간 전, **조회 1.6만 · 좋아요 688 · 리포스트 7 · 댓글 49 · 공유 129**. 사진 여러 장(영상 아님). **작성자 첫 댓글이 `selectbnbs.com/kr…` 링크 카드**(제목 `Cheongsudang Stay in Seoul | SelectBNBs`) — 브리프의 '첫 댓글 랜딩'이 사실로 확인됐다.
+  - 계정 `@jun_hanok` = 표시명 **Seoul Hanok Stays**, **팔로워 734**, 소개문 *"Every place is real. Every place you can book."*, 링크 `selectbnbs.com`. **독립 창작자가 아니라 사이트의 직영 계정**이다(about: *"Our Korea collection's official Instagram account is @jun_hanok"*).
+  - 발행 리듬 **1~2일 1건**(20시간/3·3·4·4·5·5일), 숙소당 「본문 1 + 링크 답글 1」. 한옥만이 아니라 **호텔(Grand InterContinental Seoul)·제주 빌라·울산**도 올린다. 같은 형식이 `dailydoseof.korean`에 이미 복제됨(같은 운영자인지 `[미확인]`).
+  - `selectbnbs.com`: **Sound Thought LLC**(편집 책임 Cameron Impastato), 여행자 + **AI 에이전트(`llms.txt`·`agents.json`·OpenAPI·ChatGPT 플러그인·Claude 커넥터)** 두 관객. **무료 툴 `/verify/`** = 공공데이터 8종·**143,636건**(정상 90,771/폐업 51,950), 정부 기록과 리스팅 일치 판정을 **분리** 표시. 무료 API 키. **호출 한도가 툴 페이지 5회 ↔ 프레스 페이지 3회로 사이트 안에서 어긋난다**(최신 미확인).
+  - 수익: **제휴 3곳**(Travelpayouts·Airbnb·Stayfolio, "참여 중 또는 신청 중") + **숙소 유료 노출·광고**(표시 의무) + **저장→이메일 히트리스트**. 커미션률은 **미공개** `[미확인]`.
+  - 프레스 페이지에 **CSV·PNG·SVG·집계 JSON + 인용 문구**까지 공개 — 기자가 인용하기 쉽게 만든 배포 자산.
+- **냉정한 산수**: 커미션률 미공개라 1건당 값을 계산할 수 없어 `[가정]`으로 검산했다 — 조회 1.6만 · 클릭 1% · 전환 2% · 1박 30만 · 커미션 4% → **글 1편 약 3.8만 원, 월 15편이면 50만 원 안팎**. **이 모델의 돈은 제휴가 아니라 호스트 유료 노출과 우리 물건 마진**이다.
+- **복제 3안**: **A** 스테이 제휴 미디어(사진 라이선스가 병목 → 호스트 동의 1곳 전 보류) / **B** 데스크테리어 자체 큐레이션+굿즈(사진 리스크 0, [[M-keyboard-desk]]) / **C** 무료 툴 단독(0원, [[M-3d-minitool]]). **권고 순서 C → B → A.**
+- **`K-REA-marketing` 1차 역설계 타깃 후보**로 연결([[R-20261121-master-synthesis]] 16:35 절 4) — 역설계 항목 5개를 노트에 적었다(첫 댓글 카드 / 툴→가이드→예약 동선 / 제휴 3곳 / `llms.txt` 문장 / 프레스 자료 형식). **전부 비로그인 열람으로 가능, 유료 API·결제 없음**(D17 그대로).
+- **사실 태그 주의:** *"2026-11-12부터 예약 플랫폼이 허가를 확인해야 한다"* 는 **사이트 주장**이고 법령 원문은 확인 안 했다 → 우리 문서에 사실로 쓰지 말 것. 사진 출처(직접 촬영/호스트 제공)는 **미확인**이며 이것이 복제 가능성의 핵심 변수다.
+- 링크: `00-index` 조사 절 1줄, `STATE.md` Latest + Next steps 31(유진 님 결정 3건).
+- **PC 클로드가 할 일: 없음.** 읽기만. 이 노트로 새 태스크·산출물을 만들지 말 것.

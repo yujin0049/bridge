@@ -5,8 +5,9 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-21 17:00 KST
+- **Last updated:** 2026-11-21 17:30 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
+- **Latest(research):** `vault/70-research/R-jun-hanok-selectbnbs.md` 신규 — **사진 여러 장 + 영어 1줄 → 본인 첫 댓글 링크 카드 → 공공데이터 무료 조회기(`/verify/`) → 제휴 커미션 + 호스트 유료 노출**(운영사 **Sound Thought LLC**). 실측: `@jun_hanok` 팔로워 **734** vs 해당 글 조회 **1.6만**·좋아요 688·공유 129, 발행 1~2일 1건. 사이트는 여행자와 **AI 에이전트(`llms.txt`·`agents.json`·ChatGPT 플러그인·Claude 커넥터)** 를 동시에 겨냥. 복제 3안(A 스테이 제휴·B 데스크테리어 자체 큐레이션·C 무료 툴 단독)과 `K-REA-marketing` 1차 역설계 항목 5개를 붙였다. `00-index` 조사 절에 링크. `vault_index.py --strict` 깨진 링크 0·고아 0
 - **Latest:** `vault/70-research/R-20261121-master-synthesis.md` 신규 — **11/21 하루 마스터 지도(8축·걸러낸 5개·결정 D1~D12)**. 키보드 리셀 × 데스크테리어·메이커 커머스 축([[M-keyboard-desk]])·남해 픽업 카페([[M-namhae-cafe]])·로컬 AI([[R-local-ai-stack]])를 새 노드로 넣고 `00-index`·`O-pricing`(K/N 라인)·근거 5노트에 양방향 링크. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 27). **16:45 보강**: `Max+ 395` 3분할 영상 공장·Heretic 9B(훅 초안 전용)·**AI 인프라 3단계(0원→매출 후 장비→B2B 역판매)** 를 [[R-local-ai-stack]] 7~9절과 총정리 백과 6-7~6-9에 반영, 결정 D13·D14 추가
 - **Latest(지침):** **`CLAUDE.md` 신규(레포 루트)** — PC 클로드 세션 지침. ① **대시보드 재탐색 금지**: 세션 시작에 `STATE.md` + `vault/00-index.md`만 읽고 우선순위 1건만 ② **플랜 선승인·재촉 금지**: 3줄 플랜(무엇·총액/비용·산출물) → 유진 님 수락 후 실행, 답변 재촉 금지 ③ **같은 유형 2회 → "`SKILL.md` 스킬로 지정할까요?"** 제안, 승인 시 `skills/<slug>/SKILL.md` 등록. `AGENTS.md` 7개 규칙과 충돌 없음(우선순위: 대화 지시 > `CLAUDE.md` > `AGENTS.md`)
 - **Latest(task):** `tasks/inbox/TASK-20261121-004.md` 신규 — **스킬화 후보 총집합(10/25~11/21, 15종)**. `APPROVAL: confirm-first`, 승인 전 `skills/` 일괄 생성 금지. A등급 9(SK-01 공문서 HWPX·02 시간표·강사료 대조·03 현장 STT 보고서·05 고졸 공고 스캔·06 자소서 팩트 검수·07 X/스레드 심층 분석·08 중국 소싱 마진·13 B2B 릴스/상세·15 경품·체험단 자동 응모) / B 3(04 사인물 견적·09 `K-REA-marketing`·11 메이커 브이로그) / C 3(10 썰 블렌딩·12 `Kromoss` 이미지 낚시·14 무검수 3단 게이트). **이 레포 `skills/` 폴더는 아직 없음 → 기등록 0종**
@@ -86,6 +87,7 @@ Current status of this workspace. Overwrite at the end of each session.
 28. **유진 님 결정 대기(운영 스택, 6건):** ① 맥에서 cmux 30분 시험 여부 ② 코덱스(유료) 사용 여부 ③ 영상 3종 중 첫 적용 1개 ④ Remotion 무료 범위 유지 vs 자동화 제품 선 ⑤ 무료 진단서를 상품 앞단에 붙일지 ⑥ 가격 공개 여부.
 29. **PC Claude:** `tasks/inbox/TASK-20261120-010.md` — **검토 요청, 설치·가입·결제 없음.** `@sfjujup` 원문 2~11번을 고치지 않고 항목마다 계획을 단 「개인 AI OS 총 계획」 → ① `data/yujin_hq/` 매핑표 **1:1 행** ② `PERSONA.md` 초안 1장 ③ 3중 게이트를 `006`·`008` 판정문에 얹을 자리 ④ **1단계만** 상세화(텔레그램 봇 · 옵시디언 볼트=`bridge` 클론 · `PERSONA.md`). 반론 [E] 포함. 마감 없음, 위 0~1번·오늘 마감들 뒤.
 30. **유진 님 결정 대기(AI OS, 4건):** ① 텔레그램 봇 도입 여부 ② 옵시디언 볼트를 `bridge` 클론 폴더로 지정할지 ③ 메일 계정 목록·관리 도메인 수 ④ 원문 10·11번(사업자·이카운트·통장)은 4단계까지 placeholder로 둘지.
+31. **유진 님 결정 대기(해외 큐레이션 복제, [[R-jun-hanok-selectbnbs]]):** ① C안(0원 규격·호환 조회기)부터 시작할지 ② B안(데스크테리어 영어 큐레이션) 해외 배송비·관세 확인 ③ A안(스테이 제휴)은 **호스트 사진 동의 1곳 전에는 보류** — 사진 라이선스가 이 모델의 유일한 병목이다.
 
 ## Quarterly rotation reminder
 

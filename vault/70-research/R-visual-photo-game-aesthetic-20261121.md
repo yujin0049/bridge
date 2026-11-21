@@ -3,7 +3,7 @@ type: research
 status: active
 module: M-b2b-reels
 tags: [research/visual, photo-formula, game-aesthetic, ps3-y2k, image-fishing, kromoss, prompt]
-source: 2026-11-21 대화(17:40~18:06) — 유진 님이 보내신 인스타 릴스 3건 + 댓글·인터뷰 확인분
+source: 2026-11-21 대화(17:40~18:06) — 유진 님이 보내신 인스타 릴스 3건 + 댓글·인터뷰 확인분 / 보강: almostbecoming.co/articles/eddie-shafo · photovogue(Bishop Elegino)
 created: 2026-11-21
 ---
 
@@ -16,7 +16,9 @@ created: 2026-11-21
 > 모듈: [[M-b2b-reels]] (콘텐츠 공장 ②) · 생성 스택: [[R-local-ai-stack]] (`Kromoss`+`FameGrid`) · 퍼널 근거: [[R-jun-hanok-selectbnbs]]
 
 ## 1. `@bish.op` (Bishop Elegino) — 비디오 게임 컷신 실사 화보 (GTA · 파이널 판타지)
-릴스 `instagram.com/reel/DfU7gfthzYQ` (유진 님 17:55 전달, **좋아요 40.6만**) `[확인/대화]`. 뉴욕·LA 포토그래퍼, 기획 카피가 **"비디오 게임 같은 사진"** — 댓글이 GTA·파이널 판타지 컷신에 빗대는 톤 `[확인/대화]`.
+릴스 `instagram.com/reel/DfU7gfthzYQ` (유진 님 17:55 전달, **좋아요 40.6만** `[확인/대화]`).
+- 계정 확인 `[확인/웹]`: **Bishop Elegino — NYC·LA 기반 director·photographer·videographer** (인스타 `@bish.op`, 사이트 `bishopelegino.com`, 포토보그 LA 소개). 본인 게시물 캡션이 **`GTA VI?` · `FINAL FANTASY` · `does my work look like video games?`** 로 반복 — '게임 컷신'이 레퍼런스가 아니라 **본인이 실제로 미는 콘셉트**다.
+- 댓글이 GTA·파이널 판타지 컷신에 빗대는 톤 `[확인/대화]`. 팔로워는 집계 사이트마다 89.4K~193K로 갈려 **수치는 인용하지 않는다** `[미확인]`.
 
 | 요소 | 값 | 왜 그렇게 보이나 |
 |---|---|---|
@@ -33,7 +35,7 @@ created: 2026-11-21
 
 ## 2. `@eddieshafo` (Eddie Shafo) — 2000년대 PS3 게임 톤 (Need for Speed: Carbon) 믹스드 미디어
 릴스 `instagram.com/reel/Dcjo62juYiF` (유진 님 17:52 전달 → *"커뮤니티나 댓글 긁어와"* 로 댓글 확인) `[확인/대화]`.
-- 작성자: **베를린 기반 포토그래퍼**. 인터뷰 「Almost Becoming」(2026-10-02)에서 *"최종 결과물을 사진이 아니라 **믹스드 미디어**로 보고 후보정에서 이미지를 변형·축적한다"* 고 밝힘 `[확인/대화]`.
+- 작성자 확인 `[확인/웹]`: **Eddie Shafo — 베를린 기반 포토그래퍼·아트 디렉터**. 인터뷰 「Eddie Shafo Is Guided by Our Teenage Dreams」(Almost Becoming Field Notes, 2026-10-02, `almostbecoming.co/articles/eddie-shafo`)에서 *"I don't necessarily see the final image as just a photograph, but more as a piece of mixed media because I like to change and manipulate the image by building upon it"* — **후보정을 '사진 위에 쌓는 작업'으로 본다**는 원문 그대로.
 - 댓글 반응: **"2000년대 PS3 게임 바이브" · "니드 포 스피드: 카본" · "트위스티드 메탈"** 이 반복 `[확인/대화]` *(인스타 비로그인 상태라 댓글 292개 중 최신 12개만 열림 — 표본 한계 있음)*.
 
 | 단계 | 값 |
@@ -48,7 +50,7 @@ created: 2026-11-21
 - 응용 `[설계]`: 이 톤은 인물뿐 아니라 **키보드·소품·차량·간판** 제품컷에도 그대로 먹는다([[M-keyboard-desk]] 상세·썸네일). 1688/타오바오 원본컷을 이 톤으로 통일하면 '중국산 티'가 지워진다.
 
 ## 3. `@absolutesstudio` — `the inspiration:` 비교 릴스 포맷 + 90s~Y2K 저조도 시네마틱 톤
-릴스 `instagram.com/reel/DfsdqTMyvfo` (유진 님 17:49 전달, *"이런 사진은 어떻지?"*) `[확인/대화]`.
+릴스 `instagram.com/reel/DfsdqTMyvfo` (유진 님 17:49 전달, *"이런 사진은 어떻지?"*) `[확인/대화]`. 계정 소개·소속은 이번에 직접 확인하지 못했다 `[미확인]` — **포맷 자체는 릴스에서 확인**했으므로 아래 구조만 가져다 쓴다.
 
 **포맷 (이미지 낚시의 완성형)**
 1. 상단: **레퍼런스 1장** — 92 베르사체(오리베의 백콤 하이볼륨·골드 탑노트), 98 디올(갈리아노 고딕 업두) 같은 **원본 런웨이·영화 컷** `[확인/대화]`
@@ -78,6 +80,6 @@ created: 2026-11-21
 - 인스타 릴스의 원 계정·원본 크레딧 없이 캡처만 돌리면 재배포 리스크 `[설계]`.
 
 ## 미확인
-- `@bish.op`·`@eddieshafo`·`@absolutesstudio` **계정 원문·팔로워·최신 게시물**은 이번에 직접 열지 않았다(릴스 3건과 댓글은 대화 중 확인분). 추가 확인 필요.
-- `@eddieshafo` 인터뷰 「Almost Becoming」 원문 URL 미보관.
-- `Kromoss`+`FameGrid`에서 위 프롬프트 실측 결과(몇 장 중 몇 장 채택) 없음 — 32GB 맥 확보 후 1세트 테스트 대상.
+- `@absolutesstudio` 계정 주인·소속·최신 게시물 미확인(릴스 `DfsdqTMyvfo` 1건만 확인).
+- `@bish.op` 팔로워 수치(집계 사이트 89.4K vs 193K 상충) · `@eddieshafo` 팔로워 — 인용 보류.
+- `Kromoss`+`FameGrid`에서 위 프롬프트 실측 결과(몇 장 중 몇 장 채택·1장 생성 시간) 없음 — 32GB 맥 확보 후 1세트 테스트 대상.

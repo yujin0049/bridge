@@ -7,7 +7,7 @@ source: https://www.threads.com/@jun_hanok · https://selectbnbs.com
 created: 2026-11-21
 ---
 
-# R-jun-hanok-selectbnbs — 사진 1장 + 영어 1줄 → 무료 툴 → 제휴 커미션 (한국 숙소 큐레이션)
+# R-jun-hanok-selectbnbs — 사진 여러 장 + 영어 1줄 → 무료 툴 → 제휴 커미션 (한국 숙소 큐레이션)
 
 > 태그: `[확인]` 직접 열어 확인 / `[벤치마크]` 공개 시세 / `[설계]` 우리 제안 / `[가정]` 계산 변수 / `[미확인]`.
 > 확인 시각: 2026-11-21 17:10~17:25 KST(스레드 화면·사이트 7개 페이지 직접 열람). 유진 님이 17:04에 보낸 링크(`threads.com/share/BAYQl8CaGr`)에서 시작.

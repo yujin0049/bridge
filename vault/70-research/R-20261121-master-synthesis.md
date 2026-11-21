@@ -3,7 +3,7 @@ type: research
 status: active
 module: all
 tags: [research, synthesis, master-map, 20261121, decision-ledger]
-source: 2026-11-21 대화 전체(00:09~17:40) · 당일 생성 문서 20여 종 · 볼트 커밋 15건
+source: 2026-11-21 대화 전체(00:09~17:35) · 당일 생성 문서 20여 종 · 볼트 커밋 15건
 created: 2026-11-21
 ---
 
@@ -55,7 +55,7 @@ created: 2026-11-21
 - 추가 카드: `@dashen_wang`(GPU `YOLO26n` 2~4ms / NPU `MiniCPM-V 1B` / CPU `Qwen3-ASR 1.7B` 10~15배속), `@mingzi206` Heretic 9B(6.5~7GB·거절 6/100)는 **훅 초안 전용**(긴 문맥·JSON 깨짐). 상세 [[R-local-ai-stack]] 7~9절.
 
 ## 남은 결정 (요약)
-`docs/2026-11-21-namuwiki-obsidian-encyclopedia.md` 12장(**D1~D20**) + 아래 16:35 절의 **D16·D17** + SNS 절의 **D15(YPP 진입)** + 17:40 절의 **D19(3D 푸터 편입)·D20(rednote 실행 순서)**. **D18 = `nanocode` 미도입**(13-8). 지금 시간이 걸리는 셋은 **D1 릴스 공장 설치 기기 / D7 광해광업공단 택1(11/23 10:00) / D12 데스크 첫 상품**. 돈이 나가는 D5·D9·D10·D11·D14·**D16**은 확인 없이 진행하지 않는다. **D13(1단계 0원)은 기본값으로 확정**하고 진행한다.
+`docs/2026-11-21-namuwiki-obsidian-encyclopedia.md` 12장(**D1~D20**) + 아래 16:35 절의 **D16·D17** + SNS 절의 **D15(YPP 진입)** + 이 절의 **D19(3D 푸터 편입)·D20(rednote 실행 순서)**. **D18 = `nanocode` 미도입**(13-8). 지금 시간이 걸리는 셋은 **D1 릴스 공장 설치 기기 / D7 광해광업공단 택1(11/23 10:00) / D12 데스크 첫 상품**. 돈이 나가는 D5·D9·D10·D11·D14·**D16**은 확인 없이 진행하지 않는다. **D13(1단계 0원)은 기본값으로 확정**하고 진행한다.
 
 ## 16:35~16:49 추가 편입 — 로컬 이미지 스택 · 이미지 낚시 퍼널 · 계정 해부 · 경쟁사 역설계 (16:45 추가)
 
@@ -236,7 +236,7 @@ created: 2026-11-21
 - **경계**: 무검수는 초안·이미지·리서치의 검수를 기계로 옮기는 것이다. **돈·대외 발송·계정 인증은 Gate 2 승인 없이 0건**(TASK `APPROVAL: write-only` 유지).
 - **파급**: [[M-b2b-reels]]·[[M-namhae-cafe]] 등 발행이 붙는 모든 모듈의 기본 검수 절차가 이 3단으로 바뀐다.
 
-## 17:35~17:40 추가 편입 — rednote 14건 · `songe` · 포터블 맥 · 공구 6종 · 4대 해자 (17:40 추가)
+## 17:10~17:35 추가 편입 — rednote 14건 · `songe` · 포터블 맥 · 공구 6종 · 4대 해자 (17:35 추가)
 
 > 유진 님 지시: 17:10~17:28에 링크 6건 → 2건 → 6건(`xhslink.cn`), 17:20 *"청소장비 빼고 당장 집 작업 시작할 때 손에 쥐어야 하는 최소 스타터"*, 17:22 *"맥 스튜디오 들고 다니면서 전원선 1개만"*, 17:25 `sous-labs/songe` 공유, 17:25 *"요즘 실리콘 밸리 창업자들은 뭐 하고 살아? 정보의 해자가 많이 없어지지 않았나"*.
 > 원자료: `docs/rednote-6종-실물분석-20261121.md`(+PDF) · `rednote-analysis-2026-11-21/REPORT.md`(+캡처 9장) · `docs/TASK-draft-3d-signpost-footer.md`(초안) · `docs/home-remodeling-diy-master-guide.md` · `sous-labs/songe` README.
@@ -327,6 +327,6 @@ created: 2026-11-21
 - `treg /rea-marketing` → `K-REA-marketing` 이식 설계는 위 16:35 절 4(원본: `/plugin marketplace add superdesigndev/treg`, 가입 $1 무료·셀프호스팅)
 - `tasks/inbox/TASK-20261121-003.md` — PC 클로드에 넘긴 성경책 분량 사업계획서 발주(2026-11-21 16:40 **11절 SNS 정책·불황기 추가 지시** 포함)
 - `docs/2026-11-21-namuwiki-obsidian-encyclopedia.md` **16장** — 이 절의 열람용 판(16:55 추가)
-- 위 **17:40 절** — rednote 14건·`songe`·포터블 맥·공구 6종·4대 해자. 열람용은 백과 **17·18장**(PDF 55쪽에 반영)
+- 위 **17:10~17:35 추가 편입 절** — rednote 14건·`songe`·포터블 맥·공구 6종·4대 해자. 열람용은 백과 **17·18장**(PDF 55쪽에 반영)
 - `docs/rednote-6종-실물분석-20261121.md` · `rednote-analysis-2026-11-21/REPORT.md` — 17:35 실물 분석 원본
 - `docs/TASK-draft-3d-signpost-footer.md` — 3D 이정표 푸터 TASK 초안(**`tasks/inbox` 편입은 D19 승인 대기**)

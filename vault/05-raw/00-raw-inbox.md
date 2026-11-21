@@ -85,11 +85,13 @@ tags: [raw, umx-lab]
 |---|---|---|---|---|---|
 | 2026-11-21 | [[2026-11-21-umx-lab-hangzhou-showroom]] — `UMX Lab` 쇼룸 시공(자석·아노다이징·3D프린팅) | `https://xhslink.cn/o/6uhC6TuCQp9` | modular-furniture | `raw` | 후보: [[M-gov-modular-furniture]] |
 | 2026-11-21 | [[2026-11-21-alexzio00-backtest-4checks]] — AI 백테스트 4문 검증 | `https://x.com/alexzio00/status/2124080226678472853` | claim-verification | `raw` | 후보: 수치 검증 규칙(신규) |
+| 2026-11-22 | [[2026-11-22-lalalalarulu-shorts-precheck]] — `@lalalalarulu` 시니어 쇼츠 대본·이미지 사전 검증 루프 | `https://x.com/lalalalarulu/status/2124129298546299289` | shorts-precheck | `raw` | 후보: [[M-b2b-reels]] 「제작 표준」 3줄 |
+| 2026-11-22 | [[2026-11-22-gnh1201-hymt2-translator]] — `Hy-MT2 1.8B Q4` 소싱 번역기 + 번역 어댑터·가드·라우터 | `https://x.com/gnh1201/status/2124144958093623383` | local-ai-translation | `raw` | 후보: [[R-local-ai-stack]] 1절 |
+| 2026-11-22 | [[2026-11-22-d5-render-archidogam-workflow]] — KPF × D5 Render 사례 + D5 3.x 워크플로·`@archidogam` 포맷 | `https://www.instagram.com/reel/DgALq70BvgG/` | render-workflow | `raw` | 후보: [[M-gov-modular-furniture]] 렌더 경로 / [[M-b2b-reels]] 포맷 |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 
-- **`@lalalalarulu` 시니어 쇼츠 2단계 사전 검증 루프** — 1~2분 단막극 반자동, 2주 구독자 1,050명. 영상 크레딧을 아끼려 **대본·이미지 검증을 여러 번** 돌리는 중국인 검증 프롬프트 + Grok 결합, 다중 반전("두 번, 세 번"), 초반 3초 훅. 붙일 자리: `80-content/`와 `TASK-20261121-001`(릴스 공장), [[M-b2b-reels]]. (2026-11-21 22:48 수집, 파일 미작성)
-- **`@gnh1201`(고남현) Hy-MT2 1.8B Q4 소싱 번역기** — 1688·타오바오 상세페이지 → 한국어, API 0원·오프라인. 워크스페이스 `docs/x-gnh1201-deepdive-20261121.md`에만 있음. 붙일 자리: [[R-local-ai-stack]], `yujin-os` 번역 어댑터. (2026-11-21 23:52 수집, 파일 미작성)
+- `2026-11-21` 22:48·23:52에 대기하던 2건(`@lalalalarulu` 쇼츠 검증 루프 · `@gnh1201` Hy-MT2 번역기)은 **2026-11-22 00:06 편입 완료** — §6 표의 `2026-11-22` 두 행.
 - **옵시디언 세컨드 브레인 스레드**(`threads.com/share/_6TeUw9FT`) — 이 구조 자체의 출처. 파일로는 안 남긴다(이미 구현됨).
 
 ## 8. 검증

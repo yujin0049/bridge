@@ -655,3 +655,23 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0(노트 41, `raw` 3)**.
 - **행동 연결 1건(레포 밖):** `scheduled-actions/🕷️-사업-실전-정보-자동-크롤링-bridge-적용/notes.md`(반영 대장) 맨 위에 「05-raw 수집함 — 다음 회차 판정 대상」 절을 추가했다 — raw 2건의 승격 후보·중복 제외 키워드를 적어 **09:00 회차가 재수집 없이 판정만** 하게 했다(다음 실행 `2026-11-22T00:00Z` = 09:00 KST).
 - **PC 클로드·크롤링 회차가 할 일:** `05-raw/`는 `scheduled-actions/🕷️-사업-실전-정보-자동-크롤링-bridge-적용/action.md` 1·3단계가 이미 읽도록 되어 있다. 다음 09:00 회차에서 raw 2건 판정 + 상태 도장 + §6 인덱스 표 갱신. **금지: `05-raw` 파일 삭제, `promoted`로 바꾸면서 대상 노트에 확정 결정 덮어쓰기.**
+
+## 2026-11-22 00:10 KST — Pickle (피클)
+
+- 유진 님이 승인한 2건(`@lalalalarulu` 쇼츠 사전 검증 · `@gnh1201` `Hy-MT2` 소싱 번역기)과 방금 확인한 `@archidogam` / `D5 Render` 사례를 `vault/05-raw/`에 **원문 그대로** 넣었다. **발주 아님** — 외부 발송·결제·계정 변경 **0건**, 노트·문서만. **기존 확정 F1~F18·D1~D24·티어·단가·게이트는 한 줄도 덮어쓰지 않았다.** 3건 모두 **`status: raw` = 판정 전**이고, 판정은 다음 **09:00 회차**가 한다.
+- **신규 파일 3개**
+  - `vault/05-raw/2026-11-22-lalalalarulu-shorts-precheck.md` — `@lalalalarulu`(씨부엉 뉴뉴) 2026-11-21 22:14 게시글 **전문** + 인용 글 + 답글 4줄. 열람 시점(00:05 KST) 조회 **1,056**·마음 23·북마크 36. 게시글의 뼈대는 **대본 검증 → 이미지 검증 → 영상 생성(Grok으로 교체) → 사람 검수**이고, 저자 본인이 *"검증 절차가 너무 오래 걸려서 단계를 줄이라고 했어"*·*"어차피 사람이 검수를 해야함"*이라고 적었다. **붙일 자리는 [[M-b2b-reels]] 「제작 표준」 3줄**(3초 훅·전환 무지연·생략 구간은 주변 인물 대화로) — 우리 표준은 **15초 구조**, 원문은 **1~2분 단막극**이라 덮어쓰지 않는다.
+  - `vault/05-raw/2026-11-22-gnh1201-hymt2-translator.md` — `docs/x-gnh1201-deepdive-20261121.md` + X 원문 + **HF API 재실측(2026-11-22 00:05)**: `tencent/Hy-MT2-1.8B-GGUF` **Q4_K_M 1,133MB · Apache-2.0 · 33개 언어 · 다운로드 400,905**. **1.25bit(461.9MB)는 `STQ1_0` 커널 PR `ggml-org/llama.cpp#22836` 미병합 → 순정 llama.cpp·Ollama·LM Studio에서 로드 불가 → 보류**(아끼는 용량 670MB뿐). 가져올 것은 **번역 어댑터 + `Qwen3Guard 0.6B` 가드 + `llama-server` 라우터(LRU `LlamaCppModelsMax=3`)** 구조. **WelsonJS 코드는 금지**(GPL-3.0·윈도우 전용·`mshta`/`lolbins` → 백신 오탐). 붙일 자리: [[R-local-ai-stack]] 1절 보강 + `yujin-os` 번역 어댑터(**볼트에 노트 없음 → 링크로 만들지 않았다**).
+  - `vault/05-raw/2026-11-22-d5-render-archidogam-workflow.md` — 릴스 캡션 **원문(4줄)** + 계정 지표(팔로워 **2,006**·좋아요 12·댓글 0) + KPF 공식 케이스 스터디 **영문 인용 3개** + D5 3.0/3.1 릴리스 노트 + 요구사양.
+- **브리프를 근거로 바로잡은 것 3개**
+  1. **"D5는 Windows NVIDIA RTX GPU(DX12) 전용"은 과한 단순화.** D5 공식 요구사양은 **전용 GPU + Windows 10 v1809+ + DX12/DXR**이고 지원 목록에 **GTX 1060 6GB·Intel Arc A3·AMD RX 6400**이 있다. 공식 FAQ도 *"D5 is not RTX-only software"*라고 명시. **네이티브 macOS 빌드는 없다**는 부분은 맞고, 대신 **`D5 Lite`가 SketchUp부터 macOS로 이식 중(Apple Silicon M3+ / macOS Tahoe+)** — 본체가 아니다.
+  2. **"무료로 쓸 수 있다"는 전제는 틀렸다.** 무료 **Community 라이선스는 비상업 전용**이고 *"Any commercial, revenue-generating, or professional work requires a D5 Pro license"*다. **납품·유료 작업은 Pro 필요.** Pro 가격은 이번 조회에서 숫자 미확인.
+  3. **KPF 케이스는 2024-05-02 발행 = D5 3.x 이전 사례.** 브리프가 사례와 3.1 기능(Image-to-3D·AI Material Snap·Presenter)을 한 묶음으로 봤는데, **Image-to-3D는 3.0(2026-01-07)·Interactive Presentation은 3.1(2026-07-08)**이고 **Image-to-3D는 Beta·클라우드 크레딧 소모(첫 10회 무료)**라 오프라인 파이프라인이 아니다. 또 릴스 캡션의 **"2만5천 달러"**는 공식 문서에 없는 단일 금액이고 공식은 **"보통 프로젝트당 수만 달러"**다 — 캡션은 `[확인·영상 캡션]`, 산정 근거는 `[미확인]`으로 분리했다.
+- **`@archidogam` 포맷(우리 콘텐츠 레퍼런스)로 확인한 것:** 건축도감은 **1인 운영** 지도 서비스(`archidogam.com`, 1,619곳·사무소 165팀), 프로필 문구가 *"건축가가 직접 말하는 '왜 이렇게 지었나' — 인터뷰는 한국어 자막으로"*. 이 릴스는 **공식 케이스 스터디 발췌 → 한국어 번역·편집 → 캡션에 출처(D5 Official)·CC BY·편집자 3줄**. **새로 만들지 않고 공식 자료를 정확히 옮기는 것만으로 콘텐츠가 되는 형식**이라 [[M-b2b-reels]]에 0원으로 붙는 후보다. **원본 영상의 실제 CC BY 표기는 직접 확인하지 못했다**(재사용 전 확인 필요).
+- **수정 파일 4개(전부 추가·정합성)**
+  - `vault/05-raw/00-raw-inbox.md` — §6 인덱스 표에 **3행 추가**, §7에서 **편입 완료된 2건을 내리고** 그 자리에 편입 사실만 남겼다.
+  - `vault/00-index.md` — 「수집함(1단)」 **현재 `raw` 2건 → 5건**(3건 한 줄 요약 포함).
+  - `STATE.md` — Last updated 00:10 · **Latest(05-raw 3건 추가)** · Next steps 「자동(결정 불필요)」를 **5건**으로.
+  - `scheduled-actions/🕷️-사업-실전-정보-자동-크롤링-bridge-적용/notes.md` — 「05-raw 판정 대상」 표에 **3행 추가**(파일 경로·원문·승격 후보·중복 제외 키워드) + **판정할 때 함께 볼 것 4줄**(수치 태그·길이 구조·버전 범위·Q4_K_M만).
+- `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0(노트 44 · `05-raw` 판정 대기 5건)**.
+- **PC 클로드가 할 일: 없음.** 다음 **09:00 회차**가 5건을 3조건으로 판정하고 `promoted`/`held`/`discarded`를 찍는다. **금지: `05-raw` 파일 삭제 / `promoted`로 바꾸면서 대상 노트의 확정 결정 덮어쓰기 / D5를 "지금 설치"하는 지출(겸업 판정 F1 전).**

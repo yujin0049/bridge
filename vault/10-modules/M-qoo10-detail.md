@@ -43,6 +43,7 @@ created: 2026-11-21
 
 ## 연결
 - 근거: [[R-marc-oschoi]], [[R-qoo10-spec]]
+- 리커링: [[R-logistics-5yr-b2b]] — A-3는 납품으로 끝내지 않고 D+30 월 리뉴얼(랭킹 리포트)로 전환한다
 - 업셀: A-3 → [[M-b2b-reels]] (③블록 소스 재활용), A-2 → [[M-3d-minitool]] 리드
 - 콘텐츠: [[T-content]] 규격으로 스레드 초안 생성
 

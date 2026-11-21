@@ -23,6 +23,7 @@ created: 2026-11-21
 - [[R-marc-oschoi]] — 경쟁 해부(더마르콩) · 상세페이지 5블록 원본
 - [[R-keke-guga-unmanned]] — 무인매장 AI 실사례 2명
 - [[R-qoo10-spec]] — 큐텐 규격·메가와리 일정
+- [[R-logistics-5yr-b2b]] — 물류 5년차 구조: 자본잠식 → B2B 올인 → 연장률 100% (개발 선투자 금지·리커링 원칙)
 
 ## 운영
 - [[T-lead]] · [[T-client]] · [[T-case]] · [[T-content]] — 노트 템플릿

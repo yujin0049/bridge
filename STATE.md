@@ -5,9 +5,10 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-21 15:00 KST
+- **Last updated:** 2026-11-21 15:40 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
-- **Latest:** `tasks/inbox/TASK-20261121-001.md` 신규 — 릴스 공장 3갈래(Ootto content-skills·OpenMontage·모션 엔진 5종)를 **명령형**으로 넘김. 북극성 = **월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조**. `APPROVAL: plan-first`(설치 금지). 썰 블렌딩 팩토리 포함
+- **Latest:** `vault/70-research/R-logistics-5yr-b2b.md` 신규 — 물류 창업 5년차 구조(7.5억 대출 → 스타트업병 자본잠식 → B2B 영업 올인 → 연장률 100%)를 볼트 **원칙 노트**로 추가. 개발 선투자 금지·리커링 KPI·훅 공식을 모듈 3개와 `O-pricing`에 연결. `vault_index.py --strict` 깨진 링크 0·고아 0
+- **Latest(task):** `tasks/inbox/TASK-20261121-001.md` 신규 — 릴스 공장 3갈래(Ootto content-skills·OpenMontage·모션 엔진 5종)를 **명령형**으로 넘김. 북극성 = **월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조**. `APPROVAL: plan-first`(설치 금지). 썰 블렌딩 팩토리 포함
 - **Latest feed:** `data/inspiration/2026-11.md` **6호** — 로컬 LLM 실사용 4건(@programmingzombie·@twona486·@hoddukzoa·@autofrog.kr)으로 정리한 **2단 구조(대량 읽기=로컬/저가 · 설계·수정·판단=클로드)**. **발주 아님** — 진행 건수·Next steps 변화 없음
 
 ## In progress

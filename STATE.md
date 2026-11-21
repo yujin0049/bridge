@@ -5,8 +5,9 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-21 17:50 KST
+- **Last updated:** 2026-11-21 18:25 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
+- **Latest(goal):** `vault/10-modules/M-gov-modular-furniture.md` + `vault/70-research/R-2026-gov-furniture-procurement.md` 신규 — **관공서·대학 하이엔드 모듈 가구 제조사(공장) 설립 로드맵을 목표로 정식 편입**(유진 님 09:15 *"기모띠하게 가구공장차리자"* → *"전문가형식으로 전부 고려해서 회사 차리도록 우리 목표에 집어넣어"*). **3단**: **0-A 재직 중 0원**(겸업·이해충돌 판정 → 매물·설비·자재·샘플) → **0-B 임가공 시드**(1,000만 원 미만은 직생 면제 → 공장 없이 2~3건) → **1 직생 취득**(500㎡ 미만 2종 근생 제조업소 + 설비 5종 자체 소유 + 생산직 2인 + 6~12개월 실적) → **2 MAS·쇼룸**. **검증된 조문**: 고시 제2025-116호 제8조(사업자등록증 갈음)·설비 5종(재단기·에찌밴딩기·볼링기·루터·콤프레샤)·**임차 불인정**·생산직 2인·여성기업 **5,000만 원 1인/1억 원 2인**·**5% 의무구매**·청년창업 39세 이하·2종 근생 제조업소는 **배출시설 신고 대상이 아니어야** 함(도장·샌딩 외주가 요건). **BEP 경고: 유급 2인 기준 월 매출 2,040만 원** → 가족 2인 구조가 첫해 생존 조건, 착수 비용 1,500~2,400만 + 운전자금 1,000만. **미확인 8건**(창원대 겸업규정·대학 자체 내규·도서관/문화재단 경쟁제품 여부·프로파일 부분품 인정·임가공 실적)은 research 7절 표로 분리. 결정 **F1~F5**. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 32)
 - **Latest(research):** `vault/70-research/R-jun-hanok-selectbnbs.md` 신규 — **사진 여러 장 + 영어 1줄 → 본인 첫 댓글 링크 카드 → 공공데이터 무료 조회기(`/verify/`) → 제휴 커미션 + 호스트 유료 노출**(운영사 **Sound Thought LLC**). 실측: `@jun_hanok` 팔로워 **734** vs 해당 글 조회 **1.6만**·좋아요 688·공유 129, 발행 1~2일 1건. 사이트는 여행자와 **AI 에이전트(`llms.txt`·`agents.json`·ChatGPT 플러그인·Claude 커넥터)** 를 동시에 겨냥. 복제 3안(A 스테이 제휴·B 데스크테리어 자체 큐레이션·C 무료 툴 단독)과 `K-REA-marketing` 1차 역설계 항목 5개를 붙였다. `00-index` 조사 절에 링크. `vault_index.py --strict` 깨진 링크 0·고아 0
 - **Latest:** `vault/70-research/R-20261121-master-synthesis.md` 신규 — **11/21 하루 마스터 지도(8축·걸러낸 5개·결정 D1~D12)**. 키보드 리셀 × 데스크테리어·메이커 커머스 축([[M-keyboard-desk]])·남해 픽업 카페([[M-namhae-cafe]])·로컬 AI([[R-local-ai-stack]])를 새 노드로 넣고 `00-index`·`O-pricing`(K/N 라인)·근거 5노트에 양방향 링크. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 27). **16:45 보강**: `Max+ 395` 3분할 영상 공장·Heretic 9B(훅 초안 전용)·**AI 인프라 3단계(0원→매출 후 장비→B2B 역판매)** 를 [[R-local-ai-stack]] 7~9절과 총정리 백과 6-7~6-9에 반영, 결정 D13·D14 추가
 - **Latest(지침):** **`CLAUDE.md` 신규(레포 루트)** — PC 클로드 세션 지침. ① **대시보드 재탐색 금지**: 세션 시작에 `STATE.md` + `vault/00-index.md`만 읽고 우선순위 1건만 ② **플랜 선승인·재촉 금지**: 3줄 플랜(무엇·총액/비용·산출물) → 유진 님 수락 후 실행, 답변 재촉 금지 ③ **같은 유형 2회 → "`SKILL.md` 스킬로 지정할까요?"** 제안, 승인 시 `skills/<slug>/SKILL.md` 등록. `AGENTS.md` 7개 규칙과 충돌 없음(우선순위: 대화 지시 > `CLAUDE.md` > `AGENTS.md`)
@@ -14,6 +15,11 @@ Current status of this workspace. Overwrite at the end of each session.
 - **Latest(TASK-003):** **성경책 분량 마스터 사업계획서(6부 60장·20만 자) 집필 + 옵시디언 자동확장 규칙**(`scripts/vault_autolink.py`). `APPROVAL: write-only`(설치·결제·외부 발송 금지). 5절 '1,000만 원·12개월' 검산 장이 핵심. **16:50 13절 추가** — **무검수 3단 자동 품질 게이트**(Gate 1 자동 컴·Gate 2 1탬 결제·Gate 3 72시간 도태) + **한국형 1인 회사 4부서·4단 아키텍처**(피클·`Kromoss`·`bridge`+`ego(lite)`·유진 님 1탬, `nanocode`/`Code Mode`/`Durable`/`Inbox`). 실사례 5건 규칙 포함: 자기 채점 금지(16.7% `[확인/사례]`)·부정형+동결·합본 1장·종료코드 2·계층 쪼개기 금지(`BK-HQ` 14명 실패)·실행 감사(파일·링크·수치 역검증)
 - `tasks/inbox/TASK-20261121-001.md` — 릴스 공장 — 릴스 공장 3갈래(Ootto content-skills·OpenMontage·모션 엔진 5종)를 **명령형**으로 넘김. 북극성 = **월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조**. `APPROVAL: plan-first`(설치 금지). 썰 블렌딩 팩토리 포함
 - **Latest feed:** `data/inspiration/2026-11.md` **6호** — 로컬 LLM 실사용 4건(@programmingzombie·@twona486·@hoddukzoa·@autofrog.kr)으로 정리한 **2단 구조(대량 읽기=로컬/저가 · 설계·수정·판단=클로드)**. **발주 아님** — 진행 건수·Next steps 변화 없음
+
+## 목표 (2026-11-21 편입)
+
+- **북극성:** 월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조.
+- **제조업 목표:** 관공서·대학·도서관·문화재단에 하이엔드 모듈 가구(알루미늄 프로파일 + 합성목재 + 컬러 아크릴 + 무광 월넛·스텐)를 **직접 생산·납품하는 여성기업 가구 제조사** 설립. 1차 관문 = **직접생산확인증명서 1장**(→ 5,000만 원 1인 견적). 진입 순서는 **0-A 0원 → 0-B 임가공 → 1 직생 → 2 확장**. 근거·미확인 항목은 [[M-gov-modular-furniture]] · `vault/70-research/R-2026-gov-furniture-procurement.md`.
 
 ## In progress
 
@@ -90,6 +96,8 @@ Current status of this workspace. Overwrite at the end of each session.
 29. **PC Claude:** `tasks/inbox/TASK-20261120-010.md` — **검토 요청, 설치·가입·결제 없음.** `@sfjujup` 원문 2~11번을 고치지 않고 항목마다 계획을 단 「개인 AI OS 총 계획」 → ① `data/yujin_hq/` 매핑표 **1:1 행** ② `PERSONA.md` 초안 1장 ③ 3중 게이트를 `006`·`008` 판정문에 얹을 자리 ④ **1단계만** 상세화(텔레그램 봇 · 옵시디언 볼트=`bridge` 클론 · `PERSONA.md`). 반론 [E] 포함. 마감 없음, 위 0~1번·오늘 마감들 뒤.
 30. **유진 님 결정 대기(AI OS, 4건):** ① 텔레그램 봇 도입 여부 ② 옵시디언 볼트를 `bridge` 클론 폴더로 지정할지 ③ 메일 계정 목록·관리 도메인 수 ④ 원문 10·11번(사업자·이카운트·통장)은 4단계까지 placeholder로 둘지.
 31. **유진 님 결정 대기(해외 큐레이션 복제, [[R-jun-hanok-selectbnbs]]):** ① C안(0원 규격·호환 조회기)부터 시작할지 ② B안(데스크테리어 영어 큐레이션) 해외 배송비·관세 확인 ③ A안(스테이 제휴)은 **호스트 사진 동의 1곳 전에는 보류** — 사진 라이선스가 이 모델의 유일한 병목이다.
+
+32. **유진 님 결정 대기(가구 공장, F1~F5):** ① **F1** Phase 0-A(0원 준비)를 지금 시작할지 — **겸업 판정이 '퇴직 후'로 나와도 0원 준비는 가능**(권고: 시작) ② **F2** 개인사업자 vs 법인(권고: 개인사업자 — 여성기업 요건·직생 재신청 회피) ③ **F3** 공간 남해 vs 사천·진주(매물 3곳 조건표 뒤) ④ **F4** 첫 SKU 2종(권고: 책상+회의탁자) ⑤ **F5** 자본 상한 2,400만 + 운전자금 1,000만. **최우선 확인 1건: 창원대 기간제 계약직 겸업·이해충돌 규정**(유진 님 본인 신분 확인 필요 — 피클이 대신 판정할 수 없다). 상세는 `vault/10-modules/M-gov-modular-furniture.md` F1~F5절.
 
 ## Quarterly rotation reminder
 

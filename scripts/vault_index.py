@@ -4,10 +4,13 @@
 사용:
     python3 scripts/vault_index.py              # 점검 리포트
     python3 scripts/vault_index.py --drafts     # 발행 재료 5필드 → 80-content/_draft-큐.md 생성
-    python3 scripts/vault_index.py --strict     # 깨진 링크 있으면 exit 1 (커밋 훅용)
+    python3 scripts/vault_index.py --strict     # 깨진 링크 또는 05-raw 상태값 이상이면 exit 1 (커밋 훅용)
 
 규격은 vault/00-index.md 참고. 프론트매터는 아래 최소 YAML만 해석한다.
     type / status / module / price / tags / source / created
+
+05-raw/ 규칙(vault/05-raw/00-raw-inbox.md): 모든 노트의 status는
+    raw / promoted / held / discarded 중 하나여야 한다(인덱스 문서는 status: active).
 """
 from __future__ import annotations
 
@@ -21,6 +24,9 @@ VAULT = os.path.join(ROOT, "vault")
 
 LINK_RE = re.compile(r"\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]")
 DRAFT_FIELDS = ["hook", "proof", "contrast", "action", "cta"]
+RAW_DIR = "05-raw"
+RAW_STATUSES = ("raw", "promoted", "held", "discarded")
+RAW_INDEX = "05-raw/00-raw-inbox"
 
 
 def read_note(path: str) -> tuple[dict, str]:
@@ -132,7 +138,22 @@ def report(notes: dict, strict: bool = False) -> int:
     for module, total in sorted(totals.items()):
         print(f"- {module}: {int(total):,}")
 
-    if strict and broken:
+    raw = {r: n for r, n in visible.items() if r.startswith(RAW_DIR + "/") and r != RAW_INDEX}
+    bad_raw = [
+        (r, n["meta"].get("status", "(없음)"))
+        for r, n in raw.items()
+        if n["meta"].get("status") not in RAW_STATUSES
+    ]
+    print(f"\n## 05-raw 수집함 (노트 {len(raw)}개)")
+    for status in RAW_STATUSES:
+        names = [r.split("/")[-1] for r, n in raw.items() if n["meta"].get("status") == status]
+        print(f"- {status}: {len(names)}" + (f" ({', '.join(names[:5])})" if names else ""))
+    if bad_raw:
+        print(f"## 05-raw 상태값 이상 {len(bad_raw)}개 (status는 {'/'.join(RAW_STATUSES)} 중 하나)")
+        for rel, status in bad_raw:
+            print(f"- {rel} → status: {status}")
+
+    if strict and (broken or bad_raw):
         return 1
     return 0
 

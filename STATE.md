@@ -5,9 +5,9 @@ Current status of this workspace. Overwrite at the end of each session.
 ## Status
 
 - **Phase:** active bridge
-- **Last updated:** 2026-11-21 16:30 KST
+- **Last updated:** 2026-11-21 16:50 KST
 - **Last touched by:** Pickle (피클, mobile/cloud assistant)
-- **Latest:** `vault/70-research/R-20261121-master-synthesis.md` 신규 — **11/21 하루 마스터 지도(8축·걸러낸 5개·결정 D1~D12)**. 키보드 리셀 × 데스크테리어·메이커 커머스 축([[M-keyboard-desk]])·남해 픽업 카페([[M-namhae-cafe]])·로컬 AI([[R-local-ai-stack]])를 새 노드로 넣고 `00-index`·`O-pricing`(K/N 라인)·근거 5노트에 양방향 링크. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 27)
+- **Latest:** `vault/70-research/R-20261121-master-synthesis.md` 신규 — **11/21 하루 마스터 지도(8축·걸러낸 5개·결정 D1~D12)**. 키보드 리셀 × 데스크테리어·메이커 커머스 축([[M-keyboard-desk]])·남해 픽업 카페([[M-namhae-cafe]])·로컬 AI([[R-local-ai-stack]])를 새 노드로 넣고 `00-index`·`O-pricing`(K/N 라인)·근거 5노트에 양방향 링크. `vault_index.py --strict` 깨진 링크 0·고아 0(노트 27). **16:45 보강**: `Max+ 395` 3분할 영상 공장·Heretic 9B(훅 초안 전용)·**AI 인프라 3단계(0원→매출 후 장비→B2B 역판매)** 를 [[R-local-ai-stack]] 7~9절과 총정리 백과 6-7~6-9에 반영, 결정 D13·D14 추가
 - **Latest(task):** `tasks/inbox/TASK-20261121-003.md` 신규 — **성경책 분량 마스터 사업계획서(6부 60장·20만 자) 집필 + 옵시디언 자동확장 규칙**(`scripts/vault_autolink.py`). `APPROVAL: write-only`(설치·결제·외부 발송 금지). 5절 '1,000만 원·12개월' 검산 장이 핵심
 - `tasks/inbox/TASK-20261121-001.md` — 릴스 공장 — 릴스 공장 3갈래(Ootto content-skills·OpenMontage·모션 엔진 5종)를 **명령형**으로 넘김. 북극성 = **월 1,000만 원 · 1년 유지 · (가능하면) 1억 구조**. `APPROVAL: plan-first`(설치 금지). 썰 블렌딩 팩토리 포함
 - **Latest feed:** `data/inspiration/2026-11.md` **6호** — 로컬 LLM 실사용 4건(@programmingzombie·@twona486·@hoddukzoa·@autofrog.kr)으로 정리한 **2단 구조(대량 읽기=로컬/저가 · 설계·수정·판단=클로드)**. **발주 아님** — 진행 건수·Next steps 변화 없음

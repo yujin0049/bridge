@@ -23,7 +23,7 @@ created: 2026-11-21
 
 ## 조사(근거)
 - [[R-20261121-master-synthesis]] — **오늘(11/21) 하루 마스터 지도**: 8개 축·걸러낸 5개·결정 D1~D12·산출물 12종
-- [[R-local-ai-stack]] — 로컬 AI 3카드: Inkling 2 Mini(26.4B·16GB)·Anemll-Forge(ANE+GPU 700 tok/s)·VibeVoice(CPU 60분), 구독 46.4배
+- [[R-local-ai-stack]] — 로컬 AI: Inkling 2 Mini(26.4B·16GB)·Anemll-Forge(ANE+GPU 700 tok/s)·VibeVoice(CPU 60분) + **Max+395 3분할·Heretic 9B·3단계 인프라(0원→매출 후 장비→B2B 역판매)**
 - [[R-marc-oschoi]] — 경쟁 해부(더마르콩) · 상세페이지 5블록 원본
 - [[R-keke-guga-unmanned]] — 무인매장 AI 실사례 2명
 - [[R-qoo10-spec]] — 큐텐 규격·메가와리 일정

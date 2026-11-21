@@ -23,7 +23,7 @@ created: 2026-11-21
 | ③ | **키보드·데스크테리어** | Rainy75 V2 529위안 · 간판 원가 2~3.5만 | **[[M-keyboard-desk]]** |
 | ④ | 소싱·공간 B2B | 부채 재료 2,469원 · 모듈 부스 자재 250~450만 | [[R-taobao-fan-songbo]] · [[R-tactile-scrapbook-promo]] |
 | ⑤ | 카페 | BEP 일 25.7잔 · 배달 1잔 -814원 | **[[M-namhae-cafe]]** · [[R-china-cafe-experiences]] |
-| ⑥ | 로컬 AI | Inkling 2 Mini 26.4B · Anemll 700 tok/s | [[R-local-ai-stack]] |
+| ⑥ | 로컬 AI | Inkling 2 Mini 26.4B · Anemll 700 tok/s · **Max+395 3분할 · 3단계 인프라** | [[R-local-ai-stack]] |
 | ⑦ | 계정·벤치마크 | classbinu MAU 150→4,409 · marc 5요소 | [[R-marc-oschoi]] |
 | ⑧ | 구조 | 연장률 100% · 개발 선투자 금지 | [[R-logistics-5yr-b2b]] |
 
@@ -45,8 +45,17 @@ created: 2026-11-21
 | 중국 카페 3종 | `docs/china-signature-cafe-20261121.md` · `docs/home-kitchen-and-boutique-cafe-plan-20261121.md` · `docs/china-highend-cafe-community-stories-20261121.md` |
 | 히카마·부채·스크랩북 | `docs/crossborder-threads-commerce-hikama-analysis-20261121.md` · `docs/taobao-fan-sourcing-20261121.md` · `docs/tactile-scrapbook-promo-trends-20261121.md` |
 
+## AI 인프라 3단계 (16:45 추가)
+| 단계 | 조건 | 구성 |
+|---|---|---|
+| 1단계(지금) | 없음, **0원** | 클로드 맥스 + 기존 노트북 `Qwen3.5-9B`·`VibeVoice` + Seedance 종량제 |
+| 2단계 | 월 300~1,000만 3개월 연속 | 수익으로 `Max+ 395` 128GB(250~350만) 또는 M5 32~64GB + `Idea Miner`·`PageIndex` |
+| 3단계 | 리커링 3곳 유지 | `yujin-os`+볼트 **B2B 역판매** |
+
+- 추가 카드: `@dashen_wang`(GPU `YOLO26n` 2~4ms / NPU `MiniCPM-V 1B` / CPU `Qwen3-ASR 1.7B` 10~15배속), `@mingzi206` Heretic 9B(6.5~7GB·거절 6/100)는 **훅 초안 전용**(긴 문맥·JSON 깨짐). 상세 [[R-local-ai-stack]] 7~9절.
+
 ## 남은 결정 (요약)
-`docs/2026-11-21-namuwiki-obsidian-encyclopedia.md` 12장(D1~D12). 지금 시간이 걸리는 셋은 **D1 릴스 공장 설치 기기 / D7 광해광업공단 택1(11/23 10:00) / D12 데스크 첫 상품**. 돈이 나가는 D5·D9·D10·D11은 확인 없이 진행하지 않는다.
+`docs/2026-11-21-namuwiki-obsidian-encyclopedia.md` 12장(D1~D14). 지금 시간이 걸리는 셋은 **D1 릴스 공장 설치 기기 / D7 광해광업공단 택1(11/23 10:00) / D12 데스크 첫 상품**. 돈이 나가는 D5·D9·D10·D11·D14는 확인 없이 진행하지 않는다. **D13(1단계 0원)은 기본값으로 확정**하고 진행한다.
 
 ## 파생
 - [[M-keyboard-desk]] · [[M-namhae-cafe]] · [[R-local-ai-stack]] — 오늘 새로 만든 노드

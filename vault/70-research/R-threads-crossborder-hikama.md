@@ -97,6 +97,10 @@ created: 2026-11-21
 3. 30세트 발주(항공 소량) → 상세 1장 → 스레드 3편 → **리뷰 이벤트를 첫날부터**
 4. 판정: 30세트 중 15세트 이상 → 확대 / 미달 → 상품 교체(채널 문제 아님)
 
+## 파생
+- [[R-20261121-master-synthesis]] — 오늘 전체 지도(이 노트의 "퍼널만 가져온다" 결론이 7장의 근거)
+- [[M-keyboard-desk]] — 같은 "자재+가공+기획" 원칙의 실물 버전
+
 ## 출처
 
 `docs/crossborder-threads-commerce-hikama-analysis-20261121.md` 7장(21건). 주요: 스레드 글 `@dubifarm_sav/post/Df-y7eRin9E` · 상품 `smartstore.naver.com/dubifarm/products/13878011534` · 세율 `seonhs.co.kr/hs/0714909090` · 경매 `sisepan.com/nong-dome-price?id=3559` · 베트남 산지 `thaitan.haiphong.gov.vn`(2026-01-15) · 항공운임 `wazuso.com/air-freight-cost-reduction`

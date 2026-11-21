@@ -9,17 +9,21 @@ created: 2026-11-21
 
 > 규칙: 새 노트는 **모듈 링크 1개 + 근거 링크 1개**를 반드시 갖는다. 점검은 `python3 scripts/vault_index.py`.
 
-## 상품 모듈 (4)
+## 상품 모듈 (6)
 - [[M-qoo10-detail]] — 상품 A · 일본 큐텐 고전환 상세페이지 (39 / 89 / 189만)
 - [[M-b2b-reels]] — 상품 B · 경남·부산 B2B 릴스 월 리커링 (39 / 69 / 119만)
 - [[M-unmanned-ai]] — 상품 C · 무인매장·스터디카페 AI 매니저 (99만 + 29만/월)
 - [[M-3d-minitool]] — 3D 미니툴 · 트래픽→B2B 3D 제작 리드 (툴 매출 0으로 계산)
+- [[M-keyboard-desk]] — **키보드 리셀 × 데스크테리어·메이커 커머스** (재고형/주문형/콘텐츠형, 간판 9~15만·티 세트 9~19만)
+- [[M-namhae-cafe]] — **남해 6~8평 픽업 카페** (시그니처 3+계절 2, BEP 일 25.7잔, 배달 1잔 -814원)
 
 ## 가격·계약
 - [[O-pricing-2026Q4]] — 단가표·원가·마진·할인 규칙
 - [[O-contract-clauses]] — 수정/책임/데이터 조항
 
 ## 조사(근거)
+- [[R-20261121-master-synthesis]] — **오늘(11/21) 하루 마스터 지도**: 8개 축·걸러낸 5개·결정 D1~D12·산출물 12종
+- [[R-local-ai-stack]] — 로컬 AI 3카드: Inkling 2 Mini(26.4B·16GB)·Anemll-Forge(ANE+GPU 700 tok/s)·VibeVoice(CPU 60분), 구독 46.4배
 - [[R-marc-oschoi]] — 경쟁 해부(더마르콩) · 상세페이지 5블록 원본
 - [[R-keke-guga-unmanned]] — 무인매장 AI 실사례 2명
 - [[R-qoo10-spec]] — 큐텐 규격·메가와리 일정

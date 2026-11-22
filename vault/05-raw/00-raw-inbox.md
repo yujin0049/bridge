@@ -88,10 +88,12 @@ tags: [raw, umx-lab]
 | 2026-11-22 | [[2026-11-22-lalalalarulu-shorts-precheck]] — `@lalalalarulu` 시니어 쇼츠 대본·이미지 사전 검증 루프 | `https://x.com/lalalalarulu/status/2124129298546299289` | shorts-precheck | `promoted` | [[M-b2b-reels]] 「제작 표준」 4줄 |
 | 2026-11-22 | [[2026-11-22-gnh1201-hymt2-translator]] — `Hy-MT2 1.8B Q4` 소싱 번역기 + 번역 어댑터·가드·라우터 | `https://x.com/gnh1201/status/2124144958093623383` | local-ai-translation | `promoted` | [[R-local-ai-stack]] §12 |
 | 2026-11-22 | [[2026-11-22-d5-render-archidogam-workflow]] — KPF × D5 Render 사례 + D5 3.x 워크플로·`@archidogam` 포맷 | `https://www.instagram.com/reel/DgALq70BvgG/` | render-workflow | `promoted` | [[M-gov-modular-furniture]] 「레퍼런스」 ③ + [[M-b2b-reels]] 「공급 리듬」 |
+| 2026-11-23 | [[2026-11-23-loops-graphs-post]] — 보리스 체르니 "그래프와 루프, 에이전트가 에이전트를 만든다" | `https://x.com/unjeon_auto/status/2124479435932144048` | agent-loop-graph | `promoted` | [[M-agent-loop-graph]] §0 (수집·판정·승격을 같은 시점에 — 예외를 파일에 적음) |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 
 - **2026-11-22 09:00 회차에서 5건 전부 판정 완료(`promoted` 5·`held` 0·`discarded` 0)** — 승격처는 §6 표의 마지막 열. 수치 태그·길이 구조·버전 범위·Q4_K_M 보류 지시는 5개 판정 메모에 그대로 반영했다.
+- **2026-11-23 `raw` 0건** — 새로 들어온 1건([[2026-11-23-loops-graphs-post]])은 유진 님 지시(`"ㄱㄱ사업진화"`)로 **같은 세션에서 곧바로 `promoted`** 했고, 예외 사유를 그 파일 §3에 남겼다. 다음 09:00 회차는 `raw`만 읽으므로 이 건은 다시 판정되지 않는다.
 - **옵시디언 세컨드 브레인 스레드**(`threads.com/share/_6TeUw9FT`) — 이 구조 자체의 출처. 파일로는 안 남긴다(이미 구현됨).
 
 ## 8. 검증

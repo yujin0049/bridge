@@ -720,3 +720,23 @@ Append-only notes for the next agent. Newest entries at the bottom.
 - **수정·추가 파일 9개**: `vault/10-modules/M-digital-note-kit.md`(신규) · `vault/70-research/R-digital-note-kit-20261122.md`(신규) · `tasks/inbox/TASK-20261122-003.md`(신규) · `vault/00-index.md`(모듈 8→**9**, 조사 1줄 추가) · `vault/20-offers/O-pricing-2026Q4.md`(「D 라인」 신규, **기존 A·B·C·K·N 무변경**) · `STATE.md`(Latest·In progress·Next steps) · `assets/references/note-kit-6plus1/{README.md,make_thumb_mock.py,thumb-formula-mock.png}`(신규 — 썸네일 생성기 초안).
 - `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0**(아래 커밋 확인).
 - **다음(유진 님 결정 G1)**: 1호 키트 선택(⑴⑵⑶). 선택 뒤 **D-0 무료 샘플 12쪽**부터. **금지: G5(겸업·이해충돌 F1) 전 등록·판매·광고 / 회계·세무 자격 영역 상품 / 매출·전환율 추정치 / 뱃지 숫자 부풀리기 / 기관 내부문서·개인정보 사용.**
+
+## 2026-11-23 08:55 KST — Pickle (피클) · 에이전트 루프·그래프 & Stop/Verify 게이트
+
+- **계기**: 유진 님이 **08:25** 보리스 체르니(Claude Code 창시자) 발언 글(`x.com/unjeon_auto/status/2124479435932144048` — `@Sownjuinho` 번역을 인용한 재게시, **번역 경유 2차 인용** `[확인·2차]`)을 보내고, **08:39 `"ㄱㄱ사업진화"`** 로 지시. 이번 세션은 **기준·판정기까지**이고 **외부 발송·결제·계정 생성·광고 0건**, **판매·등록 0건**(H2).
+- **신규**: `vault/10-modules/M-agent-loop-graph.md`(정본) · `vault/05-raw/2026-11-23-loops-graphs-post.md`(원문·판정 메모) · `data/agent_loop/{graph.json,README.md,runs/2026-11-23-bridge-loop-spec.json,tests/test_gate_check.py}` · `scripts/gate_check.py` · `tasks/inbox/TASK-20261123-001.md`
+- **수정(추가만)**: `CLAUDE.md` §6 신설(§6 지금 열려 있는 것 → §7) · `vault/00-index.md` 「운영 — 루프·그래프」 절 · `vault/05-raw/00-raw-inbox.md` §6 표 1행·§7 1줄 · `STATE.md` · 이 파일
+- **구조 3개**: ⑴ **그래프 5노드**(수집→판정→조립→검증→대기열, 엣지 7개 = 보류함·block 반려 1회·72시간 성과 피드백, **조립→대기열 직행 금지**) ⑵ **정지 H1~H4**(외부·돈 / 겸업·법 미확정 / block 2연속=라인 정지 / 현금·API 한도 기본 0원) ⑶ **확인 V0~V5**(노드 순서 / 명령 exit 0 / 파일 실존+sha256 / 수치 태그 / `vault_index --strict` / 금지 문구) — 판정 어휘는 조립 공장과 같은 `pass/warn/block/not_checked`, **`not_checked`가 있으면 pass 없음**
+- **기존 3단 게이트와의 관계**: **대체 아님.** Gate 1(자동 컷)=V5(+V3) · Gate 2(1탭)=H1 · Gate 3(72h)=대기열→수집. **F1~F18·D1~D24·G1~G10·단가·티어 무변경.**
+- **판정기**: `python3 scripts/gate_check.py <runs/*.json>` → exit **0**(PROCEED) / **3**(HOLD) / **4**(BLOCK). **읽기 전용**(V4만 `vault_index --strict`를 직접 실행). 자체 시험 **14개 OK**.
+- **이번 회차 기록 판정** — `data/agent_loop/runs/2026-11-23-bridge-loop-spec.json`:
+
+```
+V0 노드 순서 PASS · V1 명령 exit 기록 PASS(2건) · V2 파일 실존·해시 PASS(5건)
+V3 수치·단위 태그 PASS(16줄) · V4 vault_index --strict PASS · V5 금지 문구 PASS(3건)
+H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
+```
+
+- `python3 scripts/vault_index.py --strict` → **exit 0 · 노트 52 · 깨진 링크 0 · 고아 0 · 05-raw `promoted` 6 · `raw` 0**
+- **다음(PC 클로드)**: `tasks/inbox/TASK-20261123-001.md` — ⑴ 자기 환경에서 판정기 검증 ⑵ **루프 3개 배선**(05-raw 판정 회차·노트 키트 조판·릴스 컷이 `runs/` 기록을 남기게). **금지: 판정 규칙을 결과에 맞춰 고치기 / 러너가 스스로 판정 / H1 결재 없는 발송·결제·광고·계정 생성 / F1 전 등록·판매 / `action.md`·스케줄 변경.**
+- **유진 님 결정 대기**: **H4 한도 값**(월 API 예산·광고 상한, 지금 0원) · 결재 카드 하루 3건 유지 · 크롤링 회차 `runs/` 기록 여부 · V3 `block` 승격 시점 · 스킬 자동 생성 1건/회차.

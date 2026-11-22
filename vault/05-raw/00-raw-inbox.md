@@ -83,15 +83,15 @@ tags: [raw, umx-lab]
 
 | 날짜 | 항목 | 원문 | 주제 | 상태 | 승격처 |
 |---|---|---|---|---|---|
-| 2026-11-21 | [[2026-11-21-umx-lab-hangzhou-showroom]] — `UMX Lab` 쇼룸 시공(자석·아노다이징·3D프린팅) | `https://xhslink.cn/o/6uhC6TuCQp9` | modular-furniture | `raw` | 후보: [[M-gov-modular-furniture]] |
-| 2026-11-21 | [[2026-11-21-alexzio00-backtest-4checks]] — AI 백테스트 4문 검증 | `https://x.com/alexzio00/status/2124080226678472853` | claim-verification | `raw` | 후보: 수치 검증 규칙(신규) |
-| 2026-11-22 | [[2026-11-22-lalalalarulu-shorts-precheck]] — `@lalalalarulu` 시니어 쇼츠 대본·이미지 사전 검증 루프 | `https://x.com/lalalalarulu/status/2124129298546299289` | shorts-precheck | `raw` | 후보: [[M-b2b-reels]] 「제작 표준」 3줄 |
-| 2026-11-22 | [[2026-11-22-gnh1201-hymt2-translator]] — `Hy-MT2 1.8B Q4` 소싱 번역기 + 번역 어댑터·가드·라우터 | `https://x.com/gnh1201/status/2124144958093623383` | local-ai-translation | `raw` | 후보: [[R-local-ai-stack]] 1절 |
-| 2026-11-22 | [[2026-11-22-d5-render-archidogam-workflow]] — KPF × D5 Render 사례 + D5 3.x 워크플로·`@archidogam` 포맷 | `https://www.instagram.com/reel/DgALq70BvgG/` | render-workflow | `raw` | 후보: [[M-gov-modular-furniture]] 렌더 경로 / [[M-b2b-reels]] 포맷 |
+| 2026-11-21 | [[2026-11-21-umx-lab-hangzhou-showroom]] — `UMX Lab` 쇼룸 시공(자석·아노다이징·3D프린팅) | `https://xhslink.cn/o/6uhC6TuCQp9` | modular-furniture | `promoted` | [[M-gov-modular-furniture]] 「레퍼런스」 ① |
+| 2026-11-21 | [[2026-11-21-alexzio00-backtest-4checks]] — AI 백테스트 4문 검증 | `https://x.com/alexzio00/status/2124080226678472853` | claim-verification | `promoted` | [[O-pricing-2026Q4]] 「수치 검증 4문」 |
+| 2026-11-22 | [[2026-11-22-lalalalarulu-shorts-precheck]] — `@lalalalarulu` 시니어 쇼츠 대본·이미지 사전 검증 루프 | `https://x.com/lalalalarulu/status/2124129298546299289` | shorts-precheck | `promoted` | [[M-b2b-reels]] 「제작 표준」 4줄 |
+| 2026-11-22 | [[2026-11-22-gnh1201-hymt2-translator]] — `Hy-MT2 1.8B Q4` 소싱 번역기 + 번역 어댑터·가드·라우터 | `https://x.com/gnh1201/status/2124144958093623383` | local-ai-translation | `promoted` | [[R-local-ai-stack]] §12 |
+| 2026-11-22 | [[2026-11-22-d5-render-archidogam-workflow]] — KPF × D5 Render 사례 + D5 3.x 워크플로·`@archidogam` 포맷 | `https://www.instagram.com/reel/DgALq70BvgG/` | render-workflow | `promoted` | [[M-gov-modular-furniture]] 「레퍼런스」 ③ + [[M-b2b-reels]] 「공급 리듬」 |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 
-- `2026-11-21` 22:48·23:52에 대기하던 2건(`@lalalalarulu` 쇼츠 검증 루프 · `@gnh1201` Hy-MT2 번역기)은 **2026-11-22 00:06 편입 완료** — §6 표의 `2026-11-22` 두 행.
+- **2026-11-22 09:00 회차에서 5건 전부 판정 완료(`promoted` 5·`held` 0·`discarded` 0)** — 승격처는 §6 표의 마지막 열. 수치 태그·길이 구조·버전 범위·Q4_K_M 보류 지시는 5개 판정 메모에 그대로 반영했다.
 - **옵시디언 세컨드 브레인 스레드**(`threads.com/share/_6TeUw9FT`) — 이 구조 자체의 출처. 파일로는 안 남긴다(이미 구현됨).
 
 ## 8. 검증

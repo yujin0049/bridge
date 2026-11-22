@@ -1,9 +1,11 @@
 ---
 type: raw
-status: raw
+status: promoted
 topic: render-workflow
 source: https://www.instagram.com/reel/DgALq70BvgG/
 promote_to: M-gov-modular-furniture
+promoted_to: M-gov-modular-furniture
+promoted_at: 2026-11-22
 created: 2026-11-22
 tags: [raw, d5-render, archidogam, kpf, render, shorts-format, windows-only]
 ---
@@ -103,5 +105,13 @@ KPF 공식 케이스 스터디 원문 인용(D5 Official):
 ## 8. 변경 이력
 
 - 2026-11-22 00:0x 수집(유진 님 확인·전달) → 같은 날 00:06 `05-raw/` 편입, 릴스 캡션·계정 지표·케이스 스터디·릴리스 노트·요구사양 직접 열람. **판정 전.**
+- **2026-11-22 09:00 회차 판정 → `promoted`** — [[M-gov-modular-furniture]] 「레퍼런스」 ③(렌더 경로) + [[M-b2b-reels]] 「크리에이티브 공급 리듬」 마지막 줄(공식 자료 → 인터뷰 발췌 → 한국어 자막 → 출처·라이선스 3줄).
+
+## 판정 메모 (2026-11-22 09:00 회차)
+
+- **승격 3조건**: ⑴ 실행 가치 — 제안서 렌더 경로 / 0원 릴스 포맷 두 자리 ⑵ 근거 — 공식 케이스 스터디·릴리스 노트·요구사양 3종 ⑶ 중복 아님 — 볼트에 D5·`archidogam` 0건.
+- **브리프 대로 꼭 지킨 구분**: ⑴ **케이스(2024-05)와 3.x 기능을 한 사례처럼 쓰지 않았다**(Blender LiveSync는 3.1 신규로 명시) ⑵ **"RTX 전용"·"맥에서 돈다" 둘 다 틀린 단순화**로 적었다(전용 GPU 필요 / 네이티브 맥 없음) ⑶ **Community = 비상업** → **납품은 Pro**, 가격은 `[미확인]` 유지.
+- **승격하지 않은 것**: D5 도입·설치(유진 님 PC GPU 사양 `[미확인]` · **F1 겸임 판정 전 지출 금지**) · Image-to-3D(3.0, Beta·클라우드 크레딧)를 우리 정본 파이프라인으로 오해하게 하는 서술.
+- **릴스 포맷은 0원**이므로 바로 쓸 수 있지만, **원본 영상의 실제 CC BY 표기는 여전히 미확인**(재사용 전 확인 필수).
 
 연결: [[00-raw-inbox]] · [[M-gov-modular-furniture]] · [[M-b2b-reels]] · [[M-3d-minitool]]

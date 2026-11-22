@@ -1,9 +1,11 @@
 ---
 type: raw
-status: raw
+status: promoted
 topic: local-ai-translation
 source: https://x.com/gnh1201/status/2124144958093623383
 promote_to: R-local-ai-stack
+promoted_to: R-local-ai-stack
+promoted_at: 2026-11-22
 created: 2026-11-22
 tags: [raw, hy-mt2, translation, local-llm, sourcing, china, qwen3guard]
 ---
@@ -92,5 +94,13 @@ WelsonJS 0.2.7.62의 실제 배선을 그대로 옮기면 세 부품이다.
 ## 8. 변경 이력
 
 - 2026-11-21 23:52 수집(유진 님 전달, 워크스페이스 문서만) → 2026-11-22 00:06 `05-raw/` 편입, HF API 재조회로 크기·라이선스 재확인. **판정 전.**
+- **2026-11-22 09:00 회차 판정 → `promoted`** ([[R-local-ai-stack]] **§12 「Hy-MT2 1.8B Q4 — 0원 소싱 번역 어댑터」**).
+
+## 판정 메모 (2026-11-22 09:00 회차)
+
+- **승격 3조건**: ⑴ 실행 가치 — [[M-keyboard-desk]]·[[M-qoo10-detail]] 소싱 번역에 붙는 자리가 한 줄로 적힌다 ⑵ 근거 — 1차(HF API·PR 상태·릴리스 노트) ⑶ 중복 아님 — 볼트에 `Hy-MT2` 언급 0건.
+- **형태**: 새 노트 대신 **기존 R 노트에 1절 추가**(다른 로컬 모델 카드와 같은 자리에 두어야 비교가 된다). **기존 3카드·§7~§11 서사는 한 줄도 안 고쳤다**.
+- **보류는 파일 전체가 아니라 1.25bit 한정**: `STQ1_0` 커널 PR 미병합 → **Q4_K_M만** 쓰고, 1.25bit은 PR 병합 시 재검토(`[미확인]` 항목으로 남겼다).
+- **코드 금지 유지**: `WelsonJS`(GPL-3.0·윈도우·`mshta`)는 **아이디어만** 차용. 저자 본인 서비스 규모는 사업 레퍼런스로 쓰지 않는다.
 
 연결: [[00-raw-inbox]] · [[R-local-ai-stack]] · [[M-keyboard-desk]]

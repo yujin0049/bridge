@@ -1,9 +1,11 @@
 ---
 type: raw
-status: raw
+status: promoted
 topic: modular-furniture
 source: https://xhslink.cn/o/6uhC6TuCQp9
 promote_to: M-gov-modular-furniture
+promoted_to: M-gov-modular-furniture
+promoted_at: 2026-11-22
 created: 2026-11-21
 tags: [raw, umx-lab, showroom, 3d-printing, magnetic-connection]
 ---
@@ -54,5 +56,12 @@ tags: [raw, umx-lab, showroom, 3d-printing, magnetic-connection]
 ## 5. 변경 이력
 
 - 2026-11-21 22:48 수집(유진 님 전달) → 2026-11-21 23:58 `05-raw/` 편입. **판정 전.**
+- **2026-11-22 09:00 회차 판정 → `promoted`** ([[M-gov-modular-furniture]] 「레퍼런스 — 같은 공법의 선행 3곳」 ①).
+
+## 판정 메모 (2026-11-22 09:00 회차)
+
+- **승격 3조건**: ⑴ 실행 가치 — 붙일 자리를 한 줄로 쓸 수 있다(**M-gov** 「레퍼런스」 ①: 자석 결합=정렬 정밀도, 조명·음향 모듈 상향 판매, 시공 사진=빌드로그) ⑵ 근거 — **공식 사이트 재료 언어 9개 항목 `[확인·공식]`** + 게시물 사진 + 공식 계정 댓글 ⑶ 중복 아님 — 볼트에 `UMX` 언급 0건.
+- **승격한 것**: 가져올 것 3개(정렬 정밀도 프레임 · 모듈 상향 판매 축 · 빌드로그)만. **미확인 3건(항저우 지점·가격대·송풍구 제작 방식)은 그대로 `[미확인]`으로 남겨** 모듈에 사실처럼 쓰지 않았다.
+- **승격하지 않은 것**: 음향·센서 모듈(1인 생산·인증 범위 밖), 쇼룸 인테리어 규모(자본). 디자이너 실명도 `[미확인]` 유지.
 
 연결: [[00-raw-inbox]] · [[M-gov-modular-furniture]] · [[M-keyboard-desk]]

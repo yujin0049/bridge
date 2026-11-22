@@ -1,9 +1,11 @@
 ---
 type: raw
-status: raw
+status: promoted
 topic: shorts-precheck
 source: https://x.com/lalalalarulu/status/2124129298546299289
 promote_to: M-b2b-reels
+promoted_to: M-b2b-reels
+promoted_at: 2026-11-22
 created: 2026-11-22
 tags: [raw, shorts, senior, precheck, grok, credit-saving, script]
 ---
@@ -80,5 +82,12 @@ tags: [raw, shorts, senior, precheck, grok, credit-saving, script]
 ## 6. 변경 이력
 
 - 2026-11-21 22:48 수집(유진 님 전달, 링크만) → 2026-11-22 00:06 `05-raw/` 편입, 원문 직접 열람·답글 확인. **판정 전.**
+- **2026-11-22 09:00 회차 판정 → `promoted`** ([[M-b2b-reels]] 「제작 표준」 3줄 + 「사전 검증 순서」 1줄).
+
+## 판정 메모 (2026-11-22 09:00 회차)
+
+- **승격 3조건**: ⑴ 실행 가치 — M-b2b-reels 「제작 표준」에 바로 붙는다 ⑵ 근거 — 원문·답글 직접 열람, 다만 **성과 수치는 본인 진술** ⑶ 중복 아님 — 우리 표준(15초 구조)에 **사전 검증 순서가 없었다**.
+- **승격한 것 4줄만**: 사전 검증 순서(대본→이미지→영상→사람) · 훅 3초 이내 · 컷 전환 무지연 · **생략 구간을 주변 인물 대화로** 메우기.
+- **승격하지 않은 것**: **"구독자 1,050명·2주"는 성과 지표로 쓰지 않는다**(본인 진술 + 같은 글 *"시청시간 뭐로 채워"*) · **"검증 단계를 줄여라"는 채택하지 않았다**(우리는 수정 1회 계약이라 오류 비용이 반대) · 15초 구조와 AE 템플릿 규칙은 **덮어쓰지 않았다**.
 
 연결: [[00-raw-inbox]] · [[M-b2b-reels]] · [[R-20261121-master-synthesis]]

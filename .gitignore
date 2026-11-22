@@ -3,3 +3,7 @@ data/aimk2026/assets/
 data/aimk2026/renders/
 data/aimk2026/*.mp4
 data/aimk2026/**/*.mp4
+
+# 파이썬 바이트코드(게이트 실행기가 만든다) — 커밋 금지
+__pycache__/
+*.pyc

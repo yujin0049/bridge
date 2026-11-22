@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "updated": "2026-11-23",
+  "spec": "vault/10-modules/M-agent-loop-graph.md",
+  "nodes": [
+    {
+      "id": "ingest",
+      "name": "수집",
+      "owner": "피클 · 크롤러 · 유진 님 던진 링크",
+      "in": "X · Threads · 红书 · 캡처 · 피드백 · 경쟁사 페이지",
+      "out": "vault/05-raw/YYYY-MM-DD-<slug>.md (status: raw)",
+      "done": "파일 1건 = 항목 1건, 원문 손대지 않음",
+      "evidence": "vault_index.py --strict (05-raw status 4값)"
+    },
+    {
+      "id": "classify",
+      "name": "분류·판정",
+      "owner": "Generator/Classifier (본문 모르는 새 세션)",
+      "in": "status: raw 노트",
+      "out": "status: promoted|held|discarded + promoted_to 링크",
+      "done": "3조건(실행 가치·근거·중복 아님) 판정 + 승격처 1개",
+      "evidence": "노트 안 「판정 메모」 · 00-raw-inbox §6"
+    },
+    {
+      "id": "build",
+      "name": "산출물 조립",
+      "owner": "Builder (스크립트 · 어댑터)",
+      "in": "spec.json · 판정된 근거 · 볼트 노트",
+      "out": "data/**/out/ (PDF · HTML · XLSX · PNG · 릴스 컷)",
+      "done": "어댑터 통과 + qa_report.json 생성",
+      "evidence": "data/assembly_factory/run.py build"
+    },
+    {
+      "id": "verify",
+      "name": "독립 검증",
+      "owner": "Verifier (스크립트 + 작성자와 다른 세션)",
+      "in": "산출물 경로 · 명령 기록 · 수치 목록",
+      "out": "qa_report.json + 이 도구의 판정(PROCEED/HOLD/BLOCK)",
+      "done": "V0~V5 전부 측정(pass|warn|block) — not_checked가 있으면 pass 불가",
+      "evidence": "scripts/gate_check.py"
+    },
+    {
+      "id": "staging",
+      "name": "대기열·배포",
+      "owner": "유진 님 1탭 + 발행 루프",
+      "in": "verdict pass|warn 산출물",
+      "out": "발행·납품·등록(플랫폼별) + 72시간 성과 기록",
+      "done": "H1 결재 후 1건씩. 72시간 뒤 성과 1줄 → ingest로 회수",
+      "evidence": "발행 URL·납품 기록 · performance/YYYY-MM-DD.json"
+    }
+  ],
+  "edges": [
+    { "from": "ingest", "to": "classify" },
+    { "from": "classify", "to": "build", "when": "promoted" },
+    { "from": "classify", "to": "ingest", "when": "held", "note": "보류함 — 삭제하지 않고 재판정 대기" },
+    { "from": "build", "to": "verify" },
+    { "from": "verify", "to": "build", "when": "block", "max_per_item": 1, "note": "1회만 반려. 2회 연속 block = H3 정지" },
+    { "from": "verify", "to": "staging", "when": "pass|warn" },
+    { "from": "staging", "to": "ingest", "when": "72h", "note": "조회·저장률·문의·매출 1줄 회수(Gate 3 도태)" }
+  ],
+  "no_skip": ["verify"],
+  "stop": {
+    "H1": { "name": "외부로 나가는 일", "types": ["external_send", "send_email", "send_dm", "public_post", "upload_public", "payment", "purchase", "paid_ad", "ad_spend", "account_create", "signup"], "action": "HOLD — 유진 님 1탭 없이는 실행 금지" },
+    "H2": { "name": "겸업·법 판정 미확정", "gates": ["f1_gyeopup"], "types": ["register", "sell", "list_product", "publish", "ad_run", "launch"], "action": "HOLD — F1 확정 전 등록·판매·공개 금지" },
+    "H3": { "name": "block 2회 연속", "threshold": 2, "action": "BLOCK — 라인 정지, 원인 1줄 + 폐기/사람 판단" },
+    "H4": { "name": "현금·API 한도", "pairs": [["krw_used", "krw_limit"], ["api_calls", "api_limit"]], "action": "HOLD — 한도 증액은 유진 님 결정" }
+  },
+  "verify": {
+    "V0": "노드 순서(건너뛰기 금지)",
+    "V1": "명령 exit 0 기록",
+    "V2": "파일 실존 + sha256 불변",
+    "V3": "수치·단위 태그(실측/가정/미확인)",
+    "V4": "vault_index.py --strict exit 0",
+    "V5": "금지 문구(보장·의료 효능)"
+  }
+}

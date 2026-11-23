@@ -36,7 +36,7 @@ created: 2026-11-21
 
 ## 코드 기반 모션 파이프라인 — Remotion / Python (2026-11-23 편입)
 
-> **계기:** 유진 님이 `@unjeon_auto` 테스트 결과(에펙 AI 클론보다 코드 모션)를 보고 **`"해"`**(2026-11-23 08:59). 근거·실측·라이선스는 [[R-code-motion-pipeline-20261123]], 실행 태스크는 `tasks/inbox/TASK-20261123-002.md`, 프로토타입은 `data/code_motion/`.
+> **계기:** 유진 님이 `@unjeon_auto` 테스트 결과(에펙 AI 클론보다 코드 모션)를 보고 **`"해"`**(2026-11-23 08:59). 근거·실측·라이선스는 [[R-code-motion-pipeline-20261123]], 실행 태스크는 `tasks/inbox/TASK-20261123-003.md`, 프로토타입은 `data/code_motion/`.
 
 ### 역할 분담 (AI 영상과 **대체 관계가 아니다**)
 

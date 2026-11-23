@@ -1,7 +1,7 @@
 # code_motion — spec.json 하나로 9:16 모션 릴스를 뽑는 자리
 
 정본 설계: `vault/70-research/R-code-motion-pipeline-20261123.md` · 상품 정의: `vault/10-modules/M-b2b-reels.md` 「코드 기반 모션 파이프라인」
-실행 태스크: `tasks/inbox/TASK-20261123-002.md`
+실행 태스크: `tasks/inbox/TASK-20261123-003.md`
 
 이 폴더는 **렌더러와 입력만** 둔다. 렌더 결과물(mp4)은 커밋하지 않는다(`.gitignore`의 `data/code_motion/out/`).
 

@@ -748,11 +748,11 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
   - `vault/70-research/R-code-motion-pipeline-20261123.md` — 역할 분담(실사·사람·공간 = AI/촬영 ↔ 스펙·가격·비교·숫자 뱃지·타이포·6+1 키트 = 코드), 도구 4종 비교, **라이선스 정정**, 실측, 한글 조판 함정, **spec 하나에 백엔드 둘**, V0~V5 매핑, 미확인 4건.
   - `vault/05-raw/2026-11-23-unjeon-auto-code-motion.md` — 계기 원문(브리프 경유)·판정 메모, `status: promoted`.
   - `data/code_motion/` — `render_pillow.py`(kind 5종 · `--lint`/`--sheet`/`--dry-run`, Pillow→ffmpeg raw 파이프) · `specs/demo-6plus1.json` · `evidence/2026-11-23-cuts-sheet.png` · `README.md`.
-  - `tasks/inbox/TASK-20261123-002.md` — **PC 클로드 실행분**: Remotion 백엔드 포팅(같은 spec) + 두 백엔드 비교 시트 + 회차 기록 + **디자인 검수 6항목**. `APPROVAL: write-only` — **`npm i`·Chrome Headless Shell 다운로드는 G1 승인 뒤**, **회사컴 설치 금지**.
+  - `tasks/inbox/TASK-20261123-003.md` — **PC 클로드 실행분**: Remotion 백엔드 포팅(같은 spec) + 두 백엔드 비교 시트 + 회차 기록 + **디자인 검수 6항목**. `APPROVAL: write-only` — **`npm i`·Chrome Headless Shell 다운로드는 G1 승인 뒤**, **회사컴 설치 금지**.
 - **수정(추가만)**: `vault/10-modules/M-b2b-reels.md` 「코드 기반 모션 파이프라인」 절 · `vault/00-index.md`(수집함·모듈 1줄·조사 1줄·운영 1줄) · `STATE.md` · `.gitignore`(`data/code_motion/out/`).
 - **브리프 밖에서 바로잡은 것 1개(중요)**: 레포에 있던 *"Remotion은 자동화 제품이면 유료($0.01/렌더·월 $100 최소)"*(`TASK-20261121-001` 2절·`TASK-20261120-009` [D])는 **4인 이상 조직에만 해당**한다. 공식 FAQ: 무료 범위는 **개인·3인 이하**이고 *"If you are eligible for the Free License, you can also run an automation"* → **유진 님(1인)은 자동화 배치 렌더도 0원** `[확인]`. 단 ⑵ 고객이 Remotion 프로젝트를 소유·운영하면 인원 합산 ⑶ 5.0에서 **계약직도 인원에 포함** ⑷ 회사 라이선스는 텔레메트리 의무 — 세 가지는 그대로 경계로 남겼다.
 - **실측(이 작업 환경 컨테이너 CPU)**: 15초 1080×1920 30fps = **450프레임**, 렌더 **8.9 / 9.7 / 10.4 / 11.3초**(4회), 같은 spec 3회 **`sha256` 동일**(`582c3e36…`), 출력 **225,906바이트**, `--lint` 정상 exit 0 / 금지 문구·`source` 누락 spec **exit 4**. **맥(M1 Pro)·회사컴·Remotion 경로는 미측정** — 재측정치를 `data/code_motion/README.md` 표에 덧붙인다(추정 금지).
 - **프로토타입의 정직한 한계**: ⑴ 견본 값은 전부 `[가정]`(뱃지 252·100, 카피) — 실제 원고 카운트로 교체해야 납품 후보 ⑵ Pillow 경로는 **자간·폰트 굵기·이모지 폴백이 약하다**(한글 조판이 중요한 브랜드 릴스는 Remotion이 맞다) ⑶ 3D 회전은 Python 경로에 없다(Remotion + three.js 몫) ⑷ `data/code_motion/evidence/` 시트 1장만 커밋, mp4는 `.gitignore`.
 - `python3 scripts/vault_index.py --strict` → **exit 0**(아래 커밋 확인).
-- **다음(PC 클로드)**: `tasks/inbox/TASK-20261123-002.md` — 설치 승인 전에는 ⑴ `validate_spec.py` ⑵ 회차 기록 스키마 ⑶ Python 렌더 재측정(자기 기기)까지. **금지: 회사컴에 Node·Chrome·ffmpeg 설치 / `remotion-dev/skills` 코드 복사 / 업로드·공개·광고 / 뱃지 숫자 창작.**
+- **다음(PC 클로드)**: `tasks/inbox/TASK-20261123-003.md` — 설치 승인 전에는 ⑴ `validate_spec.py` ⑵ 회차 기록 스키마 ⑶ Python 렌더 재측정(자기 기기)까지. **금지: 회사컴에 Node·Chrome·ffmpeg 설치 / `remotion-dev/skills` 코드 복사 / 업로드·공개·광고 / 뱃지 숫자 창작.**
 - **유진 님 결정 대기**: ① **G1 Remotion 설치 승인 + 기기(맥 macOS 15+ 여부 / 클라우드)** ② 1호 실제 소재(6+1 키트 / 모듈 데스크 스펙 / B2B 견본) ③ 공개 범위.

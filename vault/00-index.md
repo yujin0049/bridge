@@ -63,7 +63,7 @@ created: 2026-11-21
 - [[R-modular-3d-local-ai-20261121]] — **21:00 크롤링 3건 원문 대조**: ⑴ **MIT `bygga`/`Hackea` 포크**(★740·Next16·three, `custom.parts` 박스+`autosteps`, 3~5일·반나절 검증, IKEA 상표·카탈로그 삭제 의무) ⑵ **`HushLume` 디지털 도면 $20~**(맞춤 설계 서비스·mm 절단 리스트·하드웨어 사진표, **중국 후베이**·국내 무료배송, 키보드 선반 $160) ⑶ **`GRIDWERK`**(2020+월넛 합판+3D프린팅 베어링·three.js 비율 뷰어 — "앞으로 할 것" 8개가 우리 F10~F13과 같다) ⑷ **`Phosphene`**(MIT·MLX 로컬 영상. **MiniMax H3 라이선스는 대한민국 제외**, LTX-2.5는 연매출 $1,000만 미만 상업 출력 무료). 추가 선택지 **F16~F18** · 미확인 9건
 
 ## 운영
-- **코드 모션 1호(2026-11-23)**: `tasks/inbox/TASK-20261123-002.md` — `data/code_motion/`(spec.json → mp4) 의 **Remotion 백엔드 포팅 + 두 백엔드 비교 + V0~V5 회차 기록**. `APPROVAL: write-only` — **설치(npm·Chrome)는 유진 님 G1 승인 뒤**, 회사컴 설치 금지. 견본 렌더는 이미 돌아간다(15초 · 8.9~11.3초 `[확인]`)
+- **코드 모션 1호(2026-11-23)**: `tasks/inbox/TASK-20261123-003.md` — `data/code_motion/`(spec.json → mp4) 의 **Remotion 백엔드 포팅 + 두 백엔드 비교 + V0~V5 회차 기록**. `APPROVAL: write-only` — **설치(npm·Chrome)는 유진 님 G1 승인 뒤**, 회사컴 설치 금지. 견본 렌더는 이미 돌아간다(15초 · 8.9~11.3초 `[확인]`)
 - **3D 이정표 푸터 데모(승인 완료·편입)**: `tasks/inbox/TASK-20261121-005.md` — D19 실행. `demo/3d-signpost-footer/` 로컬 데모, CSS 3D 우선·폴백·접근성 5항목 검수. `APPROVAL: write-only`(외부 배포 금지)
 - **스킬 후보 총집합(유진 님 승인 대기)**: `tasks/inbox/TASK-20261121-004.md` — 10/25~11/21 반복 작업 15종, 규격은 `CLAUDE.md` §3~4. 승인 전 `skills/` 생성 금지
 - [[T-lead]] · [[T-client]] · [[T-case]] · [[T-content]] — 노트 템플릿

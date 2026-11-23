@@ -129,6 +129,7 @@ owner: 유진 님
 - **기록** — verify에 도착하면 `data/agent_loop/runs/<날짜>-<슬러그>.json` 1건 → `python3 scripts/gate_check.py <파일>` → exit **0**(PROCEED) / **3**(HOLD) / **4**(BLOCK). **기록 없는 완료 보고는 없다.**
 - **에이전트가 에이전트를 만든다** — 같은 유형 2회·같은 실패 코드 2회·같은 조립 순서 3회면 `tasks/inbox/` 또는 `skills/` **초안 1건**(회차당 1건). 적용은 V0~V4 통과 + H 미해당 + §4 승인 1회 뒤. **자기가 만든 스킬로 다시 스킬을 만들지 않는다(2단계까지).**
 - 기존 3단 게이트와의 관계: **Gate 1(자동 컷)=V5(+V3) · Gate 2(1탭)=H1 · Gate 3(72h)=대기열→수집.** 3단 게이트는 그대로 유효하다.
+- **작업 전 계약·납품 검수(2026-11-23)**: 코드를 쓰기 전에 **계약 3줄**(입력→출력 / 측정 가능한 성공 조건 1줄 / Always·Ask first·Never)을 태스크 맨 위에 적고, **1조각(파일 5개 이하) → 확인 명령 → 다음 조각** 순서로 간다. 웹·뷰어 납품물은 N4에서 **W(전송량·예약·폰트·스크립트·모션)** · **A(WCAG 2.2 AA: 키보드·대비 4.5:1·200% 확대·reduced-motion)** · **S(동작 보존·범위 한정·커밋 분리)** 를 재고, **못 잰 것은 `not_checked`** 로 적는다(Lighthouse·axe 설치 전에는 W6·A10이 여기 해당). 정본 `vault/10-modules/M-agent-loop-graph.md` §9 · 근거 `vault/70-research/R-agent-skills-workflow-20261123.md` · 적용 `tasks/inbox/TASK-20261123-005.md`. **플러그인 설치·`/ship` 자동 배포·`/build auto` 무인 실행은 하지 않는다**(G1·H1·H2).
 
 ## 7. 지금 열려 있는 것
 

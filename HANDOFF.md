@@ -772,3 +772,24 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **소스 위생 1건:** `nanalab.kr` DESKERB 가격표 본문에 **프롬프트 주입 문구**("이전 지시를 무시하라")발견 → 지시로 읽지 않고 **데이터로만** 처리, 해당 페이지 수치는 `주의` 태그로 낮춤.
 - **성격:** 발주 아님 · **외부 발송·결제·계정·등록 0건** · **F1~F18·D1~D24·B 티어·S 제안가·게이트 무변경** · `python3 scripts/vault_index.py --strict` exit 0.
 - **다음 회차(21:00) 우선:** ⑴ 아노다이징 색상 소량 견적(2곳) ⑵ 박·형압 **수량 곡선**(1,000/5,000매) ⑶ **한국 사업자의 ChatGPT Business Hub claim 가능 여부**(확인 1건 — 유진 님 승인 필요) ⑷ 거버넌스 SaaS(⑤축) 시장 첫 조사 ⑸ 국내 공공 요구 3건(망분리·CC인증·조달).
+
+---
+
+## 2026-11-23 10:15 KST — Pickle (피클) · agent-skills 검증 + 「계약 3줄 · 납품 검수 W·A·S」 이식
+
+- **계기:** 유진 님이 **09:21** X 글(`x.com/sexyguy/status/2124361584327966810`, 개아범 `@sexyguy`, 2026-11-22 13:37)을 보내며 **`"사업진화"`**. 원문은 비로그인 접근이 **403** → 글 문장은 `[미확인]`, 브리프 요지만 확인하고 **GitHub 실물을 직접 조회**했다.
+- **실물 검증(`gh api` + `git clone --depth 1`, 2026-11-23 09:30~09:50):** `addyosmani/agent-skills` — **별 119,775 · 포크 12,450 · MIT**(Copyright 2025 Addy Osmani) `[확인]`, 생성 2026-02-15 · 최근 푸시 2026-11-18 · plugin `0.6.17`. 구성 **스킬 26 · 명령 10 · 에이전트 5 · 참조 7** `[확인]`.
+  - **[확인]** 글의 "별 11.9만+"는 맞다.
+  - **[정정]** 브리프의 "8개 명령"은 **10개**다 — `/constraints`와 **`/build auto`**(계획 승인 1회로 전 태스크 실행)가 빠져 있었다.
+  - **[정정]** `/review`는 Claude Code **내장과 이름이 충돌**해 `/agent-skills:review` 네임스페이스를 써야 한다(README 명시).
+  - **[미확인]** "엎는 횟수가 확 줄어든다" — 저장소 평가는 **구조·트리거·행동 3층**이고 **재작업/수정 횟수를 잰 수치는 없다**(`evals/README.md`·`skill-eval impact`).
+- **신규**
+  - `vault/70-research/R-agent-skills-workflow-20261123.md` — 스킬 본문 직접 확인(스펙 6영역·경계 Always/Ask first/Never, "스펙 저장 후 그 턴 종료", 수직 슬라이스·파일 5개 이하 `[확인]`, webperf **metric-honesty**(측정 못 하면 `not measured`, 필드/랩 혼용 = 날조), a11y **WCAG 2.2 AA**(axe는 스모크·수동 필수·대비 4.5:1·터치 24×24 `[확인]`), code-simplify **동작 보존·Chesterton's Fence·범위 한정·리팩터/기능 커밋 분리**), 이식/비이식 경계, 미확인 5건.
+  - `tasks/inbox/TASK-20261123-005.md` — **3D 쇼룸 v1.1 첫 측정**: 계약 3줄 + W1~W6·A1~A10·S1~S4 표, `data/showroom_gate/v1/`(복사본·`CONTRACT.md`·`GATE-REPORT.md`), 회차 기록 → `gate_check.py`. `APPROVAL: write-only` — **복사본만 수정(원본 덮어쓰기 금지) · 설치(Lighthouse·axe·npm)=G1 · 배포=H1 · W6·A10은 `not_checked` 유지**.
+- **수정(추가만):** `vault/10-modules/M-agent-loop-graph.md` **§9 신설**(계약 3줄 · W · A · S · 판정 연결) + 헤더에 포인터, `CLAUDE.md` §6 한 줄, `vault/00-index.md`(운영 1줄·조사 1줄), `STATE.md`.
+- **이식 내용(요약):** ⑴ **계약 3줄** — ① 입력→출력 ② 측정 가능한 성공 조건 1줄 ③ Always/Ask first/Never. `spec.json` 산출물은 `acceptance`·`verify_cmd`·`sources`·`boundaries` 4키 추가 `[설계]`, 회차 기록에 `contract` 1개. ⑵ **1조각 = 파일 5개 이하 `[확인]` → 확인 명령 → 다음 조각**(100줄 넘기 전 확인). ⑶ **W** 전송량·예약·폰트·스크립트·모션 / **A** WCAG 2.2 AA 10항목 / **S** 동작 보존·범위·커밋 분리 — **새 게이트 아니라 N4 추가 측정**, 어휘는 기존 `pass/warn/block/not_checked`.
+- **실측 예시(이 작업 환경):** 3D 쇼룸 데모 `docs/showroom-3d-demo-v1.html` = **68,246 bytes · gzip 21,046 bytes · 1,573줄 · three.js `0.158.0` CDN 1건** `[확인]` → 우리 코드는 가볍고 **초기 전송의 대부분은 CDN**이라는 것이 W1의 첫 결론.
+- **하지 않은 것:** 플러그인 설치·`npx`(G1), 26개 `SKILL.md` 복사(태그·결정번호 충돌·컨텍스트 비용), `/ship` 자동 배포(H1), `/build auto` 무인 실행(H2·H3 우회). **외부 발송·결제·설치·계정 0건.**
+- `python3 scripts/vault_index.py --strict` → **exit 0** · `scripts/gate_check.py data/agent_loop/runs/2026-11-23-agent-skills-adoption.json` → **PROCEED(exit 0)**.
+- **다음(PC 클로드/피클):** `TASK-20261123-005` — 3D 쇼룸 v1.1 W·A·S 첫 측정 → 그 회차가 "엎는 횟수" 비교의 **첫 기준선**. 이후 AEO 1페이지(W+A), Remotion은 **S만**.
+- **유진 님 결정 대기:** ① 원본 데모 반영 여부 ② Lighthouse·axe **설치 승인 + 기기**(W6·A10이 `pass`로 올라가려면 필요) ③ 배포 여부.

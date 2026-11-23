@@ -1,0 +1,44 @@
+{
+  "run": "2026-11-23-agent-skills-adoption",
+  "loop": "agent-skills-adoption",
+  "node": "verify",
+  "nodes_done": ["ingest", "classify", "build", "verify"],
+  "contract": {
+    "spec": "유진 님 09:21 X 글(@sexyguy) '사업진화' → GitHub addyosmani/agent-skills 실물 검증 → 규칙만 이식(설치 없음) → vault/70-research/R-agent-skills-workflow-20261123.md + M-agent-loop-graph §9 + TASK-20261123-005",
+    "success": "별 수·라이선스·구성·명령 수를 1차 출처로 확정하고 [확인]/[정정]/[미확인]을 구분했으며, 계약 3줄과 W·A·S가 기존 V0~V5·H1~H4를 덮지 않고 붙었고, vault_index --strict exit 0",
+    "boundaries": {
+      "always": ["1차 출처 직접 조회", "볼트·태스크·상태 문서 갱신"],
+      "ask_first": ["플러그인 설치(G1)", "Lighthouse·axe 설치", "원본 데모 수정"],
+      "never": ["패키지 설치·npx", "외부 발송·공개·배포(H1)", "가격·등록·판매(H2)", "26개 SKILL.md 복사"]
+    }
+  },
+  "actions": [
+    { "type": "file_write", "detail": "R-agent-skills-workflow-20261123.md 신규 1건 · M-agent-loop-graph §9 추가 · CLAUDE.md §6 1줄 · TASK-20261123-005.md 신규 · 00-index/STATE/HANDOFF 갱신 (외부 발송·설치·결제 없음)" }
+  ],
+  "commands": [
+    { "cmd": "gh api repos/addyosmani/agent-skills --jq '{stargazers_count,forks_count,license:.license.spdx_id,created_at,pushed_at}'", "exit": 0 },
+    { "cmd": "git clone --depth 1 https://github.com/addyosmani/agent-skills.git tmp/agent-skills", "exit": 0 },
+    { "cmd": "wc -l docs/showroom-3d-demo-v1.html && gzip -c docs/showroom-3d-demo-v1.html | wc -c", "exit": 0 },
+    { "cmd": "python3 scripts/vault_index.py --strict", "exit": 0 },
+    { "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-11-23-agent-skills-adoption.json", "exit": 0 }
+  ],
+  "artifacts": [
+    { "path": "vault/70-research/R-agent-skills-workflow-20261123.md", "sha256": "416109916962435e7f8df1448f46bbd1a2f5187c55d28d46386e287e935697bb" },
+    { "path": "vault/10-modules/M-agent-loop-graph.md", "sha256": "6b9c93f36f57ff4ece1146d80912eb6739bbafbfa8b700e176db5e8bc3def6db" },
+    { "path": "tasks/inbox/TASK-20261123-005.md", "sha256": "fd97bfb92ae34a785b5b1c4354a07a494e8e572223202bac235e4f022d67ddd7" },
+    { "path": "CLAUDE.md", "sha256": "128815ae3eec105d6c879c9f497892b4d4651b321d0e117a5128f29511d17b94" }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-agent-skills-workflow-20261123.md",
+    "vault/10-modules/M-agent-loop-graph.md",
+    "tasks/inbox/TASK-20261123-005.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-agent-skills-workflow-20261123.md",
+    "vault/10-modules/M-agent-loop-graph.md",
+    "tasks/inbox/TASK-20261123-005.md"
+  ],
+  "verifier": { "blocks_consecutive": 0, "block_ids": [] },
+  "gates": { "f1_gyeopup": "unconfirmed" },
+  "budget": { "krw_used": 0, "krw_limit": 0, "api_calls": 0, "api_limit": 0 }
+}

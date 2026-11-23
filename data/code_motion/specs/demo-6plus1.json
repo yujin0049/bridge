@@ -1,0 +1,83 @@
+{
+  "id": "demo-6plus1",
+  "note": "프로토타입 입력. 숫자·문구는 전부 견본값이며 실제 상품 값이 아니다(원고 카운트로 교체).",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "duration_s": 15,
+  "palette": {
+    "bg_top": "#0E1116",
+    "bg_bottom": "#191E26",
+    "fg": "#F2F3F5",
+    "dim": "#9AA3AE",
+    "accent": "#5BD1E8",
+    "gold": "#C8A24A",
+    "line": "#2A313B"
+  },
+  "brand": "견본 · SAMPLE",
+  "cuts": [
+    {
+      "id": "hook",
+      "kind": "type",
+      "sec": 3,
+      "label": "NOTE KIT",
+      "text": "전자책·노트 7권",
+      "sub": "스펙·가격을 한 장에"
+    },
+    {
+      "id": "badge",
+      "kind": "badge",
+      "sec": 3,
+      "label": "무엇이 들어 있나",
+      "badges": [
+        {
+          "value": 252,
+          "unit": "개",
+          "label": "실전 문제",
+          "source": "견본값 — 실제 원고 카운트로 교체(TASK-20261122-003 QA ④)"
+        },
+        {
+          "value": 100,
+          "unit": "장",
+          "label": "요약맵",
+          "source": "견본값 — 실제 원고 카운트로 교체(TASK-20261122-003 QA ④)"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "kind": "compare",
+      "sec": 3,
+      "label": "BEFORE / AFTER",
+      "before": "흩어진 메모 12곳",
+      "after": "한 권으로 정리"
+    },
+    {
+      "id": "shelf",
+      "kind": "grid",
+      "sec": 3,
+      "label": "6 + 1",
+      "cells": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "plus": "+1",
+      "plus_label": "금색 노트 1권"
+    },
+    {
+      "id": "cta",
+      "kind": "cta",
+      "sec": 3,
+      "label": "SAMPLE",
+      "text": "미리보기 12쪽",
+      "sub": "확인 후 결정하세요",
+      "foot": "견본 렌더 · 실제 상품 아님"
+    }
+  ]
+}

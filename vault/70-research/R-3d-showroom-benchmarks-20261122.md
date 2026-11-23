@@ -134,3 +134,4 @@ GA4 이벤트(3D/AR 상호작용·ATC·구매) 2026-01-01~10-19, 9개 사이트�
 - [[M-gov-modular-furniture]] 「3D 커스터마이저 디자인·UX 스펙」 — F10~F13의 **측정·견적 출력** 보강(결정 번호 신규 발급 없음)
 - [[R-assembly-3d-manual-prior-art]] — 같은 3D 정본에서 견적·매뉴얼이 갈라지는 구조
 - `tasks/inbox/TASK-20261122-001.md` — 데모 v1.1 실행 항목
+- [[R-3d-configurator-architecture-20261123]] — **구현 짝**: 규칙 기반 재계산(모델드 vs 규칙)·불가 사유 문장·`Configuration ID`·간섭 체크·PDF 캡션 + Piedra 라이브 LCP 실측(44.5초→2.0초) + Visual QA 검수 루프

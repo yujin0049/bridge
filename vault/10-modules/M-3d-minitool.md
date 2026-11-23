@@ -31,6 +31,7 @@ created: 2026-11-21
 - 정본 스펙은 [[M-gov-modular-furniture]] 「3D 커스터마이저 — 디자인·UX 스펙」 절이다. 같은 셋업(`.glb` + `steps.json` + `bom.json`)에서 나오므로 **새 모델링 없이** 첫 툴을 만들 수 있다.
 - 퍼널 규칙은 이 모듈과 같다 — **툴 무료·무로그인**, 전환은 **견적서 PDF 다운로드·실물 문의** 두 곳에서만. 툴 매출 0.
 - 근거 사례: **ReVault 1.2**(무료 웹 3D 컨피규레이터, 1.0 2026-10-29→1.3 11-05) → [[R-assembly-3d-manual-prior-art]] §7.
+- 구현 규칙(모델드 파츠 vs **규칙 기반 치수 재계산** · `Configuration ID` · 간섭 체크 · PDF 캡션 · Visual QA 루프)은 [[R-3d-configurator-architecture-20261123]] — 툴은 그대로 매출 0, 성과는 리드 수로만
 
 ## KPI
 툴 방문→문의 전환(목표 1%[가정]), 리드당 제작 수주액

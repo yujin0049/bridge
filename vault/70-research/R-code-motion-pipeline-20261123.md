@@ -206,7 +206,7 @@ created: 2026-11-23
 ## 파생
 
 - [[M-b2b-reels]] — 상품 B에 「코드 기반 모션 파이프라인」 절로 편입
-- [[M-agent-loop-graph]] — V0~V5를 영상 산출물에 적용하는 자리(§9)
+- [[M-agent-loop-graph]] — V0~V5를 영상 산출물에 적용하는 자리(§3) · 계약 3줄은 §9(단, W·A는 웹 전용이라 영상엔 S만)
 - [[M-digital-note-kit]] — `grid` 컷 = 6+1 선반, 뱃지 = 원고 카운트
 - [[M-gov-modular-furniture]] — 쇼룸 three.js 씬을 Remotion으로 렌더하는 경로
 - [[R-local-ai-stack]] §13 — 실사 영상의 실제 속도·품질(코드 칸과 나란히 읽는다)

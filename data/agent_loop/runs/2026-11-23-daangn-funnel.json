@@ -34,6 +34,10 @@
     {
       "type": "file_write",
       "detail": "볼트 노트 1건 + 모듈 1건 보강 + 단가표 L 라인 + 인덱스 2줄 + 태스크 1건 (업로드·발송·결제·계정 0건)"
+    },
+    {
+      "type": "file_write",
+      "detail": "TASK-006 기획 문서 3건(data/daangn/plan-20261123/) — 업로드·계정·발송 0건"
     }
   ],
   "commands": [
@@ -61,20 +65,38 @@
     },
     {
       "path": "tasks/inbox/TASK-20261123-006.md",
-      "sha256": "9acb401509541f37f32c2372d8a54c9fb542e31efb11e000aaf74ccbf93ba4f3"
+      "sha256": "582cdf863bcf28450e8a5a719e27ea34f97b8260e60dcf153e802e531e699105"
     },
     {
       "path": "vault/00-index.md",
       "sha256": "cd5baa19cc403614f3e578f81d07da02d0d1625719bdaa0d6a253ac04ebd8170"
+    },
+    {
+      "path": "data/daangn/plan-20261123/01_5편-기획표.md",
+      "sha256": "795278c91365e75a9c14f2e6f605a5a3ca425de91c41d712d844deac5c3595a7"
+    },
+    {
+      "path": "data/daangn/plan-20261123/02_업로드-체크리스트.md",
+      "sha256": "e87ccbebcb5da199990e67b448398626b97e6ac34481750443e42abcd674e41b"
+    },
+    {
+      "path": "data/daangn/plan-20261123/03_지역B2B-패키지.md",
+      "sha256": "9623d652d7daabf1e16e34ccaf1bd028e5d530148151a3fc735aef6165d645cc"
     }
   ],
   "numbers_paths": [
     "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
-    "tasks/inbox/TASK-20261123-006.md"
+    "tasks/inbox/TASK-20261123-006.md",
+    "data/daangn/plan-20261123/01_5편-기획표.md",
+    "data/daangn/plan-20261123/02_업로드-체크리스트.md",
+    "data/daangn/plan-20261123/03_지역B2B-패키지.md"
   ],
   "phrase_paths": [
     "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
-    "tasks/inbox/TASK-20261123-006.md"
+    "tasks/inbox/TASK-20261123-006.md",
+    "data/daangn/plan-20261123/01_5편-기획표.md",
+    "data/daangn/plan-20261123/02_업로드-체크리스트.md",
+    "data/daangn/plan-20261123/03_지역B2B-패키지.md"
   ],
   "notes": "numbers/phrase_paths는 신규·수정분(2파일)으로 한정했다. M-b2b-reels:196·O-pricing:102·00-index:21,47의 금지 문구는 이번 회차 이전부터 있던 '금지 목록 인용'으로 gate_check FORBIDDEN의 오탐 — 기존 문장은 손대지 않았다(HANDOFF에 개선 항목으로 기록).",
   "verifier": {

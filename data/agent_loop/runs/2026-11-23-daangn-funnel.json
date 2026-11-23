@@ -1,0 +1,93 @@
+{
+  "run": "2026-11-23-daangn-funnel",
+  "loop": "daangn-badge",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "contract": {
+    "spec": "X 글 @bibae151968 + 당근 고객센터 4문서 → vault/70-research 1건 · M-b2b-reels 옵션·가드레일 · O-pricing L 라인 · tasks/inbox TASK-20261123-006",
+    "success": "공식 문서 4장 직접 확인 · 11-01 보상 변경 수치 대조 · AI·사진슬라이드·간판·AI문구 등 금지 12종을 공식 문구로 고정 · B 티어·기존 단가 무변경",
+    "boundaries": {
+      "always": [
+        "공식 문서 읽기",
+        "노트·모듈·단가표·태스크 작성",
+        "검증 스크립트"
+      ],
+      "ask_first": [
+        "가격 확정",
+        "L 라인 외부 노출",
+        "업로드 시작 시점"
+      ],
+      "never": [
+        "당근 업로드·계정·프로필 제출",
+        "협찬 영업·외부 발송",
+        "겸업 전 판매·보수",
+        "AI 영상·AI 문구 당근 업로드"
+      ]
+    }
+  },
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "볼트 노트 1건 + 모듈 1건 보강 + 단가표 L 라인 + 인덱스 2줄 + 태스크 1건 (업로드·발송·결제·계정 0건)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-11-23-daangn-funnel.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
+      "sha256": "5cb79275f1391269bc26177ff9abceb10f50b529ff61c048befe102a457a5a10"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "bd420e41ecf0e3cca83c34dc47c689b08345a071e3e127bf90199df506826251"
+    },
+    {
+      "path": "vault/20-offers/O-pricing-2026Q4.md",
+      "sha256": "3c73a83ce48c3bf5d75db9f2875bd1ba8b4ebaf80a8a2761da3db2998578d8d7"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261123-006.md",
+      "sha256": "9acb401509541f37f32c2372d8a54c9fb542e31efb11e000aaf74ccbf93ba4f3"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "cd5baa19cc403614f3e578f81d07da02d0d1625719bdaa0d6a253ac04ebd8170"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
+    "tasks/inbox/TASK-20261123-006.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
+    "tasks/inbox/TASK-20261123-006.md"
+  ],
+  "notes": "numbers/phrase_paths는 신규·수정분(2파일)으로 한정했다. M-b2b-reels:196·O-pricing:102·00-index:21,47의 금지 문구는 이번 회차 이전부터 있던 '금지 목록 인용'으로 gate_check FORBIDDEN의 오탐 — 기존 문장은 손대지 않았다(HANDOFF에 개선 항목으로 기록).",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "unconfirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

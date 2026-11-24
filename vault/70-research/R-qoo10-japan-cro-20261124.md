@@ -3,7 +3,7 @@ type: research
 status: active
 module: M-qoo10-detail
 tags: [research, qoo10, japan, cro, mobile, listing, detail-page, megawari, fee, stema, 2026]
-source: article-university.qoo10.jp/entry/91 · article-university.qoo10.jp/entry/43 · bxo.co.jp/magazine/15477 · bxo.co.jp/magazine/15547 · pureflat.co.jp/column/qoo10/megapo · 챌린저스 재팬 9월 메가와리 분석 · 뷰티한국 2026-11-04 · Q-HACK 2026-06 · storystoryline · TryNow 2026-08
+source: article-university.qoo10.jp/entry/91 · article-university.qoo10.jp/entry/43 · bxo.co.jp/magazine/15478 · bxo.co.jp/magazine/15547 · pureflat.co.jp/column/qoo10/megapo · 챌린저스 재팬 9월 메가와리 분석 · 뷰티한국 2026-11-04 · Q-HACK 2026-06 · storystoryline · TryNow 2026-08
 created: 2026-11-24
 ---
 

@@ -3,7 +3,7 @@ type: research
 status: active
 module: M-gov-modular-furniture
 tags: [research, 3d-configurator, parametric, modular-furniture, bom, quote-pdf, configuration-id, three-js, blender, visual-qa, 2026]
-source: modelwright.de/en/guides/furniture-configurator-implementation (2026-11-15 확인) · 3dconfigurator.dev/blog/modular-furniture-3d-configurator (2026-11-14 확인) · jpiedra.com/en/3d-kitchen-configurator-case (2026-11-15 확인) · inknalgorithm.com (2026-11-21 확인) · x.com/rewind02/status/2124835573646995461 (2026-11-23 열람)
+source: modelwright.de/en/guides/furniture-configurator-implementation (2026-11-15 확인) · 3dconfigurator.dev/blog/modular-furniture-3d-configurator (2026-11-14 확인) · jpiedra.com/en/3d-kitchen-configurator-case (2026-11-15 확인) · inknalgorithm.com (2026-11-21 확인) · x.com/rewind02/status/2124835573646995461 (2026-11-23 열람) · 3d-asset.com/guides/draco-vs-meshopt-glb-compression (2026-11-05) · smirnov-artur.github.io/demo/glb-optimize · davideprati.com/blog/2026-11-16-quickly-compress-textures-and-meshes-with-ktx2
 created: 2026-11-23
 ---
 
@@ -79,6 +79,39 @@ created: 2026-11-23
 - **우리 적용** — 가구 렌더·쇼룸 캡처를 **검수 서브에이전트가 먼저 훑어 「가짜로 보이는 것 목록」** 을 뽑고, 유진 님이 **회차당 1건**만 지시한다. [[M-agent-loop-graph]] **N4(검증)의 이미지판**이고, **V0~V5를 대체하지 않는다** `[설계]`.
 - **하지 않는 것** — AI가 **좌표·형상을 만들게** 하기(기존 F6·파이프라인 「하지 않는다」 유지). 이 사례도 모델링은 MCP를 통한 **코드**이고, 채택 판단은 사람이 한다 `[확인·열람]`.
 
+## 4.5 페이로드 예산 — 압축 코덱보다 「전송 후 크기」와 「텍스처」가 먼저다 (2026-11-25 21:00 크롤링)
+
+> §2의 Piedra 실측(14.3MB→6.0MB · LCP 44.5→2.0초)이 **"얼마나 줄였나"** 였다면, 이 절은 **"무엇이 실제로 줄어드는가"** 다. 3D Asset 가이드(2026-11-05)가 **같은 모델을 5가지 인코딩으로 돌려 gzip -9·Brotli 11까지 측정**한 표와, 다른 작성자의 재현 실험 2건을 대조했다. `[확인·2차·실측]`
+
+### 4.5-1. 반직관 1 — 압축 안 한 GLB도 Brotli를 만나면 1.7배 차이로 좁힌다
+
+| Cozy village(239,802 삼각형·305 메시·텍스처 264KB) | 파일 | gzip -9 | **Brotli 11** |
+|---|---|---|---|
+| 무압축 | 12.8MB | 2.97MB | **1.82MB** |
+| Draco | 1.74MB | 1.23MB | **1.08MB** |
+| Meshopt(glTF Transform) | 2.63MB | 1.31MB | **1.12MB** |
+| Meshopt(gltfpack -cc) | 2.09MB | 976KB | **855KB** |
+
+- **디스크 1위는 Draco(원본의 14%)지만 전송량 차이는 1.82MB vs 1.08MB** 로 줄어든다 — float 배열이 규칙적이라 무압축본도 Brotli에서 크게 줄기 때문이다. **"GLB 12MB"를 그대로 겁먹을 필요가 없다**: 서버가 **Brotli 11로 미리 압축**해 두면 1.8MB다.
+- **Brotli가 켜져 있으면 Meshopt가 Draco를 이긴다**(855KB < 1.08MB). Draco는 자체 엔트로피 코딩이라 추가 압축 여지가 38%뿐이고, Meshopt는 **일반 압축기로 마무리되게** 배치된다.
+- **난점:** glTF Transform의 `quantize()`는 **TEXCOORD가 0~1 밖이면 그 UV를 건너뛴다**(타일 텍스처) → JSON이 커진다(479KB vs gltfpack 292KB). gltfpack은 `KHR_texture_transform`으로 스케일을 옮겨 처리한다.
+
+### 4.5-2. 반직관 2 — 텍스처가 코덱 선택보다 크다
+
+- T-72 탱크: 4.17MB 중 **PNG 1.86MB**. Draco로 지오메트리 2.12MB→266KB(87%↓)여도 **전송량은 2.36→2.02MB(14%↓)** 에 그쳤고, **5가지 인코딩이 전부 2.00~2.09MB** 로 붙었다 → **텍스처를 WebP/KTX2로 바꾸는 것이 코덱 선택보다 크다**(같은 모델 WebP+Draco = 1.59MB).
+- **애니메이션이 있으면 Draco는 손을 못 땐다** — 10클립 169KB가 그대로 남아 파일의 65%가 됐다. Meshopt(`EXT_meshopt_compression`)는 **버퍼 뷰 단위**라 애니메이션도 압축한다(169→55KB, gltfpack 34KB·30fps 리샘플·회전 12bit).
+
+### 4.5-3. 반직관 3 — 압축은 렌더를 깨뜨릴 수 있다 (검수 규칙)
+
+- 다른 실측(41.0MB→12.8MB 최적화 패스, `smirnov-artur.github.io`): **Meshopt의 8bit 옥타헤드럴 노멀이 `KHR_materials_transmission` 유리를 죽였다** — 투명 구체가 **어둡고 각진 덩어리**로 변했는데 **크기 리포트는 "성공"** 이라고 말했다. Draco는 노멀을 f32로 둔 탓에 유리가 살아남았다 `[확인·2차·실측]`.
+- **우리 규칙:** ⑴ **아크릴·스모크·유리(전송 재질)가 들어간 모델은 노멀 8bit 금지** — 우리 1호 SKU가 정확히 이 재질이다 ⑵ **최적화 전/후를 나란히 렌더해 눈으로 비교**, 리포트 숫자만으로 승인 금지 ⑶ 이 비교는 §4의 **Visual QA 루프**에 그대로 붙는다(회차당 수정 1건).
+
+### 4.5-4. 우리 1호에 적용 — 예산 3줄
+
+1. **첫 페이로드 2MB 안팎**(기존 유지) — 우리 모델은 **텍스처가 거의 없는 절차적 지오메트리**라 초과분은 거의 **삼각형 수·메시 수·JSON 청크**다 → 넘치면 **코덱을 바꾸지 말고 면 수를 먼저 줄인다** `[설계]`.
+2. **정적 호스팅은 Brotli 11 사전 압축**으로 건다(`.br` 또는 CDN). 현 데모가 **68,246 bytes · gzip 21,046** 인 것처럼, 우리 산출물은 **압축 후 크기**로 관리한다 `[확인]`.
+3. 아크릴·스모크 패널이 들어간 납품본은 **Draco 또는 무압축+Brotli**만 쓰고 **Meshopt 노멀 8bit는 쓰지 않는다**(4.5-3). 출하 전 **1:1 렌더 비교 1회**.
+
 ## 5. 우리 적용 — 스펙에 붙는 자리 (결정 번호 신규 없음)
 
 | 우리 자리 | 이번에 고정된 것 | 태그 |
@@ -92,13 +125,15 @@ created: 2026-11-23
 - **하지 않는 것** — 오픈소스 빌더 SaaS를 우리 상품으로 재판매, **IKEA 상표·카탈로그 사용**(F16 주의 유지), 외부 이미지·텍스처 무단 사용, 벤더 전환율 수치 인용.
 
 ## 6. 미확인
-
 1. **Piedra의 6MB·LCP 2.0초는 그 프로젝트 조건**이다 — 우리 모델·텍스처에서 재측정 전 **인용 금지**.
 2. Modelwright·3dconfigurator.dev·Ink & Algorithm은 **에이전시/벤더 블로그**다. 전환 개선 주장은 [[R-3d-showroom-benchmarks-20261122]] 기준대로 `[벤더 인용]`으로만.
 3. `@rewind02` 워크플로의 **실제 결과물 품질** — 글·이미지 기준이고 우리 렌더에서 미검증.
 4. **국내 관공서 견적 양식**(품명·규격·수량·단가·금액)과 우리 PDF 필드 대조 — 아직 안 했다.
 5. 2020 프로파일 + 합성목재 규칙으로 **어떤 조합이 실제로 제작 가능한지**(절단·조립 한계·최소 반폭) — 1호 샘플 실측 전 미확정.
 6. **AR 룸 플레이스먼트** — 세 사례 모두 "있으면 좋다" 수준. 우리 납품 범위에 넣을지 유진 님 결정 사항.
+7. **압축 후 실측이 우리 모델에서 나온 값인지**(§4.5) — 3d-asset.com·smirnov-artur 수치는 **남의 모델**이다. 우리 1호 GLB에서 재측정 전 **"855KB" 같은 수치 인용 금지**.
+8. **Brotli 사전 압축을 정적 호스팅에 실제로 거는 방법**(`.br` 파일 + `Content-Encoding` 또는 CDN 설정) — 우리 호스팅 선택(F11) 전이면 미확인.
+9. **Meshopt 노멀 8bit가 우리 스모크 아크릴·유리 재질을 깨는지** — 문서상 위험만 확인. **렌더 비교 1회 전에는 확정 금지.**
 
 ## 7. 파생
 

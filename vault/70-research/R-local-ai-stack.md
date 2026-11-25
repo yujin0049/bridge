@@ -258,6 +258,63 @@ created: 2026-11-21
 | 에이전트 로스터 UI | **개념만 참고**(승인 카드·하네스 소유 구조) | 설치 없음 |
 | B2B 고객 인프라 | **무관** — C 티어는 고객 환경·우리 대행 세팅 | “무료로 무한히” 약속 금지 |
 
+## 16. 2026-11 Apple Silicon MLX vs llama.cpp 장문·에이전트 캐시 실측 (2026-11-25 09:00 크롤링)
+
+> §13(로컬 영상)·§14(미디어 API)·§15(무료 클라우드)의 **텍스트 쪽 짝**이다. **장비·D13·D14·D16과 C 티어 단가·게이트는 무변경**, 측정값만 기록한다. 세 출처 모두 **우리 장비가 아니라 남의 실측**이다.
+
+### 16-1. 131,072토큰 프롬프트 — MLX prefill 2.2~2.5배 · decode 1.4배 `[확인·2차·실측]`
+
+| 모델 | 엔진 | prefill(131,072tok) | decode(tok/s) | 배율 |
+|---|---|---|---|---|
+| `Qwen3.6 35B-A3B` (MoE·선형 어텐션) | **MLX** / llama.cpp | **52.5s** / 113.8s | **85.1** / 59.5 | prefill **2.17x** · decode **1.43x** |
+| `Qwen3-Coder 30B-A3B` (전층 full attention) | **MLX** / llama.cpp | **146.9s** / 364.2s | **31.1** / 22.0 | prefill **2.48x** · decode **1.41x** |
+
+- **조건**: GeekByte Lab 2026-11-20 · **Mac Studio M5 Max 128GB** · macOS 27.2.1 · **MLX 0.32.4 / mlx-lm 0.32.2 vs llama.cpp b12403**(2026-11-15 빌드) · 두 엔진이 **같은 토큰 ID**를 읽고 256토큰 생성 · 기본 설정 · **5회 평균(워밍업 1회 폐기)** · 4개 비교 전부 **12시간 이상 뒤 재측정** `[확인·2차·실측]`
+- **저자 한정**: 두 엔진이 같은 토큰을 읽고 캐시 없이 잰 **방법**은 다른 기계에서도 성립하지만, **시간·속도·격차는 이 맥의 것** — 다른 M5 Max에서도 다를 수 있다고 명시.
+- **출처**: `https://geekbyte.com/post/m5-max-128k-prompt-mlx-llama-cpp-qwen3-6/` · 원자료 `https://geekbyte.com/lab/m5-max-128k-prompt-mlx-llama-cpp-qwen3-6/data.csv`(세션2 `data-session2.csv`·`SHA256SUMS` 공개)
+
+### 16-2. 에이전트 9요청 세션 — **프롬프트 캐시 기본값이 턴당 4.9~5.0배** `[확인·2차·실측]`
+
+| 서버 (모델) | 캐시 ON(기본) | 캐시 OFF | 배율 |
+|---|---|---|---|
+| `mlx_lm.server` (`Qwen3.6 35B-A3B`) | **0.978s** | 4.80s | **4.91x** |
+| `llama-server` (`Qwen3.6 35B-A3B`) | **1.58s** | 7.88s | **4.98x** |
+| `mlx_lm.server` (`Qwen3-Coder 30B-A3B`) | 1.74s | 6.57s | 3.77x |
+| `llama-server` (`Qwen3-Coder 30B-A3B`) | 2.94s | 12.9s | 4.37x |
+
+- **조건**: 같은 Lab(게시 2026-11-20 · 측정 2026-11-16) · **9요청 스크립트 세션**(과제 1 + 툴 호출 8) · **2~9번 요청 평균 응답시간** · 5회씩·다음날 재측정.
+- **핵심**: assistant 메시지를 모델 출력 그대로가 아니라 **고정값으로 되돌려 보내는** 조건(서버가 캐시를 앞 프롬프트 끝까지 되감아야 하는 경우)에서도 **매 턴 재사용**했다. hybrid(Qwen3.6)도 예외가 아니었고, “hybrid는 전체 재처리”라는 통설은 **이 세션에선 재현되지 않았다**. `[확인·2차·실측]`
+- **함의**: 로컬 에이전트 루프의 속도는 모델이 아니라 **캐시 prefix가 깨지느냐**로 갈린다. Claude Code처럼 시스템 프롬프트 **맨 앞에 가변 블록**(날짜·세션 ID·attribution 헤더)이 붙으면 prefix 재사용이 깨진다는 커뮤니티 사례가 함께 인용돼 있다. `[확인·2차]`
+- **출처**: `https://geekbyte.com/post/llama-cpp-mlx-lm-prompt-cache-agent-turns/`
+
+### 16-3. M1 Ultra(중고) 장문 — MoE가 32k에서도 84% 유지 `[확인·2차·실측]`
+
+| 모델(4bit) | 8k prefill / decode | 32k prefill / decode |
+|---|---|---|
+| **`Nemotron 3.5 Lightning 30B-A3B`** (MoE) | 1,019 tok/s / **86 tok/s** | 873 tok/s / **73 tok/s** (**84% 유지**) |
+| `Qwen3.8-27B` (dense) | 165 tok/s / 24 tok/s | 153 tok/s / 20 tok/s (83%) |
+
+- **조건**: Joshua Warren 2026-11-02 · **M1 Ultra 128GB** · MLX 0.32.2 / mlx-lm 0.31.3 · batch 1 · 128토큰 생성 · 워밍업 1 + 3회 평균 · 2,048토큰 prefill 청크. `[확인·2차·실측]`
+- **읽는 법**: 같은 맥에서 **MoE 30B-A3B가 dense 27B보다 decode 3.6배** 빠르다(86 vs 24). 장문 에이전트 턴에서 **모델 선택이 엔진 선택만큼 크다**는 뜻 — M1 Ultra급 중고 데스크톱에서도 성립한다.
+- **출처**: `https://joshuawarren.com/blog/nemotron-and-qwen-on-a-mac-studio-m1-ultra-mlx-speeds/`
+
+### 16-4. 공식 — M5 Ultra Neural Accelerator · RDMA 분산 `[확인·공식]`
+
+- **Apple Machine Learning Research, 2026-10-15** — M5 Ultra의 **GPU Neural Accelerator**가 TTFT(연산 바운드)를 **최대 4.6배**, decode(대역 바운드)를 **1.6배**(M3 Ultra 대비). 공식 표 그대로: **`Qwen 3.8 27B`, 8,192토큰, TTFT M3 Ultra 18.2s → M5 Ultra 4.1s**(Mistral Medium 3.5 128B 95.9s → 24.6s) · decode `Qwen 3.8` **19.69 vs 12.46 tok/s**(통합 메모리 대역 **1.2TB/s vs 819GB/s**, 전력 300W vs 200W). 전부 `mlx_lm.benchmark`로 측정.
+- **분산**: macOS 26.2의 **RDMA over Thunderbolt 5** 드라이버 + MLX `jaccl`(v0.30.1~)·`mlx.launch` — **2대 pipeline**이 65,536토큰 prefill을 **약 1.8배** 빠르게, **4대 tensor**에서 `Muse Spark Open`(816B·A42B·NVFP4) **36.73 tok/s**. 2케이블 메시가 TTFT를 50.5s → 40.6s로 줄인 실험도 함께 공개.
+- **주의**: 전부 **애플이 고른 모델·512GB 단일기/2~4대 클러스터** 조건이다. 우리 후보 장비·우리 모델로 잰 값이 **아니다**. `[확인·공식 → 우리 조건 미확인]`
+- **출처**: `https://machinelearning.apple.com/research/mlx-distributed-inference`
+
+### 16-5. `yujin-os`에 반영 `[설계]`
+
+| 결정 | 무엇을 근거로 |
+|---|---|
+| 맥에서 **장문·에이전트 루프**를 돌릴 때 기본 엔진 = **`mlx_lm.server`** | prefill 2.2~2.5배·캐시 기본값 4.9배(§16-1·2) |
+| 모델은 **MoE(A3B급)** 우선, dense는 비교군 | MoE 86 vs dense 24 tok/s·32k에서 84% 유지(§16-3) |
+| 프롬프트 캐시는 **기본값 그대로 켜 둔다** — 시스템 프롬프트 맨 앞에 가변 블록(날짜·세션 ID·헤더) 금지 | 끄면 턴당 5배(§16-2) |
+| **장비 구매는 보류 유지**(D14·D16) | 실측 전부 **128GB 데스크톱** 기준. 우리 후보는 16~24GB 노트북이고 재측정 없음 |
+| 1단계 무료 VM(§15, 2 OCPU·12GB)과 **무관** | 128k 컨텍스트·30B급은 이 한도 밖 |
+
 ## 5. 부수 확인
 - **GTA 6**: 2026-11-19 기준 PS5·Xbox Series X|S 전용, PC판·PC 클라우드 스트리밍 없음. 구형 Xbox One 18~24만+구독 / Series S 25~31만 `[벤치마크]`.
 - 보안: ARTEX 사건(한국 금융사 피격·복제 서버 1,600+) → 외부 설치 스크립트 금지·키 `.env`·로컬 바인딩.
@@ -279,6 +336,9 @@ created: 2026-11-21
 - **Oracle Always Free 회수의 실제 집행 빈도·기준 완화 여부** — 문서는 “회수할 수 있다”만 적는다. 우리가 2/12를 유지할 수 있는지 **실측 없음**(§15-1).
 - **PAYG 계정의 4/24 유지 여부** — 문서와 지원팀 회신이 **상충**. 서면 확인 전 **과금 위험** `[미확인]`(§15-1).
 - **OpenMausBot의 ARM 리눅스(헤드리스) 실행 가능성** — 배포물 없음. Electron GUI 전제라 서버용 판단은 **소스 확인 전 추정** `[미확인]`(§15-2).
+- **MLX vs llama.cpp 격차가 24GB 이하 장비에서 유지되는지** — 두 실측이 전부 **128GB 데스크톱(M5 Max·M1 Ultra)**. 우리 16~24GB 노트북에서 재측정한 값 없음 → **장비 판단에 인용 금지**(§16).
+- **프롬프트 캐시 4.9~5.0배의 재현 범위** — 9요청 **스크립트 세션 1종**(고정 assistant 메시지 반환). 실제 Claude Code·OpenCode 워크로드나 우리 하네스에서 잰 값이 아니다(§16-2).
+- **RDMA·`jaccl` 분산의 실효** — macOS 26.2 + Thunderbolt 5 + MLX 0.30.1~ 조건의 2~4대 클러스터. **장비 1대도 없는 우리 환경에서 미검증**이고, 4대분 장비값은 D14 범위 밖(§16-4).
 
 ## 파생
 - [[R-20261121-master-synthesis]] — 오늘 전체 지도(⑥축·D13·D14)

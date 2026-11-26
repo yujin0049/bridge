@@ -112,6 +112,40 @@ created: 2026-11-23
 2. **정적 호스팅은 Brotli 11 사전 압축**으로 건다(`.br` 또는 CDN). 현 데모가 **68,246 bytes · gzip 21,046** 인 것처럼, 우리 산출물은 **압축 후 크기**로 관리한다 `[확인]`.
 3. 아크릴·스모크 패널이 들어간 납품본은 **Draco 또는 무압축+Brotli**만 쓰고 **Meshopt 노멀 8bit는 쓰지 않는다**(4.5-3). 출하 전 **1:1 렌더 비교 1회**.
 
+### 4.5-5. 호스팅이 압축을 안 하면 결론이 뒤집힌다 — `model/gltf-binary`는 기본 압축 목록에 없다 (2026-11-26 09:00 크롤링)
+
+> 4.5-1의 **"Brotli를 켜면 Meshopt가 Draco를 이긴다"** 는 **호스트가 실제로 GLB를 압축해 줄 때만** 성립한다. 그 전제를 이번에 확인했다 — **우리 호스팅 후보(Cloudflare Pages)에서는 기본값으로 성립하지 않는다.** `[확인·공식+실측]`
+
+- **공식 문서:** Pages는 *"Pages will also serve Gzip and Brotli responses whenever possible"* 라고 적는다(`developers.cloudflare.com/pages/configuration/serving-pages/`). 그러나 압축 대상은 **콘텐츠 타입 목록**으로 정해지고, 그 목록(`developers.cloudflare.com/speed/optimization/content/compression/`)에 **`model/gltf-binary`가 없다**(`application/wasm`·`text/*`·`application/json` 등은 있다) `[확인·공식]`.
+- **실측 3건이 같은 말을 한다** `[확인·2차·실측]`:
+
+| 측정 | 헤더 결과 | 크기 |
+|---|---|---|
+| KeepOnFirst(2026-07-27, Pages 라이브) | `index.js` = `content-encoding: br` / **`.glb`(`model/gltf-binary`) = 없음** | 로컬 brotli: **2,926KB → 293KB(−90%)** · 1,329KB → 567KB(−57%) |
+| Gaitkit(2026-10-25, Workers) | GLB가 **어떤 Accept-Encoding에도 비압축** | 빌드에서 `.gz` 쌍 생성 + Worker가 `Content-Encoding: gzip` → **394KB → 52KB(7.6배)** · 카탈로그 **203MB → 25MB** |
+| `jcfischer/seelite` 이슈 #832(2026-10-14, pages.dev·farbetween.ch `curl -D -`) | `.glb` = `none` · `main-*.js` = `br` · `.bin`도 `none` | `_headers`에는 **압축 설정이 없다** · Compression Rules는 **프록시 존** 필요 · 타입을 `application/wasm`으로 **속이는 법은 untested·비권장** |
+
+- **함의 3개:**
+  1. **압축은 공짜가 아니다.** 그대로 두면 무압축 GLB가 전송되고, 위 표처럼 **"1.8MB 예산"이 실제로는 12.8MB**가 된다. 4.5-4의 2번 문장(*"정적 호스팅은 Brotli 11 사전 압축으로 건다(`.br` 또는 CDN)"*)은 **"CDN이 알아서 해준다"가 아니라 "직접 걸거나 계측한다"** 로 읽어야 한다.
+  2. **Meshopt vs Draco의 결론도 조건부다.** 서버 압축이 없으면 Meshopt의 "일반 압축기로 마무리" 이점이 사라지고 **자체 엔트로피 코딩인 Draco가 전송에서 유리해질 수 있다**(파일 자체는 Draco 1.74MB < Meshopt 2.63MB). 즉 **코덱 결정 전에 호스팅 압축 여부를 먼저 계측**한다.
+  3. **해법은 2가지뿐이다** — ⑴ 빌드에서 `.br`/`.gz`를 같이 만들고 **Worker·Pages Function이 `Content-Encoding`을 붙여** 내보낸다(V8 `encodeBody: 'manual'`처럼 **재압축 금지** 표시 필요) ⑵ 압축을 해 주는 다른 호스트를 고른다. **`_headers`만으로는 안 된다.**
+- **우리 규칙(F11 결정 전):** ① 배포 후 `curl -D - -H 'Accept-Encoding: br, gzip' <url>.glb` 로 **`content-encoding`을 눈으로 확인**한다 — 없으면 "Brotli 예산"은 없는 것이다 ② F11 비교표에 **3문항**을 넣는다: **`model/*` 압축 여부 / `.br` 업로드 + 헤더 설정 가능 여부 / Worker·Function 경유 가능 여부** ③ 데모 단일 HTML(현재 **68,246 bytes · gzip 21,046**)처럼 **작은 정적 파일은 문제가 아니고**, **GLB가 커지는 순간** 이 항목이 원가·체감속도를 바꾼다 `[설계]`.
+
+### 4.5-6. KTX2는 "파일"이 아니라 "GPU 메모리"를 줄이는 도구다 (Khronos 공식)
+
+- **공식 수치(Khronos `3D-Formats-Guidelines` KTX Artist Guide)** `[확인·공식]`:
+
+| 자산 | 원본(JPG/PNG) | KTX2 | 파일 | GPU 메모리 |
+|---|---|---|---|---|
+| StainedGlassLamp(Wayfair) | **13MB** / **96MB** | **10MB** / **21MB** | **81%** | **22%** |
+| Duck(Sony, 512² 1장) | 118KB / 1.5MB | **116KB** / **277KB** | **2%** | **82%** |
+
+→ **파일 크기는 거의 안 줄 수도 있다.** Khronos가 직접 *"파일 크기는 JPEG와 비슷하지만 더 클 수 있다"*, *"단일 모델 전시라면 파일 크기를 줄이는 **WEBP·JPEG가 더 나은 선택**일 수 있다"* 라고 적는다. KTX가 유리한 자리는 **다중 자산 씬(룸 플래너·게임 레벨·제품 컨피규레이터)** 이다.
+- **코덱 2종 선택 규칙** `[확인·공식]`: **ETC1S** = 단색·저변화(UI·툰)에 강하고 **복잡·채도 인접 텍스처에는 블록 아티팩트** / **UASTC** = 고대비·패킹 텍스처(**ORM·노멀·clearcoat/transmission**)용. → **우리 스모크 아크릴의 전송(transmission) 맵은 UASTC 쪽**이다. 게다가 **부드러운 그라디언트를 4×4 블록으로 자르면 경계가 눈에 띈다**(문서: UV를 4×4 격자에 맞추라) — **스모크 패널의 은은한 그라디언트가 바로 그 위험**이다 `[확인·공식 → 설계]`.
+- **용량 산수:** UASTC는 **4×4블록당 16바이트** `[확인·공식]` → **1024×1024 1장 ≈ 1MB**(65,536블록×16B), 밉맵 포함 시 약 1.33배 `[계산]`. 즉 **텍스처 1장이 우리 예산 2MB의 절반**을 먹을 수 있다.
+- **런타임(three.js):** `KTX2Loader.setTranscoderPath()` + **`.detectSupport(renderer)`** 를 반드시 호출하고 `GLTFLoader.setKTX2Loader()`로 붙인다. `detectSupport`를 빼거나 트랜스코더 파일을 안 복사하면 **텍스처가 조용히 사라진다** `[확인·공식]`.
+- **우리 판단** `[설계]`: ⑴ **1호 단일 모델·텍스처 거의 없음(절차적 지오메트리)** → **KTX2는 지금 단계의 레버가 아니다. 텍스처가 생기면 WebP 먼저.** ⑵ KTX2는 **(a) 방 플래너·컬렉션처럼 자산이 여러 개**이거나 **(b) 모바일 GPU 메모리·업로드 지연이 실제로 병목**일 때 도입한다. ⑶ 도입 시 **ETC1S 밴딩 / UASTC 용량**을 1:1 렌더로 비교하고, 4.5-3의 **"리포트 성공≠화면 성공"** 규칙을 그대로 적용한다.
+
 ## 5. 우리 적용 — 스펙에 붙는 자리 (결정 번호 신규 없음)
 
 | 우리 자리 | 이번에 고정된 것 | 태그 |
@@ -132,8 +166,9 @@ created: 2026-11-23
 5. 2020 프로파일 + 합성목재 규칙으로 **어떤 조합이 실제로 제작 가능한지**(절단·조립 한계·최소 반폭) — 1호 샘플 실측 전 미확정.
 6. **AR 룸 플레이스먼트** — 세 사례 모두 "있으면 좋다" 수준. 우리 납품 범위에 넣을지 유진 님 결정 사항.
 7. **압축 후 실측이 우리 모델에서 나온 값인지**(§4.5) — 3d-asset.com·smirnov-artur 수치는 **남의 모델**이다. 우리 1호 GLB에서 재측정 전 **"855KB" 같은 수치 인용 금지**.
-8. **Brotli 사전 압축을 정적 호스팅에 실제로 거는 방법**(`.br` 파일 + `Content-Encoding` 또는 CDN 설정) — 우리 호스팅 선택(F11) 전이면 미확인.
+8. **Brotli 사전 압축을 정적 호스팅에 실제로 거는 방법**(`.br` 파일 + `Content-Encoding` 또는 CDN 설정) — 우리 호스팅 선택(F11) 전이면 미확인. → **2026-11-26 부분 확인(§4.5-5):** Cloudflare Pages는 **`model/gltf-binary`를 기본 압축 목록에 두지 않아** `.glb`가 그대로 나간다(공식 목록 + 실측 3건). 방법은 **빌드 `.br`/`.gz` + Worker·Function `Content-Encoding`** 또는 호스트 교체. **`_headers`만으로는 불가.** 다만 **F11(호스팅) 미결**이라 우리 도메인에서의 실측은 아직 없다.
 9. **Meshopt 노멀 8bit가 우리 스모크 아크릴·유리 재질을 깨는지** — 문서상 위험만 확인. **렌더 비교 1회 전에는 확정 금지.**
+10. **KTX2를 우리 모델에 넣었을 때의 실제 전송·GPU 수치**(§4.5-6) — Khronos 예제는 **남의 자산**이다. 우리 GLB에 텍스처가 생기기 전에는 **"22%"를 우리 성능으로 인용 금지**.
 
 ## 7. 파생
 
@@ -142,3 +177,5 @@ created: 2026-11-23
 - [[M-3d-minitool]] 후보 4 — 같은 셋업으로 미니툴 제작(툴 매출 0)
 - [[M-agent-loop-graph]] N4 — Visual QA 루프는 검증 노드의 이미지판
 - `tasks/inbox/TASK-20261122-001.md`(쇼룸 v1.1) — 위 추가 4개 항목의 실행 자리, **새 태스크 발급 없음**
+- **§4.5-5 호스팅 압축 계측** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5 배포 1줄 · **F11 비교표 3문항**(새 결정 번호 없음)
+- **§4.5-6 KTX2** → 같은 절 · 텍스처 도입 시점의 선택 규칙(단일 모델은 WebP 먼저)

@@ -405,6 +405,7 @@ ReVault **1.2가 '인쇄판 뷰'와 '전면 새 모바일 버전'을 같이 낸 
 - **PDF 라벨은 캡션으로** — HTML 오버레이 라벨은 PDF 이미지에 안 들어간다 → 수량·폭·높이를 캡션에 `[확인·2차]`. 성능 목표는 **첫 3D 페이로드 2MB 안팎 + LCP 실측**(Piedra 라이브 사례 모바일 LCP 44.5초→2.0초 · 전송 14.3MB→6.0MB) `[확인·2차]`.
 - **품질 검수는 AI가 먼저, 결정은 사람이** — 렌더·캡처를 검수 서브에이전트가 훑어 「가짜로 보이는 것」만 나열하고 수정 지시는 **회차당 1건**. `@rewind02` 루프이며 [[M-agent-loop-graph]] N4의 **이미지판**(V0~V5 대체 아님) `[확인·열람 → 설계]`.
 - **배포 전에 압축을 계측한다** — Cloudflare Pages는 **`model/gltf-binary`를 기본 압축 목록에 두지 않아** `.glb`가 그대로 나간다(공식 목록 + 실측 3건: JS는 `br`, GLB는 `none`). `curl -D -`로 `content-encoding`을 확인하고, 없으면 **빌드에서 `.br`/`.gz` 생성 + Worker·Function이 `Content-Encoding`** 을 붙인다(`_headers`만으로는 불가). **F11 비교표에 3문항**(`model/*` 압축 여부 · `.br` 업로드+헤더 · Worker 경유) — [[R-3d-configurator-architecture-20261123]] §4.5-5 `[확인·공식+실측]`. 텍스처가 생길 때는 **단일 모델이면 WebP 먼저**, KTX2는 다중 자산·GPU 병목일 때(§4.5-6).
+- **스모크 아크릴은 `transmission`으로 켜는 순간 비용이 바뀐다** — 투과 재질이 하나라도 있으면 three.js는 **불투명 오브젝트를 두 번** 그려 **draw call·삼각형 2배**(패널이 화면 일부여도 동일) `[확인·공식]`. 줄이는 노브는 `renderer.transmissionResolutionScale`(기본 1, 렌더타깃 픽셀은 scale²)이고 **r172(2024-12-31)부터** 존재 — **우리 데모는 `three@0.158.0`이라 이 노브가 없다** `[확인·코드]`. ⑴ 기본은 지금처럼 **`transparent`+`opacity`** ⑵ 투과는 **패널 1~2개에만** ⑶ 켜면 `renderer.info.render`로 **전/후 draw call 표**를 납품 검수에 첨부 ⑷ 버전 업은 **전/후 스크린샷 세트**와 함께([[R-3d-configurator-architecture-20261123]] §4.5-7) `[설계]`.
 
 ### 우리 적용 — 그대로 가져오는 것 / 바꾸는 것
 

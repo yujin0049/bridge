@@ -146,6 +146,30 @@ created: 2026-11-23
 - **런타임(three.js):** `KTX2Loader.setTranscoderPath()` + **`.detectSupport(renderer)`** 를 반드시 호출하고 `GLTFLoader.setKTX2Loader()`로 붙인다. `detectSupport`를 빼거나 트랜스코더 파일을 안 복사하면 **텍스처가 조용히 사라진다** `[확인·공식]`.
 - **우리 판단** `[설계]`: ⑴ **1호 단일 모델·텍스처 거의 없음(절차적 지오메트리)** → **KTX2는 지금 단계의 레버가 아니다. 텍스처가 생기면 WebP 먼저.** ⑵ KTX2는 **(a) 방 플래너·컬렉션처럼 자산이 여러 개**이거나 **(b) 모바일 GPU 메모리·업로드 지연이 실제로 병목**일 때 도입한다. ⑶ 도입 시 **ETC1S 밴딩 / UASTC 용량**을 1:1 렌더로 비교하고, 4.5-3의 **"리포트 성공≠화면 성공"** 규칙을 그대로 적용한다.
 
+### 4.5-7. 투과(transmission)는 「예쁜 유리」가 아니라 「불투명 패스를 한 번 더」다 — `transmissionResolutionScale` (2026-11-26 21:00 크롤링)
+
+> **왜 이 절인가:** 우리 1호 SKU의 차별점이 **스모크 아크릴 상판**이다. 그 재질을 "진짜 유리처럼" 만들려면 `transmission`을 켜게 되고, 그 순간 **비용 구조가 바뀐다.** 이번에 three.js 소스·문서·이슈를 직접 열어 확인한 사실을 적는다. **F10~F13·티어·단가 무변경** — 구현 규칙만 추가.
+
+- **구조(문서·이슈 공통)** `[확인·공식]`: `MeshPhysicalMaterial`에 **`transmission > 0`인 오브젝트가 하나라도 있으면** three.js는 **불투명 오브젝트를 두 번 그린다** — ① 전송용 렌더 타깃 ② 본 렌더. 결과적으로 **draw call·삼각형 수가 2배**가 된다(큐브 2개만 있는 빈 씬에서도 동일). `donmccurdy`(three.js 메인테이너)도 *"Transmission is an exception, since there's an additional pass required **regardless of the size of the object**"* 라고 적는다 → **패널이 화면의 일부만 차지해도 비용은 전액**이다 `[확인·2차]`.
+- **공식 노부(직접 읽은 문서 원문)** `[확인·공식]`: `renderer.transmissionResolutionScale` — *"The normalized resolution scale for the transmission render target, measured in percentage of viewport dimensions. Lowering this value can result in **significant performance improvements** when using `MeshPhysicalMaterial#transmission`. **Default is 1**."* (`threejs.org/docs/pages/WebGLRenderer.html`)
+- **구현과 산수** `[확인·코드]`: r172 소스는 `transmissionRenderTarget.setSize(viewport.w × scale, viewport.h × scale)` → **픽셀 수는 scale²** 로 줄어든다. **0.5 → 1/4**, **0.33 → 약 1/9**. 예제 `webgl_materials_physical_transmission`이 GUI로 **0.01~1**을 노출한다(기본 1).
+- **버전 조건 — 우리 데모는 이 노브가 없다** `[확인·코드]`: 병합은 **PR #30018**(2024-12-09 머지) → **r172(2024-12-31)** 에 들어갔다. **r172 소스에 `this.transmissionResolutionScale = 1.0`, r158 소스에는 0건**. 우리 쇼룸 데모는 **`three@0.158.0`** → 지금 상태에서 `transmission`을 켜면 **줄일 방법 없이 2배 비용**이다.
+- **우리 데모는 지금은 안전한 경로** `[확인·우리 자산]`: `docs/showroom-3d-demo-v1.html`의 스모크·프로스트 판넬은 **`MeshPhysicalMaterial` + `transparent:true, opacity:0.46`** 이고 **`transmission` 키워드 0건** → 추가 패스 없음. 리얼리티를 위해 바꾸는 순간 비용 구조가 바뀐다.
+
+| 실측 3건 `[확인·2차·실측]` | 조건 | 결과 |
+|---|---|---|
+| three.js **PR #28423** (PoC, **미병합**·2026-10-30 갱신) | 투과 예제 + 큐브 10,000개, 불투명 패스 재렌더 → 렌더타깃 복사로 대체 | `render()` **27~28ms → 15~16ms(−42%)** |
+| discourse 46522 (2026-04-13, Bersaelor) | 같은 씬 `MeshPhysicalMaterial` → drei `MeshTransmissionMaterial` | **M1 이상 60fps 유지** · **Windows Ultra 5 135U 60→30fps** · **Raspberry Pi 5 20→2fps** |
+| three.js 이슈 #27108 (r154+) | `transmission:0.5` 데스크톱·모바일 | **fps 급락**, 복잡한 실씬에서 **모바일 크래시** 보고(수치 없음) |
+
+- **읽는 법:** **맥·데스크톱에서는 안 보이고 저전력·모바일에서만 터진다.** 우리 쇼룸은 **비로그인·폰 진입**이 기본값(§4.5-4·퍼널) → **맥에서 60fps 냈다는 것은 근거가 아니다.**
+- **우리 규칙(F10·F13 불변, 구현 규칙만)** `[설계]`:
+  1. **기본은 지금처럼 `transparent` + `opacity`.** `transmission`은 **스모크 패널 1~2개에만** 켠다(전 화면 투과 금지).
+  2. 켜기 전·후 **draw call·삼각형 수를 `renderer.info.render`로 1회 계측**해 표로 남긴다(4.5-3의 *"리포트 성공≠화면 성공"* 과 같은 규칙).
+  3. 켜려면 **r172 이상으로 올리고 `transmissionResolutionScale` 0.5 → 0.33** 순으로 내리며 **1:1 스크린샷 비교** 후 값을 고정. 올리지 못하면 1번만.
+  4. `thickness`·`ior`는 **투과를 켠 재질에만** 둔다(안 켠 재질에 남겨 두면 나중에 켜는 순간 예상 밖 비용).
+  5. **버전 업은 H1 아님**(로컬 파일 수정·빌드)이지만 **배포는 H1** — 데모는 **로컬/미리보기까지만**.
+
 ## 5. 우리 적용 — 스펙에 붙는 자리 (결정 번호 신규 없음)
 
 | 우리 자리 | 이번에 고정된 것 | 태그 |
@@ -169,6 +193,9 @@ created: 2026-11-23
 8. **Brotli 사전 압축을 정적 호스팅에 실제로 거는 방법**(`.br` 파일 + `Content-Encoding` 또는 CDN 설정) — 우리 호스팅 선택(F11) 전이면 미확인. → **2026-11-26 부분 확인(§4.5-5):** Cloudflare Pages는 **`model/gltf-binary`를 기본 압축 목록에 두지 않아** `.glb`가 그대로 나간다(공식 목록 + 실측 3건). 방법은 **빌드 `.br`/`.gz` + Worker·Function `Content-Encoding`** 또는 호스트 교체. **`_headers`만으로는 불가.** 다만 **F11(호스팅) 미결**이라 우리 도메인에서의 실측은 아직 없다.
 9. **Meshopt 노멀 8bit가 우리 스모크 아크릴·유리 재질을 깨는지** — 문서상 위험만 확인. **렌더 비교 1회 전에는 확정 금지.**
 10. **KTX2를 우리 모델에 넣었을 때의 실제 전송·GPU 수치**(§4.5-6) — Khronos 예제는 **남의 자산**이다. 우리 GLB에 텍스처가 생기기 전에는 **"22%"를 우리 성능으로 인용 금지**.
+11. **우리 폰(중급 안드로이드)에서 `transmission`의 실제 fps** — §4.5-7의 실측(M1·Ultra 5 135U·RPi5)은 **전부 남의 기기**다. 우리 데모에 투과를 켜고 **실기 1대**로 재기 전에는 "모바일에서 괜찮다"고 말하지 않는다.
+12. **r172 이상으로 올렸을 때 기존 데모의 렌더 차이** — three.js는 마이너 버전에서 재질·라이트 기본값이 변한다(r154 투과 성능 저하 사례). **업글은 전/후 스크린샷 비교 세트와 함께**만.
+13. **`transmissionResolutionScale` 0.33의 화면 열화 정도** — PR 설명은 *"minimal visual degradation"* 이상 말하지 않는다. 우리 스모크 그라디언트에서 **보이는지 안 보이는지**는 우리가 봐야 한다.
 
 ## 7. 파생
 
@@ -179,3 +206,5 @@ created: 2026-11-23
 - `tasks/inbox/TASK-20261122-001.md`(쇼룸 v1.1) — 위 추가 4개 항목의 실행 자리, **새 태스크 발급 없음**
 - **§4.5-5 호스팅 압축 계측** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5 배포 1줄 · **F11 비교표 3문항**(새 결정 번호 없음)
 - **§4.5-6 KTX2** → 같은 절 · 텍스처 도입 시점의 선택 규칙(단일 모델은 WebP 먼저)
+- **§4.5-7 투과 비용** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5에 **투과 스위치 3줄** · `three@0.158.0` 데모에 **노브가 없다**는 사실 고정(업글은 별건)
+- **§4.5-7 버전 경계** → `TASK-20261122-001`(쇼룸 v1.1)에 **새 태스크 발급 없음** · 재질 검수 항목에 "투과 전/후 draw call 표" 1줄

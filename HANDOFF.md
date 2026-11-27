@@ -842,3 +842,13 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **하지 않은 것:** 교수·원장·학과 접촉 0건, 채용 공고·직무기술서·인수인계서 작성 0건, 업무 인수 약속 0건, 인사·노무 판단 대행 0건, 원본 문서 레포 복제 0건. **외부 발송·결제·계정·설치 0건.**
 - `python3 scripts/vault_index.py --strict` → **exit 0**(노트 63 · 깨진 링크 0 · 고아 0 · raw 0).
 - **다음:** ⑴ PC 클로드 — **12월에는 착수하지 않고 `status: held`**, 2027-01-04 이후 §4-1~4-3 산출 ⑵ 유진 님 결정 3건(문의 시점 1/5 · 첫 창구 학과장 · 원장 보고 수위)은 1월에 카드로 ⑶ 09:00 티타임에서 이미 학과가 움직였는지 1줄 확인 — 움직였으면 문서 대부분 불필요.
+
+---
+
+## 2026-11-27 09:15 KST — Pickle (피클) · 09:00 크롤링 10회차 — MCP 2026-07-28 · three r187 전송 · Baymard 이탈 · 열선 절곡
+
+- **`05-raw` 판정 0건**(`raw` 0 — 열지 않았다, `promoted` 7건 무손상). **신규 노트 0** — 기존 노트 4곳 § 보강 + 모듈 3곳.
+- **수정(추가만):** `R-ai-governance-gateway-20261123` **§4.6**(MCP 스펙 2026-07-28 — 세션·`initialize` 제거, `server/discover`, MRTR, DCR 폐기 → Client ID Metadata Documents, `iss` 검증, 연 2회 릴리스·다음 2027-03-30) · `R-3d-configurator-architecture-20261123` **§4.5-8**(r187 2026-10-30 · `three.min.js` r185부터 404 · minified 모듈이 비압축 core를 끌고 옴 · gzip 162,725→194,004(+19.2%), 나이브 379,802 · WebGPU experimental) · `R-qoo10-japan-cro-20261124` **§4.7**(Baymard — 70.22%는 50개 연구 평균, 구경 제외 1위 추가 비용 40%) · `R-aluminum-acrylic-actual-20261123` **§4.9**(PLEXIGLAS 311-2 열선 절곡 — 최소 R2t·가열 폭 3~5t·꺾는 판은 캐스팅 +13%).
+- **모듈:** `M-agent-loop-graph` **§13-1**(버전 날짜 고정·세션도 `_meta`도 인증 아님·`inputRequests` 자동 응답 금지) · `M-gov-modular-furniture` **「열선 절곡」 5줄** + 3D 커스터마이저 §5 **엔진 번들 1줄** · `M-qoo10-detail` **「총액 먼저」** 절.
+- **F1~F18·D1~D24·G1~G10·B/C 티어·S 제안가·게이트 무변경.** 발주·외부 발송·결제·계정·설치 **0건**.
+- **검증:** `python3 scripts/vault_index.py --strict` → exit 0(깨진 링크 0 · 고아 0).

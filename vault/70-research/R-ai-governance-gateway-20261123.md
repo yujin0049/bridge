@@ -3,7 +3,7 @@ type: research
 status: active
 module: M-unmanned-ai
 tags: [research, ai-governance, llm-gateway, spend-control, audit-log, mcp, pii, b2b, smb, pricing, 2026]
-source: standardcompute.com/ai-governance-and-spend-control (2026-11-18 확인) · optscale.ai/blog/ai-governance-tools (2026-11-17 확인) · llmopsguide.com/articles/enterprise-ai-gateways (2026-11-18 확인) · truefoundry.com/pricing (2026-11-23 직접 확인) · developers.openai.com spend-limits · platform.claude.com workspaces
+source: standardcompute.com/ai-governance-and-spend-control (2026-11-18 확인) · optscale.ai/blog/ai-governance-tools (2026-11-17 확인) · llmopsguide.com/articles/enterprise-ai-gateways (2026-11-18 확인) · truefoundry.com/pricing (2026-11-23 직접 확인) · developers.openai.com spend-limits · platform.claude.com workspaces · modelcontextprotocol.io/specification/2026-07-28/changelog · modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices · blog.modelcontextprotocol.io/posts/mcp-release-cycle (2026-11-11)
 created: 2026-11-23
 ---
 
@@ -129,6 +129,53 @@ created: 2026-11-23
   4. **이그레스 허용목록 하나를 공유**한다 — 코드 실행(§12-3)·MCP 클라이언트 모두 같은 사설·링크로컬 차단 목록.
   5. **승인 카드는 명령·대상·범위 전문**을 보여준다(잘라내기 금지) — 이것이 5번의 "consent dialog" 요건과 같은 것이다.
 
+## 4.6 MCP 2026-07-28 — 세션을 없앴다: 6공격면 중 1개가 구조적으로 사라지고, 3개가 새로 생겼다 (2026-11-27 09:00 크롤링)
+
+> **근거:** 스펙 변경 문서 `modelcontextprotocol.io/specification/2026-07-28/changelog` 전문 · 보안 문서 `.../2026-07-28/basic/security_best_practices` · 릴리스 사이클 블로그(2026-11-11) · GitHub 릴리스(2026-07-28). 전부 **공식 1차** `[확인·공식]`.
+> **왜 이 절인가:** §4.5는 **2025-11-25 판** 보안 문서로 쓴 것이다. 그 사이 **2026-07-28 개정**이 나왔고, 그 개정이 **"세션"을 프로토콜에서 삭제**했다 → §4.5 4번(Session Hijacking)과 [[M-agent-loop-graph]] §13의 전제가 바뀐다. **§4 상품 카드·가격·티어 불변.**
+
+### 4.6-1. 메이저 변경 9개 — "상태를 없앴다"가 전부다 `[확인·공식]`
+
+| # | 변경 | 실무 의미 |
+|---|---|---|
+| 1 | **프로토콜 세션·`Mcp-Session-Id` 제거**(Streamable HTTP) | `tools/list`·`resources/list`·`prompts/list`가 **연결별로 달라지지 않는다** → 캐시 가능 |
+| 2 | **`initialize` 핸드셰이크 제거** — 요청마다 `_meta`에 `protocolVersion`·`clientCapabilities`(SHOULD: `clientInfo`) | 서버가 **연결 상태에 기대지 않는다**. 버전 불일치는 `UnsupportedProtocolVersionError` |
+| 3 | **`server/discover` 신설(MUST)** — 서버가 지원 버전·기능·신원을 공시 | 클라이언트가 **먼저 물어보고** 버전을 고른다 |
+| 4 | HTTP GET·`resources/subscribe` → **`subscriptions/listen`** 단일 스트림 | 변경 알림은 **옵트인 목록**만. `subscriptionId`로 태깅 |
+| 5 | `ping`·`logging/setLevel`·`roots/list_changed` 제거 | 로그 레벨은 **요청별 `_meta.logLevel`**. 미지정 요청에 로그를 보내면 안 된다 |
+| 6 | 실험적 **tasks가 확장으로 이동**(`io.modelcontextprotocol/tasks`) — `tasks/get`·`tasks/update`, `tasks/list` 제거 | 장기 작업은 **코어가 아니라 확장** |
+| 7 | **MRTR(Multi Round-Trip Requests)** — 서버발 요청(`roots/list`·`sampling`·`elicitation`)을 **`resultType:"input_required"` + `inputRequests`** 로 대체 | **서버가 클라이언트를 부르지 않는다.** 클라이언트가 **원 요청을 재시도**하며 `inputResponses`를 붙인다 |
+| 8 | 모든 결과에 **`resultType` 필수**(`complete`/`input_required`), 구서버는 없는 필드를 `complete`로 간주 | 하위 호환 규칙이 명시됨 |
+| 9 | **SSE 재개·재전송 제거**(`Last-Event-ID`·이벤트 ID) | 끊긴 스트림은 **요청을 새 ID로 재발행** |
+
+- **마이너 중 우리에게 유효한 것** `[확인·공식]`: ⑴ `tools/list` **결정적 순서** 권고 + **`ttlMs`·`cacheScope` 필수**(CacheableResult) → **프롬프트 캐시 적중률**에 직접 유리(§12와 같은 방향) ⑵ Streamable HTTP POST에 **`Mcp-Method`·`Mcp-Name` 헤더 필수**, 커스텀 헤더는 `x-mcp-header` ⑶ **`iss`(RFC 9207) 검증 MUST**(인가응답) ⑷ **DCR 시 `application_type` 지정** ⑸ **자격증명은 발급한 인가서버별로 키잉**, 다른 서버에 재사용 금지(SEP-2352) ⑹ OpenTelemetry `traceparent`/`tracestate`/`baggage` 전파 규약.
+- **폐기(12개월 창)** `[확인·공식]`: **Roots·Sampling·Logging**(SEP-2577 — 대안: 툴 파라미터/리소스 URI, 제공자 API 직접 연동, stderr/OTel) · **HTTP+SSE 전송** · **`includeContext`의 `thisServer`/`allServers`** · **OAuth DCR(RFC 7591)** → **Client ID Metadata Documents**.
+
+### 4.6-2. 보안 문서가 달라진 지점 — 1개 소멸, 3개 강화 `[확인·공식]`
+
+| §4.5의 공격면 | 2026-07-28 이후 |
+|---|---|
+| ④ **Session Hijacking** | **항목 자체가 사라졌다** — 세션이 없으니까. 2026-07-28 보안 문서의 링크 목록에도 `#session-hijacking`은 **2025-11-25 판에만** 있다. → **"세션을 인증으로 쓰지 않는다"는 규칙은 폐기가 아니라 이제 자동으로 지켜진다** |
+| ① **Confused Deputy** | 그대로 유효하되 **NOTE가 붙었다**: *"Dynamic Client Registration is deprecated as of protocol version 2026-07-28. The attack still applies to MCP proxy servers that support it."* → **우리 상품이 DCR을 전제로 하면 안 된다** |
+| ② **Token Passthrough** | 그대로(MUST NOT). 바뀐 것은 **토큰 발급 주체 바인딩**(SEP-2352)과 **`iss` 검증 MUST**가 명시된 것 |
+| ⑥ **OAuth URL 주입** | 그대로 + `application_type` 요구(리다이렉트 URI 충돌 방지) |
+
+- **새 리스크 3개** `[확인·공식 → 설계]`
+  1. **요청별 자기신고(`_meta.clientCapabilities`·헤더)는 "증명"이 아니다** — 상태가 없어졌으므로 **서버가 요청마다 클라이언트를 신뢰해야 하는 면적이 늘었다.** 헤더·`_meta`를 **인증 근거로 쓰지 않는다**(기존 "세션 금지"의 자리를 이 규칙이 대신한다).
+  2. **MRTR은 승인 지점을 옮긴다** — 서버발 `elicitation`이 없어지고 **`inputRequests`를 클라이언트가 보여 주고 재시도**한다. → **승인 카드는 "서버가 요청한 입력"을 그대로 보여 주는 자리**이고, **`inputRequests`를 자동 응답하지 않는다**(H1).
+  3. **서버 발급 핸들**(SEP-2567: 상태가 필요한 서버는 **추측 불가 핸들**을 툴 인자로 받는다) — 핸들도 **권한 확인 대상**이다. "핸들이 있으면 그 사용자의 것"으로 가정하지 않는다.
+
+### 4.6-3. 릴리스 주기 — 계약 검토일을 달력에 박는다 `[확인·공식]`
+
+- MCP는 **6개월 주기**로 스펙을 낸다 — **3월·9월의 마지막 화요일**. 다음 목표는 **2027-03-30**이며, 준비 안 된 제안은 **릴리스를 늦추지 않고 다음으로 미룬다** (블로그 2026-11-11).
+- **우리 운영:** 커넥터 계약([[M-agent-loop-graph]] §13)에 **`protocolVersion`을 명시**하고, **3월/9월 마지막 화요일 다음 주에 1회 재검토**를 건다. 그 전까지 **"최신 스펙"이라는 말을 계약서·상품 문서에 쓰지 않는다**(날짜로 적는다).
+
+### 4.6-4. 우리 상품에 미치는 것 — 티어·가격 불변 `[설계]`
+
+- **"MCP 툴 호출 로그" 상품의 문구를 바꾼다**: 세션이 없으므로 **"세션 기준 감사"라고 쓰면 틀린다**. → **요청 ID·`traceparent`·`clientInfo` 기준**으로 적고, **상관관계는 클라이언트가 보낸 값에 의존**한다고 단서를 붙인다.
+- **DCR을 전제로 한 온보딩 금지** — 고객이 쓰는 클라이언트가 DCR만 지원하면 **Client ID Metadata Documents 지원 여부를 먼저 확인**한다(모르면 `not_checked`).
+- **"MCP 보안 점검"의 체크리스트를 6→7개로**: ④ 세션 하이재킹을 빼고 **④' 요청별 자기신고를 인증으로 쓰지 않기**를 넣는다. 나머지 5개는 유지.
+
 ## 5. 미확인
 
 1. **국내 중소·에이전시의 지불 의사** — 견적·문의 0건. 이 노트의 상품 카드는 **가설**이다.
@@ -137,10 +184,13 @@ created: 2026-11-23
 4. **OptScale·TrueFoundry의 국내 리셀러·세금계산서 발행 구조** — 국내 결제·계약 경로 미확인.
 5. **"게이트웨이 도입 후 shadow AI 감소" 같은 효과 수치** — 벤더 주장뿐, 대조군 없음. **영업 문구 금지**.
 6. **프롬프트 미저장 감사가 국내 개인정보보호법·노동관계법상 "감사"로 충분한지** — 법률 검토 없음.
-7. **MCP 스펙 버전 차이** — 이번 회차에 읽은 보안 문서는 **2025-11-25** 판이다. 검색으로 **`/specification/2026-07-28/basic/authorization/security-considerations`** 페이지가 따로 있는 것을 봤지만 **본문 대조는 안 했다** → 다음 회차.
+7. ~~MCP 스펙 버전 차이~~ → **2026-11-27 닫음(§4.6)**: **2026-07-28 개정 본문(변경 문서·보안 문서)을 직접 대조**했다. 세션 제거·MRTR·DCR 폐기·`iss` 검증까지 반영. **남은 것: authorization/security-considerations 하위 페이지 전문**과 **schema.json 대조**.
 8. **우리 커넥터(구글·슬랙·노션·MS)의 실제 OAuth 구성** — 정적 client_id인지·per-client 동의가 있는지 **밖에서는 볼 수 없다**. 1번(Confused Deputy) 리스크 판정 불가.
 9. **MCP 게이트웨이·프록시 제품이 이 6개 항목을 실제로 구현했는지** — 벤더 자료로만 확인 가능. **PoC 전 성능·보안 보장 금지**.
-7. **[[R-onprem-llm-governance-20261123]]의 TCO와 이 상품의 결합**(온프레 설비 + 게이트웨이 계기판을 한 견적으로) — 가격 설계 전 유진 님 결정 필요.
+10. **우리 커넥터가 2026-07-28을 지원하는지** — 서버 `server/discover` 응답을 밖에서 볼 수 없다. **버전 협상 결과를 확인하기 전 "스펙 준수"라고 쓰지 않는다**.
+11. **Client ID Metadata Documents 초안 본문**(`draft-ietf-oauth-client-id-metadata-document-00`) — 링크만 확인, 본문 대조 안 함. 고객 온보딩 문서에 쓰기 전 열어야 한다.
+12. **MRTR `inputRequests`의 실제 UI 요구** — 스펙은 데이터 구조만 정한다. 승인 카드에 어떻게 매핑할지는 **우리 하네스 설계**(미구현).
+13. **[[R-onprem-llm-governance-20261123]]의 TCO와 이 상품의 결합**(온프레 설비 + 게이트웨이 계기판을 한 견적으로) — 가격 설계 전 유진 님 결정 필요.
 
 ## 6. 파생
 
@@ -148,6 +198,8 @@ created: 2026-11-23
 - [[R-onprem-llm-governance-20261123]] §0 ③·§2 ⑸(인증·쿼터·감사)와 같은 자리 — **온프레 = 설비, 게이트웨이 = 계기판**
 - [[M-agent-loop-graph]] §10 B2 — "집계만 넘긴다"의 도구판(프롬프트 본문 미저장)
 - **§4.5 MCP 구현 보안** → [[M-agent-loop-graph]] **§13 MCP 연결 보안 계약**(신설) · [[M-unmanned-ai]] 「경량 게이트웨이」에 "프록시하지 않는다" 1줄 후보
+- **§4.6 스펙 2026-07-28** → [[M-agent-loop-graph]] §13에 **버전 고정·MRTR·DCR 금지 3줄 추가**(2026-11-27) · 상품 문구는 **"세션 기준" 삭제** · **검토일 3월/9월 마지막 화요일 다음 주**
+- **§4.6-3 릴리스 주기** → 반복 작업이므로 [[M-agent-loop-graph]] 「운영 주기」에 **연 2회 스펙 재검토** 1줄 후보(이번 회차는 §13에만 적재)
 - **§4.5 6공격면** → §4 상품 카드 ⑶(툴 호출 로그)의 **범위를 좁히는 근거** — 티어·가격 불변
 - 공식 문서: `https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices`
 - [[O-pricing-2026Q4]] — **미수정**. 새 라인 발급은 유진 님 결정 사항

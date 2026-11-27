@@ -3,7 +3,7 @@ type: research
 status: active
 module: M-gov-modular-furniture
 tags: [research, 3d-configurator, parametric, modular-furniture, bom, quote-pdf, configuration-id, three-js, blender, visual-qa, 2026]
-source: modelwright.de/en/guides/furniture-configurator-implementation (2026-11-15 확인) · 3dconfigurator.dev/blog/modular-furniture-3d-configurator (2026-11-14 확인) · jpiedra.com/en/3d-kitchen-configurator-case (2026-11-15 확인) · inknalgorithm.com (2026-11-21 확인) · x.com/rewind02/status/2124835573646995461 (2026-11-23 열람) · 3d-asset.com/guides/draco-vs-meshopt-glb-compression (2026-11-05) · smirnov-artur.github.io/demo/glb-optimize · davideprati.com/blog/2026-11-16-quickly-compress-textures-and-meshes-with-ktx2
+source: modelwright.de/en/guides/furniture-configurator-implementation (2026-11-15 확인) · 3dconfigurator.dev/blog/modular-furniture-3d-configurator (2026-11-14 확인) · jpiedra.com/en/3d-kitchen-configurator-case (2026-11-15 확인) · inknalgorithm.com (2026-11-21 확인) · x.com/rewind02/status/2124835573646995461 (2026-11-23 열람) · 3d-asset.com/guides/draco-vs-meshopt-glb-compression (2026-11-05) · smirnov-artur.github.io/demo/glb-optimize · davideprati.com/blog/2026-11-16-quickly-compress-textures-and-meshes-with-ktx2 · github.com/mrdoob/three.js/releases (r187 2026-10-30) · threejs.org/manual/pages/webgpurenderer · github.com/mrdoob/three.js/wiki/Migration-Guide (2026-11-19) · cdn.jsdelivr.net/npm/three@0.187.0/build (전송 실측 2026-11-27)
 created: 2026-11-23
 ---
 
@@ -170,6 +170,44 @@ created: 2026-11-23
   4. `thickness`·`ior`는 **투과를 켠 재질에만** 둔다(안 켠 재질에 남겨 두면 나중에 켜는 순간 예상 밖 비용).
   5. **버전 업은 H1 아님**(로컬 파일 수정·빌드)이지만 **배포는 H1** — 데모는 **로컬/미리보기까지만**.
 
+### 4.5-8. 엔진 버전은 「최신」이 아니라 「전송 예산」이다 — r187 · WebGL은 유지, 업글은 +19% (2026-11-27 09:00 크롤링)
+
+> **왜 이 절인가:** §4.5-7에서 *"투과를 켜려면 r172 이상으로 올려야 한다"* 고 적었다. 그 "올린다"가 **얼마인지**를 이번에 쟀다. 결론은 **지금 올리지 않는다**이고, 올릴 때의 **비용·함정 4개**를 숫자로 남긴다. **F10~F13·F11·티어·단가 무변경.**
+
+- **현재 최신은 r187(0.187.0) — 2026-10-30 발표** `[확인·공식]`: GitHub 릴리스 API 기준 **r187 2026-10-30T08:03Z · r186 2026-09-24 · r185 2026-07-01**. (2차 블로그 일부는 "r186 9월 8일"로 적지만 **태그 공개일은 9-24**다 — 날짜가 갈리면 **GitHub 릴리스**를 쓴다.)
+- **WebGL은 죽지 않았지만 "새 기능은 안 늘어난다"** `[확인·공식]`: 공식 매뉴얼 *"WebGLRenderer is still maintained and the recommended choice for pure WebGL 2 applications. However... **there are no plans to add larger new features** to the renderer since the project's focus is now on WebGPURenderer"*, 그리고 *"we are currently investigating the possibility to add **limited node material support** to WebGLRenderer"*.
+- **WebGPU는 아직 실험 단계다 — 납품물에 쓰지 않는다** `[확인·공식]`: 같은 매뉴얼이 *"The renderer itself is still in an **experimental state**"* 라고 적는다. 구조는 매력적이다 — **WebGPU 백엔드 + WebGL 2 자동 폴백**(`forceWebGL: true`로 강제 가능), `three/webgpu`·`three/tsl` import, **비동기 초기화**(`setAnimationLoop()` 또는 `await renderer.init()`). 다만 전환하면 `ShaderMaterial`·`onBeforeCompile()`·`EffectComposer`가 **동작하지 않아** 노드 머티리얼·TSL로 다시 써야 한다 → **우리 단일 HTML 데모에는 해당 없음(현재 커스텀 셰이더 0)** 이지만, **고객 납품물의 기본 렌더러로 선택할 근거는 아직 없다**.
+- **함정 1 — `three.min.js`가 사라졌다** `[확인·실측]`: jsDelivr에서 `build/three.min.js`를 직접 조회하면 **0.185.0·0.186.0·0.187.0 모두 404**, **0.158.0은 200**(651,651 B). 우리 데모는 `<script src=".../three@0.158.0/build/three.min.js">` 한 줄이라 **버전 숫자만 올리면 즉시 깨진다**. r187에 있는 것은 `three.module.js`(658,900 B)·`three.core.js`(1,474,799 B)·**`three.module.min.js`·`three.core.min.js`**와 `three.webgpu.js`·`three.tsl.js`다.
+- **함정 2 — minified 모듈은 비압축 core를 끌고 온다** `[확인·코드]`: `three.module.min.js` 첫 줄이 `import{...}from"./three.core.js"` — **상대 경로 그대로**다. 그래서 `three.module.min.js`만 import하면 **1.47MB core.js**를 받는다. 줄이려면 import map에서 **URL 키로 `.../three.core.js` → `.../three.core.min.js`** 를 매핑해야 한다(베어 스펙디파이어 매핑만으로는 안 된다).
+
+**전송 실측 — 같은 기능을 "지금" vs "r187"로 받을 때** `[확인·실측·CDN]` (curl, jsDelivr, `Accept-Encoding: gzip`)
+
+| 구성 | 원본 바이트 | gzip 바이트 | 현재 대비 |
+|---|---|---|---|
+| **현행** `three@0.158.0/build/three.min.js` | 651,651 | **162,725** | 기준 |
+| r187 **정석** `three.module.min.js` + `three.core.min.js`(import map 리맵) | 392,177 + 422,062 = 814,239 | 89,497 + 105,507 = **194,004** | **+31,279 (+19.2%)** |
+| r187 **나이브** `three.module.min.js`만(내부 import가 core.js) | 392,177 + 1,474,799 = 1,866,976 | 89,497 + 290,344 = **379,802** | **2.33배** |
+| r187 비압축 모듈 쌍 `three.module.js` + `three.core.js` | 658,900 + 1,474,799 | 129,558 + 290,344 = **419,902** | 2.58배 |
+
+- **읽는 법 ⑴**: 최신으로 올리는 값은 **"+19%"가 맞고, 함정을 밟으면 2.3배**다. 우리 데모 HTML은 **68,246 B·gzip 21,046 B**이므로 **gzip 초기 전송 183,771 B 중 three가 162,725 B = 88.5%**다 — **+31KB는 HTML보다 큰 증가**다. 초기 페이로드 예산(§4.5-4 "2MB 안팎")에는 들어오지만, **폰 3G 체감에서는 늘어나는 쪽**이다.
+- **읽는 법 ⑵ — 투과 노브는 살아 있다** `[확인·코드]`: r187 `three.core.js`에는 `transmissionResolutionScale`이 **없고**, `three.module.js`에 **`transmissionResolutionScale = 1.0`** 으로 남아 있다(r172도 동일). 즉 **업글해도 §4.5-7의 노브 규칙은 유효**하다.
+
+**업글하면 화면이 바뀐다 — 마이그레이션 가이드에서 우리 데모에 걸리는 것** `[확인·공식]`
+
+| 버전 | 변경 | 우리 데모 영향 |
+|---|---|---|
+| r183 | `Clock` deprecated → **`Timer`**, `PostProcessing` → **`RenderPipeline`** | 우리는 **`new THREE.Clock()`을 쓴다**(타임라인 애니메이션) → **포팅 필요**. `EffectComposer`는 없음 |
+| r185 | **WebGPURenderer 프리멀티플라이드 알파** 구현 변경 | WebGPU로 갈 때만. **지금은 무관** |
+| r186 | **`PCFSoftShadowMap` 제거(WebGPURenderer 한정)**, `PCFShadowMap`이 이제 soft · `Source` → **`TextureSource`** · `Object3D.dispose()` 도입 | 우리는 **`shadowMap.enabled = true` + `THREE.PCFSoftShadowMap`을 쓴다**. r187 WebGL에서는 **상수 생존(`PCFSoftShadowMap = 2` 확인)** — 단 **WebGPU로 가면 `PCFShadowMap`으로 교체 필요**. `Source` 직접 참조 0건 |
+| r187 | PMREM이 **cube render target** 기반으로 재작성 · `CubeUVReflectionMapping` 제거 · `MeshPhysicalMaterial` **EON 러프 디퓨즈 BRDF** · `iridescenceThicknessRange` → min/max | **우리 데모가 정확히 PMREM을 쓴다** — 절차적 equirect → `PMREMGenerator.fromEquirectangular()` → `scene.environment`, `envMapIntensity` 4종. **금속(metalness 0.96) 표현이 바뀐다** → 전/후 스크린샷 **필수** |
+| r188(예고) | **`LightProbe` deprecated(조명 기여 중단)** · `AmbientLight`/`HemisphereLight`가 Standard/Physical에 **스페큘러도 더함** · **멀티바운스 AO**로 오클루전 약화 · `iblIrradiance` 제거 | 우리는 **`HemisphereLight`를 켜고 환경맵도 쓴다** → 공식 가이드대로 **fill의 `intensity`(현재 0.7)를 내려야 할 수 있음**. `LightProbe`·AO 미사용 |
+
+- **우리 규칙(구현 규칙만, 결정 번호 없음)** `[설계]`:
+  1. **v1.1은 r158 그대로 둔다.** 업글은 **별건 1회**로 하고, 그 회차에 **전송·스크린샷·프레임 3종 세트**를 함께 낸다(하나만 하면 §4.5-3의 *"리포트 성공≠화면 성공"* 재현).
+  2. 올릴 때는 **버전을 정확히 고정**(`three@0.187.0`)하고 **import map + `three.core.js` URL 리맵**을 쓴다. `three.min.js` 경로를 찾지 않는다(없다).
+  3. **WebGPURenderer는 고객 납품물 기본값으로 쓰지 않는다** — 공식이 *experimental* 이라고 적은 동안은 `forceWebGL` 테스트 대상일 뿐이다.
+  4. 업글 검수 항목: ⑴ gzip 전송(현행 162,725 B 기준) ⑵ 재질 4프리셋 전/후 캡처 ⑶ 분해·프리셋 12조합 NaN 0 ⑷ 폰 1대 프레임. **배포는 H1**(지금은 로컬/미리보기).
+
 ## 5. 우리 적용 — 스펙에 붙는 자리 (결정 번호 신규 없음)
 
 | 우리 자리 | 이번에 고정된 것 | 태그 |
@@ -196,6 +234,9 @@ created: 2026-11-23
 11. **우리 폰(중급 안드로이드)에서 `transmission`의 실제 fps** — §4.5-7의 실측(M1·Ultra 5 135U·RPi5)은 **전부 남의 기기**다. 우리 데모에 투과를 켜고 **실기 1대**로 재기 전에는 "모바일에서 괜찮다"고 말하지 않는다.
 12. **r172 이상으로 올렸을 때 기존 데모의 렌더 차이** — three.js는 마이너 버전에서 재질·라이트 기본값이 변한다(r154 투과 성능 저하 사례). **업글은 전/후 스크린샷 비교 세트와 함께**만.
 13. **`transmissionResolutionScale` 0.33의 화면 열화 정도** — PR 설명은 *"minimal visual degradation"* 이상 말하지 않는다. 우리 스모크 그라디언트에서 **보이는지 안 보이는지**는 우리가 봐야 한다.
+14. **업글 전/후 우리 폰 프레임** — §4.5-8의 전송 수치는 쟀지만 **프레임은 안 쟀다**. r158→r187에서 빨라지는지 느려지는지는 **실기 1대 측정 전 말하지 않는다**.
+15. **r188 정식 릴리스 시점·최종 변경 목록** — 마이그레이션 가이드의 `187 → 188` 절은 **예고**다. 릴리스 후 바뀔 수 있으므로 그때 다시 읽는다.
+16. **우리 데모의 `Clock`·`Source`·그림자 사용 여부** — 이번에 grep으로 확인: **`Clock` 사용 · `PCFSoftShadowMap` 사용 · `Source` 0건**. v1.1에서 더 쓰면 업글 회차에 다시 본다.
 
 ## 7. 파생
 
@@ -208,3 +249,4 @@ created: 2026-11-23
 - **§4.5-6 KTX2** → 같은 절 · 텍스처 도입 시점의 선택 규칙(단일 모델은 WebP 먼저)
 - **§4.5-7 투과 비용** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5에 **투과 스위치 3줄** · `three@0.158.0` 데모에 **노브가 없다**는 사실 고정(업글은 별건)
 - **§4.5-7 버전 경계** → `TASK-20261122-001`(쇼룸 v1.1)에 **새 태스크 발급 없음** · 재질 검수 항목에 "투과 전/후 draw call 표" 1줄
+- **§4.5-8 엔진 버전 예산** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5에 **전송 예산 1줄**(three 번들 포함) · `TASK-20261122-001` **v1.1 추가 절**에 업글 검수 4항목(새 태스크 없음) · **r158 유지**

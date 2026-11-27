@@ -3,7 +3,7 @@ type: research
 status: active
 module: M-gov-modular-furniture
 tags: [research, sourcing, aluminum-profile, 2020, acrylic, 5t, laser-cutting, korea, china, 1688, quote, bom, cost, 2026]
-source: e-ajin.com · danawa · fawooeng.com · ebuyoung.com · devicemart · smzdm.com/p/a950xr35 · 51jcwpt.com · sejinsign · akobigs · engp.co.kr · acrylmall.com · diyfor.co.kr · makers_lounge · polyvantis.com(311-1 Machining PLEXIGLAS) · acrylite.co(Solvent Cement Brief·Annealing) · tapplastics.com(IPS Weld-On 4 TDS) · weld-on.com(Weld-On 4 TDS) · multimedia.3m.com(3M VHB Structural Glazing Tape Guide)
+source: e-ajin.com · danawa · fawooeng.com · ebuyoung.com · devicemart · smzdm.com/p/a950xr35 · 51jcwpt.com · sejinsign · akobigs · engp.co.kr · acrylmall.com · diyfor.co.kr · makers_lounge · polyvantis.com(311-1 Machining PLEXIGLAS) · acrylite.co(Solvent Cement Brief·Annealing) · tapplastics.com(IPS Weld-On 4 TDS) · weld-on.com(Weld-On 4 TDS) · multimedia.3m.com(3M VHB Structural Glazing Tape Guide) · plexiglas.de(311-2 Forming PLEXIGLAS 07/24) · tianshunad.com/yakeliti-rewan-jiaogongfei (2026-11-09) · yngyykl.com · sohu.com/a/1025203613
 created: 2026-11-23
 ---
 
@@ -258,6 +258,56 @@ created: 2026-11-23
 
 - **견적 추가 질문:** *"아노다이징 후 **실링(sealing) 종류**(무실링·콜드실링·핫실링)를 알려주세요."* — 3M 에폭시 시험이 실링 종류별로 나뉘어 있고, 색상별 VHB 시험은 별도다.
 
+## 4.9 아크릴을 「꺾는」 공법 — 열선 절곡의 최소 반경과 값의 4블록 (2026-11-27 09:00 크롤링)
+
+> **근거:** **PLEXIGLAS® 「Forming PLEXIGLAS®」 311-2 (07/24)** PDF 전문 `[확인·공식]` · 중국 현장 견적 기준 3건(天舜广告 2026-11-09 · 昆明广宇 · 亚克力产业眼 2026-05-20) `[확인·2차]`.
+> **왜 이 절인가:** §4.7은 **평판을 붙이는** 방법이었다. 그런데 스켈레톤 라인·사이드 패널은 **판을 꺾어야** 한다(§4.7-5의 F14·F15). 이번에 **제조사 공식 문서**로 **최소 반경·가열 폭·재료 선택**을 고정하고, 중국 현장 기준으로 **값의 구조**를 붙였다. **발주 아님 · F1~F18·D1~D24 불변.**
+
+### 4.9-1. 공식 최소 반경은 **2×두께**, 설계는 그 위에서 `[확인·공식]`
+
+- **원문:** *"The bending radius should be at least **twice the sheet thickness**. Smaller radii cause excessive stress or even creasing on the inside."* → **5T = R10이 절대 하한**이고, 그 아래는 **주름(creas)**, 그 위에도 **응력이 남는다**.
+- **가열 폭이 반경을 만든다:** *"the required bending angle, or radius, determines the width of the heated area. Normally it should be **at least three to five times the sheet thickness**."* → **5T = 15~25mm**. 좁으면 **늘어남(두께 감소)·광학 왜곡**(Fig. 13a), 넓으면 **각도가 흐려진다**.
+- **중국 현장 기준은 더 보수적이다** `[확인·2차]`: 가공집은 **반경 ≥ 3×두께**를 말하고, **5~8T는 4~6×**를 권한다 → **우리 5T 설계값은 R20~25**(공식 하한 R10의 2~2.5배). **R10을 도면에 쓰지 않는다.**
+- **광학 경고:** *"Optical distortion at the corners is the inevitable result... **the thicker the material and the smaller the bending radius, the more pronounced**"* → **스모크 5T + R10은 가장 나쁜 조합**이다(투명도가 상품 가치인 라인).
+
+### 4.9-2. 날카로운 90°가 필요하면 "절곡"이 아니라 "홈 절곡 + 접합"이다 `[확인·공식]`
+
+- **그루브 절곡(grooved bend):** 절곡선에 **90° V홈을 미리 파고**, 가열 후 **남은 두께만** 꺾는다 → **안쪽 날카로운 모서리 + 작은 외경**. 그러나 원문이 *"This procedure **reduces the stability** of the finished part, but it can be **increased again by bonding** the grooved bend afterwards"* 라고 적는다.
+- **브레이크 절곡(break bending):** V홈을 **90°보다 크게, 잔여 두께 약 0.3mm**까지 넣고 안쪽으로 부러뜨린다(Resist 계열 제외). → **접착 테이프를 이면에 먼저 붙인다**.
+- **우리 읽기 `[설계]`:** 90° 모서리가 디자인이면 **홈 절곡 + V홈 채움 접합**(ACRIFIX 190 등)이 **한 공정이 아니라 두 공정**이다 → 견적·공정표에 **"절곡+접합" 2줄**로 적고, **강도는 접합이 회복한다는 전제로만** 쓴다.
+
+### 4.9-3. 5T를 꺾을 때 장비·순서에서 달라지는 것 `[확인·공식]`
+
+| 항목 | 원문 사실 | 우리 5T 적용 |
+|---|---|---|
+| **가열 방식** | 가열선은 **약 6mm까지**(양면 가열 전제), 가열봉은 **양면에서 약 20mm까지**, 석영관은 **50mm 이상**까지 | 5T는 **가열선 상한**이다 → **가열봉 양면**을 기본으로 견적 |
+| **가열 온도** | 재료 온도 **GS 160~175°C / XT 150~160°C**, 접촉식이 아닌 **방사 온도계**로 측정 | 중국 블로그의 "140~145/130~135°C"는 **세팅값으로 보이며 재료 온도와 다르다** → **계약서에 온도 숫자를 쓰지 않고 "제조사 기준"으로** |
+| **예열** | IR 가열 시 **약 80°C 예열**로 뒤틀림 방지, 금형·클램프 **60~80°C** | 샘플 1세트 조건으로 고정 |
+| **가열 자세** | **양면 가열이 항상 낫다**(단면은 광택·투명도 손상), 열원 접촉 금지 | 가공집에 **"양면·비접촉"** 명기 |
+| **냉각·복원** | 탄성 기억으로 **각도가 변한다** — 안쪽이 늦게 식으면 각이 작아지고 바깥이 늦으면 커진다 | 지그에서 **과각**으로 잡고 보정. **전 길이에 걸친 휨(sword effect)은 m당 수mm** → **70~80°C 예열로 감소** |
+| **절곡 후 접합** | 접합할 부품이면 **클램프 바를 60~75°C로 가열**해 크레이징 방지 | 절곡→접합 순서면 **어닐링(80°C·1h/mm)** 까지 공정표에 |
+| **냉간 절곡** | *"Cold line-bending is **not possible** with acrylic glass"*(Resist 75/100만 예외·권장 안 함) | **"차갑게 꺾기" 요구는 거절**한다 |
+
+### 4.9-4. 원판 선택 — 꺾을 판은 **캐스팅**, 값은 +13% `[확인·공식 + 확인·열람]`
+
+- 원문의 차이는 **형성 거동**이다: **GS(캐스팅, 고분자량)** 은 *"thermoelastic behavior over a **wide** range... shaping flaws can be corrected **without loss of material**"* / **XT(압출, 저분자량)** 은 *"the range... comparatively **small**... **never quite return** to their original shape on reheating... only **partly reversible**"*.
+- **값(§3 실측)**: 5T 압출 **67,000원/㎡**(197,000/장) vs 캐스팅 **75,700원/㎡**(218,000/장) → **+8,700원/㎡ (+13%)**.
+- **결론 `[설계]`:** **꺾는 부품은 캐스팅**으로 잡는다. 1200×600 1장이면 **+6,264원** — **절곡 1회 실패(판 1장 폐기 19.7~21.8만원)** 보다 싸다. **평판 상판·선반은 압출 유지**(§3 계수 그대로).
+
+### 4.9-5. 값은 「장당」이 아니라 4블록이다 — 견적에서 물을 것 `[확인·2차]`
+
+> 중국 가공집이 공개한 계산 구조(2026-11-09). **원가 산수가 아니라 "무엇을 따로 받는가"의 목록**으로만 쓴다.
+
+| 블록 | 청구 단위 | 우리가 물을 것 |
+|---|---|---|
+| ① 판재비 | 장 또는 **전개 면적** | **순소요량 기준인가, 손실 포함인가** |
+| ② 과로(過炉) 공정비 | **건·호 길이·로 1회** 기준 | **1로에 여러 개 넣으면 단가가 분산되는가** |
+| ③ 재단·손실 | 둘레·면적 비율 | **손실률을 단가에 포함했는가, 별도인가** |
+| ④ 교정·보강 | 이형·장호에서 추가 | **교정대·보강재가 총액에 중복 계산됐는가** |
+
+- **우리 견적 질문 4개(새로 추가):** ⑴ **두께·급(GS/XT)·호 수·호당 반경**을 적어 보낸다 ⑵ **한 로에 몇 개 들어가는지** ⑶ **손실률 포함/별도** ⑷ **절곡 후 어닐링 가능 여부·단가**(§4.7의 기존 질문과 같은 자리).
+- **주의:** 위 4블록은 **중국 가공집 블로그**다. 국내 가공집 견적 관행이 같다고 가정하지 않고, **같은 4항목으로 물어 형태를 확인**한다 `[확인·2차 → 설계]`.
+
 ## 5. 견적 체크리스트 (견적 요청문에 그대로 넣을 10항목)
 
 1. 품목·재질 등급(**압출 vs 캐스팅** — 캐스팅이 비싸고 절단면이 깨끗하다) · 두께 · 수량
@@ -300,6 +350,9 @@ created: 2026-11-23
 11. **국내 레이저 가공집의 어닐링 서비스 유무·단가**(§4.7-3) — 전화·견적 확인 없음. **어닐링 없이 용제 접착을 계약하지 않는다.**
 12. **구조용 실리콘(글레이징) 대안의 국내 소량 견적**(§4.7-2) — 미확인.
 13. **국내 압출 5T의 접착 강도**(§4.7-3) — 문서는 캐스팅·압출 모두 800→2,500psi 범위로 적지만, 우리 소재 실측은 없다.
+14. **국내 가공집의 열선 절곡 가능 두께·최소 반경·단가**(§4.9) — 중국 가공집은 3~25mm·최대 3m를 말하지만 **국내 견적은 0건**. → **"R20 가능"을 견적으로 받기 전 도면 확정 금지.**
+15. **국내 5T 캐스팅의 절곡 후 크레이징 발생률** — 제조사 문서는 조건만 준다. **샘플 1세트의 육안·광학 검사 결과**가 유일한 근거다.
+16. **홈 절곡 + 접합의 강도 회복량** — 원문은 *"can be increased again by bonding"* 이라고만 적는다. **수치 없음** → 구조 강도 계산에 쓰지 않는다.
 
 ## 8. 파생
 
@@ -309,3 +362,4 @@ created: 2026-11-23
 - `tasks/inbox/TASK-20261123-004.md` — 견적 체크리스트 10항목·샘플 순서
 - **§4.7 접합·가공 규격** → [[M-gov-modular-furniture]] 「패널 접합·가공 규격」 (2026-11-25 21:00). POLYVANTIS·ACRYLITE·IPS·3M 1차 문서. **F14·F15 재검토 근거 추가**(결정 아님).
 - **§4.8 아노다이징 전처리·프라이머** → [[M-gov-modular-furniture]] 「아노다이징 접합 실측」(2026-11-26 09:00). 3M 표면처리·4412N 시험보고서·아노다이징 학회 발표. **§7 미확인 10 부분 닫음** · **§4.5의 "6mm 슬롯 매립 = 밀착"을 강도 근거로 읽지 않는다**는 단서를 붙였다.
+- **§4.9 열선 절곡** → [[M-gov-modular-furniture]] 「패널 접합·가공 규격」에 **절곡 5줄**(2026-11-27). 제조사 311-2 + 중국 현장 4블록. **F14·F15는 여전히 재검토 전 SKU화 금지**(결정 아님, 근거만 추가)

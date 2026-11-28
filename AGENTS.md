@@ -14,7 +14,7 @@ This repo is a shared workspace bridged across multiple AI platforms (Grok, Chat
 4. **Never commit secrets.** No API keys, tokens, passwords, or personal data in repo files. Use environment variables or a secrets manager (1Password / Bitwarden) and reference them by name only.
 5. **Nothing destructive without explicit owner confirmation.** No force-pushes, deletions, or revocations unless the owner says so in chat.
 6. **Pace API calls.** Respect platform rate limits (GitHub: 5,000 requests/hour authenticated; 80 content-creating requests/minute). On 429, honor Retry-After or sleep until X-RateLimit-Reset, then retry with backoff.
-7. **Keep the repo private.** Connected data can flow into prompts, caches, and training-adjacent artifacts on each platform. The repo is the one place you can audit and delete.
+7. **This repo is public** (the owner switched it from private on 2026-11-28 so other AI platforms can read it; do not turn it back to private without asking). Every file and every commit is visible to anyone, so rule 4 is absolute: no secrets, no keys, no personal data — keep sensitive work in the private `yujin-db` and reference it by name only. Connected data can flow into prompts, caches, and training-adjacent artifacts on each platform, so nothing that would be harmful if quoted belongs here.
 
 ## File conventions
 

@@ -207,6 +207,41 @@ created: 2026-11-22
 
 **→ [[M-b2b-reels]] 납품 체크리스트에 「Advantage+ 확인 3줄」 추가** — ⑴ 광고주 계정에서 **Image Animation·Video Expansion·Catalog to Video 토글 상태를 캡처**해 납품 기록에 붙인다 ⑵ **실제 게재본 스크린샷으로 검수**한다(업로드 파일이 곧 게재본이 아니다) ⑶ AI 변형본을 **우리 납품물로 표기하지 않는다**(책임 소재·저작권 모두 광고주 쪽). **B 티어 단가·편수 불변, 추가 과금 없음**(검수 항목 1줄).
 
+## 4.8 Meta Marketing API로 감사한다 — 기능 이름·기본값·"끄는 자리 두 곳" (2026-11-28 21:00 크롤링)
+
+> **근거:** Meta for Developers **「Get Started with Advantage+ Creative」**(Marketing API, 예제 엔드포인트 `graph.facebook.com/v27.0`) **1차 문서 직접 열람** `[확인·공식]` · Help Center 문구를 옮긴 2차 4곳(Adlio 2026-08-31 · Mockingbird 2026-10-09 · Solo Ad Lab 2026-11-03 · Tofu Ads 2026-11-09) `[확인·2차]`. **§4.7의 미확인 9번(Help Center 원문)을 "개발자 문서"로 부분적으로 닫는다** — 이제 기준은 화면 문구가 아니라 **API 필드 이름과 기본값**이다.
+
+### 4.8-1. 감사 단위는 광고 1건의 `creative_features_spec`이다
+
+- 위치는 `degrees_of_freedom_spec.creative_features_spec.<기능명>.enroll_status` = `OPT_IN` / `OPT_OUT`. 문서 예제는 `POST /act_<AD_ACCOUNT_ID>/adcreatives`(또는 `/ads`)에 이 객체를 싣는다 `[확인·공식]`.
+- **v22.0부터 `standard_enhancements` 묶음의 opt-in·preview가 폐기**되고 **개별 기능 단위**로 바뀌었다 → **"강화 기능 한 번에 끄기"는 API로 재현되지 않는다**(화면의 All optimisations 토글과 다르다) `[확인·공식]`.
+- 최종 상태는 **`GET`으로 같은 객체를 다시 읽어** 확인한다. 응답에 `standard_enhancements`나 하위 키가 **덧붙어 보일 수 있지만 `OPT_IN`이 아니면 적용되지 않는다**(폐기 절차 중이라는 문서 주석) `[확인·공식]`.
+- ⚠️ **키가 없으면 "꺼짐"이 아니다** — 2차 정리(Adlio)는 *"적격 기능인데 키가 비어 있으면 Meta 기본값이 적용되고, 대부분 기본이 켜짐"* 이라고 적는다. → **납품 기록에는 `OPT_OUT`이 보이는 것만 "꺼짐"으로 적는다** `[확인·2차 → 설계]`.
+
+### 4.8-2. 기본값이 문서에 적힌 기능은 하나뿐이다 — `adapt_to_placement`
+
+- `adapt_to_placement`(Ads Manager 표기 **Image touch-ups**)의 설명 첫 문장이 **"Optional. Default is opt-in."** 이고 **4:5·9:16 지면이 기본 활성**이다 `[확인·공식]`. → **11-02 Image Animation과 별개로, 이 기능은 API 기본값이 켜짐으로 명시돼 있다.**
+- 나머지 기능의 기본값은 문서에 없다(2차 Mockingbird도 *"Meta는 고정 목록을 공개하지 않는다"*). 화면의 **Review defaults** 탭이 광고 1건별 기본 ON 목록을 보여준다 `[확인·2차]`.
+- **끄는 자리가 두 곳**이다 — Ad creative의 **Enhancements 단계** + **Advanced preview의 Advantage+ creative 탭**. Meta 문구: *"일부 강화는 Advanced preview에서만 끌 수 있고 Ad creative에는 보이지 않는다"* → **한 화면만 보고 "껐다"고 적으면 틀린다** `[확인·2차]`.
+
+### 4.8-3. 우리가 쓰는 7개 기능의 실제 제약 (필드명 → 화면 표기)
+
+| 필드 | 화면 표기 | 문서가 적은 제약 | 우리 소재에 |
+|---|---|---|---|
+| `image_animation` | Add animation | **이미지 광고 전용**, AI 생성 | 15초 릴스 mp4에는 해당 없음 · **정지컷 광고에만** 걸린다 |
+| `image_templates` | Add overlays | 제공한 텍스트로 오버레이(AI) | 카피가 **오버레이로 다시 읽히게** 된다 → 게재본 확인 |
+| `enhance_cta` | Enhance CTA | `customizations.text_extraction`으로 **AI가 뽑은 문구**를 CTA에 결합 | CTA 문구가 바뀔 수 있다 |
+| `text_optimizations` | Text improvements | 제공 문구를 본문·헤드라인·설명에 재배치, **AI 문구 추출 옵션** | 본문 순서·문장이 바뀐다 → 훼손 여부 검수 |
+| `text_translation` | Translate Text | 본문·헤드라인 번역, **번역문 편집 불가** | 한국어가 대상 언어인지 **문서에 없다** |
+| `translate_voiceover` | Translate voiceover | **소스 영어·대상 스페인어만**(API), 미리보기 **앞 6초**, **생성 후 편집·재생성 불가**, **영상 내 자막·오버레이는 번역 안 됨** | 한국어 보이스오버 소재는 **API 경로로 불가** |
+| `image_text_translation` | Translate image text | **Mobile Feed·Mobile Reels / 단일 이미지** | 이미지 안 한글 문구를 번역할 수 있는 지면이 한정 |
+
+- **미리보기가 되는 기능은 12개**로 문서에 열거돼 있다(`image_templates`·`image_touchups`·`video_auto_crop`·`enhance_cta`·`text_optimizations`·`image_background_gen`·`image_uncrop`·`description_automation`·`translate_voiceover`·`image_animation`·`video_filtering`·`video_uncrop`). **`text_translation`은 이 목록에 없다** → 게재 전 확인은 화면 미리보기로 `[확인·공식]`.
+- **번역 3종은 한국에서 제공되지 않는다**(2차 3곳: Tofu Ads 2026-11-09 · GEroundtable 2026-10-26 · BitByteCore 2026-10-08) — §4.7의 Help Center 인용과 **같은 방향**이고, API 문서의 **영어→스페인어 한정**과도 어긋나지 않는다 `[확인·2차]`.
+- **텍스트 생성 언어는 영·포·스**(2차 3곳 동일)인데 **API 문서 `text_optimizations`에는 언어 제한 문구가 없다** → **충돌로 남긴다**(§5 미확인 10).
+
+**→ [[M-b2b-reels]] 「Advantage+ 확인 3줄」을 4줄로 늘린다** — ⑷ **광고 1건의 `creative_features_spec`을 `GET`으로 읽어 `OPT_OUT` 목록을 납품 기록에 붙인다**(화면 캡처와 함께, 둘 중 하나만으로는 부족). **B 티어 단가·편수 불변, 추가 과금 없음.**
+
 ## 5. 미확인
 
 1. **국내(경남·부산) B2B 소재의 피로 곡선** — 표본 없음. 첫 리커링 3곳에서 4주차 CTR로만 확인 가능.
@@ -217,13 +252,14 @@ created: 2026-11-22
 6. **Motion 히트율의 국내 적용성**(§4.5) — 표본이 미국·이커머스 편중이고 `[확인·2차]`, **지출은 있지만 ROAS·매출이 없는 데이터**다. 지역 서비스업에 4.03%를 그대로 대입한 계산은 `[설계]`일 뿐 **계약 문구에 수치로 적지 않는다.**
 7. **BFCM 외 시기의 포맷 순위** — 원문도 "시즌이 다르면 달라진다"고 쓴다. 연중 상수 인용 금지.
 8. **수직별 히트율 표**(PDF 13~16쪽) — 열 배치가 추출에서 모호해 **수치를 전사하지 않았다**. 직접 페이지 이미지로 확인한 뒤에만 인용.
-9. **Meta Help Center 원문**(§4.7) — Advantage+ 각 도구의 형식·지역 제한과 "AI 광고는 일시정지 생성" 요구를 **1차 문서로 확인하지 못했다**. 계정 화면에서 토글 이름이 다를 수 있다 → **고객사 계정 확인 전 단정 금지.**
-10. **한국어 텍스트 오버레이에 대한 Meta 텍스트 재작성 적용 여부**(§4.7) — 지원 언어가 영어·포르투갈어·스페인어로 적혀 있어 **한국어는 대상 밖으로 보이나**, 이미지 내 텍스트 번역(오버레이 번역)과의 관계가 불명. **게재본 육안 확인이 유일한 검증.**
+9. **Meta Help Center 원문**(§4.7) — Advantage+ 각 도구의 형식·지역 제한과 "AI 광고는 일시정지 생성" 요구를 **1차 문서로 확인하지 못했다**. 계정 화면에서 토글 이름이 다를 수 있다 → **고객사 계정 확인 전 단정 금지.** → **2026-11-28 21:00 부분 닫음(§4.8):** Help Center **화면**은 여전히 미열람이나, **개발자 문서(Marketing API v27.0)**로 **기능 필드명 7종 · `adapt_to_placement`의 기본 opt-in 명시 · 번역 3종 제한(영→스) · 미리보기 지원 12개 · "끄는 자리 두 곳"** 을 1차로 확보했다. **화면 토글명·기본값 전량**은 계정 확인 전 단정 금지.
+10. **한국어 텍스트 오버레이에 대한 Meta 텍스트 재작성 적용 여부**(§4.7·§4.8) — 2차 문서는 생성 언어를 영어·포르투갈어·스페인어로 적는데, **API 문서 `text_optimizations`에는 언어 제한 문구가 없다** → **충돌 유지**. 이미지 내 텍스트 번역(`image_text_translation`)과의 관계도 불명. **게재본 육안 확인이 유일한 검증.**
 11. **국내 지역 서비스업에서의 봇 오염 비율**(§4.6-3) — 미국 보충제 사례의 서명을 그대로 쓸 수 있는지 국내 광고 계정 데이터 없음. **첫 리커링 고객 1곳의 GA 로그로만 확인 가능.**
 
 ## 6. 파생
 - [[M-b2b-reels]] 「제작 표준」 + 「크리에이티브 공급 리듬」 + **「소재 기대치」** 절(§4.5) — 영업 문장에서 "승자 소재" 삭제
 - **§4.6 성과 읽기** → [[M-b2b-reels]] **「성과 리포트 4필터」** 절(2026-11-28). 봇·볼륨·갱신·결제 단계. **B 티어 단가·편수 불변**
 - **§4.7 Advantage+** → [[M-b2b-reels]] **「Advantage+ 확인 3줄」**(2026-11-28). 게재본 검수는 추가 과금 없는 항목 1줄
+- **§4.8 Advantage+ API 감사** → [[M-b2b-reels]] 같은 절을 **4줄**로 확장(2026-11-28 21:00). `GET`으로 `OPT_OUT` 목록을 뽑아 납품 기록에 붙인다. **B 티어·편수 불변**
 - [[O-pricing-2026Q4]] — 배치 납품·리프레시 원가 0 (단가표는 불변). **업셀 근거는 편수뿐**
 - [[R-threads-branding-benchmark-20261121]] — "자동화는 생산에, 팔지 않는 데모" 5법칙과 같은 방향(소재 공급 > 스펙 공지)

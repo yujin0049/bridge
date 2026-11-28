@@ -3,7 +3,7 @@ type: research
 status: active
 module: M-gov-modular-furniture
 tags: [research, 3d-configurator, parametric, modular-furniture, bom, quote-pdf, configuration-id, three-js, blender, visual-qa, 2026]
-source: modelwright.de/en/guides/furniture-configurator-implementation (2026-11-15 확인) · 3dconfigurator.dev/blog/modular-furniture-3d-configurator (2026-11-14 확인) · jpiedra.com/en/3d-kitchen-configurator-case (2026-11-15 확인) · inknalgorithm.com (2026-11-21 확인) · x.com/rewind02/status/2124835573646995461 (2026-11-23 열람) · 3d-asset.com/guides/draco-vs-meshopt-glb-compression (2026-11-05) · smirnov-artur.github.io/demo/glb-optimize · davideprati.com/blog/2026-11-16-quickly-compress-textures-and-meshes-with-ktx2 · github.com/mrdoob/three.js/releases (r187 2026-10-30) · threejs.org/manual/pages/webgpurenderer · github.com/mrdoob/three.js/wiki/Migration-Guide (2026-11-19) · cdn.jsdelivr.net/npm/three@0.187.0/build (전송 실측 2026-11-27)
+source: modelwright.de/en/guides/furniture-configurator-implementation (2026-11-15 확인) · 3dconfigurator.dev/blog/modular-furniture-3d-configurator (2026-11-14 확인) · jpiedra.com/en/3d-kitchen-configurator-case (2026-11-15 확인) · inknalgorithm.com (2026-11-21 확인) · x.com/rewind02/status/2124835573646995461 (2026-11-23 열람) · 3d-asset.com/guides/draco-vs-meshopt-glb-compression (2026-11-05) · smirnov-artur.github.io/demo/glb-optimize · davideprati.com/blog/2026-11-16-quickly-compress-textures-and-meshes-with-ktx2 · github.com/mrdoob/three.js/releases (r187 2026-10-30) · threejs.org/manual/pages/webgpurenderer · github.com/mrdoob/three.js/wiki/Migration-Guide (2026-11-19) · cdn.jsdelivr.net/npm/three@0.187.0/build (전송 실측 2026-11-27) · github.com/mrdoob/three.js/pull/34585 (merged 2026-09-18, 1차 직접 열람 2026-11-28) · jonasauernhammer.com/articles/designing-vitras-flagship-configurator (2026-10-24) · hilostudiolab.com/en/lab/chair-configurator (2026-10-15) · simplio3d.com/case-studies/zdesk-office-furniture-configurator (2026-10-19) · vendry.io/case-study/design-within-reach (2026-11-10)
 created: 2026-11-23
 ---
 
@@ -208,6 +208,36 @@ created: 2026-11-23
   3. **WebGPURenderer는 고객 납품물 기본값으로 쓰지 않는다** — 공식이 *experimental* 이라고 적은 동안은 `forceWebGL` 테스트 대상일 뿐이다.
   4. 업글 검수 항목: ⑴ gzip 전송(현행 162,725 B 기준) ⑵ 재질 4프리셋 전/후 캡처 ⑶ 분해·프리셋 12조합 NaN 0 ⑷ 폰 1대 프레임. **배포는 H1**(지금은 로컬/미리보기).
 
+### 4.5-9. r187의 PMREM 재작성 — 「금속이 바뀐다」의 실체와 대가 (2026-11-28 09:00 크롤링)
+
+> **근거:** three.js PR **#34585** "PMREMGenerator: Replace the CubeUV atlas with cube render targets" — **merged 2026-09-18**, merge commit `2f804021…`, +1,375/−1,999, 111 files **1차 문서 직접 열람** `[확인·공식]`.
+
+| 항목 | 공식 측정값 | 우리 데모에 미치는 것 |
+|---|---|---|
+| **색 정확도** | Blender Cycles 대비 평균 RGB 오차 **37~82% 감소**(Royal Esplanade·Pisa·Spot1Lux·Venice Sunset 구 그리드·ACES 톤매핑) | 금속(0.96)·반사 프리셋의 **인상이 확실히 바뀐다** → 전/후 캡처 없이 납품 금지 |
+| **렌더 시간** | 30구·1080p **M1**: WebGL **3.14→2.36ms(−25%)** · WebGPU **2.68→2.26ms(−16%)** · WebGPU→WebGL 폴백 **3.48→3.38ms(−3%)** | 폰에서는 **이득이 작다**(폴백 경로). 데스크톱 WebGL에서만 의미 |
+| **PMREM 생성** | 1K HDRI **9.85→10.38ms(느려짐)** · 2K **25.12→20.03ms(빨라짐)** · WebGPU 1K **9.54→12.99ms** | 우리는 **절차적 equirect를 로드 때 1회** 생성 → **1K로 만들면 오히려 느려진다**. 생성물 캐시·해상도 선택이 더 중요해진다 |
+| **메모리·다운로드** | 사전 필터 KTX2 환경맵 512px면 **3MiB→2MiB(약 −33%)** · 총 파일 **15.09→14.10MB(−6.6%)** | 환경맵을 **KTX2로 납품**하면 §4.5-6과 합쳐 GPU 메모리 예산이 실제로 줄어든다 |
+| **번들** | WebGL 코어 gzip **88.92→87.30kB**(−1.62kB) | §4.5-8 전송 예산표에 영향 없음 |
+
+- **공짜가 아니다 — 필터링 퇴보 보고 `[확인·공식·코멘트]`:** 메인테이너 Mugen87이 macMini·iPad·안드로이드 2대·태블릿·Quest 2·윈도우 노트북에서 회귀 없음을 확인하면서 *"새 PMREM은 **텍스처 필터링이 이전보다 약간 나쁘다**(1080p 노트북에서 더 잘 보인다)"* 고 적었다. → **거친 면 반사·저해상도 화면에서 확인 항목**.
+- **→ 업글 회차 검수에 2줄 추가 `[설계]`:** ⑴ 재질 4프리셋 캡처를 **1080p 노트북 1대**에서도 본다(휘도·필터링) ⑵ 환경맵 생성 시간을 **1K/2K 둘 다** 재고, 1K가 느려지면 **생성물 캐시**로 회피. **v1.1 r158 유지 결정 불변.**
+
+## 4.6 컨피규레이터 UX — 다섯 개의 결정 (2026-11-28 09:00 크롤링)
+
+> **근거:** Vitra 플래그십 컨피규레이터 리디자인(디자이너 Jonas Auernhammer, 2026-10-24) `[확인·열람]` · Hilo Studio 의자 컨피규레이터(2026-10-15) `[확인·열람]` · Simplio3D Zdesk 사례(2026-10-19) `[확인·2차·벤더]` · Design Within Reach 디지털 쇼룸(Vendry 수록, 2026-11-10) `[확인·2차·벤더]`.
+
+| 결정 | 두 갈래 | 우리 쪽 선택 기준 `[설계]` |
+|---|---|---|
+| **① 단계 vs 서브레이어** | Vitra는 **단계별을 버리고 서브레이어**를 택했다(*"step-by-step은 조합 시도가 너무 오래 걸린다"*). Hilo는 **한 화면 한 결정**을 택했다(카메라가 해당 부품으로 이동) | **비교가 핵심이면 서브레이어**(패널·색·치수 조합 시험) · **처음 보는 사람·의존이 강한 옵션이면 단계별**. 우리 1호는 **옵션 4개(F10)** 라 **서브레이어 + 우측 패널**이 맞다 |
+| **② 선택 전에 보여준다** | Vitra 이전 버전의 최대 불만: *"각 옵션을 적용한 뒤에야 어떻게 보이는지 알 수 있었다"* → 썸네일 자동 생성 파이프라인 | 우리 아크릴 색 4종·프리셋 12조합은 **적용 전 썸네일** 필수(없으면 사용자는 한 조합만 보고 이탈) |
+| **③ 빈 화면을 주지 않는다** | Hilo·Vitra 모두 **프리셋/추천 구성**을 시작점으로 | 우리 12조합 중 **3개를 "추천"**으로 노출(0원 작업) |
+| **④ 값 옆에 리드타임** | Vitra: 고객이 **배송 시간을 중시**한다는 걸 이전 데이터로 알고 **가격 옆에 배치**, 선택이 리드타임을 바꾸면 표시(DWR도 같다) | 우리 1호는 **서랍·도어 수·색이 제작 기간을 바꾼다** → 가격 옆 **"제작 ○일"**을 같이 계산. **F13 PDF에도 같은 숫자** |
+| **⑤ 끝은 폼이 아니라 물건** | Hilo: 마지막에 **일련번호·이름표**("designed by you") + **IKEA 효과**로 내 것 느낌 → "설정 보내기"가 리드가 된다 · AR은 서버가 그 자리에서 **glTF(Android)+USDZ(iPhone)** 생성 | 우리는 `Configuration ID`(§3)와 **같은 결** → **이름·번호를 붙이는 것만으로 전환 동기가 생긴다**. AR은 **결정 사항(F13 밖)** |
+
+- **접근성·휘발성 주의 `[설계]`:** Vitra 사례에서 **모바일 3D 공간이 좁아** 선택지가 가려지는 문제가 명시됐다 → 우리 모바일 뷰 스펙([[M-gov-modular-furniture]] 「모바일 뷰어」)에서 **옵션 패널이 캔버스를 덮지 않는지**를 검수 항목으로 넣는다.
+- **하지 않는 것:** 이 UX 규칙을 **결정 번호(F10~F13) 변경**으로 해석하지 않는다. 옵션 범위·가격·티어는 그대로다.
+
 ## 5. 우리 적용 — 스펙에 붙는 자리 (결정 번호 신규 없음)
 
 | 우리 자리 | 이번에 고정된 것 | 태그 |
@@ -237,6 +267,9 @@ created: 2026-11-23
 14. **업글 전/후 우리 폰 프레임** — §4.5-8의 전송 수치는 쟀지만 **프레임은 안 쟀다**. r158→r187에서 빨라지는지 느려지는지는 **실기 1대 측정 전 말하지 않는다**.
 15. **r188 정식 릴리스 시점·최종 변경 목록** — 마이그레이션 가이드의 `187 → 188` 절은 **예고**다. 릴리스 후 바뀔 수 있으므로 그때 다시 읽는다.
 16. **우리 데모의 `Clock`·`Source`·그림자 사용 여부** — 이번에 grep으로 확인: **`Clock` 사용 · `PCFSoftShadowMap` 사용 · `Source` 0건**. v1.1에서 더 쓰면 업글 회차에 다시 본다.
+17. **r187 PMREM의 필터링 퇴보가 우리 장면에서 보이는지**(§4.5-9) — 메인테이너가 *"약간 나쁘다·1080p에서 더 보인다"* 고만 적었다. **우리 금속·스모크 장면에서 재현 전에는 인용도, 무시도 금지.**
+18. **컨피규레이터 UX 5결정의 전환 효과 크기**(§4.6) — Vitra·Hilo는 **사례 글**이고 A/B 수치가 없다. DWR의 *"+300%"* 는 **벤더 사례 페이지 값**이다 → **우리 고객에게 기대치로 약속 금지.**
+19. **일본·한국어 UI에서 서브레이어 방식의 실제 사용성** — 사례 3건 모두 영어·유럽어 UI. 한글 라벨 길이(패널 폭) 검증 없음.
 
 ## 7. 파생
 
@@ -250,3 +283,5 @@ created: 2026-11-23
 - **§4.5-7 투과 비용** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5에 **투과 스위치 3줄** · `three@0.158.0` 데모에 **노브가 없다**는 사실 고정(업글은 별건)
 - **§4.5-7 버전 경계** → `TASK-20261122-001`(쇼룸 v1.1)에 **새 태스크 발급 없음** · 재질 검수 항목에 "투과 전/후 draw call 표" 1줄
 - **§4.5-8 엔진 버전 예산** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5에 **전송 예산 1줄**(three 번들 포함) · `TASK-20261122-001` **v1.1 추가 절**에 업글 검수 4항목(새 태스크 없음) · **r158 유지**
+- **§4.5-9 r187 PMREM** → `TASK-20261122-001` 업글 회차 검수에 **2줄 추가**(1080p 노트북 캡처·1K/2K 생성 시간) · [[M-gov-modular-furniture]] §5에 1줄. **버전 결정 불변**
+- **§4.6 컨피규레이터 UX 5결정** → [[M-gov-modular-furniture]] 「3D 커스터마이저」에 **「선택 전 썸네일·프리셋 3개·리드타임 병기」 3줄** · **F10~F13 범위·가격 불변**

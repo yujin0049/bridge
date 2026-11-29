@@ -874,3 +874,19 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **결정 무변경:** F1~F18 · D1~D24 · G1~G10 · B/C 티어 · S 제안가 · 게이트 한 줄도 바꾸지 않았다. **발주·광고 집행·외부 발송·결제·계정·설치 0건.**
 - **검증:** `python3 scripts/vault_index.py --strict` → exit 0(노트 63 · 깨진 링크 0 · 고아 0 · `05-raw` raw 0/promoted 7).
 - **다음:** ⑴ 광고주 계정이 생기면 **`GET` 응답의 `OPT_OUT` 목록을 실제로 뽑아** 4번째 줄을 채운다(미확인 9·10) ⑵ 우리 1호 GLB에서 **파츠 수·콜 수·폰 첫 프레임**을 재기 전까지 §4.7 수치는 남의 값 ⑶ 원판 등급은 **판 1장 실물 검사(측면 투광·연소)** 로 기준선을 만들고, 국내 업체 등급 표기 관행은 계속 미확인 ⑷ 24GB 기기 `iogpu.wired_limit_mb` 변경은 **유진 님 승인 사항**으로 남긴다.
+
+---
+
+## 2026-11-29 09:00 KST — Pickle (피클) · `🕷️ 사업 실전 정보 자동 크롤링` **13회차**
+
+- **`05-raw` 판정 0건**(`raw` 0 — 파일을 열지 않았다, `promoted` 7건 무손상). **신규 노트 0** — 4갈래 전부 기존 노트 § 보강 + 모듈 4곳.
+- **수정(추가만):**
+  - `R-meta-creative-supply-20261122` **§4.9 Advantage+ API 후속**(1차 out-of-cycle 문서 — 6/28 `image_animation`·`video_filtering`·`video_uncrop`, 10/19 `creative_audience_pairing`, 10/22 `is_pca_unified`, `breakdowns=dma` 폐기→`comscore_market`, 8/6 breakdown 계정별 활성화 = 미활성 시 오류 없이 빈 결과, Help Center 30/16 AI·Text improvements 기본 ON, 11/05 약관 보류) + **§4.10 BFCM 2026 실측**(Klaviyo BF +11%·AOV $138·ATC 6.6 / 41M Shopify 세션 CVR +68%인데 AOV −1% / Littledata 중위 1.4%)
+  - `R-qoo10-japan-cro-20261124` **§4.9 2026년 마지막 메가와리**(11/20 10:00~12/2, 시작 17:00→10:00, 1만엔 상한 = 5만엔 분기점, 3탄 사용기한 충돌)
+  - `R-aluminum-acrylic-actual-20261123` **§4.14 판재 삽입 조립**(H자·반구 조인트, 실리콘은 판 단계, 미러는 대전방지 PC 금지, 특수 5T 주문생산재, 값의 본체는 공임) + **§4.15 원자재 창**(LME 백워데이션 $312·2027 과잉 410kt → 견적 유효 30일) + 견적 체크 **14항목**
+  - `R-3d-configurator-architecture-20261123` **§4.8 AR 조건**(model-viewer 4.4.0 `ios-src` 없이 iOS 서드파티 Quick Look, iOS WebGL 누수 수정, JS 지연 시 Lighthouse 100)
+  - `R-local-ai-stack` **§19 로컬 스택**(MLX 최신 배포 0.32.5·0.33.0은 범프만 / int8 #4802 main 병합 미배포 / ComfyUI Tripo Smart UV·UltraTex / Comfy Desktop 1.2 앱 6종)
+- **모듈:** `M-b2b-reels` 「성과 리포트 **5필터**」+「Advantage+ 확인 **감사 6항목 표**」+ 「제작 표준」 Comfy Desktop 1줄 · `M-gov-modular-furniture` 「레퍼런스 **⑥⑦**」+「**판재 삽입 조립** 4줄」+ 견적 유효 30일 · `M-qoo10-detail` 메가와리 2줄 · `M-agent-loop-graph` **§15 Skills over MCP**(규칙 4줄)
+- **결정 무변경:** F1~F18 · D1~D24 · G1~G10 · B/C 티어 · S 제안가 · 게이트 한 줄도 바꾸지 않았다. **발주·광고 집행·외부 발송·결제·계정·설치 0건.**
+- **검증:** `python3 scripts/vault_index.py --strict` → exit 0(노트 63 · 깨진 링크 0 · 고아 0 · `05-raw` raw 0/promoted 7).
+- **다음:** ⑴ 광고주 계정이 생기면 **`GET`으로 `OPT_OUT` 목록·`creative_audience_pairing`·`is_pca_unified` 실제 값**을 뽑아 6항목 표를 채운다 ⑵ **`video_filtering` 색 변화·`video_uncrop` 프레임**은 게재본 육안 전 단정 금지 ⑶ 1호 샘플에서 **H자·반구 조인트 단가·특수 5T 리드타임**을 견적으로 받는다 ⑷ 우리 MCP 서버 중 **스킬 제공 서버가 있는지** 분기 점검 때 확인(없으면 `not_checked`).

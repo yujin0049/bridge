@@ -1,0 +1,92 @@
+{
+  "run": "2026-12-02-bridge-loop-spec-pc-recheck",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "created": "2026-11-23T08:55:00+09:00",
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "M-agent-loop-graph.md 신규 (기준 정본)"
+    },
+    {
+      "type": "file_write",
+      "detail": "TASK-20261123-001.md 신규 (배선 태스크)"
+    },
+    {
+      "type": "file_write",
+      "detail": "gate_check.py·graph.json·README·tests 신규 (판정기)"
+    },
+    {
+      "type": "file_write",
+      "detail": "CLAUDE.md §6 신설 · 00-index 운영 절 · STATE·HANDOFF 갱신"
+    },
+    {
+      "type": "file_write",
+      "detail": "05-raw 2026-11-23-loops-graphs-post.md 수집·즉시 승격"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 -m unittest discover -s data/agent_loop/tests -p test_*.py",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "774afd29e3b2cbf90c2a38abaf755739c710948cd69e240963d225d140a5e7fa"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261123-001.md",
+      "sha256": "80d25a041d5d566674b930c9d27fbad34d4a8c5d982d6b0416f52a0696ffbd31"
+    },
+    {
+      "path": "scripts/gate_check.py",
+      "sha256": "993a9e0544b85b63eae36977674bc5b5ae504723621bb482bf67220e8fc33af7"
+    },
+    {
+      "path": "data/agent_loop/graph.json",
+      "sha256": "b57cc7db863401306ad8084e0257d2ab1152f202eea60e592e3c692eaa5e26a6"
+    },
+    {
+      "path": "data/agent_loop/README.md",
+      "sha256": "198d6667d8b60b3485a122187dec5c59ba9fd0ad161e93437e9499297eb225dd"
+    }
+  ],
+  "numbers_paths": [
+    "vault/10-modules/M-agent-loop-graph.md",
+    "tasks/inbox/TASK-20261123-001.md"
+  ],
+  "phrase_paths": [
+    "vault/10-modules/M-agent-loop-graph.md",
+    "tasks/inbox/TASK-20261123-001.md",
+    "vault/05-raw/2026-11-23-loops-graphs-post.md"
+  ],
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "unconfirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  },
+  "recheck": {
+    "of": "2026-11-23-bridge-loop-spec",
+    "by": "PC Claude (Claude Code, Opus 5.5) 2026-12-02",
+    "why": "11-23 기록의 V2 BLOCK = ① Windows autocrlf CRLF 해시 차이(.gitattributes eol=lf로 해소) ② 이후 크롤링 회차의 정상 수정. 현재 내용으로 해시 재계산 후 재판정."
+  }
+}

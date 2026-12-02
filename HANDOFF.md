@@ -981,3 +981,15 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **결정 무변경:** F1~F18 · D1~D24 · G1~G10 · B/C 티어 · S 제안가 · 게이트 한 줄도 바꾸지 않았다. **발주·광고 집행·외부 발송·결제·계정·설치 0건.**
 - **검증:** `python3 scripts/vault_index.py --strict` → exit 0(노트 63 · 깨진 링크 0 · 고아 0 · `05-raw` raw 0/promoted 7).
 - **다음:** ⑴ **12월 첫 주 Adobe 실적**(12/08 화 예상)으로 **−3.5% 가설** 검증 ⑵ **LME 12/02 확정가**(다음 회차)와 **加工費가 190에서 유지되는지** ⑶ 12월 중순 이전 발주 확정 여부(가동률 하락 전) ⑷ 메가와리 정산일(12/07·12/14 수)에 **§4.11 3단계 실물 대조** ⑸ Dune Weaver 문법을 **1호 샘플 `steps.json`에 `adds[]`로** 반영.
+---
+
+## 2026-12-02 — PC Claude (Claude Code, Claude Opus 5.5)
+
+- inbox 15건 일괄 처리. 결과표: `tasks/261202_처리결과.md`.
+- done 이동: `TASK-20261123-004`, `TASK-20261123-006`. 부분 처리(inbox 유지·머리에 처리 기록 줄): `23-001`·`23-003`·`22-002`(Stage 1)·`21-003`(1차 중간 보고).
+- **Windows 주의:** 회사컴 `core.autocrlf=true` 때문에 sha256이 어긋나 V2가 BLOCK됐다. `.gitattributes`(`* text=auto eol=lf`)를 넣고 작업 트리를 LF로 바꿨다(내용 변화 0). `gate_check.py`는 `PYTHONUTF8=1`을 켜고 돌린다(안 켜면 cp949 UnicodeEncodeError).
+- 회사컴에는 ffmpeg가 없어 코드 모션 전체 렌더는 맥에서 한다.
+- `22-001`·`23-005`의 원본 `docs/showroom-3d-demo-v1.html`은 레포에 없다 → 피클이 올려야 진행할 수 있다.
+- `26-001`은 학교 일이라 bridge 범위 밖(대장 몫).
+- 공개 레포 주의: `R-20261121-master-synthesis.md`에 사적인 개인의 실명이 있다. 핸들로 줄이는 것을 권고한다(손대지 않음).
+- 외부 발송·설치·결제·push 0건. 로컬 커밋만 했다.

@@ -1,0 +1,82 @@
+{
+  "run": "2026-12-02-code-motion-pc-01",
+  "loop": "code-motion",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "data/code_motion/validate_spec.py 신설(표준 라이브러리, exit 0/4). 업로드·공개·설치 없음"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python data/code_motion/render_pillow.py data/code_motion/specs/demo-6plus1.json --dry-run",
+      "exit": 0
+    },
+    {
+      "cmd": "python data/code_motion/render_pillow.py data/code_motion/specs/demo-6plus1.json --lint",
+      "exit": 0
+    },
+    {
+      "cmd": "python data/code_motion/validate_spec.py data/code_motion/specs/demo-6plus1.json",
+      "exit": 0
+    },
+    {
+      "cmd": "python scripts/vault_index.py --strict",
+      "exit": 0
+    }
+  ],
+  "negative_tests": [
+    {
+      "cmd": "python data/code_motion/validate_spec.py <bad.json: kind zzz · badge source 공란 · duration 99>",
+      "exit": 4,
+      "expect": "3건 차단",
+      "ok": true
+    }
+  ],
+  "blocked": [
+    {
+      "cmd": "python data/code_motion/render_pillow.py data/code_motion/specs/demo-6plus1.json --out <tmp>/cm.mp4",
+      "exit": 2,
+      "error": "ffmpeg를 찾지 못했습니다. FFMPEG_BIN=<경로> 로 지정하세요.",
+      "why": "회사컴 ffmpeg 설치 금지(TASK §2-3) — 전체 렌더·--sheet는 맥/승인 뒤"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "data/code_motion/validate_spec.py",
+      "sha256": "04f4f0fbfea3f581d1fa854e66bbe87ea3a6930ba822de5d2c13f35c9c332f9a"
+    },
+    {
+      "path": "data/code_motion/specs/demo-6plus1.json",
+      "sha256": "9617d5882f508ae4d3ed22afdf9ef350c1b2b12aeb87cd1c8aa7ea2ce81195ad"
+    },
+    {
+      "path": "data/code_motion/render_pillow.py",
+      "sha256": "8344c20fa6560a25150b2ba3df126a96b77f159669ef629a2c9f1408d40fb774"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [
+    "data/code_motion/specs/demo-6plus1.json"
+  ],
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "unconfirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

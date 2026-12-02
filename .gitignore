@@ -10,3 +10,7 @@ __pycache__/
 
 # 코드 모션 렌더 결과물 — mp4·중간 PNG는 커밋하지 않는다(증거 시트는 data/code_motion/evidence/)
 data/code_motion/out/
+
+# 2026-12-02 덮어쓰기 전 백업(.bak)은 로컬에만
+*.bak
+tasks/_archive/

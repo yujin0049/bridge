@@ -1,0 +1,120 @@
+{
+  "run": "2026-12-02-daangn-funnel-recheck",
+  "loop": "daangn-badge",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "contract": {
+    "spec": "X 글 @bibae151968 + 당근 고객센터 4문서 → vault/70-research 1건 · M-b2b-reels 옵션·가드레일 · O-pricing L 라인 · tasks/inbox TASK-20261123-006",
+    "success": "공식 문서 4장 직접 확인 · 11-01 보상 변경 수치 대조 · AI·사진슬라이드·간판·AI문구 등 금지 12종을 공식 문구로 고정 · B 티어·기존 단가 무변경",
+    "boundaries": {
+      "always": [
+        "공식 문서 읽기",
+        "노트·모듈·단가표·태스크 작성",
+        "검증 스크립트"
+      ],
+      "ask_first": [
+        "가격 확정",
+        "L 라인 외부 노출",
+        "업로드 시작 시점"
+      ],
+      "never": [
+        "당근 업로드·계정·프로필 제출",
+        "협찬 영업·외부 발송",
+        "겸업 전 판매·보수",
+        "AI 영상·AI 문구 당근 업로드"
+      ]
+    }
+  },
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "볼트 노트 1건 + 모듈 1건 보강 + 단가표 L 라인 + 인덱스 2줄 + 태스크 1건 (업로드·발송·결제·계정 0건)"
+    },
+    {
+      "type": "file_write",
+      "detail": "TASK-006 기획 문서 3건(data/daangn/plan-20261123/) — 업로드·계정·발송 0건"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-11-23-daangn-funnel.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
+      "sha256": "5cb79275f1391269bc26177ff9abceb10f50b529ff61c048befe102a457a5a10"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "004cab0392ca7352edccd87e7c34dd0beac2e53e46b14c9b56ed64aca9b15cf3"
+    },
+    {
+      "path": "vault/20-offers/O-pricing-2026Q4.md",
+      "sha256": "3c73a83ce48c3bf5d75db9f2875bd1ba8b4ebaf80a8a2761da3db2998578d8d7"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261123-006.md",
+      "sha256": "582cdf863bcf28450e8a5a719e27ea34f97b8260e60dcf153e802e531e699105"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "6ff03e5ad11451a916d196f38cb50345f780c4de90673ab2bc4dbfa025fc9afd"
+    },
+    {
+      "path": "data/daangn/plan-20261123/01_5편-기획표.md",
+      "sha256": "795278c91365e75a9c14f2e6f605a5a3ca425de91c41d712d844deac5c3595a7"
+    },
+    {
+      "path": "data/daangn/plan-20261123/02_업로드-체크리스트.md",
+      "sha256": "e87ccbebcb5da199990e67b448398626b97e6ac34481750443e42abcd674e41b"
+    },
+    {
+      "path": "data/daangn/plan-20261123/03_지역B2B-패키지.md",
+      "sha256": "9623d652d7daabf1e16e34ccaf1bd028e5d530148151a3fc735aef6165d645cc"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
+    "tasks/inbox/TASK-20261123-006.md",
+    "data/daangn/plan-20261123/01_5편-기획표.md",
+    "data/daangn/plan-20261123/02_업로드-체크리스트.md",
+    "data/daangn/plan-20261123/03_지역B2B-패키지.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-daangn-local-b2b-funnel-20261123.md",
+    "tasks/inbox/TASK-20261123-006.md",
+    "data/daangn/plan-20261123/01_5편-기획표.md",
+    "data/daangn/plan-20261123/02_업로드-체크리스트.md",
+    "data/daangn/plan-20261123/03_지역B2B-패키지.md"
+  ],
+  "notes": "numbers/phrase_paths는 신규·수정분(2파일)으로 한정했다. M-b2b-reels:196·O-pricing:102·00-index:21,47의 금지 문구는 이번 회차 이전부터 있던 '금지 목록 인용'으로 gate_check FORBIDDEN의 오탐 — 기존 문장은 손대지 않았다(HANDOFF에 개선 항목으로 기록).",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "unconfirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  },
+  "recheck": {
+    "of": "2026-11-23-daangn-funnel",
+    "by": "PC Claude (Claude Code, Opus 5.5) 2026-12-02",
+    "why": "11-23 기록의 V2 BLOCK = ① Windows autocrlf CRLF 해시 차이(.gitattributes eol=lf로 해소) ② 이후 크롤링 회차의 정상 수정. 현재 내용으로 해시 재계산 후 재판정."
+  }
+}

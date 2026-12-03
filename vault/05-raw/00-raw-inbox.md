@@ -89,6 +89,8 @@ tags: [raw, umx-lab]
 | 2026-11-22 | [[2026-11-22-gnh1201-hymt2-translator]] — `Hy-MT2 1.8B Q4` 소싱 번역기 + 번역 어댑터·가드·라우터 | `https://x.com/gnh1201/status/2124144958093623383` | local-ai-translation | `promoted` | [[R-local-ai-stack]] §12 |
 | 2026-11-22 | [[2026-11-22-d5-render-archidogam-workflow]] — KPF × D5 Render 사례 + D5 3.x 워크플로·`@archidogam` 포맷 | `https://www.instagram.com/reel/DgALq70BvgG/` | render-workflow | `promoted` | [[M-gov-modular-furniture]] 「레퍼런스」 ③ + [[M-b2b-reels]] 「공급 리듬」 |
 | 2026-11-23 | [[2026-11-23-loops-graphs-post]] — 보리스 체르니 "그래프와 루프, 에이전트가 에이전트를 만든다" | `https://x.com/unjeon_auto/status/2124479435932144048` | agent-loop-graph | `promoted` | [[M-agent-loop-graph]] §0 (수집·판정·승격을 같은 시점에 — 예외를 파일에 적음) |
+| 2026-12-03 | [[2026-12-03-tadaksync-lead-magnet-and-code-automation]] — `@official_vcml` 타닥싱크 무료 툴 리드 마그넷 + MCP 대신 코드로 실행 고정 | `https://vcml.kr/tadaksync-auto` · `https://www.threads.com/@official_vcml` | lead-magnet-code-automation | `raw` | — |
+| 2026-12-03 | [[2026-12-03-inh0-choi-data-first-b2b-outreach]] — `@inh0_choi` 데이터 먼저 들고 일본 대기업 미팅 | `https://www.threads.com/@inh0_choi/post/Dge6InGkxY5` | data-first-b2b-outreach | `raw` | — |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 

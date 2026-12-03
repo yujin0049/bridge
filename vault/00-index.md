@@ -14,7 +14,19 @@ created: 2026-11-21
 - **제조업 목표**: 관공서·대학·도서관·문화재단에 하이엔드 모듈 가구를 직접 생산·납품하는 **여성기업 가구 제조사** 설립. 1차 관문은 매출이 아니라 **직접생산확인증명서 1장**(= 5,000만 원 1인 견적). 근거는 [[R-2026-gov-furniture-procurement]].
 
 ## 수집함 (1단 · 2026-11-21 신설)
-- [[00-raw-inbox]] — **`05-raw/` 원문 수집함 + 자동 위키 승격 규칙.** 유진 님이 던진 X·Threads·rednote 링크·캡처·메모를 **정제 전에** 그대로 쌓고, 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 3조건(실행 가치·근거·중복 아님)을 통과한 것만 `70-research/`·`10-modules/`로 승격한다. 상태값은 `raw` → `promoted` / `held` / `discarded`, 파일 1건 = 항목 1건(`YYYY-MM-DD-<slug>`). **2026-11-23 09:10 기준 `promoted` 7 · `raw` 0.** 승격처: [[2026-11-21-umx-lab-hangzhou-showroom]]→[[M-gov-modular-furniture]] 「레퍼런스」 ① · [[2026-11-21-alexzio00-backtest-4checks]]→[[O-pricing-2026Q4]] 「수치 검증 4문」 · [[2026-11-22-lalalalarulu-shorts-precheck]]→[[M-b2b-reels]] 「제작 표준」 · [[2026-11-22-gnh1201-hymt2-translator]]→[[R-local-ai-stack]] §12 · [[2026-11-22-d5-render-archidogam-workflow]]→[[M-gov-modular-furniture]] 「레퍼런스」 ③ + [[M-b2b-reels]] 「공급 리듬」 · [[2026-11-23-loops-graphs-post]]→[[M-agent-loop-graph]] · [[2026-11-23-unjeon-auto-code-motion]]→[[R-code-motion-pipeline-20261123]]
+- [[00-raw-inbox]] — **`05-raw/` 원문 수집함 + 자동 위키 승격 규칙.** 유진 님이 던진 X·Threads·rednote 링크·캡처·메모를 **정제 전에** 그대로 쌓고, 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 3조건(실행 가치·근거·중복 아님)을 통과한 것만 `70-research/`·`10-modules/`로 승격한다. 상태값은 `raw` → `promoted` / `held` / `discarded`, 파일 1건 = 항목 1건(`YYYY-MM-DD-<slug>`). **2026-12-03 21:10 기준 `promoted` 16 · `held` 2 · `raw` 0.** 승격처: [[2026-11-21-umx-lab-hangzhou-showroom]]→[[M-gov-modular-furniture]] 「레퍼런스」 ① · [[2026-11-21-alexzio00-backtest-4checks]]→[[O-pricing-2026Q4]] 「수치 검증 4문」 · [[2026-11-22-lalalalarulu-shorts-precheck]]→[[M-b2b-reels]] 「제작 표준」 · [[2026-11-22-gnh1201-hymt2-translator]]→[[R-local-ai-stack]] §12 · [[2026-11-22-d5-render-archidogam-workflow]]→[[M-gov-modular-furniture]] 「레퍼런스」 ③ + [[M-b2b-reels]] 「공급 리듬」 · [[2026-11-23-loops-graphs-post]]→[[M-agent-loop-graph]] · [[2026-11-23-unjeon-auto-code-motion]]→[[R-code-motion-pipeline-20261123]] · **2026-12-03 9건**(→ §6 표: [[M-qoo10-detail]] 2 · [[M-b2b-reels]] 1 · [[M-3d-minitool]] 4 · [[R-ai-agent-startups-blueprint-20261122]] 1 · **[[R-pqc-readiness-scanner-20261203]] 신설** 1)
+
+## 21회차 (2026-12-03 21:00) — **`05-raw` 11건 판정(승격 9·보류 2)** + 신규 노트 1 + 모듈·리서치 § 보강
+
+> `🕷️ 사업 실전 정보 자동 크롤링` 21회차. **`raw` 11건 전부 판정**(`promoted` 9 · `held` 2 · `discarded` 0) · **신규 노트 1**([[R-pqc-readiness-scanner-20261203]]) · **외부 발송·결제·계정·설치·배포 0건** · **F1~F18·D1~D24·G1~G10·B/C 티어·S 제안가·게이트 무변경.**
+
+- **[[R-pqc-readiness-scanner-20261203]] 신설** — PQC 무료 진단 → 세팅 대행(3트랙·10/19/30만 `[설계]`). 8사 공동성명 **2026-12-02** · NSA/CISA 경고 · **CISA "즉시 위협 아님"** · Cloudflare **ML-DSA는 AOP/COTS, 공개 WebPKI MTC는 2027 Q1** → **"빅테크 PQC 0곳"은 공개 인증서 한정** · 금지 문구 4개 → [[M-3d-minitool]] **후보 5**
+- [[M-qoo10-detail]] **「영업 준비물」(빈손 제안서 금지)** — 타겟 20~100곳 리스트 + 경쟁사 3~5곳 대조 + **무료 1컷 데모** · **「포지셔닝 2 — 0단계 부스터」**(**충돌 표시**: 일본 뷰티=숫자 유지 / 국내·저관여=숫자 최소화) · **메가와리 참가 자격 2조건**(전 분기 실적 + 취소율 10% 이하) → [[R-qoo10-japan-cro-20261124]] **§4.13**(3,000엔에서 663엔·정산 12/03)
+- [[R-ai-agent-startups-blueprint-20261122]] **§9 한국 사례 — 채널톡 ALF** — **ARR 500억·월 130만 건·해결률 64%(1년 평균)·일본 ARR 10억 엔(1/5)** · **"고도화 74~80%"는 미확인** → [[M-unmanned-ai]] 「끝난 일을 판다」
+- [[R-aluminum-acrylic-actual-20261123]] **§4.29 12/03 중국** — 长江 **22,640(−270)** · 佛山 **22,310(−350)** · **加工費 Φ120 150(+10) 3일 연속** vs 无锡 **280(−50)** · **SMM 170과 20元 격차(집계원)** · 铝棒 재고 **10월 중순 이후 첫 누적** · 원인 = **ADP·금리 + LME 임시규칙 강제 롤**
+- [[R-local-ai-stack]] **§25 Claude Code 2.1.335** — **`/claude-api harness-audit`**(옛 모델용 하네스를 diff로 제안) · **`Interrupt` 훅 · `session.stop` source/via** · `mcp add --web` → [[M-agent-loop-graph]] **§19** · 12/02 대비 **정식 릴리스 변동 없음** · **§25-4 우리 PC 로컬 LLM**(gemma3:1b 29.5 tok/s / qwen3:4b)
+- [[M-3d-minitool]] **「도구 상자」** — `awesome-design-md`(MIT·★131,830) · `lucian-uxui`(480종·★461) · `forma`(**GPL-3.0**·★2,785) · `OmniCAD-Skill`(MIT·★359·**Windows AutoCAD 전용**) · PQC 스캐너 · [[M-keyboard-desk]] **청자 투각 키캡**(시장 공백 `[미확인]`)
+- **보류 2** — 코리빙·리츠 B2B(발주 공고 0) · 고마진·저반품 플레이북(익명 사례·원칙 중복) → 재검토 조건은 각 파일 `## 판정 메모`
 
 ## 20회차 (2026-12-03 09:00) — 리서치 5곳 § 보강(신규 노트 0) + 모듈 3곳
 

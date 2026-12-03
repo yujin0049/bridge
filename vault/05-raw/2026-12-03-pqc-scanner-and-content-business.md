@@ -1,6 +1,8 @@
 ---
 type: raw
-status: raw
+status: promoted
+promoted_to: R-pqc-readiness-scanner-20261203
+promoted_at: 2026-12-03
 source: "Cloudflare CEO(@eastdakota) PQC 경고 기반 2개 트랙 MVP 제작·실측 결과 (2026-12-03)"
 module: M-3d-minitool
 tags: [raw, pqc, security-saas, cloudflare-workers, lead-gen, x-threads, business]
@@ -32,3 +34,10 @@ npx wrangler secret put IP_SALT && npx wrangler secret put ADMIN_TOKEN
 npx wrangler deploy
 ```
 - 배포 후 `downloads/pqc_x_threads_pack_20261203.md`의 `[스캐너 링크]` 치환 및 발행.
+
+## 판정 메모 (2026-12-03 21:00)
+
+- **판정: 승격** → **[[R-pqc-readiness-scanner-20261203]] 신설**(+ [[M-3d-minitool]] 후보 5). **배포·발행·도메인은 유진 님 게이트** — 이번 회차에 아무것도 배포하지 않았다.
+- **외부 근거 보강(내가 직접 확인한 것):** 8사 공동성명 **2026-12-02** · NSA/CISA/ONCD 성명 · **CISA "즉시·광범위한 위협은 아니다"** · Anthropic *"깬 것이 아니라 공백 지적"* · **Cloudflare ML-DSA는 AOP/COTS(2026-07-29)이고 공개 WebPKI MTC는 2027 Q1 목표** `[확인·1차·공식]`.
+- **반론 1개(중요):** *"빅테크 모두 ML-DSA 0곳"* 은 **공개 인증서 한정**이고, **키교환(ML-KEM 하이브리드)은 이미 배포**됐다. Cloudflare는 **오리진 구간에 ML-DSA를 이미 지원**한다 → **"빅테크는 PQC를 안 쓴다"는 틀린 문장**. 등급 A~D도 **우리 규칙**이며 업계 표준이 아니다.
+- **미확인:** 3단 견적(10/19/30만)의 시장 수용도 · 리드→전환율 · 등급 규칙의 설명 가능성 · 재스캔 주기.

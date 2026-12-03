@@ -89,12 +89,23 @@ tags: [raw, umx-lab]
 | 2026-11-22 | [[2026-11-22-gnh1201-hymt2-translator]] — `Hy-MT2 1.8B Q4` 소싱 번역기 + 번역 어댑터·가드·라우터 | `https://x.com/gnh1201/status/2124144958093623383` | local-ai-translation | `promoted` | [[R-local-ai-stack]] §12 |
 | 2026-11-22 | [[2026-11-22-d5-render-archidogam-workflow]] — KPF × D5 Render 사례 + D5 3.x 워크플로·`@archidogam` 포맷 | `https://www.instagram.com/reel/DgALq70BvgG/` | render-workflow | `promoted` | [[M-gov-modular-furniture]] 「레퍼런스」 ③ + [[M-b2b-reels]] 「공급 리듬」 |
 | 2026-11-23 | [[2026-11-23-loops-graphs-post]] — 보리스 체르니 "그래프와 루프, 에이전트가 에이전트를 만든다" | `https://x.com/unjeon_auto/status/2124479435932144048` | agent-loop-graph | `promoted` | [[M-agent-loop-graph]] §0 (수집·판정·승격을 같은 시점에 — 예외를 파일에 적음) |
-| 2026-12-03 | [[2026-12-03-tadaksync-lead-magnet-and-code-automation]] — `@official_vcml` 타닥싱크 무료 툴 리드 마그넷 + MCP 대신 코드로 실행 고정 | `https://vcml.kr/tadaksync-auto` · `https://www.threads.com/@official_vcml` | lead-magnet-code-automation | `raw` | — |
-| 2026-12-03 | [[2026-12-03-inh0-choi-data-first-b2b-outreach]] — `@inh0_choi` 데이터 먼저 들고 일본 대기업 미팅 | `https://www.threads.com/@inh0_choi/post/Dge6InGkxY5` | data-first-b2b-outreach | `raw` | — |
+| 2026-12-03 | [[2026-12-03-tadaksync-lead-magnet-and-code-automation]] — `@official_vcml` 타닥싱크 무료 툴 리드 마그넷 + MCP 대신 코드로 실행 고정 | `https://vcml.kr/tadaksync-auto` · `https://www.threads.com/@official_vcml` | lead-magnet-code-automation | `promoted` | [[M-b2b-reels]] 「제작 표준」 |
+| 2026-12-03 | [[2026-12-03-inh0-choi-data-first-b2b-outreach]] — `@inh0_choi` 데이터 먼저 들고 일본 대기업 미팅 | `https://www.threads.com/@inh0_choi/post/Dge6InGkxY5` | data-first-b2b-outreach | `promoted` | [[M-qoo10-detail]] 「영업 준비물」 |
+| 2026-12-03 | [[2026-12-03-marc-oschoi-zero-switching-cost-cro]] — `@marc_oschoi` 「0단계 부스터」 포지셔닝·3초 실증 | `https://www.threads.com/@marc_oschoi/post/DgcmBWJEqHy` | positioning-cro | `promoted` | [[M-qoo10-detail]] 「포지셔닝 2」(**충돌 표시**) |
+| 2026-12-03 | [[2026-12-03-channeltalk-alf-b2b-benchmark]] — 채널톡 ALF ARR 500억·월 130만 건·해결률 64% | `https://channel.io/kr/blog/articles/arr500-press-5ce067bc` | b2b-ai-agent | `promoted` | [[R-ai-agent-startups-blueprint-20261122]] §9 · [[M-unmanned-ai]] |
+| 2026-12-03 | [[2026-12-03-awesome-design-md]] — `VoltAgent/awesome-design-md`(MIT·★131,830) `DESIGN.md` 디자인 계약 | `https://github.com/VoltAgent/awesome-design-md` | design-md | `promoted` | [[M-3d-minitool]] 「도구 상자」 |
+| 2026-12-03 | [[2026-12-03-lucian-uxui-prompt-skill]] — `Seokwoooo/lucian-uxui` 480종 인터랙션 + CLI | `https://github.com/Seokwoooo/lucian-uxui` | ui-interaction | `promoted` | [[M-3d-minitool]] 「도구 상자」 |
+| 2026-12-03 | [[2026-12-03-pqc-scanner-and-content-business]] — PQC 준비도 무료 스캐너 MVP + X·스레드 패키지 | `https://www.anthropic.com/news/joint-statement-post-quantum-cryptography` | pqc | `promoted` | **[[R-pqc-readiness-scanner-20261203]] 신설** |
+| 2026-12-03 | [[2026-12-03-daily-business-digest]] — 하루 종합(forma·로컬 LLM·PQC·거시) | (자체 묶음) | daily-digest | `promoted` | [[M-3d-minitool]] · [[R-local-ai-stack]] §25-4 · [[R-pqc-readiness-scanner-20261203]] (항목별 표) |
+| 2026-12-03 | [[2026-12-03-afternoon-research-and-x-pipeline]] — OmniCAD-Skill · 청자 투각 키캡 · X 스킬 파이프라인 | `https://github.com/Haruhi764/OmniCAD-Skill` | cad-keycap | `promoted` | [[M-3d-minitool]] · [[M-keyboard-desk]] (항목별 표) |
+| 2026-12-03 | [[2026-12-03-high-margin-low-return-playbook]] — 고단가·저반품 자율주행 모델 | (대화 메모) | high-margin | `held` | — (사례 수치 익명·2차) |
+| 2026-12-03 | [[2026-12-03-corporate-rental-b2b-expansion]] — 기업형 임대·코리빙 B2B 3트랙 | (대화 메모) | corporate-rental | `held` | — (배경 가설·발주 공고 0) |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 
-- **2026-11-22 09:00 회차에서 5건 전부 판정 완료(`promoted` 5·`held` 0·`discarded` 0)** — 승격처는 §6 표의 마지막 열. 수치 태그·길이 구조·버전 범위·Q4_K_M 보류 지시는 5개 판정 메모에 그대로 반영했다.
+- **2026-12-03 21:00 회차 판정: `raw` 11건 전부 판정 완료 — `promoted` 9 · `held` 2 · `discarded` 0.** 승격처는 §6 표. **두 `held`의 재검토 조건은 각 파일 `## 판정 메모`에 있다**(코리빙 = 발주 공고 1건 / 고마진 = 우리 반품 실측 30건).
+- **2026-12-03 파일 단위 승격은 "문서 전체 승격"이 아니다** — `2026-12-03-daily-business-digest`·`-afternoon-research-and-x-pipeline`은 **항목별 표**가 정본이다(거시 지표·Ergo 클러스터는 `[미확인]` 보류).
+- **2026-11-22 09:00 회차 5건 판정 완료(`promoted` 5)** — 승격처는 §6 표.
 - **2026-11-23 `raw` 0건** — 새로 들어온 1건([[2026-11-23-loops-graphs-post]])은 유진 님 지시(`"ㄱㄱ사업진화"`)로 **같은 세션에서 곧바로 `promoted`** 했고, 예외 사유를 그 파일 §3에 남겼다. 다음 09:00 회차는 `raw`만 읽으므로 이 건은 다시 판정되지 않는다.
 - **옵시디언 세컨드 브레인 스레드**(`threads.com/share/_6TeUw9FT`) — 이 구조 자체의 출처. 파일로는 안 남긴다(이미 구현됨).
 

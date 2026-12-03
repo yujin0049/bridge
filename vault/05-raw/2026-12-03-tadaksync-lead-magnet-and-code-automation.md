@@ -1,6 +1,8 @@
 ---
 type: raw
-status: raw
+status: promoted
+promoted_to: M-b2b-reels
+promoted_at: 2026-12-03
 source: "Threads @official_vcml (도각쌤의 타닥클래스) — https://www.threads.com/@official_vcml (2026-12-03) · 제품 페이지 https://vcml.kr/tadaksync-auto 직접 열람"
 module: M-3d-minitool
 tags: [raw, threads, lead-magnet, free-tool, capcut, premiere, token-cost, code-automation, margin]
@@ -40,3 +42,11 @@ created: 2026-12-03
 
 ## 연결
 - 수집함 인덱스: [[00-raw-inbox]]
+
+## 판정 메모 (2026-12-03 21:00)
+
+- **판정: 승격** → [[M-b2b-reels]] 「제작 표준」 2줄(휴먼터치 = 단가 · 실행은 코드) + [[R-pqc-readiness-scanner-20261203]] §3(툴 UX 3요소 재사용). **툴 설치·구매 0건.**
+- **근거 3조건:** ⑴ 실행 가치 — B2B 릴스 **견적·공정표에 휴먼터치 시간을 명시**하는 규칙 ⑵ 근거 — **제품 페이지 직접 열람**(2026-12-03) + 원문 1차 ⑶ 중복 아님 — "휴먼터치 시간이 단가를 정한다"는 볼트에 없음([[R-code-motion-pipeline-20261123]]은 "같은 입력 → 같은 파일"만 다룸).
+- **반론 1개:** 이 계정은 **툴을 파는 사람**이라 *"1~2만 원은 풀오토로 충분"* 이 **자기 제품의 값어치를 끌어올리는 말**이다. **저단가 시장에 들어가면 우리 39/69/119만 리커링 구조와 층위가 맞지 않는다** → 문장을 우리 실측으로 재계산해 견적 산식에만 쓴다.
+- **버린 것:** **"12억 → 4만 토큰(30,000배)"** — 측정 조건·모델·기간 없음 → **인용 금지**(우리 스크립트 고정 사례는 [[R-code-motion-pipeline-20261123]]의 자체 실측으로만).
+- **원문에는 있는데 우리가 빌리지 않은 것:** 무료 툴의 게이트를 **구글 로그인**으로 둔 점 → 우리 툴은 **무로그인**이 원칙([[M-3d-minitool]])이고, 리드 수집은 `?cfg=`·견적 PDF에 붙인다(개인정보 동의 문구 필요).

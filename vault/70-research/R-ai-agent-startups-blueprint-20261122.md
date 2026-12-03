@@ -247,7 +247,16 @@ KPI: 3D 조작 완료율 ≥40% · 견적 PDF ≥10건 · 상품 C 해결률 ≥
 | 11 | Cursor 인수 후 번들 가격 변화 | 2026 Q4 가격 페이지 |
 | 12 | Paperclip 예산 강제 방식 | 저장소 코드 |
 
-## 9. 출처(요약)
+## 9. 한국 사례 — 채널톡 ALF (2026-12-03 21:00 추가)
+> 근거: [[2026-12-03-channeltalk-alf-b2b-benchmark]] · **채널톡 공식 블로그(2026-10-12)** `[확인·1차·공식]` · **전자신문·머니투데이·ZDNet·디지털데일리·서울경제(2026-12-03)** 5곳 교차 `[확인·2차·통신]`. **상품 C의 KPI·티어·게이트 불변.**
+
+- **규모(2026-12-03 기준):** 신규 투자 **300억 원**(에이티넘·키움·크래프톤) · 누적 **810억** · **ARR 500억 돌파**(2026-10 공식) · **22개국 25만 기업**(10월 블로그는 **24만 채널·월 1,000만 건 상담**) · **일본 ARR 10억 엔(전체의 약 1/5)**.
+- **AI가 끝낸 일의 양:** ALF가 **상담사 개입 없이 월평균 130만 건** 종결, **최근 1년 평균 해결률 64%**. **"고도화 고객사 74~80%"는 5곳 어디에도 없다 → `[미확인]`, 인용 금지.**
+- **무엇을 팔았나 — FAQ가 아니라 "끝난 업무"** `[확인·1차]`: 주문 조회·취소 같은 **상담사 업무를 직접 처리**. "말하는 AI"로는 인건비 절감 ROI가 안 잡히고, **완결률이 요금의 근거**가 된다 → **상품 C의 성과 보고는 "응대 건수"가 아니라 "우리 손 없이 끝난 건수×해결률"**.
+- **해결률 64%를 우리 기준선으로 쓰는 방법:** [[M-unmanned-ai]] KPI `해결률 ≥60%`는 **국내 1위 SaaS의 1년 평균(64%)과 같은 구간**이다 → **우리 목표치가 과장이 아니라는 근거**로만 쓰고, **"64% 보장"은 금지**(업종·시나리오 미공개, 자사 발표).
+- **일본 비중 1/5이 주는 신호:** 한국 SaaS가 **일본에서 ARR 10억 엔**을 만든 경로는 **기존 접점(고객 상담) 위 업셀**이다 → 우리 [[M-qoo10-detail]]·[[M-b2b-reels]](큐텐 셀러·가구 브랜드)도 **맨땅 영업이 아니라 그들이 이미 쓰는 채널 위에 1기능**을 얹는 순서가 맞다.
+
+## 10. 출처(요약)
 
 `lovable.dev/blog/series-c`·`how-lovable-agents-work-together`·`docs.lovable.dev` / `cursor.com/blog/composer-2`·arXiv 2603.24477·`joining-spacex`·SpaceX 10-Q·ACCC MN-85036 / `cognition.com/blog/series-d`·`series-e`·`dont-build-multi-agents` / `sierra.ai/blog`(2026-10-30·03-25·2025-11-05·07-15)·ZenML LLMOps DB / `manus.im/blog`(100M ARR·Context Engineering 2025-07-18)·`help.manus.im` 2.0 / BusinessWire Genspark(2026-06-17) / `github.com/browser-use/browser-use`·`browser-use.com/pricing` / `n8n.io/pricing`·`blog.n8n.io/n8n-sap` / `dify.ai/about-us`·`pricing` / `docs.coze.cn`(billing·monetize·skills store)·볼케이노 요금 공지(2026-11-04) / `legora.com` Series E(2026-10-21) / `code.claude.com/docs`(agent-sdk·costs·agent-loop)·`claude.com` Skills(2026-01-22) / TechCrunch·Reuters·Sacra·WIRED·The Verge·Wix filing / 36Kr(2026-10-10)·阿里云开发者社区(2026-10-13)·AI211(2026-10-18)·71AI(2026-11-20)·老达AI(2026-07-12) / `chriscouch.ai` Agent Pricing Tracker(2026-10-30)·`open.cx`(2026-11-12).
 

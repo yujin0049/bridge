@@ -100,9 +100,11 @@ tags: [raw, umx-lab]
 | 2026-12-03 | [[2026-12-03-afternoon-research-and-x-pipeline]] — OmniCAD-Skill · 청자 투각 키캡 · X 스킬 파이프라인 | `https://github.com/Haruhi764/OmniCAD-Skill` | cad-keycap | `promoted` | [[M-3d-minitool]] · [[M-keyboard-desk]] (항목별 표) |
 | 2026-12-03 | [[2026-12-03-high-margin-low-return-playbook]] — 고단가·저반품 자율주행 모델 | (대화 메모) | high-margin | `held` | — (사례 수치 익명·2차) |
 | 2026-12-03 | [[2026-12-03-corporate-rental-b2b-expansion]] — 기업형 임대·코리빙 B2B 3트랙 | (대화 메모) | corporate-rental | `held` | — (배경 가설·발주 공고 0) |
+| 2026-12-03 | [[2026-12-03-ai-model-doll-apparel-commerce]] — AI 가상모델 × 1688 소싱 여성의류 릴스 커머스(인형 무드) | `https://www.instagram.com/lovea.lovea.co/` · `https://lovea.store/` | apparel-commerce | `raw` | — (다음 회차 판정) |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 
+- **2026-12-03 23:2x 신규 `raw` 1건** — [[2026-12-03-ai-model-doll-apparel-commerce]](AI 가상모델 의류 커머스, 유진 님 승인). 다음 09:00 회차 판정 대상 — **신규 모듈 후보**라 ⑵ 근거(우리 실측 0) 판단이 갈릴 수 있다.
 - **2026-12-03 21:00 회차 판정: `raw` 11건 전부 판정 완료 — `promoted` 9 · `held` 2 · `discarded` 0.** 승격처는 §6 표. **두 `held`의 재검토 조건은 각 파일 `## 판정 메모`에 있다**(코리빙 = 발주 공고 1건 / 고마진 = 우리 반품 실측 30건).
 - **2026-12-03 파일 단위 승격은 "문서 전체 승격"이 아니다** — `2026-12-03-daily-business-digest`·`-afternoon-research-and-x-pipeline`은 **항목별 표**가 정본이다(거시 지표·Ergo 클러스터는 `[미확인]` 보류).
 - **2026-11-22 09:00 회차 5건 판정 완료(`promoted` 5)** — 승격처는 §6 표.

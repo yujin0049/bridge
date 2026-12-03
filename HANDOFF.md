@@ -993,3 +993,12 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - `26-001`은 학교 일이라 bridge 범위 밖(대장 몫).
 - 공개 레포 주의: `R-20261121-master-synthesis.md`에 사적인 개인의 실명이 있다. 핸들로 줄이는 것을 권고한다(손대지 않음).
 - 외부 발송·설치·결제·push 0건. 로컬 커밋만 했다.
+
+---
+
+## 2026-12-03 09:20 KST — PC Claude (Claude Code, Claude Opus 5.5)
+
+- `bridge_local_dashboard.py` 추가(유진 님 첨부 코드 + Windows 2곳 수정: git 출력 utf-8, `GIT_TERMINAL_PROMPT=0`). 127.0.0.1:8787에서 실행 중, 5분마다 `pull --ff-only`.
+- 로컬 3커밋(12-02 PC 처리분)과 원격 19회차가 갈라져 있었다 → `git rebase origin/main`. 충돌은 STATE.md·HANDOFF.md 맨 위 덧붙임 1구간씩, 양쪽 다 살림(STATE의 갱신 시각 줄은 원격 쪽).
+- 레포 공개 여부가 문서마다 다르다: `CLAUDE.md`는 private, 12-03 유진 님 지시문은 Public. **확인 전까지 push 하지 않는다.** 미푸시 커밋에 `TASK-20261126-001`(학교 일 초안, 직함만)이 있다.
+- 외부 발송·설치·결제·push 0건. `vault_index.py --strict` exit 0.

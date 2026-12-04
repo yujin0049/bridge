@@ -563,6 +563,55 @@ created: 2026-11-21
 - MLX **0.32.5**(11-25, 태그 없음) · ComfyUI **0.47.0**(12-02) · model-viewer **v4.4.0**(10-09) · three.js **r187**(10-30) · Codex **정식 0.173.0** + 알파 `0.175.0-alpha.25~27`(12-03) · llama.cpp **b12971~b12973**(nightly) — **정식 릴리스 기준 변동은 Claude Code 하나**.
 - **판단:** **설치·업그레이드는 하지 않는다**(G1·유진 님 승인 사항). 위 3개는 **"쓰게 될 때 필요한 스위치"** 로만 기록하고, **버전 고정·자동 업데이트 차단(§23-1)** 유지.
 
+## 27. 2026-12-04 21:00 창 — Qwen4-35B-A3B: 「n-gram 테이블을 SSD에 두는」 MoE가 24GB 공식을 깼다
+
+> **근거:** **HF blog 「Welcome Qwen 4: Cutting-edge intelligence on-device」(2026-12-04)** `[확인·1차·공식]` · **oMLX `v0.8.5` 릴리스 노트(2026-12-04 02:23Z, GitHub API)** `[확인·공식]` · **`mlx-community/Qwen4-35B-A3B-oQ3e-mtp`·`oQ4e-mtp` 모델카드** `[확인·공식·모델카드]` · **unsloth docs 「Qwen4 35B-A3B: How to Run Locally」** `[확인·2차·벤더]` · **llama.cpp `v1.1.1`(2026-12-04 08:21Z)** `[확인·공식]` · **Codex `rust-v0.174.0`(2026-12-04 02:05Z)** `[확인·공식]`. **설치·다운로드 0건(G1).**
+
+### 27-1. 모델 사실 — 35B/3.8B active + 20.5B PLE · Apache-2.0 · 1M 컨텍스트 `[확인·1차·공식]`
+
+- **Apache-2.0** · **256 routed experts** · **~35B 주 파라미터 / 토큰당 ~3.8B active** · **~20.5B Per-Layer n-gram Embedding(PLE)** · **총 ~56B** · **text·image·video 입력 → text** · **1M native context**.
+- **구조(원문 그대로):** text decoder가 **4층 패턴을 10번 반복** — 앞 3층은 **Gated DeltaNet**(고정 크기 메모리 갱신), 4층은 **Qwen Sparse Attention(QSA)**. QSA는 토큰을 **4개씩 묶어 key를 평균**해 indexer를 만들고, query마다 **최대 512 group**을 고른 뒤 그 안의 토큰을 읽는다 → **최대 2,048 토큰**(+미완성 group 3개).
+- **residual 4가닥:** 토큰마다 2,048차원 임베딩 4벌로 시작, attention/MoE 앞에서 **learned gate로 하나로 섞고**, 8 experts + shared expert 출력을 **가닥별 스케일로 다시 나눠 더한다**.
+- **PLE는 2번째 decoder 층에 20.5B 테이블**, 토큰당 **16행만** 읽는다(8행 = 마지막 2토큰, 8행 = 마지막 3토큰) → short convolution으로 주변 패턴 섞기.
+- **reasoning_effort 4단**(`xhigh`/`high`/`low`/`off`, 기본 high) · **MTP drafter가 GGUF·OMLX에 포함** — llama.cpp에서 draft 3토큰으로 **Apple M5 Q4에서 생성 +22%**.
+- **→ 우리 적용 `[설계]`:** 1M 컨텍스트는 "레포·문서 전체를 한 번에"류 작업의 전제를 바꾸지만, **우리 하네스의 병목은 컨텍스트가 아니라 승인 게이트**다(H1·V0~V5 불변). **모델 교체 결정 없음.**
+
+### 27-2. 메모리 — 무게의 **36%가 n-gram 테이블**이고, 그걸 SSD에 둘 수 있다 `[확인·공식·모델카드]`
+
+| 체크포인트(oMLX oQ) | n-gram RAM 상주 | **SSD N-gram Offload** | 언어 backbone | 총 저장량 | 실효 bits/w |
+|---|---|---|---|---|---|
+| `oQ3e-mtp` | 30.9 GB / 28.7 GiB | **18.1 GB / 16.8 GiB** | 16.677 GB | 30.855 GB | 4.344 |
+| `oQ4e-mtp` | 35.2 GB / 32.8 GiB | **22.4 GB / 20.9 GiB** | 21.012 GB | 35.215 GB | 4.958 |
+
+- **n-gram table = 12.8 GB**(전체의 36.0%) — **토큰마다 필요한 행만 읽어** SSD에 둘 수 있다. **KV 캐시·런타임 버퍼는 이 숫자에 안 들어간다.**
+- **unsloth 권장:** **3-bit은 18GB RAM**(+engram 20GB SSD), **4-bit `UD-IQ4_XS`는 24GB 통합메모리** 또는 24GB GPU. 표는 **1-bit 10~11 / 2-bit 12~16 / 3-bit 17~19 / 4-bit 21~25 / 5-bit 26~28 / 6-bit 29~31 / 8-bit 41 GB**. *"engram이 4-bit 양자화의 약 30%"*.
+- **llama.cpp로 SSD에서 읽는 법:** `--load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU`.
+- **→ 무엇이 바뀌었나:** 그동안 "35B MoE는 24GB 이상"이 우리 기록의 전제였다. **3-bit + engram SSD offload면 18GB**로 내려온다. 단 **속도는 SSD 읽기에 묶인다** — 모델카드는 **메모리만** 적고 **속도는 안 적는다**(우리 기기 실측 0).
+
+### 27-3. 런타임 — oMLX 0.8.5가 Qwen4를 받고, **실험적 Transformers 엔진**이 붙었다 `[확인·공식]`
+
+- **oMLX 0.8.5(2026-12-04 02:23Z):** **Qwen4 MoE 지원**(#5921) · **Lightning MTP + 이미지 입력** · **oQ 빌드 가능** · **INT8 Activation Prefill·Prefill Accelerator 동작** · **Trust Remote Code 필수**(토크나이저가 모델 저장소에 코드로 배포).
+- **새 실험 엔진:** 같은 서버에서 **HF 공식 Transformers 코드(PyTorch)** 로 실행 — **MLX 포트가 없는 모델도 day-0**(chat·image·embeddings·rerank·prefix cache). **BF16 원본 형식만** 로드(MLX 양자화 체크포인트 아님).
+- **업그레이드 주의 3개:** ⑴ **Qwen3.8 Flash-Next의 "Qwen4 Extended Fused Decode" 설정이 사라짐** — fused decode가 항상 실행 ⑵ **임베딩 벡터가 바뀐다**(LaBSE·EmbeddingGemma가 MLX Dense로 이동) → **저장된 벡터 재임베딩** ⑶ `/v1/completions`의 `echo`·`logprobs`가 이제 **400**. 소스 설치면 `make install`로 **transformers 5.25** 반영.
+- **→ 우리 판단:** 우리 기기는 **Intel i5-10500 PC(Apple Silicon 아님)** → **oMLX·oQ 경로가 우리 기기에 없다.** 이 절은 **"장비를 바꾸면 무엇이 가능한가"의 근거**로만 남긴다(D14·D16 보류 유지).
+
+### 27-4. llama.cpp가 **v1.1.1** — 「b##### nightly」 시대가 끝났다 `[확인·공식]`
+
+- **v1.1.1(2026-12-04 08:21Z):** **Qwen4-35B-A3B 추가**(chat template·vocab·parser) · Amazon-FMR/Ergo **1.1T MoE**(MXFP4) · **clef-omni**(Cloudflare 결정 모델, Qwen3-Omni-MoE 기반) · Apertus v1.5 · **MiniCPM5 MoE** · **ggml v1.2.0**.
+- **server:** **셸 도구 백그라운드 태스크**(`X-Conversation-Id` 헤더·`/tools/tasks`) · `repetition_penalty`·`audio` 별칭 · `GET /tools`에 `mcp_server` · Anthropic `/v1/messages` 응답에 timings.
+- **→ 버전 고정 규칙을 바꾼다:** 우리 기록은 그동안 `b12973` 같은 **nightly 빌드 번호**였다(§24-3). 이제 **태그 `v1.1.1`로 고정**할 수 있다 → **버전 고정·자동 업데이트 차단(§23-1)** 의 기준값을 **릴리스 태그**로 적는다. nightly(`b12977`)도 계속 나온다.
+
+### 27-5. Codex 0.174.0 — 클라우드 채팅이 터미널에서 시작되고, 권한이 `/status`에 남는다 `[확인·공식]`
+
+- **`codex --cloud` / `codex resume --cloud` / `--env <ENV_ID>`** + 프로젝트별 환경 기억 · **Agent Command Center**(`features.tui_workspace`) · **`/diff` 옆 리뷰 + 인용 줄 범위 하이라이트** · **reasoning summary 4단**(Auto/Concise/Detailed/None) · **`/status` 탭 리포트**(사용량·레이트리밋·**확인된 권한**) · **원격 플러그인 설치·업데이트 시 서명·다이제스트 검증** · ripgrep **16.0.0** 동봉.
+- 읽기 전용 채팅 제한이 **resume 반복에도 유지**되고, Linux/Windows 샌드박스가 **symlink·junction 경유 경로도 차단**.
+- **→ 우리 규칙과 같은 방향:** **"권한이 화면에 남는다"**(/status) · **"설치는 서명 검증"**(원격 플러그인). **정식 0.173.0 → 0.174.0으로 기록만 갱신 · 도입·설치 0건**(G1).
+
+### 27-6. 변동 없음(재확인) `[확인·공식]`
+
+- Claude Code **2.1.336**(12-03 20:16Z — 22회차 이후 신규 없음) · MLX **0.32.5**(11-25) · model-viewer **v4.4.0**(10-09) · three.js **r187**(10-30) · ComfyUI **0.47.0**(12-02).
+- **판단:** **설치·업그레이드 0건**(G1·유진 님 승인 사항).
+
 ## 5. 부수 확인
 - **GTA 6**: 2026-11-19 기준 PS5·Xbox Series X|S 전용, PC판·PC 클라우드 스트리밍 없음. 구형 Xbox One 18~24만+구독 / Series S 25~31만 `[벤치마크]`.
 - 보안: ARTEX 사건(한국 금융사 피격·복제 서버 1,600+) → 외부 설치 스크립트 금지·키 `.env`·로컬 바인딩.
@@ -604,12 +653,18 @@ created: 2026-11-21
 - **Codex 알파 0.175.0-alpha.8~9의 변경 내용**(§24-2) — 알파 노트 본문을 열지 않았다. 정식 0.173.0으로 고정 운영이므로 **추적하지 않는 것이 기본**이고, 정식 승급 때만 다시 읽는다.
 - **관리형 조직 콘솔 훅이 실제로 어떤 순서로 로컬 설정과 합쳐지는지**(§26-1) — 릴리스 노트는 *"applies from an organization"* 만 적는다. **병합 우선순위·거부 가능 여부를 문서로 확인하지 않았다** → 우리 계정에는 해당 없음이지만, **조직 계정으로 레포를 열기 전에 `/status`·`/hooks`를 읽기 전용으로 먼저 볼 것.**
 - **`CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS`가 우리 하네스에서 실제로 서브에이전트를 끝내는지**(§26-2) — 문서 문장만 읽었고 **사용한도 도달 상황을 만들어 시험하지 않았다**(재현에 플랜 한도 소모가 필요).
+- **Qwen4-35B-A3B를 우리 기기에서 돌린 실측**(§27) — 우리 PC는 **Intel i5-10500**에 Apple Silicon이 아니고 **메모리 용량도 확인하지 않았다.** "18GB에서 돈다"는 **모델카드·unsloth 기준**이고 우리 값이 아니다.
+- **oQ3e(3-bit)의 품질 손실**(§27-2) — oMLX 모델카드에 **KLD·벤치 없음**. Unsloth 표는 **자기 GGUF(UD-*) 것이고** **oQ3e와 같은 표에 놓을 수 없다** → "3-bit도 95%" 같은 문장 금지.
+- **SSD offload의 실제 decode 속도**(§27-2) — 모델카드는 **메모리만** 적는다. **36GB 기기에서의 실측 tok/s를 확인한 문서가 없다** → 인용 금지.
+- **oMLX 실험 Transformers 엔진으로 Qwen4를 돌릴 때의 메모리**(§27-3) — **BF16만** 로드하는데 56B BF16은 100GB대이고, 문서에 요구사양이 없다.
+- **oMLX 저장소의 라이선스·업데이트 지속성**(§27-3) — 릴리스 노트 1개만 읽었다. 유료 서버(M5 Ultra) 벤치가 섞여 있어 **공정 비교 전 인용 금지**.
 
 ## 파생
 - **§18 24GB 실측** → 이 노트 §16·§17의 "장비 없이" 전제를 **기기 등급별 한계표**로 구체화했다. **D14·D16 보류 유지** · [[M-agent-loop-graph]] §14의 *"레그워크만 로컬로"*도 **14B 단문 한도**가 상한이다
 - **§17 MLX 2026-11 창** → [[M-agent-loop-graph]] §14(서브에이전트 legwork)와 같은 방향 — **로컬 SLM이 레그워크를 받으면 비용이 준다**는 구조(Delegent). **단 장비 없이 못 한다 = D14 보류 유지**
 - **§19 로컬 스택 현황** → [[M-b2b-reels]] 「제작 표준」에 **Comfy Desktop Product Ads·Swap = 정지컷 0원 대안** 후보 1줄(2026-11-29, **설치 G1·영상 불가**). [[M-gov-modular-furniture]] 「3D 커스터마이저」에는 **UV 재전개 금지·복사본 규칙** 1줄. **결정 불변**
 - **§22 하네스 창(Claude Code 2.1.334)** → [[M-agent-loop-graph]] §17에 **폴더별 REVIEW.md·캐시 쓰기 단가 키** 1줄(2026-12-02). **게이트 H1·V0~V5 불변**
+- **§27 Qwen4-35B-A3B·llama.cpp v1.1.1** → [[M-agent-loop-graph]] **§21**에 **"로컬 모델의 무게 공식이 내려갔다(35B→18GB, 3-bit+SSD offload)" 1줄** + **버전 고정을 nightly(b#####)에서 릴리스 태그로** 적는 규칙. **D14·D16 보류 유지** · [[M-keyboard-desk]]에 "로컬 35B가 18GB에서 도는 기계" 1줄(상품 아님·정보만).
 - **§26 하네스 창(Claude Code 2.1.336)** → [[M-agent-loop-graph]] §19에 **조직 콘솔 훅·서브에이전트 대기 종료 스위치** 2줄(2026-12-04). **게이트 H1~H4·V0~V5 불변**
 - [[R-20261121-master-synthesis]] — 오늘 전체 지도(⑥축·D13·D14)
 - [[M-keyboard-desk]] — 2단계 장비가 곧 "AI 워크스테이션 데스크" 콘텐츠·상품

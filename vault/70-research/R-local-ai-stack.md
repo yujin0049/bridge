@@ -612,6 +612,64 @@ created: 2026-11-21
 - Claude Code **2.1.336**(12-03 20:16Z — 22회차 이후 신규 없음) · MLX **0.32.5**(11-25) · model-viewer **v4.4.0**(10-09) · three.js **r187**(10-30) · ComfyUI **0.47.0**(12-02).
 - **판단:** **설치·업그레이드 0건**(G1·유진 님 승인 사항).
 
+## 28. 2026-12-05 09:00 창 — Qwen4가 「8GB에서 돈다」는 실측이 나왔다(8.26 tok/s) · Claude Code 2.1.337 · 하네스는 «검사 스크립트»로 조인다
+
+> **근거:** **AtomicChat `Qwen4-35B-A3B-GGUF` 모델카드** `[확인·1차·벤더]` · **atomic.chat 「How to Run Qwen 4 35B Locally」(2026-12-04)** `[확인·2차·벤더]` · **unsloth `Qwen4-35B-A3B-GGUF` discussions #8(2026-12-04 05:42Z)·`ggml-org/llama.cpp` discussion #33665** `[확인·2차·커뮤니티 실측]` · **unsloth docs 「Qwen4」** `[확인·2차·벤더]` · **Joshua Warren 「Day-0 Qwen4-35B-A3B benchmarks across seven machines」(2026-12-04 14:50)** `[확인·2차·개인 실측]` · **Claude Code `v2.1.337`(12-04 19:25Z)·`llama.cpp v1.1.1`·`b13002`·Codex `rust-v0.176.0-alpha.9`(GitHub Releases API)** `[확인·공식]` · **`JonathanLiu1401/Aspice` README** `[확인·공식·저장소]`. **설치·다운로드 0건(G1).**
+
+### 28-1. `AD-IQ2_XS` 24.23GB를 8·12·16GB 리눅스에서 돌린 값 `[확인·1차·벤더]`
+
+| 하드웨어·조건 | decode | 조건 |
+|---|---|---|
+| **리눅스 CPU, 8GB 한도** | **8.26 tok/s** | 16스레드 **EPYC 7J13** · 로컬 SSD · **swap off** |
+| 리눅스 CPU, 12GB 한도 | 10.89 tok/s | 같은 호스트·프리셋 |
+| 리눅스 CPU, 16GB 한도 | **12.01 tok/s** | 콜드 런치 2회 중앙값 |
+| Apple **M4 Max 48GiB** | **77.40 tok/s** | Metal·전체 메모리 풀·3회 중앙값 |
+| NVIDIA **A100 80GB** | 95.18 tok/s | CUDA·호스트 RAM 별도·3회 중앙값 |
+
+- **측정 조건:** 각 런 = **520토큰 lookup + 44토큰 프롬프트 + 48토큰 답**. 리눅스 수치는 **큰 머신에서 cgroup 한도**를 건 값이다 — **실물 8GB 노트북·안드로이드는 미측정**.
+- **메모리 사실:** n-gram 테이블 **11.52GB**. 8GB 한도에서는 lookup 뒤 **테이블 11.52GB 중 1.45MB만 RAM에 남았고**, 나머지 **12.71GB(전문가 가중치)도 페이징**됐다. 16GB 런은 테이블 밖 가중치를 전부 상주시키고 **cgroup 피크 13.51GB**.
+- **품질(같은 카드의 표):** `AD-IQ2_XS` **BF16과 같은 다음 토큰 79.83%** · `AD-IQ2-Quality-v2`(23.39GB) **85.48%** · `AD-IQ1-Quality`(21.27GB) **80.04%** · `AD-Q4-Quality`(36.23GB) **92.76%**.
+- **→ 읽는 법:** **"35B가 8GB에서 돈다"는 참이지만 (a) 초당 8토큰이고 (b) 품질이 20% 어긋나며 (c) 조건이 16스레드 서버 CPU다.** 우리 PC(i5-10500, 6코어·메모리 미확인)는 **같은 조건이 아니다** → **이식 금지.**
+
+### 28-2. 진짜 이득은 «MoE 인식 오프로드»다 — naive 대비 2.86~3.37배, VRAM은 줄었다 `[확인·2차·커뮤니티 실측]`
+
+- **하드웨어:** RTX 5060 **8GB 노트북** + **14GiB 사용 가능 RAM** + PCIe Gen4 NVMe · `llama.cpp b12973` CUDA 12.8 · `UD-IQ2_XXS` + Engram `IQ4_NL`.
+
+| 구성 | 컨텍스트 | 피크 VRAM(Δ) | 피크 RAM | prefill | **decode** |
+|---|---|---|---|---|---|
+| naive `-ngl 10`(no `-ot`) | 32K Q8_0 | 4.39GB(+3.49) | 12.28GiB | 131.9 tok/s | 13.01 tok/s |
+| **MoE-aware** `-ngl 99 -ot "\.ffn_.*_exps\.=CPU"` | 32K | **3.73GB(+2.84)** | 11.74GiB | 169.8 | **37.23 (2.86×)** |
+| **Hybrid**(41층 중 13층 전문가 GPU) | 32K | 6.38GB(+5.49) | 11.49GiB | 228.0 | **43.84 (3.37×)** |
+| 128K 컨텍스트(`-ot exps=CPU`) | 128K | 5.07GB(+4.15) | 11.76GiB | 160.3 | 36.02 |
+
+- **왜 되는가:** Unsloth 동적 양자 **18종 헤더를 파싱한 결과 비전문가 백본(Gated DeltaNet+QSA+shared expert+임베딩 40층 전부)이 1.89~3.04GB**이고, **82~88%가 routed MoE experts**(`blk.*.ffn_*_exps.weight`). → **전문가만 CPU로 빼면** VRAM이 줄고 속도는 오른다.
+- **Engram 테이블:** `IQ4_NL` **11.52GB**가 `--lazy-mode auto`에서 **NVMe에 남는다** — 8GB GPU + 16GB RAM 노트북이 `UD-IQ2_XXS`를 **OOM·스왑 없이** 돌린다는 것이 이 실측의 주장이다.
+- **eGPU 실측(Joshua Warren, 12-04):** 16" M1 Max + **RTX 5060 Ti 16GB**(Thunderbolt)에서 `UD-IQ2_XS`·**PLE를 호스트 RAM**, 전문가를 VRAM에 두고 **34K 컨텍스트가 16GB 안에** 들어간다 → **518토큰~15,041토큰까지 decode 56.0~56.5 tok/s 평탄**(prefill 621.6 → 1,756.4). 같은 양자를 **RX 9070 XT 16GB Vulkan**으로 돌리면 **10.2 tok/s**(5.5배 차) — 저자는 **RADV의 2-bit `IQ2_XS` 커널 병목**이지 대역폭 한계가 아니라고 적는다.
+- **→ 우리 규칙 3줄 `[설계]`:** ⑴ 로컬 모델 크기를 논할 때 **"모델 총량"이 아니라 「전문가 가중치 / n-gram 테이블 / 백본」 세 덩치**로 나눠 본다 ⑵ 오프로드 명령은 **`-ot "\.ffn_.*_exps\.=CPU"` + `--lazy-mode auto`** 두 개가 기준값 ⑶ **"2.86배"는 그 노트북·그 양자의 값**이다 → 우리 기기 실측 전 **약속 금지**.
+
+### 28-3. Claude Code 2.1.337 (12-04 19:25Z) — 플러그인을 git 주소로, 스킬을 백그라운드로 `[확인·공식]`
+
+- **`/plugin install <git address>`** — 터미널에서 `git@`·`https://`·`owner/repo` 를 붙여넣어 설치하고 **바로 사용**.
+- **MCP 서버 상세에 `built_in` 필드** — *"Claude Desktop sets it on its own servers, some of which run commands or control the computer"* → **훅이 「내가 붙인 MCP」와 「데스크톱이 기본으로 가진 MCP」를 구분**할 수 있게 됐다. 우리 훅 규칙(발송·결제 차단)에는 **`built_in`이면 더 보수적으로**를 추가할 근거.
+- **실행 중 스킬에 "Run in background"** — Desktop·cloud·Remote Control 세션에서. frontmatter **`background: false`** 면 대화에 남는다(장시간 스킬을 대화 밖으로 빼는 공식 스위치).
+- **수정들:** compaction 뒤 **git 브랜치·상태 유실**(git status 느린 폴더) · **`/loop`·세션 한정 예약 작업이 포크 후 두 번 실행** · 배경 세션이 느리기만 해도 *"Session not responding"* 으로 재시작 · 긴 diff(탭·수천 hunk)에서 멈춤 · `--allowedTools`/`--tools`에 옛 도구명·`*`가 있으면 실행이 멈추던 회귀(2.1.333).
+- **→ 우리 운영에 바로 적용:** **"정기 크롤링을 대화 세션 포크로 돌리지 않는다"** 는 기존 판단이 릴리스 노트로 뒷받침됐다(포크 시 예약 작업 중복). 회차는 **독립 실행**으로 유지.
+
+### 28-4. 실무 하네스 사례 — `JonathanLiu1401/Aspice`: 모델이 «통과해야 하는 검사»를 만든다 `[확인·공식·저장소]`
+
+- **무엇:** UW ECE EMiT Lab의 **Claude Code 스킬**로 아날로그 CMOS 설계(Cadence ADE/Spectre·PySpice·ngspice 기반). MIT · ★24 · 2026-09-02 생성. **"PySpice를 감싼 개인 취미가 아니라 그룹 프로젝트"** 라고 스스로 구분한다.
+- **에이전트가 반드시 해야 하는 일(README 원문 요지):** ⑴ 회로도를 **손으로**(단자 사이 배선, 넷라벨 격자 아님) ⑵ **레이아웃 전에 `scripts/opcheck.py`로 동작점을 증명** ⑶ 레이아웃은 PDK pcell·메탈 그리드에서 생성, **한 셀 = 한 파이썬 파일** ⑷ **`scripts/verify.py`(DRC·LVS·Quantus·pre/post)로 서명** ⑸ **`scripts/netbrief.py`를 읽고 raw 넷리스트는 읽지 않는다**.
+- **구조:** `lib/`가 **각 단계를 검사**하고 **넷리스트를 컨텍스트에 들어갈 크기로 유지**한다. `AGENTS.md`(=`CLAUDE.md`에서 로드)가 규칙, `SKILL.md`가 스킬, `references/layout-kb/`가 검색 가능한 기법 카드.
+- **모드 분기:** `student` 브랜치는 **학생에게 토폴로지·사이징을 해 주지 않는다** — 레이아웃·서명 규칙은 동일.
+- **도메인 함정을 도구에 박아둔다(원문):** *"ngspice reads a trailing `A` as atto and `F` as femto"* · *"In Spectre `M` is mega; in SPICE it is milli"* · *"`gnd` is not ground in Spectre"*.
+- **→ 우리 적용 3줄 `[설계]`:** ⑴ **raw 산출물을 컨텍스트에 넣지 않고 «요약기»를 먼저 만든다**(netbrief ↔ 우리 `vault_index.py`·`--lint`) ⑵ **단계마다 exit code로 끝나는 검사 스크립트**(opcheck ↔ 우리 게이트 H1·V0~V5) ⑶ **모드 분기**(student = 대행 금지 ↔ 우리 "확인 없이 대외 발송 금지").
+- **인용 금지:** 이 사례의 **설계 품질·벤치마크**는 우리 도메인이 아니다 — **패턴만** 가져온다.
+
+### 28-5. 릴리스 창(변동 요약) `[확인·공식]`
+
+- **Claude Code 2.1.337**(12-04 19:25Z — **23회차 뒤 신규**) · **llama.cpp** `v1.1.1`(12-04 08:21Z) 뒤 **nightly 재개**(`b13000`~`b13002`, 12-04 21:54~23:36Z) → **태그·nightly 두 채널 병행** · **Codex** 정식 **0.174.0** + 알파 **0.176.0-alpha.7~9**(12-04) · **MLX 0.32.5**(11-25) · **ComfyUI 0.47.0**(12-02) · **three.js r187**(10-30) · **model-viewer v4.4.0**(10-09) — 변동 없음.
+- **판단:** **설치·업그레이드 0건**(G1·유진 님 승인 사항). 버전 고정 기준은 **릴리스 태그**(§27-4) 유지.
+
 ## 5. 부수 확인
 - **GTA 6**: 2026-11-19 기준 PS5·Xbox Series X|S 전용, PC판·PC 클라우드 스트리밍 없음. 구형 Xbox One 18~24만+구독 / Series S 25~31만 `[벤치마크]`.
 - 보안: ARTEX 사건(한국 금융사 피격·복제 서버 1,600+) → 외부 설치 스크립트 금지·키 `.env`·로컬 바인딩.
@@ -658,6 +716,12 @@ created: 2026-11-21
 - **SSD offload의 실제 decode 속도**(§27-2) — 모델카드는 **메모리만** 적는다. **36GB 기기에서의 실측 tok/s를 확인한 문서가 없다** → 인용 금지.
 - **oMLX 실험 Transformers 엔진으로 Qwen4를 돌릴 때의 메모리**(§27-3) — **BF16만** 로드하는데 56B BF16은 100GB대이고, 문서에 요구사양이 없다.
 - **oMLX 저장소의 라이선스·업데이트 지속성**(§27-3) — 릴리스 노트 1개만 읽었다. 유료 서버(M5 Ultra) 벤치가 섞여 있어 **공정 비교 전 인용 금지**.
+- **실물 8GB 노트북·안드로이드에서의 decode**(§28-1) — 벤더가 *"still unmeasured"* 라고 명시한다. 우리 PC(i5-10500·6코어)도 16스레드 EPYC 조건과 다르다 → **"우리도 8tok/s" 금지.**
+- **`AD-IQ2_XS`의 품질 저하가 우리 용도(카피·번역·요약)에서 문제인지**(§28-1) — "BF16과 같은 다음 토큰 79.83%"는 **일반 텍스트 지표**이고 **한국어·표·수치 작업**에서 재본 값이 없다.
+- **MoE 인식 오프로드의 이득이 우리 GPU에서도 나는지**(§28-2) — 실측은 **RTX 5060 8GB 노트북 + 14GiB RAM** 조건이다. 우리 PC **GPU 사양 미확인** → 설치 전 어떤 수치도 약속하지 않는다.
+- **`built_in` MCP 플래그가 훅 입력에 언제부터 실리는지**(§28-3) — 릴리스 노트는 *"hooks receive"* 만 적고 **하위 호환·필드 부재 시 기본값**을 적지 않는다. → 훅에서 `built_in`이 없으면 **"내가 붙인 것"으로 간주하지 않는다**가 안전하다.
+- **`background: false`가 대화에 남기는 범위**(§28-3) — "keeps it in the conversation" 이상의 동작(중간 산출 저장·재개)은 문서에 없다 → **스킬 백그라운드 전환은 시험 후**.
+- **Aspice 패턴을 우리 볼트에 적용할 때의 검사 항목**(§28-4) — 우리는 이미 `vault_index.py --strict`·`--lint`가 그 자리다. **"넷리스트→요약기"에 해당하는 것을 정하지 않았다**(후보: `STATE.md`·`00-index` 생성기).
 
 ## 파생
 - **§18 24GB 실측** → 이 노트 §16·§17의 "장비 없이" 전제를 **기기 등급별 한계표**로 구체화했다. **D14·D16 보류 유지** · [[M-agent-loop-graph]] §14의 *"레그워크만 로컬로"*도 **14B 단문 한도**가 상한이다
@@ -666,6 +730,7 @@ created: 2026-11-21
 - **§22 하네스 창(Claude Code 2.1.334)** → [[M-agent-loop-graph]] §17에 **폴더별 REVIEW.md·캐시 쓰기 단가 키** 1줄(2026-12-02). **게이트 H1·V0~V5 불변**
 - **§27 Qwen4-35B-A3B·llama.cpp v1.1.1** → [[M-agent-loop-graph]] **§21**에 **"로컬 모델의 무게 공식이 내려갔다(35B→18GB, 3-bit+SSD offload)" 1줄** + **버전 고정을 nightly(b#####)에서 릴리스 태그로** 적는 규칙. **D14·D16 보류 유지** · [[M-keyboard-desk]]에 "로컬 35B가 18GB에서 도는 기계" 1줄(상품 아님·정보만).
 - **§26 하네스 창(Claude Code 2.1.336)** → [[M-agent-loop-graph]] §19에 **조직 콘솔 훅·서브에이전트 대기 종료 스위치** 2줄(2026-12-04). **게이트 H1~H4·V0~V5 불변**
+- **§28 Qwen4 실측·Claude 2.1.337·Aspice 패턴** → [[M-agent-loop-graph]] **§22**에 **"전문가 가중치만 CPU로 빼면 VRAM이 줄고 속도가 오른다(2.86~3.37×, 8GB GPU 실측)" 1줄** + **"스킬 백그라운드·예약작업 중복" 주의** + **"raw 대신 요약기·단계별 exit code 검사"** 1줄. **게이트 H1~H4·V0~V5 불변 · 설치 0건(G1)**
 - [[R-20261121-master-synthesis]] — 오늘 전체 지도(⑥축·D13·D14)
 - [[M-keyboard-desk]] — 2단계 장비가 곧 "AI 워크스테이션 데스크" 콘텐츠·상품
 - [[R-meta-creative-supply-20261122]] — 소재 공급 리듬(생산 도구가 아니라 **배치**가 병목)

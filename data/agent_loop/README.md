@@ -44,10 +44,12 @@ python3 -m unittest discover -s data/agent_loop/tests -p "test_*.py"
   "numbers_paths": ["vault/10-modules/M-agent-loop-graph.md"],
   "phrase_paths":  ["vault/10-modules/M-agent-loop-graph.md"],
   "verifier":      {"blocks_consecutive": 0, "block_ids": []},
-  "gates":         {"f1_gyeopup": "unconfirmed"},
+  "gates":         {"f1_gyeopup": "confirmed"},
   "budget":        {"krw_used": 0, "krw_limit": 0, "api_calls": 0, "api_limit": 0}
 }
 ```
+`gates.f1_gyeopup`는 **해당 없음(유진님 확인 2026-12-06)** 이후 기본값 `confirmed`. 생략해도 `gate_check.py`가 confirmed로 본다. 과거 회차의 명시적 `unconfirmed`만 레거시 HOLD다.
+
 
 - `actions[].type` — 외부·돈 계열은 `graph.json`의 `stop.H1.types`, 등록·판매 계열은 `H2.types`에 있다.
   결재를 받은 동작만 `"approved_by_user": true`를 단다. **적지 않으면 결재 없는 것으로 본다.**

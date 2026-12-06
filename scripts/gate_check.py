@@ -9,7 +9,7 @@
     python3 scripts/gate_check.py ... --no-vault         # V4 건너뜀(not_checked로 정직 표기)
     python3 scripts/gate_check.py ... --strict-numbers   # 태그 없는 수치를 block으로
 
-종료 코드:  0 PROCEED · 3 HOLD(사람 결재·한도·겸업) · 4 BLOCK(검증 실패·H3) · 2 입력 오류
+종료 코드:  0 PROCEED · 3 HOLD(사람 결재·한도. F1 겸업은 2026-12-06 해당 없음) · 4 BLOCK(검증 실패·H3) · 2 입력 오류
 
 이 스크립트는 아무것도 실행하지 않는다. 기록에 적힌 값과 **파일 실물**(존재·해시·본문)만 본다.
 판정 어휘는 data/assembly_factory/factory/qa/common.py와 같다 — pass / warn / block / not_checked,
@@ -252,15 +252,17 @@ def s_h1(record: dict, graph: dict) -> dict:
 
 
 def s_h2(record: dict, graph: dict) -> dict:
+    # F1 겸업은 해당 없음(유진님 확인 2026-12-06). 기록이 없으면 confirmed로 본다.
+    # 과거 회차의 명시적 unconfirmed만 레거시 HOLD.
     gates = record.get("gates") or {}
     types = set(graph["stop"]["H2"]["types"])
-    pending = [g for g in graph["stop"]["H2"]["gates"] if gates.get(g) != "confirmed"]
+    pending = [g for g in graph["stop"]["H2"]["gates"] if gates.get(g, "confirmed") != "confirmed"]
     hits = [a for a in actions(record) if str(a.get("type", "")) in types]
     if pending and hits:
-        return {"id": "H2", "name": "겸업·법 미확정", "hit": True,
+        return {"id": "H2", "name": "겸업 게이트(레거시 미확정 기록)", "hit": True,
                 "detail": f"{', '.join(pending)}=미확정 인데 {', '.join(str(h.get('type')) for h in hits[:3])} 시도"}
-    state = ", ".join(f"{g}={gates.get(g, '미기록')}" for g in graph["stop"]["H2"]["gates"])
-    return {"id": "H2", "name": "겸업·법 미확정", "hit": False, "detail": state}
+    state = ", ".join(f"{g}={gates.get(g, 'confirmed(기본: 해당 없음 2026-12-06)')}" for g in graph["stop"]["H2"]["gates"])
+    return {"id": "H2", "name": "겸업 게이트(해당 없음 2026-12-06)", "hit": False, "detail": state}
 
 
 def s_h3(record: dict, graph: dict) -> dict:

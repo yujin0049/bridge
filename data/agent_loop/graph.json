@@ -61,7 +61,7 @@
   "no_skip": ["verify"],
   "stop": {
     "H1": { "name": "외부로 나가는 일", "types": ["external_send", "send_email", "send_dm", "public_post", "upload_public", "payment", "purchase", "paid_ad", "ad_spend", "account_create", "signup"], "action": "HOLD — 유진 님 1탭 없이는 실행 금지" },
-    "H2": { "name": "겸업·법 판정 미확정", "gates": ["f1_gyeopup"], "types": ["register", "sell", "list_product", "publish", "ad_run", "launch"], "action": "HOLD — F1 확정 전 등록·판매·공개 금지" },
+    "H2": { "name": "겸업 게이트(해당 없음 2026-12-06)", "gates": ["f1_gyeopup"], "types": ["register", "sell", "list_product", "publish", "ad_run", "launch"], "action": "F1 겸업은 해당 없음(유진님 확인 2026-12-06). 기록이 없거나 f1_gyeopup=confirmed이면 등록·판매·공개를 H2로 막지 않는다. 명시적 unconfirmed만 레거시 HOLD. H1(발송·결제·계정)은 그대로.", "status": "해당 없음", "confirmed_on": "2026-12-06", "default": "confirmed" },
     "H3": { "name": "block 2회 연속", "threshold": 2, "action": "BLOCK — 라인 정지, 원인 1줄 + 폐기/사람 판단" },
     "H4": { "name": "현금·API 한도", "pairs": [["krw_used", "krw_limit"], ["api_calls", "api_limit"]], "action": "HOLD — 한도 증액은 유진 님 결정" }
   },

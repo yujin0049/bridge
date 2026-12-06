@@ -510,3 +510,33 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **상시성은 장비 문제:** 재부팅·잠자기에서 프로세스는 살아남지 않는다(레이아웃만 복원, 에이전트 재개는 integration 버전 조건). 24시간이 필요하면 **상시 켜진 원격 머신**, 맥북은 창문.
 - **우리 적용 TOP 3**(space 4개 — `bridge`·`local-ai`·`OPALINE/Forma`·`hj-attend` / pane 3역할 B·R·P / 1작업 1worktree / Builder→Reviewer `hc send` / 상위 모델 7조건)의 정본은 근거 노트 §4. **규칙 R1~R12**는 `AGENTS.md`에 축약 반영.
 - **미확인:** 설치·실행 0회 · 0.x 버전 변동(앱 0.1.20·TUI 0.9.5) · 우리 맥에서의 한글 입력·성능 · 폰 SSH 키 등록 절차의 실제 마찰.
+
+## 25. 자동화는 «목표와 프로세스를 정의하는 사고방식»이다 — Grok Bot 5단계 루프를 우리 그래프에 붙인다 (2026-12-06 기록)
+
+> **근거:** 운영자가 2026-12-06 공유한 Grok Bot 자동화 설계 원칙(원문 영어 6문장, 아래 인용) `[확인·원문]`. **이 절은 새 시스템을 만들지 않는다** — 이미 있는 N1~N5 · H1~H4 · V0~V5 · `spec.json` · `qa_report.json` · 09:00/21:00 크롤링에 **이름을 맞추는 것**뿐이다. **설치·결제·계정 0건 · 새 결정 번호 없음.**
+
+**원문(공유문 그대로):**
+
+> "Automation is a way of thinking: a goal and a process, then automate so you don't personally do it every time.
+> Grok Bot makes automation available to anyone; describe goals in plain English, and bots write code, control computers, and handle everyday apps.
+> Start by clarifying the end goal rather than the process, then brain-dump your steps so the bot can restate and refine them.
+> Teach the bot how you decide, check work, and handle exceptions with real examples until it can take over completely.
+> Give bots access to feedback data for self-improvement, set routines for automatic triggers, or install Dr Eggbot to design high-quality bots."
+
+**5단계 ↔ 우리 것(대응표)**
+
+| # | 원칙 | 우리 쪽 정본 | 지금 상태 |
+|---|---|---|---|
+| ① | **과정이 아니라 최종 목표(End Goal)** | 작업 1건의 `spec.json` + 「한 줄 정의」 + 판정 기준(V0~V5) | 있음 — 조립 공장·코드 모션·상세페이지 킷 전부 `spec.json`이 원본 |
+| ② | **단계를 브레인덤프 → 봇이 재구성·정제** | `vault/05-raw/` 수집함 → 회차 판정(`promoted`/`held`/`discarded`) | 있음 — 09:00·21:00 크롤링, `promoted` 17 · `held` 2 |
+| ③ | **실제 예시로 판단·검수·예외 기준 학습** | 골든 예시(`data/proposal_kit/examples/`, `cover.json`/`cover_bad.json`) + `human_checklist.md` + QA `pass/warn/block/not_checked` | 있음 — 좋은 예 1건 + **결함 주입본 1건**을 짝으로 둔다 |
+| ④ | **피드백 데이터 연결(자기 개선)** | `data/agent_loop/runs/*.json` · `qa_report.json` · `scripts/gate_check.py` | 부분 — 기록 스키마·판정기는 있고, **회차 누적·회고 루틴은 아직 수동** |
+| ⑤ | **자동 트리거(Routines) 또는 봇 설계기(Dr Eggbot 등)** | 스케줄 실행(09:00·21:00 크롤링 등) · 태스크 인박스 · `AGENTS.md` | 있음 — **트리거는 스케줄러가, 판정은 스크립트가** 나눠 맡는다 |
+
+- **①이 ③보다 먼저인 이유(순서 규칙):** 목표가 흐리면 검수 기준도 흐려진다. 그래서 새 작업은 **「무엇을 받으면 끝인가」 한 줄**을 쓰기 전에는 파일을 만들지 않는다.
+- **②의 출력은 계획이 아니라 «재진술»이다** — 봇이 단계를 다시 써서 보여주고, 사람은 **빠진 단계·순서만** 고친다. 우리 `05-raw` 판정 3조건(실행 가치·근거·중복 아님)이 그 재진술의 필터다.
+- **③의 핵심은 «예외»를 예시로 주는 것** — 정상본만 주면 봇은 예외를 지어낸다. `cover_bad.json`(결함 5종 주입)처럼 **틀린 예를 함께** 둔다.
+- **④ 없이 ⑤를 켜면 같은 실수가 자동으로 반복된다** — 그래서 트리거보다 **회차 기록**이 먼저다. 기록 없는 자동화는 이 볼트에서 `done`이 아니다(§5 V1·V2).
+- **⑤의 도구는 후보일 뿐이다** — Dr Eggbot 등 봇 설계기는 **설치·계정·구독이 H1/G1**이다. 지금 기본값은 **0원·무료 자원**(H4)이고, 도구를 들이는 결정은 운영자 몫이다.
+- **자동화의 본질 문장은 우리 규칙과 같다:** "매번 사람이 직접 하지 않게" = **사람은 H(멈춤)와 V(확인)만 정한다.** 실행을 자동화하는 것과 **판정을 자동화하는 것**은 다르고, 후자는 여전히 `gate_check.py`와 사람 결재가 맡는다.
+- **미확인:** Grok Bot 실물 동작·가격·계정 정책 · Dr Eggbot의 실제 기능 범위 · 우리 스케줄러와 Grok Routines의 중복/충돌 · ④의 누적 데이터가 실제로 품질을 올린다는 실측(현재 0건).

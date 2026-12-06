@@ -16,6 +16,21 @@ This repo is a shared workspace bridged across multiple AI platforms (Grok, Chat
 6. **Pace API calls.** Respect platform rate limits (GitHub: 5,000 requests/hour authenticated; 80 content-creating requests/minute). On 429, honor Retry-After or sleep until X-RateLimit-Reset, then retry with backoff.
 7. **This repo is public** (the owner switched it from private on 2026-11-28 so other AI platforms can read it; do not turn it back to private without asking). Every file and every commit is visible to anyone, so rule 4 is absolute: no secrets, no keys, no personal data — keep sensitive work in the private `yujin-db` and reference it by name only. Connected data can flow into prompts, caches, and training-adjacent artifacts on each platform, so nothing that would be harmful if quoted belongs here.
 
+## Multi-agent runtime (Herdr) — added 2026-12-06
+
+When several agents run at once (Herdr or any terminal multiplexer), these rules apply on top of the rules above. Full fact-check, install guide and the TOP 3 setup: `vault/70-research/R-herdr-agent-runtime-20261206.md`.
+
+1. **One repo = one space, one task = one tab, one task = one git worktree.** A space is a project, not a mood.
+2. **One writing agent per worktree.** A second writer gets its own worktree, never the same checkout.
+3. **Reviewer is read-only.** Findings go to the builder (`hc send <reviewer>`), edits stay with the builder.
+4. **Shared files are serialized:** `package.json`, lockfiles, `wrangler.toml`, `migrations/`, `schema.sql`, CI workflows. Finish and merge one task before the next touches them.
+5. **`done` requires evidence:** the check command exits 0 and a reviewer passes. A green status color is not verification; `scripts/vault_index.py --strict` and `scripts/gate_check.py` stay the judges.
+6. **`blocked` is a request for a human decision, not an approval.** Screen detection can fall back to `idle`, so never auto-approve or type into an approval dialog on that basis.
+7. **Money, outbound messages, account creation and deploys (H1) are approved at the desk**, on the approval card — not from a phone.
+8. **Long-running work needs an always-on machine.** A sleeping laptop stops its own agents; layouts return after a reboot, processes do not. Check `hc ls` before restarting anything.
+9. **Keep terminal screen history off** (`pane_history` default) — pane output carries tokens and personal data.
+10. **Record which client you use** (app / TUI / core). Agents, settings paths and phone pairing do not cross between the app and the TUI.
+
 ## File conventions
 
 - `AGENTS.md` — this file. Standing instructions for all agents.

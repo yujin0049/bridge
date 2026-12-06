@@ -499,3 +499,14 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **미확인:** 우리 기기 실측 0 · 64GB에서 하네스 동시 2세션 안정성 · depth 최적값의 버전별 재현성 · **한국어 품질**(벤치는 영단어·일본어·tool뿐).
 
 
+
+## 24. 런타임을 고르는 기준 — Herdr는 「무인」이 아니라 «격리와 상태»를 판다 (2026-12-06 검증)
+
+> **근거:** [[R-herdr-agent-runtime-20261206]] — herdr.dev · `herdrdev/herdr`(v0.9.5·★54,352)·`herdr-app`(0.1.20)·`herdr-core` · CHANGELOG · App Store `id6828898364` · YC F26 프로필 `[확인·1차·공식]`/`[확인·공식·저장소]`/`[확인·2차·앱스토어]`. **H1~H4 · V0~V5 · B1~B3 불변 · 새 결정 번호 없음 · 설치 0건(G1).**
+
+- **런타임은 V를 대신하지 않는다:** 상태(`working / blocked / done`)는 **프로그램이 OSC 7501로 보고한 값**이거나 화면 인식 결과다. **"done"은 검증이 아니다** → 판정은 그대로 `scripts/gate_check.py`(exit 0/3/4)와 V0~V5다. 에이전트가 끝났다고 말한 것과 파일·해시·테스트가 맞는 것은 **다른 층**이다.
+- **격리의 단위:** space(저장소) > tab(작업) > pane(터미널) > worktree(체크아웃). 앱은 worktree를 저장소 space 아래에 중첩한다 → **한 worktree에 쓰는 에이전트 2개 = 충돌**, 공유 파일(`package.json`·lockfile·`wrangler.toml`·migration·CI)은 **직렬 구간**.
+- **결재의 자리:** `blocked`는 사람 결정 요청이다. 화면 인식이 **`idle`로 떨어질 수 있으므로**(공식 `default_known_agent_idle_fallback`) **승인 다이얼로그에 자동 입력 금지** — H1(외부·돈)은 데스크의 결재 카드에서만, 폰은 코드 diff 승인까지.
+- **상시성은 장비 문제:** 재부팅·잠자기에서 프로세스는 살아남지 않는다(레이아웃만 복원, 에이전트 재개는 integration 버전 조건). 24시간이 필요하면 **상시 켜진 원격 머신**, 맥북은 창문.
+- **우리 적용 TOP 3**(space 4개 — `bridge`·`local-ai`·`OPALINE/Forma`·`hj-attend` / pane 3역할 B·R·P / 1작업 1worktree / Builder→Reviewer `hc send` / 상위 모델 7조건)의 정본은 근거 노트 §4. **규칙 R1~R12**는 `AGENTS.md`에 축약 반영.
+- **미확인:** 설치·실행 0회 · 0.x 버전 변동(앱 0.1.20·TUI 0.9.5) · 우리 맥에서의 한글 입력·성능 · 폰 SSH 키 등록 절차의 실제 마찰.

@@ -101,9 +101,12 @@ tags: [raw, umx-lab]
 | 2026-12-03 | [[2026-12-03-high-margin-low-return-playbook]] — 고단가·저반품 자율주행 모델 | (대화 메모) | high-margin | `held` | — (사례 수치 익명·2차) |
 | 2026-12-03 | [[2026-12-03-corporate-rental-b2b-expansion]] — 기업형 임대·코리빙 B2B 3트랙 | (대화 메모) | corporate-rental | `held` | — (배경 가설·발주 공고 0) |
 | 2026-12-03 | [[2026-12-03-ai-model-doll-apparel-commerce]] — AI 가상모델 × 1688 소싱 여성의류 릴스 커머스(인형 무드) | `https://www.instagram.com/lovea.lovea.co/` · `https://lovea.store/` | apparel-commerce | `promoted` | **[[R-ai-model-apparel-import-20261204]] 신설** + [[M-b2b-reels]] 「AI 생성 소재의 표시」 · [[M-72h-gonggu]] |
+| 2026-12-07 | [[2026-12-07-ai-multi-revenue-pipeline-case]] — AI 다중 수익 파이프라인 사례(플랫폼 2개·AI 아바타·폐쇄몰·이모티콘·전자책·스레드 다계정·유튜브 양산) | (대화 메모) | multi-revenue-pipeline | `promoted` | **[[R-solo-pipeline-vertical-20261207]] 신설** §1 |
+| 2026-12-07 | [[2026-12-07-solo-fullstack-vertical-integration]] — 1인 하드웨어~커머스 수직계열화(3D프린팅·사출·PCB·펌웨어·CAD / 웹·DB·쇼피파이 / 광고·포장·배송) | (대화 메모) | vertical-integration | `promoted` | **[[R-solo-pipeline-vertical-20261207]] 신설** §2 |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 
+- **2026-12-07 2건 신규 `raw` + 같은 세션 `promoted`** — [[2026-12-07-ai-multi-revenue-pipeline-case]] · [[2026-12-07-solo-fullstack-vertical-integration]] → **[[R-solo-pipeline-vertical-20261207]] 신설**. 유진 님 지시(*"사업참고"*)로 **수집과 승격을 같은 세션**에 했고(11/23 예외와 같은 처리), 다음 09:00 회차는 `raw`만 읽으므로 이 2건은 다시 판정되지 않는다. **일매출 1,500만 원·수십 계정 자동 운영·"치트키"는 인용 금지**로 새 노트 §4에 남겼다.
 - **2026-12-04 09:00(22회차): `raw` 1건 판정 완료 — `promoted` 1 · `held` 0 · `discarded` 0.** [[2026-12-03-ai-model-doll-apparel-commerce]] → **[[R-ai-model-apparel-import-20261204]] 신설**. **모듈 신설은 하지 않았다**(F 번호·티어는 유진 님 결정) → `tasks/inbox/TASK-20261204-001.md` **A/B/C 후보**. **판정 중 원문 정정 2건**(AI 기본법 제재 범위·한중FTA)은 그 파일 `## 판정 메모`와 새 노트 §4-3·§6에 있다.
 - **다음 `raw`는 0건** — 새 원문이 들어오면 그 파일만 읽는다. **`held` 2건(코리빙·고마진)의 재검토 조건은 각 `## 판정 메모`**.
 - **2026-12-03 23:2x 신규 `raw` 1건** — [[2026-12-03-ai-model-doll-apparel-commerce]](AI 가상모델 의류 커머스, 유진 님 승인). → **2026-12-04 09:00 판정 완료: `promoted`**(위 불렛).

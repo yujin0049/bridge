@@ -757,6 +757,29 @@ created: 2026-11-21
 - **움직임:** Codex 알파 **0.176.0-alpha.23~25**(12-06) · llama.cpp **b13024·b13026**.
 - **설치·업그레이드 0건(G1) · D14·D16 보류 유지.** **알파는 추적하지 않는 것이 기본**(§29-5 유지).
 
+## 31. 2026-12-07 창 — llama.cpp 서버가 «도구를 이름으로 강제»하는 Anthropic 엔드포인트가 됐다 (설치 없이 하네스만 바뀐다)
+
+> 이번 창은 **릴리스가 거의 없다**oMLX 0.8.5·Claude Code 2.1.337 **변동 없음**. 대신 **llama.cpp 서버의 `/v1/messages`(Anthropic 호환) 쪽 기능이 한 칸 닫혔다** — 로컬 모델을 Claude Code·Anthropic SDK에 물릴 때 **도구 호출이 «될 때도 안 될 때도» 있던 문제**의 원인이 공개 문장으로 남았다.
+
+### 31-1. 어떤 변경인가 `[확인·1차·공식]`(PR·릴리스 노트)
+
+- **b13040(12-06 23:52Z): `server : add named tool support for anthropic (#33931)`** — merge **12-06 20:56Z**. PR 본문: *"Adds named tool support (from #31564) for the function converting anthropic to oai."*
+- **#31564(11-02 개설 → 11-25 merge) `common : implement named tool choice`** — OpenAI 의미의 `tool_choice: {"type":"function","function":{"name":"get_weather"}}` 를 **지금까지는 조용히 `auto`로 떨어뜨렸다**. 이 PR은 **지정한 함수를 `tool_choice_function`으로 넘기고 `tool_choice`를 `required`로 세팅**해 **한 도구만 부르게** 한다. **적용 범위는 «자동 파서 + Qwen3-Coder»** 로 한정된다고 저자가 명시.
+- **#33394(11-30 개설) `common : implement hint injection for tools`** — `none / required / allowed / named` 제한을 **마지막 system·user 메시지에 «힌트»로 덧붙인다**(문법은 안 건드림). 이유가 구체적이다: **Qwen3-0.6B에 `tool_choice: required`만 주면 의미 없는 루프**가 나왔다 → **작은 모델은 «문법만으로는» 도구를 못 고른다.**
+- **#31922(개설 11-09, 아직 미merge)** — `/v1/messages`에서 **`tool_choice: {"type":"none"}`** 과 **`disable_parallel_tool_use`** 를 지키게 하는 PR. 현재는 `none`이 버려져 **auto로 돌고 `tool_use` 블록이 계속 나온다**.
+
+### 31-2. 우리 적용 `[설계]` — 설치 없이도 설계도는 바뀐다
+
+- **⑴ «로컬 모델을 Claude Code에 물리는 길»이 한 개 더 보인다:** `llama-server --jinja` + `/v1/messages` 조합이 **Anthropic 클라이언트와 대화**할 수 있고, 이제 **도구를 이름으로 지정**할 수 있다 → 우리 하네스 원칙([[M-agent-loop-graph]] §15 «한 단계 1문서·1도구»)과 맞는다.
+- **⑵ 작은 모델의 «딴짓»은 프롬프트가 아니라 «힌트»로 잡는다:** #33394가 **문법 대신 힌트**를 택한 이유가 *"문법 제한만으로는 required가 루프를 만든다"* 이다 → 우리도 **강제 문법을 늘리지 않고 «이번 턴 제한»만 한 줄 적는다**.
+- **⑶ «된다»를 우리 성과로 쓰지 않는다:** 이 세 PR의 검증은 **Qwen 계열·단일 요청·저자 테스트**다. **우리 PC(i5-10500)·Qwen4·긴 컨텍스트에서의 재현성 0회** → **"로컬로도 도구 호출이 안정적"** 이라고 쓰지 않는다. **설치 0건(G1) 유지.**
+
+### 31-3. 릴리스 창(12/07 09:00) `[확인·공식]`
+
+- **변동 없음:** oMLX **0.8.5**(12-04 02:23Z) · Claude Code **2.1.337**(12-04 19:25Z) · Codex 정식 **0.174.0** · MLX **0.32.5** · three.js **r187** · model-viewer **4.4.0**.
+- **움직임:** Codex 알파 **0.176.0-alpha.26~28**(12-06 18:30Z ~ **12-07 00:00Z**) — **본문 빈 릴리스**(`Release 0.176.0-alpha.28`만)라 **내용 인용 불가** · llama.cpp nightly **b13034~b13040**(12-06 19:13Z~23:52Z), 그중 **b13036은 Qwen4 CUDA 퓨전**(`fuse 3-op SIGMOID -> SCALE -> DSV4_HC_POST for qwen4exp`).
+- **→ 우리 적용:** 여전히 **버전 고정·자동 업데이트 차단**이 기본(§29-5). 알파는 **추적만** 한다.
+
 ## 5. 부수 확인
 - **GTA 6**: 2026-11-19 기준 PS5·Xbox Series X|S 전용, PC판·PC 클라우드 스트리밍 없음. 구형 Xbox One 18~24만+구독 / Series S 25~31만 `[벤치마크]`.
 - 보안: ARTEX 사건(한국 금융사 피격·복제 서버 1,600+) → 외부 설치 스크립트 금지·키 `.env`·로컬 바인딩.

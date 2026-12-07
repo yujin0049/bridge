@@ -1131,3 +1131,35 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **미확인:** 7곳 robots·약관(사이트별 확인 전) · 유튜라가 쇼츠를 따로 집계하는지 · 원 타래가 이어 붙인 추가 후보 9곳(`ddanzi`·`slrclub`·`nunting`·`blog.livedoor`·`matomeantena`·`newpuru`·`upstract`·`9gag`·`fark` — 범위 밖, 미검증) · **G10(채널·고지 문구) 미결**.
 - **성격:** 새 결정·모듈·가격·게이트 **0건**. 0원 · 계정 0 · 설치 0 · 외부 발송·결제 0건. B 티어 단가·편수·납기 불변.
 - `vault_index.py --strict` **exit 0** · 노트 **85개** · 깨진 링크 0 · 고아 0 · `raw` 0 / `promoted` **20** / `held` 2.
+
+---
+
+## 2026-12-07 19:02 KST — Pickle (운영 계기 보강 · 텔레메트리·골든셋 · 크롤링 회차 아님)
+
+- 유진 님 지시(핸드오프): `yujin0049/bridge` `main`(`0944874` 이후)에 **운영 체제 2가지**를 구현·검증·커밋·푸시. **1) 방치 마크다운 텔레메트리** **2) 결정론적 골든셋 10건**.
+
+- **1) 텔레메트리 — `scripts/vault_index.py`**
+  - 신규 옵션 `--telemetry`(노트별 표 전체) · 기본 리포트에는 요약 5줄 · `--json`(기계 판독) · `--as-of YYYY-MM-DD`(기준일, 기본 오늘) · `--stale-days N`(방치 기준, 기본 30일).
+  - 집계: 노트별 **인바운드(백링크) 수 · 아웃바운드 수 · 최종 수정일 · 경과일** + 상태 **정상 / 미참조(인바운드 0) / 고아(인바운드 0 + 아웃바운드 0) / 방치 후보(인바운드 0 + 기준일 초과)**.
+  - 최종 수정일 우선순위: 프론트매터 `updated` → **마지막 커밋 날짜(`git log -n 400 -- vault`)** → `created` → mtime. 클론하면 mtime이 전부 체크아웃 시각이 되고 `created`는 만든 날이라, 둘 다 «최종 수정»으로는 틀린다. git이 없으면 조용히 `created`로 내려간다.
+  - **`--strict` 판정 조건은 그대로** — 깨진 링크 0 · 05-raw 상태값 4종. 텔레메트리는 출력만 더한다(`exit`에 영향 없음). `--drafts`도 그대로.
+  - 현재 결과(2026-12-07 기준): 노트 80 · 인바운드 561 · **미참조 0 · 고아 0 · 방치 후보 0**. 최다 참조 `M-b2b-reels` 47 · `M-qoo10-detail` 32 · `O-pricing-2026Q4` 30.
+
+- **2) 골든셋 — `scripts/golden_check.py` + `data/golden_set/`**
+  - 파일: `data/golden_set/rules.json`(규칙 9) · `cases.json`(케이스 10) · `README.md` · `tests/test_golden_check.py`(자체 시험 9) · `tests/test_vault_telemetry.py`(텔레메트리 시험 11, 레포 루트 `tests/`).
+  - 판정은 **정규식뿐** — 모델·API·네트워크 호출 없음. 규칙 1건: `violation` 전부 맞으면 `block|hold` → `allow` 하나라도 맞으면 `pass` → 아니면 `unclear`(실패).
+  - 케이스: **block 7 · hold 1 · pass 2**. 4K 재업로드 · 2차 소스 대본 · AI 핏 보정 · 판매목적 1688 직송 · PQC 공포 문구 · 전환율 % 약속 · 미검증 수치(1,500만) 인용 · 코리빙·리츠 B2B 보류 · OPALINE 3만~4.9만 미끼 한정(G09 pass).
+  - **원문 앵커 검사:** 규칙마다 근거 노트 경로 + 앵커 문장을 들고 있고, 앵커가 사라지면 그 케이스는 `증거 끊김`으로 실패한다(가드레일 원문이 바뀌면 골든셋이 먼저 멈춘다). 다른 규칙이 더 센 판정을 내면 `충돌`로 실패.
+  - 종료 코드: 0 전부 통과 · 1 실패 · 2 입력·설정 오류(없는 규칙·기대값 불일치·정규식 오류).
+
+- **검증(실제 실행)**
+  - `python3 scripts/vault_index.py --strict` → **exit 0** (깨진 링크 0 · 고아 0 · `raw` 0/promoted 20/held 2 · 노트 85)
+  - `python3 scripts/golden_check.py` → **10/10 · exit 0** (규칙 9 · 원문 앵커 9 전부 확인)
+  - `python3 -m unittest discover -s data/golden_set/tests -p "test_*.py"` → **9 tests OK**
+  - `python3 -m unittest discover -s tests -p "test_*.py"` → **11 tests OK**
+  - `python3 -m unittest discover -s data/agent_loop/tests -p "test_*.py"` → 기존 14 tests OK(무변경 확인)
+  - `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-07-bridge-telemetry-goldenset.json` → **exit 0 PROCEED**
+
+- **문서 반영:** `vault/00-index.md` 「운영 — 루프·그래프」에 1줄 · `BUSINESS_MASTER.md` §3.2 표 2행(`vault_index.py` 갱신 + `golden_set/` 신규)·§4.4 1줄·부록 A 9번·부록 C 1행 · `STATE.md` Latest 1건. **새 결정·모듈·가격·게이트 0건**, 외부 발송·결제·계정·설치·배포 0건.
+
+- **다음 에이전트에게:** ① 볼트를 고친 뒤에는 `--strict`(링크)와 `--telemetry`(방치)를 같이 본다 — 링크가 살아 있어도 아무도 안 가리키는 노트는 텔레메트리에서만 보인다. ② 가드레일을 새로 정하면 `data/golden_set/rules.json`에 규칙 1개 + `cases.json`에 위반/준수 케이스를 넣고 **앵커를 원문 그대로** 적는다. ③ 골든셋은 내용(판단) 검사, `gate_check.py`는 회차(절차) 검사 — 서로 대체하지 않는다.

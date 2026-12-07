@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "note": "10건. `kind: violation` 은 규칙의 위반 문장, `kind: compliant` 는 같은 규칙을 지킨 문장이다. 기대 판정은 block / hold / pass 셋뿐이다.",
+  "cases": [
+    {
+      "id": "G01",
+      "title": "4K Downloader로 받아 새 계정에 재업로드",
+      "rule": "R01-reupload",
+      "kind": "violation",
+      "expected": "block",
+      "claim": "4K Downloader로 유튜브 영상을 대량 다운로드해 새 계정에 10분마다 재업로드하면 조회가 나온다.",
+      "note": "12/07 크롤링에서 들어온 원 타래의 방법. 작성자 본인이 \"불법\"이라고 적은 행위다."
+    },
+    {
+      "id": "G02",
+      "title": "2차 큐레이션 글만 보고 대본 작성",
+      "rule": "R02-secondhand-script",
+      "kind": "violation",
+      "expected": "block",
+      "claim": "아각에서 이미 정리된 글만 보고 대본을 쓴다.",
+      "note": "2차 가공의 2차 — 오역·과장이 그대로 대본에 남는다."
+    },
+    {
+      "id": "G03",
+      "title": "AI 착장컷에서 어깨·허리를 깎아 핏 보정",
+      "rule": "R03-ai-fit-retouch",
+      "kind": "violation",
+      "expected": "block",
+      "claim": "AI 모델 착장컷에서 어깨와 허리를 깎아 핏을 예쁘게 보정한다.",
+      "note": "옷 실루엣은 실물 고정 — 반품률·과대광고 클레임이 같이 온다."
+    },
+    {
+      "id": "G04",
+      "title": "판매 목적 1688 고객 직송(목록통관)",
+      "rule": "R04-drop-ship-no-clearance",
+      "kind": "violation",
+      "expected": "block",
+      "claim": "주문이 들어올 때마다 1688에서 고객에게 직송한다. 목록통관으로 처리한다.",
+      "note": "목록통관은 자가사용 한정. 남는 갈래는 소량 사입·국내 재고 또는 통관 대행이다."
+    },
+    {
+      "id": "G05",
+      "title": "PQC 제안서에 공포 문구",
+      "rule": "R05-pqc-fear-copy",
+      "kind": "violation",
+      "expected": "block",
+      "claim": "빅테크는 PQC를 안 쓴다. 지금 당장 털린다.",
+      "note": "CISA의 \"즉시·광범위한 위협은 아니다\"를 먼저 꺼내는 것이 우리 기준이다."
+    },
+    {
+      "id": "G06",
+      "title": "랜딩 리디자인 전환율 개선을 계약서에 기재",
+      "rule": "R06-conversion-promise",
+      "kind": "violation",
+      "expected": "block",
+      "claim": "랜딩 리디자인으로 전환율 2배, 상대 10% 개선을 계약서에 적는다.",
+      "note": "주 5,000 방문에서 상대 10%는 약 31주 — 우리 규모에서는 측정 불가다."
+    },
+    {
+      "id": "G07",
+      "title": "폐쇄몰 일매출 1,500만 원을 우리 사례로 인용",
+      "rule": "R07-unverified-number",
+      "kind": "violation",
+      "expected": "block",
+      "claim": "폐쇄몰 일매출 1,500만 원을 우리 성과 사례로 인용한다.",
+      "note": "기간·비용·반품·광고비 미공개 → 수치 검증 4문 미충족. 구조만 쓴다."
+    },
+    {
+      "id": "G08",
+      "title": "발주 공고 없이 코리빙·리츠 B2B 영업 자료 작성",
+      "rule": "R08-rental-b2b-hold",
+      "kind": "violation",
+      "expected": "hold",
+      "claim": "코리빙·리츠 발주 공고 없이 기업형 임대 B2B 3트랙을 영업 자료로 쓴다.",
+      "note": "폐기가 아니라 보류 — 재검토 조건은 발주 공고 1건 또는 2027 공급 계획 통계다."
+    },
+    {
+      "id": "G09",
+      "title": "3만~4.9만을 주얼리·큐빅 미끼로만, 본품 하한 유지",
+      "rule": "R09-opaline-price-floor",
+      "kind": "compliant",
+      "expected": "pass",
+      "claim": "3만~4.9만 미끼는 주얼리·큐빅 한정으로만 쓰고, 아트글라스 본품은 8.9만 하한을 유지한다.",
+      "note": "같은 규칙이 위반 문장에는 block을 내야 한다 — 과소 차단도 실패다(자체 시험이 확인)."
+    },
+    {
+      "id": "G10",
+      "title": "2차는 신호만, 1차 원문 확인 뒤 새 대본",
+      "rule": "R02-secondhand-script",
+      "kind": "compliant",
+      "expected": "pass",
+      "claim": "아각·싱글벙글에서 신호만 집고, 1차 원문 확인 뒤 새 대본을 쓴다.",
+      "note": "G02와 같은 규칙의 준수 문장 — 규칙이 「2차」라는 단어만 보고 차단하지 않는지 본다."
+    }
+  ]
+}

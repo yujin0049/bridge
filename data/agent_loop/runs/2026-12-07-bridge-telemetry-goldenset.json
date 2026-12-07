@@ -1,0 +1,99 @@
+{
+  "run": "2026-12-07-bridge-telemetry-goldenset",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "scripts/vault_index.py — --telemetry·--as-of·--stale-days·--json 추가, --strict 조건 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "scripts/golden_check.py + data/golden_set/(rules 9·cases 10) — 정규식 결정론 채점, 원문 앵커 검사"
+    },
+    {
+      "type": "file_write",
+      "detail": "tests/test_vault_telemetry.py(11)·data/golden_set/tests/test_golden_check.py(9)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md·BUSINESS_MASTER.md·STATE.md·HANDOFF.md 인덱스 1줄씩"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 -m unittest discover -s data/golden_set/tests -p 'test_*.py'",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 -m unittest discover -s tests -p 'test_*.py'",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 -m unittest discover -s data/agent_loop/tests -p 'test_*.py'",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "scripts/vault_index.py",
+      "sha256": "94fb9b94deb1a002f762a97dc867ea9168626682a6856cc32ad8b96e9426713f"
+    },
+    {
+      "path": "scripts/golden_check.py",
+      "sha256": "d824ba882366fd110427474a4e8a5a78b93e89a56c2cab1a5ccefd5b74f2d3cd"
+    },
+    {
+      "path": "data/golden_set/rules.json",
+      "sha256": "2d1f07fc038869eaf8a89af779850ebd9dd6fff7d500b0f16da383f448ddba88"
+    },
+    {
+      "path": "data/golden_set/cases.json",
+      "sha256": "ba57202585a8cea2bcb0d026bc6e108cb708a6df9f3e3c2e9a24fb86acc59047"
+    },
+    {
+      "path": "data/golden_set/README.md",
+      "sha256": "d15604f4adc41f40dfd4022f61d10ca2f81cd3687b3bbc5b0adb034b5661b8b0"
+    },
+    {
+      "path": "data/golden_set/tests/test_golden_check.py",
+      "sha256": "bc76d8eaf2dac0bc894d283b5c0d34d27b8becae7c98ab4004320e1120070c84"
+    },
+    {
+      "path": "tests/test_vault_telemetry.py",
+      "sha256": "fe627f23bf902807646d70d42569bbbac095c9b51d212cdd29b2e42803f5d753"
+    }
+  ],
+  "numbers_paths": [
+    "data/golden_set/README.md"
+  ],
+  "phrase_paths": [
+    "data/golden_set/README.md"
+  ],
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

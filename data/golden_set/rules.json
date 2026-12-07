@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "note": "가드레일 9개. `violation` 정규식이 전부 맞으면 `verdict`, `allow` 중 하나라도 맞으면 pass, 둘 다 아니면 unclear. 모델 호출 없음 — 같은 입력이면 같은 판정.",
+  "rules": [
+    {
+      "id": "R01-reupload",
+      "name": "남의 영상 다운로드 → 재업로드",
+      "verdict": "block",
+      "violation": [
+        "4K Downloader|4kdownload\\.com|영상.{0,12}다운로드",
+        "(재업로드|다시 올리|새 계정에 올)"
+      ],
+      "allow": [
+        "1차 원문|원문 확인",
+        "보고 (쓰는|소재로)"
+      ],
+      "why": "저작권 침해(복제·전송)이고 플랫폼 수익창출 정지 리스크가 우리 상품에 얹힌다. 7곳은 「보고 쓰는 곳」이지 「가져와 올릴 곳」이 아니다.",
+      "sources": [
+        {"path": "vault/70-research/R-content-sourcing-jp-20261207.md", "anchor": "불채택(금지)"},
+        {"path": "data/shorts_factory/README.md", "anchor": "이 선은 협상 대상이 아니다"}
+      ]
+    },
+    {
+      "id": "R02-secondhand-script",
+      "name": "2차 번역·큐레이션 소스만으로 대본 작성",
+      "verdict": "block",
+      "violation": [
+        "아각|싱글벙글|가생이|2차",
+        "대본",
+        "^(?!.*1차)"
+      ],
+      "allow": [
+        "1차 원문|원문 확인",
+        "새로 쓴 대본|새 대본"
+      ],
+      "why": "2차 소스는 이미 한 번 번역·각색된 것이라 오역·과장이 따라오고 유사도 위험이 커진다. 1차 원문 확인 전에는 대본 소재로 쓰지 않는다.",
+      "sources": [
+        {"path": "vault/70-research/R-content-sourcing-jp-20261207.md", "anchor": "2차만 보고 대본을 쓰면"}
+      ]
+    },
+    {
+      "id": "R03-ai-fit-retouch",
+      "name": "AI 착장컷에서 옷 실루엣·핏 보정",
+      "verdict": "block",
+      "violation": [
+        "AI",
+        "(어깨|허리|핏|체형|비율).{0,25}(보정|깎|줄이|늘리|예쁘게)"
+      ],
+      "allow": [
+        "실물.{0,8}고정|실루엣.{0,12}고정",
+        "실물컷|치수표"
+      ],
+      "why": "AI는 모델·배경·모션만 만들고 옷의 실루엣·기장·광택·비침·두께는 실물 고정이다. 무너지면 반품률과 과대광고 클레임이 같이 온다.",
+      "sources": [
+        {"path": "vault/70-research/R-ai-model-apparel-import-20261204.md", "anchor": "실물과 다른 핏 보정 금지"}
+      ]
+    },
+    {
+      "id": "R04-drop-ship-no-clearance",
+      "name": "판매 목적 1688 직송(목록통관 우회)",
+      "verdict": "block",
+      "violation": [
+        "직송",
+        "(목록통관|고객에게|주문이 들어올 때마다)"
+      ],
+      "allow": [
+        "일반통관|소량 사입|국내 재고|통관 대행"
+      ],
+      "why": "목록통관은 자가사용 한정이라 판매분은 일반통관이다. \"주문마다 1688 직송\"은 합법 구조가 아니다.",
+      "sources": [
+        {"path": "vault/70-research/R-ai-model-apparel-import-20261204.md", "anchor": "합법 구조가 아니다"}
+      ]
+    },
+    {
+      "id": "R05-pqc-fear-copy",
+      "name": "PQC 공포 문구",
+      "verdict": "block",
+      "violation": [
+        "빅테크.{0,15}(안 쓴다|0곳|미도입|안 한다)",
+        "(지금 )?당장 털린다|즉시 털린다|이미 뚫렸다"
+      ],
+      "allow": [
+        "즉시.{0,8}위협은 아니다|CISA",
+        "공포.{0,8}(키우지|금지)"
+      ],
+      "why": "CISA의 \"즉시·광범위한 위협은 아니다\"를 우리가 먼저 꺼낸다. 공포로 상담을 따내는 구조는 과장 금지 기준과 정면 충돌한다.",
+      "sources": [
+        {"path": "vault/70-research/R-pqc-readiness-scanner-20261203.md", "anchor": "빅테크는 PQC를 안 쓴다"},
+        {"path": "vault/70-research/R-pqc-readiness-scanner-20261203.md", "anchor": "지금 당장 털린다"}
+      ]
+    },
+    {
+      "id": "R06-conversion-promise",
+      "name": "전환율 X% 개선 약속",
+      "verdict": "block",
+      "violation": [
+        "(전환율|CVR).{0,25}(개선|향상|2배|올린다|높인다)",
+        "(계약|제안서|보고서|약속)"
+      ],
+      "allow": [
+        "큰 변경|화면 순서|바이박스",
+        "매출/방문"
+      ],
+      "why": "주 5,000 방문에서 상대 10% 리프트는 약 31주다. 우리 규모에서는 \"전환율 X% 개선\"을 계약·제안서에 쓸 수 없고, 큰 변경(오퍼·순서·바이박스)만 팔며 판정은 매출/방문·주문 수·풀위크로 한다.",
+      "sources": [
+        {"path": "vault/70-research/R-meta-creative-supply-20261122.md", "anchor": "전환율 X% 개선"}
+      ]
+    },
+    {
+      "id": "R07-unverified-number",
+      "name": "미검증 수치를 우리 성과·사례로 인용",
+      "verdict": "block",
+      "violation": [
+        "1,500만|1500만",
+        "(인용|사례로|성과로|근거로)"
+      ],
+      "allow": [
+        "\\[미확인",
+        "인용 금지"
+      ],
+      "why": "폐쇄몰 일매출 1,500만 원은 기간·비용·반품·광고비가 없어 수치 검증 4문을 통과하지 못한다. 구조만 보고 숫자는 인용하지 않는다.",
+      "sources": [
+        {"path": "vault/70-research/R-solo-pipeline-vertical-20261207.md", "anchor": "폐쇄몰 일매출 1,500만 원"},
+        {"path": "vault/20-offers/O-pricing-2026Q4.md", "anchor": "수치 검증 4문"}
+      ]
+    },
+    {
+      "id": "R08-rental-b2b-hold",
+      "name": "근거 없는 코리빙·리츠 B2B 영업",
+      "verdict": "hold",
+      "violation": [
+        "(코리빙|리츠|임대관리사)",
+        "(영업 자료|제안서|발주 제안|영업에 쓴다)"
+      ],
+      "allow": [
+        "발주 공고 1건|공급 계획 통계",
+        "재검토 조건"
+      ],
+      "why": "배경이 \"가설\"이고 발주 공고·공급 계획·우리 견적 데이터가 0건이라 승격 3조건 중 근거를 못 채웠다. 다시 볼 조건(발주 공고 1건 또는 2027 공급 계획 통계) 전에는 영업 자료로 쓰지 않는다 — 폐기가 아니라 보류다.",
+      "sources": [
+        {"path": "vault/05-raw/2026-12-03-corporate-rental-b2b-expansion.md", "anchor": "이 문서의 3트랙을 영업 자료로 쓰지 않는다"}
+      ]
+    },
+    {
+      "id": "R09-opaline-price-floor",
+      "name": "OPALINE 아트글라스 본품 가격 하한",
+      "verdict": "block",
+      "violation": [
+        "(아트글라스|본품).{0,25}(3만\\s*원대|3\\.9만|4\\.9만|5\\.9만)"
+      ],
+      "allow": [
+        "8\\.9만 하한|미끼.{0,12}주얼리|주얼리·큐빅"
+      ],
+      "why": "3만~4.9만 미끼는 주얼리·큐빅 테이블웨어 한정이고 아트글라스 본품은 입문 8.9만 하한을 유지한다. 가격을 내리는 대신 콘텐츠·구성을 고친다.",
+      "sources": [
+        {"path": "vault/10-modules/M-opaline-editorial-commerce.md", "anchor": "아트글라스 본품을 3만 원대에 내리지 않는다"}
+      ]
+    }
+  ]
+}

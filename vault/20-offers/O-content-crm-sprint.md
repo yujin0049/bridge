@@ -55,4 +55,17 @@ created: 2026-12-08
 - 크몽은 플랫폼이 처리. **세무 판단은 유진 님 확인 사항** — 이 노트는 조언이 아니다.
 
 ## 미결
-- G-D1 게시 / G-D2 가격 / G-D3 랜딩 배포 — 셋 다 미결. 상태 `draft`.
+- G-D1 게시 / G-D2 가격 / G-D3 랜딩 공개 홍보 — 셋 다 미결. 상태 `draft`.
+
+## 실환경 (2026-12-08 22:25 배포 — 유진 님 `ㄱㄱ세팅 해놔`)
+
+| 무엇 | URL | 상태 |
+|---|---|---|
+| 신청 폼 | https://docs.google.com/forms/d/e/1FAIpQLSftC3wLYToPmweNDiHxwngS1GwKi2avbOd2jyY_FToE-2LasQ/viewform | 문항 5 · 이메일 수집 안 함 · 응답 접수 중 |
+| 리드시트 | https://docs.google.com/spreadsheets/d/1V0nFEdFdDymA7sZqBCwd1zs3f39V1bacpVAMaqV1UdQ/edit | 헤더 10열 + 샘플 1 · 드롭다운 |
+| 랜딩 | https://yujin0049.github.io/content-setup/ | Pages built · CTA → 폼 |
+
+- 실행 팩 원본: `projects/one-person-growth-setup/`(이 레포) — PC는 `git pull` 1회.
+- **가격은 이 표에 적힌 29만으로 랜딩·폼에 이미 들어가 있다.** G-D2에서 바꾸면 `landing/index.html`의 `290,000원` · `59만` 문구까지 같이 고친다.
+- 폼↔시트 자동 연결 미설정(폼 화면 「응답 → 스프레드시트에 연결」 1클릭).
+- 계좌번호는 어느 파일에도 안 적었다 — 입금 안내는 유진 님이 채운다.

@@ -1215,3 +1215,21 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 **열람 한계**: 샤오홍슈·지후·V2EX·Reddit 개별 게시글·댓글은 로그인 벽·403으로 직접 열람 불가. 중국 수치는 보도·게시글 인용이며 원문 캡처 없음 → 영업 문구 인용 금지.
 
 **검증**: `python3 scripts/vault_index.py --strict` exit 0.
+
+---
+
+## 2026-12-08 22:25 KST — Pickle (피클) · 세팅 팩 실환경 배포
+
+유진 님 승인(`ㄱㄱ세팅 해놔`)으로 「콘텐츠 영업 60분 세팅」의 **문의를 받는 인프라**를 실제로 세웠다.
+
+**산출물 (전부 열린다)**
+- 신청 폼: `https://docs.google.com/forms/d/e/1FAIpQLSftC3wLYToPmweNDiHxwngS1GwKi2avbOd2jyY_FToE-2LasQ/viewform` (문항 5 · 이메일 수집 안 함 · 응답 접수 중)
+- 리드시트: `https://docs.google.com/spreadsheets/d/1V0nFEdFdDymA7sZqBCwd1zs3f39V1bacpVAMaqV1UdQ/edit` (`리드` 탭 · 헤더 10열 + 샘플 1행 · 의도/상품/상태 드롭다운 · 머리행 고정)
+- 랜딩: `https://yujin0049.github.io/content-setup/` (`yujin0049/yujin0049.github.io` `content-setup/` · 커밋 `b48ff4b` · Pages built · CTA → 위 폼)
+- 이 레포: `projects/one-person-growth-setup/` (10파일 전체 — PC는 `git pull` 한 번)
+
+**안 한 것**: X·인스타·샤오홍슈 게시 0 · 타인 DM·메일 0 · 유료 결제 개설 0 · 계좌번호 미기입 · 폼↔시트 자동 연결은 미설정(폼 화면 「응답 → 스프레드시트에 연결」 1클릭, 또는 응답을 보고 옮겨 적기).
+
+**미결(유진 님)**: G-D1 첫 게시 / G-D2 가격 29만 유지 여부 / G-D3 랜딩 공개 홍보.
+
+**검증**: `python3 scripts/vault_index.py --strict` exit 0 (깨진 링크 0 · 고아 0 · raw 0/promoted 20/held 2).

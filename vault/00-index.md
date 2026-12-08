@@ -18,6 +18,14 @@ created: 2026-11-21
 ## 수집함 (1단 · 2026-11-21 신설)
 - [[00-raw-inbox]] — **`05-raw/` 원문 수집함 + 자동 위키 승격 규칙.** 유진 님이 던진 X·Threads·rednote 링크·캡처·메모를 **정제 전에** 그대로 쌓고, 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 3조건(실행 가치·근거·중복 아님)을 통과한 것만 `70-research/`·`10-modules/`로 승격한다. 상태값은 `raw` → `promoted` / `held` / `discarded`, 파일 1건 = 항목 1건(`YYYY-MM-DD-<slug>`). **2026-12-08 21:00 기준 `promoted` 20 · `held` 2 · `raw` 0.** 승격처: [[2026-11-21-umx-lab-hangzhou-showroom]]→[[M-gov-modular-furniture]] 「레퍼런스」 ① · [[2026-11-21-alexzio00-backtest-4checks]]→[[O-pricing-2026Q4]] 「수치 검증 4문」 · [[2026-11-22-lalalalarulu-shorts-precheck]]→[[M-b2b-reels]] 「제작 표준」 · [[2026-11-22-gnh1201-hymt2-translator]]→[[R-local-ai-stack]] §12 · [[2026-11-22-d5-render-archidogam-workflow]]→[[M-gov-modular-furniture]] 「레퍼런스」 ③ + [[M-b2b-reels]] 「공급 리듬」 · [[2026-11-23-loops-graphs-post]]→[[M-agent-loop-graph]] · [[2026-11-23-unjeon-auto-code-motion]]→[[R-code-motion-pipeline-20261123]] · **2026-12-03 9건**(→ §6 표: [[M-qoo10-detail]] 2 · [[M-b2b-reels]] 1 · [[M-3d-minitool]] 4 · [[R-ai-agent-startups-blueprint-20261122]] 1 · **[[R-pqc-readiness-scanner-20261203]] 신설** 1) · **2026-12-04 1건**(→ **[[R-ai-model-apparel-import-20261204]] 신설**) · **2026-12-07 2건**(→ **[[R-solo-pipeline-vertical-20261207]] 신설**) · **2026-12-07 1건**(→ **[[R-content-sourcing-jp-20261207]] 신설** — 콘텐츠 소스 7곳, 원 타래의 재업로드는 불채택)
 
+## 12월 중·미 커뮤 → 유료 진입 상품 (2026-12-08 22:00 · **크롤링 회차 아님** · 유진 님 요청 `[#82902]`)
+
+> **"12월 중·미 커뮤 최신 + 1인 창업 오늘 1시간 안에 끝낼 세팅"** 요청으로 **신규 3개**를 만들었다 — [[M-content-crm-sprint]](`draft`·29만) · [[O-content-crm-sprint]] · [[R-opc-cn-us-community-20261208]]. 실행 팩은 `projects/one-person-growth-setup/`. **외부 발송·결제·계정·게시 0건** · 기존 단가·게이트 무변경 · **G-D1~D3 미결**.
+
+- **판정 셋** — ⑴ **AI 도구·템플릿 판매는 붕괴**: 999위안 에이전트 월 6,000건과 闲鱼 판매자 **중위 월 897위안**이 같은 시장(12/08 게시글 인용). ⑵ **현금은 결과물+응대 구조**: 중국 매장 영상 대행 편당 300~800위안·계정 7개 월 4~5만 위안(澎湃 12/01), 기장 5시간→15분·고객 100곳(天下 12/04), 해외 私域 결제율 15%(中国经营报 12/03). ⑶ **미국 병목은 유통**: 12월 첫 주 IndieHackers 두 편이 똑같이 "첫 유료 10명"을 묻고, 이긴 구조는 콘텐츠 공장→리드 마그넷→CRM 시퀀스→통화(`@shannholmberg` 12/07 · Marketing Vault $12k/mo 12/03).
+- **1등 모델 = D-1 세팅 29만** — 1인 브랜드·동네 매장에 60분 화상으로 오퍼 1문장·캘린더 12칸·릴스 대본 3편·DM 7종·리드시트를 깔고 48시간 문서 납품. **B-1(39만/월) 앞단**이고 잠식 아님. 샤오홍슈·도우인 직접 진입(위챗페이·타오바오)과 闲鱼 템플릿 판매는 **오늘 결제 불가**로 탈락.
+- **열람 한계** — 샤오홍슈·지후·V2EX·Reddit 개별 게시글·댓글은 로그인 벽/403. 중국 수치는 **보도·게시글 인용**이고 원문 캡처 없음 → **가격표·영업 문구 인용 금지**.
+
 ## OPALINE 트랙 편입 (2026-12-06 12:20 · **크롤링 회차 아님** · 유진 님 확정 반영)
 
 > 오늘 확정된 **아트글라스·BJD·조형 가발·3만 원대 큐빅 주얼리/머그·오리지널 GK 원형 + `@zhungminyeo`식 릴스 퍼널**을 볼트에 편입했다. **신규 2개**([[M-opaline-editorial-commerce]] · [[R-opaline-sourcing-20261206]]) · **원문·단가표는 `data/opaline/`**(설계서 v4 + 119행·57행 CSV + README) · **발주·계약·계정·광고·외부 발송 0건** · **G1·G2·G3 미결**.

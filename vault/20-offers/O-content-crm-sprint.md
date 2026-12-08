@@ -63,7 +63,7 @@ created: 2026-12-08
 |---|---|---|
 | 신청 폼 | https://docs.google.com/forms/d/e/1FAIpQLSftC3wLYToPmweNDiHxwngS1GwKi2avbOd2jyY_FToE-2LasQ/viewform | 문항 5 · 이메일 수집 안 함 · 응답 접수 중 |
 | 리드시트 | https://docs.google.com/spreadsheets/d/1V0nFEdFdDymA7sZqBCwd1zs3f39V1bacpVAMaqV1UdQ/edit | 헤더 10열 + 샘플 1 · 드롭다운 |
-| 랜딩 | https://yujin0049.github.io/content-setup/ | Pages built · CTA → 폼 |
+| 랜딩 | https://yujin0049.github.io/content-setup/ | Pages built · CTA → 폼 (`b48ff4b` 배포 · `684acc4` 제목·웹폰트) |
 
 - 실행 팩 원본: `projects/one-person-growth-setup/`(이 레포) — PC는 `git pull` 1회.
 - **가격은 이 표에 적힌 29만으로 랜딩·폼에 이미 들어가 있다.** G-D2에서 바꾸면 `landing/index.html`의 `290,000원` · `59만` 문구까지 같이 고친다.

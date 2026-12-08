@@ -5,14 +5,14 @@
 
 ---
 
-## 0. 지금 상태 — 실제로 열리는 링크 (2026-12-08 22:1x 세팅 완료)
+## 0. 지금 상태 — 실제로 열리는 링크 (2026-12-08 22:05 배포 완료)
 
 | 무엇 | URL | 상태 |
 |---|---|---|
 | 신청 폼 | https://docs.google.com/forms/d/e/1FAIpQLSftC3wLYToPmweNDiHxwngS1GwKi2avbOd2jyY_FToE-2LasQ/viewform | 공개·응답 받는 중 (로그인·이메일 수집 없음) |
 | 폼 편집 | https://docs.google.com/forms/d/1jBnNkCBbS-R0pxzxsANNpjaYNKInJ_xamViUw7Pe-tU/edit | 문항 5개·설명 입력 완료 |
 | 리드시트 | https://docs.google.com/spreadsheets/d/1V0nFEdFdDymA7sZqBCwd1zs3f39V1bacpVAMaqV1UdQ/edit | 헤더 + 샘플 1행, 드롭다운(의도·상품·상태), 머리행 고정 |
-| 랜딩 페이지 | https://yujin0049.github.io/content-setup/ | GitHub Pages 배포 완료, CTA 2곳 → 신청 폼 |
+| 랜딩 페이지 | https://yujin0049.github.io/content-setup/ | GitHub Pages 배포 완료(커밋 `b48ff4b`·`684acc4`), CTA 2곳 → 신청 폼 |
 
 - 게시·DM 발송은 **아직 0건**. 유진 님이 `03-posts.md` A를 복사해 올리면 그 순간 영업이 시작된다.
 - 폼 응답은 **폼 화면의 「응답」 탭**에 쌓인다. 리드시트로 자동으로 들어오게 하려면 폼 편집 화면에서 `응답 → 스프레드시트에 연결`을 **한 번** 누르면 된다(새 시트가 생기므로, 위 리드시트로 옮겨 적거나 그 시트를 리드시트로 쓰면 된다).

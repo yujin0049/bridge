@@ -9,7 +9,7 @@ created: 2026-11-21
 
 > **던지는 즉시 여기 쌓는다. 판단은 여기서 하지 않는다.** 승격(위키화)은 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 이 폴더를 읽고 한다.
 > 점검: `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**
-> (2026-12-07 기준: `promoted` 20 · `held` 2 · `raw` 0 · `discarded` 0)
+> (2026-12-09 기준: `promoted` 20 · `held` 2 · `raw` 0 · `discarded` 0)
 
 ## 1. 왜 2단인가
 

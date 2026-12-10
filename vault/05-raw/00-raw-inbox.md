@@ -9,7 +9,7 @@ created: 2026-11-21
 
 > **던지는 즉시 여기 쌓는다. 판단은 여기서 하지 않는다.** 승격(위키화)은 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 이 폴더를 읽고 한다.
 > 점검: `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**
-> (2026-12-10 기준: `promoted` 20 · `held` 2 · `raw` 0 · `discarded` 0)
+> (2026-12-10 16:20 기준: `promoted` 21 · `held` 2 · `raw` 0 · `discarded` 0)
 
 ## 1. 왜 2단인가
 
@@ -105,9 +105,11 @@ tags: [raw, umx-lab]
 | 2026-12-07 | [[2026-12-07-ai-multi-revenue-pipeline-case]] — AI 다중 수익 파이프라인 사례(플랫폼 2개·AI 아바타·폐쇄몰·이모티콘·전자책·스레드 다계정·유튜브 양산) | (대화 메모) | multi-revenue-pipeline | `promoted` | **[[R-solo-pipeline-vertical-20261207]] 신설** §1 |
 | 2026-12-07 | [[2026-12-07-solo-fullstack-vertical-integration]] — 1인 하드웨어~커머스 수직계열화(3D프린팅·사출·PCB·펌웨어·CAD / 웹·DB·쇼피파이 / 광고·포장·배송) | (대화 메모) | vertical-integration | `promoted` | **[[R-solo-pipeline-vertical-20261207]] 신설** §2 |
 | 2026-12-07 | [[2026-12-07-content-sourcing-7sites]] — `@mung99933` 「렉카 사이트 총정리」 콘텐츠 소스 7곳(아각·싱글벙글 지구촌·유튜라·5ch·걸스채널·하테나·가생이) | `https://x.com/mung99933/status/2129856172945768752` | content-sourcing | `promoted` | **[[R-content-sourcing-jp-20261207]] 신설** + [[M-b2b-reels]] 「소재 발굴 — 일본어 원천 7곳」 |
+| 2026-12-10 | [[2026-12-10-goprep-ugc-geo-arbitrage]] — GoPrep(카자흐스탄) 선지급 0원 UGC·지역 차익($0.40 CPM)·포맷 포화·48시간 피벗(도메인 없는 제품 → GoSpeak) | `https://www.threads.com/share/BAVDVx-TOf` · `https://gtmsauce.com/episodes/2026-12-03-ace-altay-he-built-a-5m-year-app-with-no-money` | ugc-geo-arbitrage | `promoted` | **[[R-ugc-geo-arbitrage-20261210]] 신설** + [[M-b2b-reels]] 「포맷 포화·포맷 웨이브·3~5일 귀속」 · [[M-content-crm-sprint]] 「질문 1줄·48시간」 · [[M-opaline-editorial-commerce]] §5 · [[M-digital-note-kit]] §3 |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 
+- **2026-12-10 1건 신규 `raw` + 같은 세션 `promoted`** — [[2026-12-10-goprep-ugc-geo-arbitrage]] → **[[R-ugc-geo-arbitrage-20261210]] 신설**. 유진 님 지시(볼트 반영)로 **수집과 승격을 같은 세션**에 했다(11/23·12-07과 같은 예외). 다음 09:00 회차는 `raw`만 읽으므로 이 건은 다시 판정되지 않는다. **매출·뷰 전부 자기 공개·미감사 → 인용 금지**, 국내 크리에이터 단가 **미확인**, 다중 계정 자동 운영 **불채택 유지**로 새 노트 §6·§7에 남겼다.
 - **2026-12-07 1건 신규 `raw` + 같은 세션 `promoted`** — [[2026-12-07-content-sourcing-7sites]] → **[[R-content-sourcing-jp-20261207]] 신설**. 유진 님 공유(`@mung99933`)·승인(*"앙!"*)으로 **수집과 승격을 같은 세션**에 했다(11/23·12-07 사업참고 2건과 같은 예외). 다음 09:00 회차는 `raw`만 읽으므로 이 건은 다시 판정되지 않는다. **원 타래의 4K Downloader 대량 다운로드 → 재업로드는 불채택(금지)** 로 새 노트 §3에 남겼고, **원 타래가 이어 붙인 추가 후보 9곳은 범위 밖·미검증**(§1 마지막 줄·§6).
 
 - **2026-12-07 2건 신규 `raw` + 같은 세션 `promoted`** — [[2026-12-07-ai-multi-revenue-pipeline-case]] · [[2026-12-07-solo-fullstack-vertical-integration]] → **[[R-solo-pipeline-vertical-20261207]] 신설**. 유진 님 지시(*"사업참고"*)로 **수집과 승격을 같은 세션**에 했고(11/23 예외와 같은 처리), 다음 09:00 회차는 `raw`만 읽으므로 이 2건은 다시 판정되지 않는다. **일매출 1,500만 원·수십 계정 자동 운영·"치트키"는 인용 금지**로 새 노트 §4에 남겼다.

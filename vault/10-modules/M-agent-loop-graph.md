@@ -668,3 +668,9 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **⑶ «토큰 예산»이 하네스 파라미터다:** Qwen4-35B-A3B는 동급 1위 지능을 **출력 토큰 +82%(중간값 대비)·과업당 20.5만 토큰(추론 16만)** 으로 산다 — **로컬 90 tok/s면 한 과업 38분**. → **에이전트 루프에 «답변 길이·추론 단계(모델이 제공하는 xhigh/high/low/off)» 를 과업별로 고정**한다. **라우팅(짧은 요약=작은 모델/low, 설계·검산=high)** 이 모델 교체보다 큰 속도 차를 만든다.
 - **⑷ 메모리를 사는 방법:** Rapid-MLX `--ssd-offload`(per-layer embedding ≈10.7GB를 SSD에서) → **32/36GB Mac에서 활성 20GB**, **기본 off·스스로 켜지 않음** → **"RAM 부족"의 답이 기기 교체뿐이 아니다**(단 §41-3의 네 칸을 붙여 말한다).
 - **우리 적용 2줄:** ⑴ **"몇 tok/s" 한 칸짜리 문장을 쓰지 않는다**(기기·엔진·양자·드래프터·예산·동시성) ⑵ **로컬 도구는 stable + 우리 과업 재현 전까지 설치 0건(G1)**.
+
+## §38 Ollama 0.40.22 MLX 디스크 페이징 · llama.cpp SSD 오프로드 OS 한계 · `paprika3d` 3D 씬 MCP (2026-12-14 09:00 · 38회차)
+> **근거:** [[R-local-ai-stack]] **§42** & [[R-3d-configurator-architecture-20261123]] **§4.25**. **H1~H4·V0~V5·설치 0건(G1) 불변.**
+- **⑴ 장기 에이전트 세션 캐시:** `Ollama 0.40.22` MLX 런타임이 유휴 대화 상태를 디스크에 페이징(`PR #19745`)하고 `ollama launch claude`에 실제 할당 컨텍스트를 넘긴다(`#20132`). 단 GGUF는 미적용·디스크 여유 1GiB 미만 시 자동 꺼짐.
+- **⑵ MoE SSD 오프로드 OS 경계:** `llama.cpp` PR #33698 direct I/O SSD 오프로드는 Linux/Windows/iOS만 지원하며 **macOS는 미지원** → Mac 32GB 세팅 제안 시 n-gram(PLE) 오프로드 기준으로만 안내한다.
+- **⑶ 3D 웹 쇼룸 검수 MCP 후보:** `paprika3d`(`npx -y paprika3d serve`, Apache 2.0)는 Three.js/WebGPU 캔버스 내부 씬·프레임·로드 오류를 직접 읽으므로 추후 쇼룸 QA 자동화 후보(우리 프로젝트 적용 전 G1 검수 대기).

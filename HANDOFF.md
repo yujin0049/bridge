@@ -1347,6 +1347,14 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 
 ---
 
+## 2026-12-14 09:15 KST — Pickle (피클) · 09:00 크롤링 38회차
+
+- `🕷️ 사업 실전 정보 자동 크롤링` **38회차**(월요일 09:00). **`05-raw` 판정 0건**(`raw` 0 — `promoted` 21 · `held` 2 무손상) · **신규 노트 0**(전부 기존 자리 § 보강) · **외부 발송·결제·계정·설치·배포 0건** · **F1~F18·D1~D24·G1~G10·B/C 티어·S 제안가 무변경**.
+- **이 회차의 축:** **월요일 09:05 KST 기준 중국 현물·加工費(11:40 KST) 및 LME 정산(12/15 02:00 KST) 미발표 → `[미확인]` 유지(오늘 21:00 39회차 첫 반영)**. 3D 웹 쇼룸 씬 인스펙션 MCP(`paprika3d`)·Walkable 로프트(`Desk & Wall`)·WebGPU 실시간 견적(`HomeFig`), 로컬 AI(`Ollama 0.40.22` MLX 디스크 페이징 & `llama.cpp` MoE SSD 오프로드 macOS 미지원), Meta Andromeda 70/20/10·툴 분리 A/B·가드레일 6쌍, 국내 `MIG-T` 트롤리(38만)·큐텐 수수료 실무 반영.
+- **반영:** `R-3d-configurator-architecture-20261123` **§4.25** · `R-local-ai-stack` **§42** · `R-meta-creative-supply-20261122` **§4.36** · `R-aluminum-acrylic-actual-20261123` **§4.48** · `M-agent-loop-graph` **§38** · `M-b2b-reels` **성과 필터 26번** · `M-gov-modular-furniture` **㉚** · `M-qoo10-detail` **수수료·정산 실무** · `00-index` 38회차 절 · `STATE.md`.
+
+---
+
 ## 2026-12-13 21:30 KST — Pickle (피클) · 21:00 크롤링 37회차
 
 - `🕷️ 사업 실전 정보 자동 크롤링` **37회차**(일요일 21:00). **`05-raw` 판정 0건**(`raw` 0 — `promoted` 21 · `held` 2 무손상) · **신규 노트 0**(전부 기존 자리 § 보강) · **외부 발송·결제·계정·설치·배포 0건** · **F1~F18·D1~D24·G1~G10·B/C 티어·S 제안가 무변경**. `vault_index.py --strict` exit 0(깨진 링크 0·고아 0·노트 90) · `golden_check.py` 10/10.

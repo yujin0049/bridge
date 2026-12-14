@@ -1110,3 +1110,9 @@ created: 2026-11-21
 - [[R-meta-creative-supply-20261122]] — 소재 공급 리듬(생산 도구가 아니라 **배치**가 병목)
 - [[R-3d-showroom-benchmarks-20261122]] — 3D 쇼룸 계측
 - `docs/2026-11-21-namuwiki-obsidian-encyclopedia.md` 6장(6-2~6-9)
+
+## §42 Ollama 0.40.22 MLX 디스크 페이징 & llama.cpp MoE SSD 오프로드 OS 경계 (2026-12-14 09:00 · 38회차)
+- **`Ollama 0.40.22` (`https://www.corewire.ai/blog/ollama-0-40-22`, `https://theowf.org/viewtopic.php?t=5417`, 2026-12-11 릴리스·12-13 분석)** `[확인·2차·기술 분석]`:
+  - **MLX 대화 상태 디스크 페이징 (`PR #19745`)**: MLX 런타임이 유휴 대화 체크포인트를 디스크(기본 전체 용량 10% 상한·최소 5% 여유·24시간 TTL, `OLLAMA_KV_CACHE_POLICY`=`balanced`/`lean`/`warm`)에 저장해 모델 전환·재시작 후에도 Claude Code/Codex 장기 세션의 프롬프트 재처리를 건너뛴다. 단 GGUF 엔진은 미적용이며, 디스크 여유 한도가 1GiB 미만이면 자동 비활성화된다.
+  - **`ollama launch claude` 실제 컨텍스트 전달 (`#20132`)** 및 thinking 블록 왕복 유지(`#19110`·`#20257`), **DeepSeek V4.1 Flash** 로컬 지원 추가(1M 컨텍스트 MoE, 최소 300GB VRAM·Mac Studio 512GB 권장).
+- **`llama.cpp` PR #33698 MoE SSD 오프로드 (`b13024`, `https://www.besthub.dev/articles/llama-cpp-merges-moe-ssd-offload-1-2x-threshold-5-16x-speedup-macos-not-supported-f4d6745924c1`, 2026-12-13)** `[확인·2차·벤치 보도]`: 가용 메모리 1.2배 초과 시 MoE 전문가 가중치를 direct I/O로 SSD에서 직접 스트리밍해 프롬프트 처리 최대 16배(151.7s→9.53s)·디코드 5배(0.89→4.50 tok/s) 가속(DGX Spark 121GB 기준). 단 **Linux·Windows·iOS만 지원하며 macOS는 미지원**이므로 Mac(32GB 등)에서는 n-gram 테이블(PLE) 오프로드에 의존해야 한다.

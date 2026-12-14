@@ -748,3 +748,8 @@ created: 2026-11-23
 - **§4.7 폰 예산·첫 프레임** → [[M-gov-modular-furniture]] 「3D 커스터마이저」 §5에 **계측 2줄**(첫 프레임 구간·투명 diff 허용) · `TASK-20261122-001` 검수 항목에 **폰 1대 첫 로드 시간** 1줄. **F10~F13 불변**
 - **§4.8 AR 미리보기 조건** → [[M-gov-modular-furniture]] 「3D 커스터마이저」에 **"AR은 옵션·조건 2개" 1줄**(2026-11-29). **버전·범위 결정 불변**
 - **§4.9 납품 포맷 결정표** → 같은 절에 **납품 포맷 1줄**(2026-11-30 — 자체 뷰어 gltfpack -cc · AR은 Draco). **r158 유지 · F10~F13 불변**
+
+## §4.25 3D 씬 인스펙션 MCP(`paprika3d`)·Walkable 하드웨어 로프트(`Desk & Wall`)·WebGPU 실시간 견적(`HomeFig`) (2026-12-14 09:00 · 38회차)
+- **`paprika3d` (`https://paprika3d.com/docs`, Keeno Corp, Apache 2.0, 2026-12-13 갱신)** `[확인·1차·공식 문서]`: Three.js·R3F·`WebGPURenderer`용 MCP 서버(`npx -y paprika3d serve`) 및 Claude Code/Codex 플러그인. Playwright처럼 캔버스를 단일 스크린샷으로 보지 않고 헤드리스 크롬 내부의 `scene`·`camera`·`renderer`·메시 삼각형 수·로드 실패 파일·프레임 타임(`open`/`look`/`observe`/`interact`/`eval`/`perf`)을 직접 검사하며, `prop-craft`로 파라메트릭 가구/소품 `.glb`까지 생성한다. (설치·도입은 [[M-agent-loop-graph]] G1 검수 후 결정)
+- **`Desk & Wall` (`https://discourse.threejs.org/t/desk-wall-walkable-3d-ontario-hardware-loft-three-js-12-vanilla-js-engines-opencascade-cad/99009`, 2026-12-13)** `[확인·1차·개발자 쇼케이스]`: 6061 빌렛 알루미늄·호두나무·C360 황동 80s 하드웨어 데스크 오브제(64×64 LED 아케이드 프레임+로터리 노브)를 Walkable Three.js 다크 플라스터 로프트 + OpenCASCADE B-Rep CAD 인스펙션 모달로 구현. 알루미늄+아크릴/금속 데스크 소품 3D 쇼룸의 인터랙션·CAD 단면 모달 레퍼런스.
+- **`HomeFig` (`https://f4.fund/startups/homefig`, F4 2026-12-13)** `[확인·2차·리서치 브리프]`: WebGPU+Three.js 실시간 레이바운스로 10~25시간 걸리던 주방·가구 설계/견적을 5~20분 고객 상담용 라이브 견적으로 단축(`$150/seat/mo`). 제조사 카탈로그 가격표와 3D 치수 변경을 실시간 연동하는 B2B 쇼룸 수익화 모델 참고.

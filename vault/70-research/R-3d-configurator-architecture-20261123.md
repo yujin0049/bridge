@@ -753,3 +753,31 @@ created: 2026-11-23
 - **`paprika3d` (`https://paprika3d.com/docs`, Keeno Corp, Apache 2.0, 2026-12-13 갱신)** `[확인·1차·공식 문서]`: Three.js·R3F·`WebGPURenderer`용 MCP 서버(`npx -y paprika3d serve`) 및 Claude Code/Codex 플러그인. Playwright처럼 캔버스를 단일 스크린샷으로 보지 않고 헤드리스 크롬 내부의 `scene`·`camera`·`renderer`·메시 삼각형 수·로드 실패 파일·프레임 타임(`open`/`look`/`observe`/`interact`/`eval`/`perf`)을 직접 검사하며, `prop-craft`로 파라메트릭 가구/소품 `.glb`까지 생성한다. (설치·도입은 [[M-agent-loop-graph]] G1 검수 후 결정)
 - **`Desk & Wall` (`https://discourse.threejs.org/t/desk-wall-walkable-3d-ontario-hardware-loft-three-js-12-vanilla-js-engines-opencascade-cad/99009`, 2026-12-13)** `[확인·1차·개발자 쇼케이스]`: 6061 빌렛 알루미늄·호두나무·C360 황동 80s 하드웨어 데스크 오브제(64×64 LED 아케이드 프레임+로터리 노브)를 Walkable Three.js 다크 플라스터 로프트 + OpenCASCADE B-Rep CAD 인스펙션 모달로 구현. 알루미늄+아크릴/금속 데스크 소품 3D 쇼룸의 인터랙션·CAD 단면 모달 레퍼런스.
 - **`HomeFig` (`https://f4.fund/startups/homefig`, F4 2026-12-13)** `[확인·2차·리서치 브리프]`: WebGPU+Three.js 실시간 레이바운스로 10~25시간 걸리던 주방·가구 설계/견적을 5~20분 고객 상담용 라이브 견적으로 단축(`$150/seat/mo`). 제조사 카탈로그 가격표와 3D 치수 변경을 실시간 연동하는 B2B 쇼룸 수익화 모델 참고.
+
+## §4.26 컨피규레이터 하나에 제품 18개 — «카탈로그를 씬이 읽고», 상품을 바꿔도 «깊이»는 남는다 (2026-12-14 21:00 · 39회차)
+
+### 4.26-1. `Tenjam Product Configurator`(Alex Dubranov, 2026 — 제작 진행 중) `[확인·1차·제작자]`
+
+- **하나의 컨피규레이터에 18개 제품.** 제품은 **데이터**로 기술된다 — **모델 경로·썸네일·피니시 정보·깊이 규칙**. *\"씬이 카탈로그를 읽고, 하드코딩하지 않는다 → **새 제품은 «엔트리 하나»이지 «인터페이스 변경»이 아니다**\"*.
+- **로드 전략:** **제품을 열 때 로드**하고 전부 로드하지 않는다 → *\"이 카탈로그 크기에서 이 결정이 **초기 로드를 작게, 폰에서 쓸 만하게** 유지한다\"*.
+- **제품별 로직:** 무게·riser 옵션·컵홀더 변형·깊이 가이드가 제품마다 다름 → **스펙 표 대신 «나란히 비교»**로 제시.
+- **맥락 유지:** **깊이 슬라이더는 전역** — *\"제품을 바꿔도 고객이 이미 정한 맥락을 유지한다\"*.
+- **스택:** Vite · TypeScript · **Three.js · WebGPU(+WebGL 폴백)** · Blender 스크립팅 · 카탈로그 로직 분리(씬 동작·모델 관리·물 렌더·UI·프리로드 모듈).
+- **성과 수치 0건** — 완성 전 빌드다. **\"18개 제품이 매출을 올렸다\"로 쓰지 않는다.**
+
+### 4.26-2. 같은 날 확인한 «열린» 구현 3개 — 견적·제조 출력까지 `[확인·1차·저장소]`
+
+| 프로젝트 | 라이선스 | 무엇이 있나 | 우리에게 |
+|---|---|---|---|
+| **Morti**(`torusservices/morti-app`) | MIT | 파라메트릭 **패널 가구**(수납장·옷장·선반) · **로컬 퍼스트**(Yjs+IndexedDB) · 3D 조립 프리뷰 · **GLB/GLTF 내보내기** · **cutlist(재단 목록)·패널 가공 뷰** · Cloudflare Workers AI 생성(선택) · Nuxt4/Vue3/Three.js·three-bvh-csg | **«제조 지향 출력»**이 화면 안에 있다 |
+| **BenchUp**(`zerobuck3d/benchup`) | MIT | Rust 목공·가구 3D(보드·조인트·조립) · **데스크톱+브라우저(WASM)** · **SketchUp `.skp` 가져오기 / `.obj` 내보내기** · `.bup` 프로젝트 · 자재 목록·견적 도구 | **`.skp` 문이 열렸다**(고객 도면 입수 경로) |
+| **solarxy**(`marko-koljancic/solarxy`) | GPLv3 | Rust+wgpu **WebGPU 뷰어·검증기** · **노드 그래프 파라메트릭(77 노드·15 범주)** · CLI `render`(패스트레이서) · 전부 로컬 | 검증기(validator)를 **뷰어 밖에서** 돌리는 형태 |
+
+- **Morti의 문장이 우리 사양서에 그대로 쓸 만하다:** *\"cutlist and panel operation views **for manufacturing-oriented output**\"* — 3D 화면과 **재단 목록·가공 뷰**가 같은 모델에서 나온다.
+- **BenchUp**은 **11/10 공개·11/21 저장소 생성**으로 **«신생»**이다 — 기능 안정성 `[미확인]`.
+
+### 4.26-3. 우리 적용 `[설계]` — `bom.json` 스펙 후보 4개 + 사양서 1칸
+- **⑴ `catalog_as_data`**(제품 = 데이터 엔트리: 모델·썸네일·피니시·**규칙**) ⑵ **`lazy_load_unit`**(제품 단위 지연 로드) ⑶ **`per_product_rules`**(무게·옵션·깊이 가이드를 제품별 필드로) ⑷ **`global_context`**(깊이·색 같은 «고객이 이미 정한 값»을 제품 전환에도 유지).
+- **사양서 한 칸:** **「재단 목록(cutlist)」** — 3D 뷰어와 **같은 모델**에서 재단·가공 목록을 낸다(Morti). **견적서에 «부품 수»가 아니라 «재단 치수·가공 공정»이 붙는다.**
+- **F10~F13 불변 · 설치 0건 · 가격표 신규 0건**(이번 회차 3D 뷰어 유료 가격 변화 없음).
+- **가져오지 않을 것:** `solarxy` GPLv3 코드를 **우리 제품에 복사** · **완성 전 Tenjam을 «검증된 레퍼런스»로** · **노드 그래프를 우리 1차 범위로**(우리는 프리셋·피니시·부품 색까지).

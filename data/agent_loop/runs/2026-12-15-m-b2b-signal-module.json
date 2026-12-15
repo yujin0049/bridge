@@ -46,7 +46,7 @@
   "artifacts": [
     {
       "path": "vault/10-modules/M-b2b-signal.md",
-      "sha256": "b23645a52002c2425c455a6e61e03e6b5b3ca1ee1a945e17ffccc9f20d0cbf43"
+      "sha256": "125616014f201b49c8d9b5aa54614f8385734e843591667762f16b80a30647cd"
     },
     {
       "path": "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md",
@@ -80,7 +80,7 @@
   "phrase_paths": [
     "vault/10-modules/M-b2b-signal.md"
   ],
-  "scope_notes": "V3(수치 태그)는 이 회차에 새로 쓴 두 문서(모듈 신설본·R-노트)를 쟀다 — 14줄/17줄 전부 태그 있음, 0건 위반. 00-index(105/188)·O-pricing(22/31)·BUSINESS_MASTER(40/51)·STATE(38/93)·HANDOFF(218/235)는 이전 회차부터 태그 없는 수치 줄이 누적돼 있어 전체를 걸면 warn이 나므로 numbers_paths에서 뺐다(이번 회차에 추가한 줄은 별도로 태그를 넣었다: O-pricing F 행 [설계]/[가정], index·BUSINESS_MASTER 새 행 also 태그 포함). V5(금지 문구)는 신규 모듈만 쟀다 — 00-index·M-qoo10-detail 등은 «노출 보장 금지»처럼 금지 문구 자체를 인용하는 문장을 이미 갖고 있어 전체 검사 시 block으로 잡힌다(기존부터의 성질, 이번 추가분 아님). 신규 모듈은 금지 12종 0건. V2 해시는 커밋 직전 상태 기준이며, 커밋 후 원격 clone 사본에서 vault_index --strict·golden_check·gate_check를 다시 돌려 확인했다.",
+  "scope_notes": "V3(수치 태그)는 이 회차에 새로 쓴 두 문서(모듈 신설본·R-노트)를 쟀다 — 14줄/17줄 전부 태그 있음, 0건 위반. 00-index(105/188)·O-pricing(22/31)·BUSINESS_MASTER(40/51)·STATE(38/93)·HANDOFF(218/235)는 이전 회차부터 태그 없는 수치 줄이 누적돼 있어 전체를 걸면 warn이 나므로 numbers_paths에서 뺐다(이번 회차에 추가한 줄은 별도로 태그를 넣었다: O-pricing F 행 [설계]/[가정], index·BUSINESS_MASTER 새 행 also 태그 포함). V5(금지 문구)는 신규 모듈만 쟀다 — 00-index·M-qoo10-detail 등은 «노출 보장 금지»처럼 금지 문구 자체를 인용하는 문장을 이미 갖고 있어 전체 검사 시 block으로 잡힌다(기존부터의 성질, 이번 추가분 아님). 신규 모듈은 금지 12종 0건. V2 해시는 커밋 직전 상태 기준이고(모듈 고객 절의 «영업 인력 1~3명»이라는 근거 없는 수치를 빼는 후속 커밋 뒤 해시로 갱신했다), 커밋 후 원격 clone 사본에서 vault_index --strict·golden_check·gate_check를 다시 돌려 확인했다.",
   "verifier": {
     "blocks_consecutive": 0,
     "block_ids": []

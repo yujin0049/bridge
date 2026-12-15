@@ -1141,3 +1141,34 @@ created: 2026-11-21
 - **모델·기기 표에 «내릴 수 있는가» 한 칸 추가**(sync unload) — 「RAM · 양자+KL · 추론 예산 · 동시 요청」(§41) **+ 반환 확인**.
 - **설치 0건(G1) 유지 · D14·D16 보류.** 릴리스 «존재»는 근거일 뿐 **설치·배포 결정이 아니다**.
 - **«빌드 번호가 빠르다 = 성능이 좋다»로 쓰지 않는다** — 92빌드 중 **우리 워크로드 벤치 0회**.
+
+
+## §44 한 릴리스에 «같은 실패»가 세 번 나왔다 — 권한·지시가 «경로»에서 새는 자리 (2026-12-15 09:1x 확인 · GitHub Releases)
+
+### 44-1. Claude Code **2.1.347**(2026-12-14 19:55Z) — 수정 3건이 모두 «경계에서 새는 권한»이다 `[확인·1차·공식]`
+
+| 새는 자리 | 수정 문장(요지) | 우리 하네스에서 같은 자리 |
+|---|---|---|
+| **서브에이전트가 읽는 웹** | **`WebFetch` 허용 규칙이 «서브에이전트를 통해 읽는 페이지»를 덮지 못했다** — auto mode가 매 페이지를 재심사했고, `Agent`에 대한 `ask` 규칙은 **묻거나 `claude -p`에서 실패**시켰다 | **서브에이전트에 URL을 넘길 때 «권한은 부모에만» 있다** → 자식 경로용 허용 목록을 따로 둔다 |
+| **압축(compact)** | 압축 뒤 Claude에게 **«마지막 작업을 계속하고 아무것도 묻지 말라»** 고 지시되던 것 — 새 프롬프트 직전 압축 때도 | **압축 후 «승인 대기»가 사라진다** → 압축 직후 **승인 상태를 다시 읽는다** |
+| **auto mode의 «말한 것»** | auto mode가 허용을 결정할 때 **사용자가 말한 것을 무시**했다 — ⑴ 진행 중인 서브에이전트에 ⑵ 터미널에서 프롬프트·계획을 거절할 때 ⑶ **게이트웨이 뒤에서 Claude의 질문에 답할 때** | **거절·수정이 «자식»에게 전달되지 않는다** → 거절은 **부모에서 자식으로 재전송** |
+| **계정·조직 전환** | VS Code·백그라운드 세션에서 **시작한 것과 다른 계정/조직으로 이어질 때** 확인 프롬프트(롤아웃 중) | 자격증명이 바뀌면 **세션을 이어 쓰지 않는다**(§32 유지) |
+
+- **새 하드 가드:** **macOS·Linux·WSL에서 «홈 폴더·디스크 전체·최상위 시스템 폴더» `rm`을 거부**(스크립트 안에서도). 예외는 self-hosted runner·임시 config 폴더. → **파괴적 명령의 가드가 제품 기본값으로 들어왔다**(우리 규칙 «삭제 전 대상 확인»의 제품 측 보강).
+- **새 자원 2개(공급망 검토 대상):** ⑴ **MCP tasks(장기 실행 도구 호출)** — fork·서브에이전트·VS Code/Desktop에서. `CLAUDE_CODE_DISABLE_MCP_TASKS=1`로 차단 ⑵ **MCP 서버가 주는 «스킬»(beta)** — Bedrock·Vertex·Foundry 등, `disableDirectMcpSkills=false`일 때. **`claude -p`에서는 미적용**.
+- **그 밖:** `/eval-builder`(유료 베타 — 과거 PR에 `/code-review`를 돌려 `REVIEW.md` 변경 효과 확인) · **auto mode가 막은 동작을 «그 자리에서» 허용**(`ctrl+x y` 항상 / `ctrl+x o` 한 번) · `/desktop`·`claude --desktop`(세션 복사 전 확인) · **기기 관리 기반 회사 로그인**(`inferenceIdpOidc`+`ANTHROPIC_BASE_URL`) · Enterprise Admin Console 로그인 **만료 7일 전 경고**(stderr·`claude auth status`) · OTel export **재시도·IPv6·user:password@** · Artifact 도구에 **검색** · **403(방화벽·프록시·조직 정책)일 때 «/login 하라»고 잘못 안내하던 것** 수정 · `/mcp` 재인증이 **다른 서버까지 로그아웃**시키던 것(#113862) · `claude plugin prune`이 **플러그인 옵션·시크릿을 못 지울 때 경고** · `/logout`이 **회수 못 한 MCP 로그인 이름**을 알림.
+
+### 44-2. llama.cpp **b13264~b13298(35빌드)** — Vulkan은 «셰이더를 그때 컴파일», 구형 NVIDIA는 conv2d가 열렸다 `[확인·1차·저장소]`
+
+- **b13265 `vulkan: shaderc로 셰이더 온디맨드 컴파일`** — GLSL을 **바이너리에 심고 첫 사용 때 변형별 컴파일**, SPIR-V를 파이프라인·디바이스별 캐시. Shaderc를 **소스에서 고정 빌드**. → **바이너리 크기↓ 대신 첫 호출에 컴파일 지연**(우리 설치 스크립트의 «첫 실행» 시간에 영향) `[해석]`.
+- **b13269 `CUDA: MMA 없는 NVIDIA에서도 implicit GEMM conv2d`** — Turing 이전(**Maxwell·Pascal·Volta**)이 직접 커널로 떨어져 **실제 형태에서 5~30배 느렸다**. → **구형 GPU 지원이 새로 열림**.
+- **b13267 `CUDA: 타일 커널에서 q4_0·q8_0 K/V`** — FA 타일 적재 때 **shared memory로 역양자화**.
+- **b13264 `hexagon: HVX`** — Q8_0 K용 **native INT8 vrmpy**·1D 가중치 DMA·GQA 멀티헤드. **b13298 `qwen35(moe): inp_out_ids crop을 wo 앞으로`** — prefill에서 `n_tokens − n_outputs` 행 절약(수학적 등가, MTP 켤 때는 no-op).
+- **변동 없음:** `MLX 0.32.5` · `three.js r187` · **Codex 0.179.0-alpha.2**(12/14 22:08, 본문 없음).
+
+### 44-3. Ollama **0.40.23-rc0** — MLX 러너가 «디스크»에서 «커널»로 넘어왔다 `[확인·1차·저장소]`
+
+- `mlxrunner`: **Qwen MoE routed-expert Metal 커널**(#20340) · **Qwen4·3.8 flash next의 sparse attention용 QSA fused Metal 커널**(#20342) · **Qwen4 PLE 행을 host file에서 MLX 스레드 밖에서 스테이징**(#20343).
+- **실패 스트림 노출**(#20107 *surface failed llama-server streams*) — **자동화에서 «조용한 실패»를 줄이는 변경**(우리 스케줄 작업이 가장 자주 만나는 실패 형태다).
+- 모델: `gemma4: Nemotron Bolt` · `inkling2: Inkling 2 Small` 지원 추가.
+- **의미:** 0.40.22(§42)가 **디스크 페이징**이었다면, 이번 rc는 **«MoE 라우팅·sparse attention을 Metal 커널로»** — **같은 메모리에서 더 빠르게** 쪽으로 이동. **정식 릴리스 전 `[미확인]`**(rc0).

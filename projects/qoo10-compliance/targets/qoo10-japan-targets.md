@@ -24,7 +24,7 @@
 | 10 | **バイブラボ** | [item 1089638904](https://www.qoo10.jp/g/1089638904) | 「韓国No.1」「まつ毛・ヘア・眉毛美容液」 | 중 | `[미확인]` |
 | 11 | **INBUTIM** | [item 1192680885](https://www.qoo10.jp/gmkt.inc/Goods/Goods.aspx?goodscode=1192680885) | 「韓国No.1受賞」 | 중 | `[미확인]` |
 | 12 | **GRN+ (지알앤플러스)** | [shop/grn](https://www.qoo10.jp/shop/grn) | 「体脂肪/糖質ケア」「快便」「韓国で大人気」 | 중 | Q&A 전화 **마스킹된 값만 노출** `[열람]` → Q&A 게시판 |
-| 13 | **BtheB** (서울경제진흥원 운영 · dtoclab) | [shop/btheb](https://www.qoo10.jp/shop/btheb) | **채널형**: 샵 내 10여 중소 브랜드. 문구는 대체로 56항목 안(「肌荒れを防ぐ」) — 개선점은 PR표기·규격·상품명 | 채널 | info@dtoclab.com · +82-10-****-4125 `[열람]` |
+| 13 | **BtheB** (서울경제진흥원 운영 · dtoclab) | [shop/btheb](https://www.qoo10.jp/shop/btheb) | **채널형**: 샵 내 중소 브랜드(열람 기준 8개). 문구는 대체로 56항목 안(「肌荒れを防ぐ」) — 개선점은 PR표기·규격·상품명 | 채널 | info@dtoclab.com · +82-10-****-4125 `[열람]` |
 
 **대조군(타깃 아님)**: [KISOCARE](https://www.qoo10.jp/shop/kisocare) — 「トラネキサム酸2% 薬用 ホワイトニングクリーム **医薬部外品**」처럼 **제품 구분을 표시**해 医薬部外品 효능을 쓰는 정상 사례. 우리 검수기가 「医薬部外品이면 美白을 면제」하는 규칙과 같은 구조입니다.
 
@@ -91,7 +91,7 @@
 
 ### 13. BtheB (채널)
 - **관찰**: 샵 소개 「ソウル市の中小企業支援機関 **ソウル経済振興院(SBA)** が運営するビューティー複合文化空間」, 문구는 대체로 56항목 안(`肌荒れを防ぐ`).
-- **왜 이 곳이 중요한가**: **한 번의 접점으로 10여 중소 브랜드에 닿는 채널**입니다. 개별 브랜드(varuza·centellamore·Amicell·ELDEEN·YOOKIYA·Baram.e·SIGEUMCHI·CURAHEAL BIO 등)의 일본어 문구가 **이미 안전한 톤**이라는 점이 오히려 영업 근거가 됩니다 — "지금 톤을 유지하면서 리스트·규격·PR표기만 잡으면 된다".
+- **왜 이 곳이 중요한가**: **한 번의 접점으로 여러 중소 브랜드에 닿는 채널**(열람 기준 8개 브랜드: varuza·centellamore·Amicell·ELDEEN·YOOKIYA·Baram.e·SIGEUMCHI·CURAHEAL BIO)입니다. 개별 브랜드(varuza·centellamore·Amicell·ELDEEN·YOOKIYA·Baram.e·SIGEUMCHI·CURAHEAL BIO 등)의 일본어 문구가 **이미 안전한 톤**이라는 점이 오히려 영업 근거가 됩니다 — "지금 톤을 유지하면서 리스트·규격·PR표기만 잡으면 된다".
 - **접근**: info@dtoclab.com.
 
 ---

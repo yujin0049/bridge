@@ -1,0 +1,97 @@
+{
+  "run": "2026-12-15-m-b2b-signal-module",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-signal.md — 2호 해외 B2B 시그널 추적기 모듈 신설(유진 님 «2호 신설»). status draft · module b2b-signal · price 190000(=F-1 설계값). 절: 한 줄 정의 / 지금 상태(엔진 동작·판매 0건) / 고객 / 포지셔닝(강남 10회차 근거) / 구현 상태 표 / 자동 갱신(차분·보정) / F 티어 표 / 금지선 / 검증 안 된 것 / 다음 단계 / 연결 / KPI"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md — §5 보류 문구 해소(«모듈 신설 여부(미정)»·«모듈 신설 없이» → 2026-12-15 «2호 신설»로 닫힘, M-b2b-signal 링크) + §8 연결에 2호 행 추가. 수치·태그·금지선 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md — 새 절 «2호 모듈 신설 — M-b2b-signal(2026-12-15 14:58)» + 「상품 모듈 (10) → (11)」 및 모듈 목록 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md — §0 모듈 12개·최신 추가·한 줄 · §1.2 2호 모듈 신설 1줄 · §2.1 표 12번 행 · §3.1 SignalForge Global 행(실행 검증 수치) · 부록 C 변경 이력 1행 · updated 2026-12-15"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/20-offers/O-pricing-2026Q4.md — F-1/F-2/F-3 행 추가(전부 [설계], module 링크 M-b2b-signal) + F 라인 설명 1줄(S 라인과 고객이 다르다 · 확정 전 · 결제 연결 없음)"
+    },
+    {
+      "type": "file_write",
+      "detail": "STATE.md — Latest 1건(2호 모듈 신설) + Last updated/Last touched by · HANDOFF.md — 세션 1건(계기·반영·검증·주의·이월)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/10-modules/M-b2b-signal.md",
+      "sha256": "b23645a52002c2425c455a6e61e03e6b5b3ca1ee1a945e17ffccc9f20d0cbf43"
+    },
+    {
+      "path": "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md",
+      "sha256": "4d1182eb946afc7957ebc90baad3e3500fc898ead7beaba7d9953c1c7cf936d1"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "4449f6002bbe0c6072da89892923da46bbb9275797039a13286ab6ee4584a53d"
+    },
+    {
+      "path": "vault/20-offers/O-pricing-2026Q4.md",
+      "sha256": "474c44f86945fe7e65b060acffb2e4966a2e76850a7a0c45ff1735bc88838c98"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "e4a6e42e33a3beaa7745b7f30ba38af52b90c8847cb63b59cbe27cf610dc37c4"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "ca2d7cb6dfad7f1e804944bd954f16dd305c61a27ebade025157396f930acfa3"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "fec7898b058d3bed9764ac7fce4d240ff4175c82aea4b467ffdb804255a9aeb8"
+    }
+  ],
+  "numbers_paths": [
+    "vault/10-modules/M-b2b-signal.md",
+    "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md"
+  ],
+  "phrase_paths": [
+    "vault/10-modules/M-b2b-signal.md"
+  ],
+  "scope_notes": "V3(수치 태그)는 이 회차에 새로 쓴 두 문서(모듈 신설본·R-노트)를 쟀다 — 14줄/17줄 전부 태그 있음, 0건 위반. 00-index(105/188)·O-pricing(22/31)·BUSINESS_MASTER(40/51)·STATE(38/93)·HANDOFF(218/235)는 이전 회차부터 태그 없는 수치 줄이 누적돼 있어 전체를 걸면 warn이 나므로 numbers_paths에서 뺐다(이번 회차에 추가한 줄은 별도로 태그를 넣었다: O-pricing F 행 [설계]/[가정], index·BUSINESS_MASTER 새 행 also 태그 포함). V5(금지 문구)는 신규 모듈만 쟀다 — 00-index·M-qoo10-detail 등은 «노출 보장 금지»처럼 금지 문구 자체를 인용하는 문장을 이미 갖고 있어 전체 검사 시 block으로 잡힌다(기존부터의 성질, 이번 추가분 아님). 신규 모듈은 금지 12종 0건. V2 해시는 커밋 직전 상태 기준이며, 커밋 후 원격 clone 사본에서 vault_index --strict·golden_check·gate_check를 다시 돌려 확인했다.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

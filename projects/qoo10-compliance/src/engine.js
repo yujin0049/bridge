@@ -14,6 +14,166 @@
 var Qoo10Check = (function () {
   'use strict';
 
+  /* ==== RULES_META ==========================================================
+   * 규칙 버전·마지막 자동 검증일·원천 점검 상태·변경 로그.
+   * 이 블록은 scripts/check_updates.py 가 원천을 점검한 뒤 자동으로 다시 씁니다.
+   * 원본은 src/rules.json 이고, 여기 있는 것은 화면이 읽는 사본입니다.
+   * =========================================================================*/
+  /*__RULES_META_START__*/
+  /* 자동 생성 블록 — scripts/check_updates.py 가 다시 씁니다. 직접 고치지 마십시오. */
+  var RULES_META = {
+  "schema": "qoo10-compliance.rules/2",
+  "version": "1.1.0",
+  "released_at": "2026-12-15",
+  "last_verified_at": "2026-12-15T11:19:23+09:00",
+  "last_checked_at": "2026-12-15T11:19:23+09:00",
+  "next_check_at": "2026-12-22T11:19:23+09:00",
+  "check_interval_days": 7,
+  "review_pending": false,
+  "review_pending_since": null,
+  "version_policy": {
+    "patch": "대조 완료 확인, 표기·설명 수정 (판정 로직 불변)",
+    "minor": "원천 변경 감지, 규칙·56항목·금지어 목록 변경 → 재대조 필요",
+    "major": "56항목 자체 개정처럼 기존 판정 결론이 바뀌는 변경 (사람이 --bump major 로 올린다)"
+  },
+  "sources": [
+    {
+      "id": "mhlw-hanni-pdf",
+      "name": "厚生労働省「化粧品の効能の範囲」薬食発0721第1号 (PDF)",
+      "authority": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/kesyouhin_hanni_20111.pdf",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "MHLW_56",
+        "PASS_RULES"
+      ],
+      "status": "first_seen",
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "mhlw-cosmetics-index",
+      "name": "厚生労働省 化粧品・医薬部外品等ホームページ (기준·관련 통지 목록)",
+      "authority": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/keshouhin/index.html",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "MHLW_56",
+        "basis"
+      ],
+      "status": "first_seen",
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "caa-stealth-marketing",
+      "name": "消費者庁 ステルスマーケティング(景品表示法) 規制ページ",
+      "authority": "消費者庁",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "P01",
+        "P02"
+      ],
+      "status": "first_seen",
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "caa-fair-labeling",
+      "name": "消費者庁 景品表示法(表示規制) ページ",
+      "authority": "消費者庁",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "K03",
+        "K04"
+      ],
+      "status": "first_seen",
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "qoo10-prohibited-pdf",
+      "name": "Qoo10 Japan「販売禁止商品」가이드 (PDF)",
+      "authority": "Qoo10 Japan (eBay Japan)",
+      "url": "https://doc.image-qoo10.jp/sqm/JP/guide_kinsisyohin_JP.pdf",
+      "required": false,
+      "impact": "platform",
+      "affects": [
+        "listNotes",
+        "footer"
+      ],
+      "status": "first_seen",
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    }
+  ],
+  "manual_watch": [
+    {
+      "id": "qoo10-notice-megawari",
+      "name": "Qoo10 재팬 공지 · 메가와리 회차 일정·참가 조건",
+      "where": "QSM 공지 · Qoo10大学 · 메가와리 특설 페이지",
+      "cadence": "주 1회",
+      "why": "로그인·브라우저 세션과 사람의 판단이 필요한 화면이라 자동 점검 대상이 아니다. 확인한 날짜와 바뀐 내용을 사람이 이 항목에 적는다."
+    },
+    {
+      "id": "qoo10-security-list",
+      "name": "Qoo10 재팬 安全取引センター「取り扱い禁止および規制商品」",
+      "where": "https://www.qoo10.jp/gmkt.inc/CS/NHelpSecurityList.aspx",
+      "cadence": "주 1회",
+      "why": "2026-12-15 확인: 요청에 따라 접근 제한/오류 페이지(약 4.8KB)와 본문(약 262KB)을 오가고, 본문에도 동적 마크업이 섞여 해시가 흔들린다. 자동 점검에서 빼고 사람이 브라우저로 확인한다."
+    },
+    {
+      "id": "jcia-guideline",
+      "name": "日本化粧品工業連合会「化粧品等の適正広告ガイドライン」",
+      "where": "업계 자율 기준(공개 자료)",
+      "cadence": "분기 1회",
+      "why": "법령이 아니라 업계 자율 기준이다. 판정의 보조 근거로만 쓰고, 개정 여부는 분기마다 사람이 확인한다."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-15",
+      "kind": "init",
+      "title": "수동 규칙 기준선 — 56항목 + 검수 규칙 28종",
+      "items": [
+        "엔진 규칙 28종(Y01~Y14 · K01~K04 · S01~S04 · F01~F04 · P01~P02)과 56항목 표를 근거 원문과 대조해 작성",
+        "이 시점까지 원천 자동 점검 기록 없음 — 버전·검증일은 사람이 관리"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-15",
+      "kind": "baseline",
+      "title": "자동 점검 체계 도입 — 원천 기준선 수립",
+      "items": [
+        "원천 5곳의 첫 해시를 기준선으로 기록했습니다 — 전부 응답 정상(HTTP 200).",
+        "engine.js 기준선: 규칙 28종 · 56항목 56개 · 지문 5ec5f8f63f3d",
+        "규칙 문구는 바꾸지 않았습니다. 이 기록은 '지금 무엇을 근거로 판정하는지'를 고정한 것입니다."
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "at": "2026-12-15T11:19:23+09:00",
+      "version": "1.0.0",
+      "changed": [],
+      "failed": []
+    }
+  ]
+};
+/*__RULES_META_END__*/
+
   /* --- 56항목 (후생노동성 원문, 2011-07-21 개정) ---------------------------- */
   var MHLW_56 = [
     { no: 1,  t: '頭皮、毛髪を清浄にする。', g: '모발' },
@@ -401,8 +561,9 @@ var Qoo10Check = (function () {
     MHLW_56: MHLW_56,
     RULES: RULES,
     PASS_RULES: PASS_RULES,
+    RULES_META: RULES_META,
     analyze: analyze,
-    version: '1.0.0'
+    version: RULES_META.version
   };
 })();
 

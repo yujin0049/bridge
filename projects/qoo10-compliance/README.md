@@ -1,7 +1,8 @@
-# qoo10-compliance — 큐텐 재팬 약기법 1차 검수기 + 유료 교정 랜딩
+# qoo10-compliance — 큐텐 재팬 약기법 1차 검수기 + 자동 갱신 규칙 DB + 유료 교정·구독 랜딩
 
-단일 HTML 파일로 도는 **무료 검수기**와, 그 뒤에 붙는 **유료 교정/현지화 랜딩**입니다.
-외부 서버·DB·계정이 필요 없습니다. 붙여넣은 문장은 브라우저 밖으로 나가지 않습니다.
+단일 HTML 파일로 도는 **무료 검수기**, 그 규칙을 **스스로 최신화하는 업데이터**, 뒤에 붙는
+**유료 교정(A 티어)과 월 구독(S 티어) 랜딩**입니다. 외부 서버·DB·계정이 필요 없습니다.
+붙여넣은 문장은 브라우저 밖으로 나가지 않습니다.
 
 ## 무엇을 하나
 
@@ -9,19 +10,56 @@
 - 56항목 **밖의 효능 주장**과 薬機法 66·67조 / 景表法 5조 / ステマ規制 위반 소지가 있는 표현을 위험도·사유·대체 표현으로 돌려줍니다.
 - 56항목 **안의 표현**은 항목 번호(No.19, No.56 …)를 붙여 통과로 표시합니다. → "무조건 막는 블랙리스트"가 아니라 **범위 대조**라는 것이 이 도구의 차이.
 - 상품명 규격(100자 상한, 앞 30자 노출, 기호 남용)도 같이 봅니다.
+- **규칙이 언제 어떤 원천으로 검증됐는지**를 페이지에 그대로 표시합니다(버전·마지막 자동 검증일·원천 점검표·변경 로그).
+
+## 자동 업그레이드 — 규칙 버전·검증일·변경 로그
+
+`scripts/check_updates.py` 가 규칙 원천을 열어 **해시를 대조**하고, 바뀐 것이 있으면 버전을 올립니다.
+
+```
+rules.json (원본)                    engine.js (RULES_META 블록)
+  version · last_verified_at    →      검수기 화면의 배지·점검표·변경 로그
+  sources[] (해시·상태·확인일)
+  changelog[] · checks[]
+```
+
+| 단계 | 하는 일 | 사람이 할 일 |
+|---|---|---|
+| 주 1회 점검 | 원천 5곳을 열어 SHA-256 비교, `last_verified_at`·`next_check_at` 갱신 | 없음 |
+| 변경 감지 | 버전 minor 올림 + `review_pending=true` + 변경 로그 기록 | 원문과 규칙을 대조 |
+| 대조 완료 | `--ack` 로 기준선 이동 + 변경 로그에 확인 기록 | `--note` 에 무엇을 확인했는지 한 줄 |
+| 자동 점검 불가 | 접근 차단·오류 페이지는 **'변경'이 아니라 '점검 실패'** 로 기록 | Qoo10 공지·메가와리 일정은 사람이 확인 |
+
+원칙 셋:
+1. **규칙 문구는 자동으로 고치지 않는다.** 원천이 바뀌면 "대조 대기"로 표시하고 멈춥니다.
+2. **차단·오류 페이지를 변경으로 세지 않는다.** 기대 문구(`expect`)가 없으면 `wrong_content` 로 기록합니다.
+3. **필수 원천이 실패하면 검증일을 올리지 않는다.** 마지막으로 확인된 날짜가 그대로 남습니다.
+
+```bash
+python3 scripts/check_updates.py                 # 점검 + rules.json·engine.js 갱신 + build
+python3 scripts/check_updates.py --dry-run       # 네트워크만 확인, 파일 안 씀
+python3 scripts/check_updates.py --only mhlw-hanni-pdf
+python3 scripts/check_updates.py --ack --note "56항목 변화 없음 확인"
+python3 scripts/check_updates.py --bump major --note "56항목 개정 반영"
+```
+
+종료 코드: `0` 정상 · `1` 필수 원천 실패 · `2` 규칙 파일·엔진 블록 이상. 스케줄러는 이 코드로 실패를 감지합니다.
 
 ## 파일
 
 ```
-src/engine.js                 검수 엔진(규칙 28종 + 56항목 데이터 + 판정)  ← 로직은 전부 여기
-src/template.html             페이지(디자인·UI)
-src/mhlw-keshouhin-hanni-2011.pdf   근거 원문(후생노동성 후생노동성 「化粧品の効能の範囲」)
-src/test_engine.py            엔진 단위 테스트 29건 (quickjs로 실제 JS 실행)
+src/engine.js                 검수 엔진(규칙 28종 + 56항목 데이터 + 판정) + RULES_META(자동 생성 블록)
+src/rules.json                규칙 DB — 버전·검증일·원천 해시·변경 로그·원천별 대조 지침
+src/template.html             페이지(디자인·UI·규칙 배지·업데이트 이력·구독 오퍼)
+src/mhlw-keshouhin-hanni-2011.pdf   근거 원문(후생노동성 「化粧品の効能の範囲」)
+scripts/check_updates.py      원천 점검 → 버전·검증일·변경 로그 갱신 → engine.js 동기화 → build
+src/test_engine.py            엔진 테스트 41건 (quickjs로 실제 JS 실행)
+src/test_updates.py           업데이터 테스트 29건 (네트워크 없이 판정·버전·차분·동기화)
 build.py                      engine.js + template.html → dist/index.html (단일 파일)
-test_ui.py                    브라우저 실동작 테스트 21건 (playwright, file:// 로딩)
+test_ui.py                    브라우저 실동작 테스트 43건 (playwright, file:// 로딩)
 diagnose.py                   문장 1건 → 마크다운 진단표(영업용 '무료 1컷' 생성)
 dist/index.html               배포 산출물(이 파일 하나만 올리면 됨)
-targets/                      실제 타깃 셀러 13곳 + 채널 1곳 (md·csv)
+targets/                      실제 타깃 셀러 13곳 + 채널 1곳 (md·csv, 연락처는 공개 창구만)
 outreach/                     메일·DM 초안 3종 + 샘플 진단 1건
 ```
 
@@ -29,14 +67,34 @@ outreach/                     메일·DM 초안 3종 + 샘플 진단 1건
 
 ```bash
 python3 build.py                       # → dist/index.html
-python3 src/test_engine.py             # 엔진 29건
-python3 test_ui.py                     # 브라우저 21건 (playwright + chromium)
-python3 diagnose.py --cat c "文장…"    # 진단 1건 출력
+python3 src/test_engine.py             # 엔진 41건
+python3 src/test_updates.py            # 업데이터 29건
+python3 test_ui.py                     # 브라우저 43건 (playwright + chromium)
+python3 scripts/check_updates.py       # 규칙 원천 점검(네트워크 필요) + 빌드
+python3 diagnose.py --cat c "문장…"    # 진단 1건 출력
 ```
 
 - `test_ui.py`는 playwright chromium이 필요합니다. 라이브러리가 없는 환경에서는
   `LD_LIBRARY_PATH=<추출한 lib 경로>` 를 지정해야 할 수 있습니다.
 - 엔진 테스트는 `quickjs` 파이썬 패키지로 **engine.js를 실제 실행**해 판정을 확인합니다(파이썬 재구현 아님).
+- `check_updates.py`는 표준 라이브러리만 씁니다(urllib·hashlib). 외부 패키지·API 키 불필요.
+
+## 구독 오퍼 (S 티어)
+
+무료 검수기 아래 `#subscribe` 섹션. 세 문장으로 정의됩니다.
+
+1. **규칙 업데이트 자동 반영** — 원천을 주 1회 대조하고, 바뀌면 버전이 올라간 검수기를 계속 씁니다.
+2. **내 스토어 상시 리스크 알림** — 상품명·상세 문구를 같은 규칙으로 주 1회 다시 검수해 새로 걸린 문장만 알립니다.
+3. **바뀐 규칙이 내 문장에 걸리는지** — 새 규칙이 내 상품 어디에 걸리는지 표시하고 대체 문장을 냅니다.
+
+| 코드 | 이름 | 가격(설계값) | 핵심 |
+|---|---|---|---|
+| S-1 | 갱신 구독 | 39,000원/월 | 규칙 버전·검증일 갱신 노트, 금지어 목록 최신본, 메가와리 일정 알림 |
+| S-2 | 스토어 상시 점검 | 190,000원/월 | + 스토어 문구 주 1회 재검수, 신규/해소 위험 알림, 수정 문장 3안 |
+| S-3 | 검수 데스크 | 390,000원/월 | + 등록 전 검수 월 10건(48h), 메가와리 사전 점검, 월간 리포트 |
+
+**가격은 설계값입니다.** 공개·금액 확정은 대표 결정 사항이고, 결제 연결은 없습니다.
+`src/template.html` 의 `CONFIG.SUBSCRIPTION` 에서 문구·가격을 고칩니다(`CONFIG.TIERS`·`CONFIG.CONTACT` 는 그대로).
 
 ## 배포
 
@@ -58,6 +116,7 @@ git add qoo10-check && git commit -m "qoo10-check: 큐텐 재팬 약기법 1차 
 ```js
 CONTACT: '',        // 메일·인스타·폼 주소를 넣으면 '진단 요청' 버튼이 열린다
 TIERS: [...]        // 금액은 vault/20-offers/O-pricing-2026Q4 값(설계가)
+SUBSCRIPTION: {...} // 월 구독 3단 — 금액·문구는 대표 확정 전 설계값
 ```
 
 `CONTACT` 가 비어 있으면 버튼은 비활성으로 남고 "문의 채널은 배포 전에 연결합니다"만 표시됩니다.
@@ -69,6 +128,8 @@ TIERS: [...]        // 금액은 vault/20-offers/O-pricing-2026Q4 값(설계가)
 2. **허가·신고 대행 없음** — 製造販売業 허가, 품목별 届出는 상품 범위 밖.
 3. **성과 수치 금지** — 매출·전환율·순위 약속을 페이지·영업 문구에 쓰지 않는다. 1위·판매량 주장은 **근거 표시가 없으면 오히려 위반**이므로 검수 대상으로만 다룬다.
 4. **고객 계정·QSM 조작 없음** — 진단·시안·납품 파일까지.
+5. **규칙을 자동으로 고치지 않음** — 원천 변경은 '대조 대기'로만 표시한다. 자동 판정 결론 변경·자동 배포 없음.
+6. **원천 접근이 막힌 곳은 사람이 확인** — Qoo10 로그인 화면·공지·메가와리 일정은 자동 점검 대상이 아니다(`rules.json` 의 `manual_watch`).
 
 ## 근거
 
@@ -78,6 +139,7 @@ TIERS: [...]        // 금액은 vault/20-offers/O-pricing-2026Q4 값(설계가)
 | 薬機法 66조(虚偽・誇大) · 67조(미승인 의약품 광고) | 조문 요지 |
 | 景品表示法 5조(優良誤認・有利誤認) · ステマ規制(2023-10-01) | 조문 요지 |
 | Qoo10 등록 규격·메가와리 규칙 | 볼트 `M-qoo10-detail`·`R-qoo10-spec` (2차 인용) |
+| 원천 점검 URL 5곳 | `src/rules.json` 의 `sources[]` — 2026-12-15 첫 점검(전부 HTTP 200) |
 
 > 56항목 注: ⑴ 「補い保つ」는 「補う」 또는 「保つ」로 나눠 써도 된다 ⑵ 「皮膚」와 「肌」는 바꿔 써도 된다 ⑶ 괄호 안(사용 형태)은 효능에 포함되지 않는다.
 > 엔진의 PASS 규칙은 이 注를 반영해 「うるおいを与える」「肌にはりを与える」 같은 변형을 같은 항목으로 묶습니다.

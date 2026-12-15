@@ -5,6 +5,7 @@
 """
 import json
 import os
+import re
 import sys
 
 import quickjs
@@ -154,6 +155,36 @@ def main():
       })()
     """)
     check("필드 누락 0", empty == "", empty)
+
+    print("T21 RULES_META 가 엔진에 실려 있다")
+    version = ctx.eval("Qoo10Check.version")
+    check("version 문자열", bool(re.match(r"^\d+\.\d+\.\d+$", str(version))), str(version))
+    check("Qoo10Check.RULES_META 존재", ctx.eval("!!Qoo10Check.RULES_META") is True)
+    nsrc = ctx.eval("Qoo10Check.RULES_META.sources.length")
+    check("원천 4곳 이상", nsrc >= 4, str(nsrc))
+    nlog = ctx.eval("Qoo10Check.RULES_META.changelog.length")
+    check("변경 로그 1건 이상", nlog >= 1, str(nlog))
+    verified = ctx.eval("Qoo10Check.RULES_META.last_verified_at")
+    check("마지막 자동 검증일 기록", bool(verified) and "T" in str(verified), str(verified))
+    self_ver = ctx.eval("Qoo10Check.RULES_META.version")
+    check("version == RULES_META.version", self_ver == version, f"{self_ver} vs {version}")
+
+    print("T22 engine.js 메타가 rules.json 과 같다")
+    rules_path = os.path.join(HERE, "rules.json")
+    if os.path.exists(rules_path):
+        with open(rules_path, encoding="utf-8") as fh:
+            db = json.load(fh)
+        check("rules.json 버전 일치", db["version"] == version, f"{db['version']} vs {version}")
+        check("원천 수 일치", len(db["sources"]) == nsrc, f"{len(db['sources'])} vs {nsrc}")
+        check("검증일 일치", db.get("last_verified_at") == verified, str(db.get("last_verified_at")))
+        check("변경 로그 순서", [c["version"] for c in db["changelog"]][:1] == ["1.0.0"], str([c["version"] for c in db["changelog"]][:2]))
+    else:
+        check("rules.json 존재", False, rules_path)
+
+    print("T23 엔진 규칙 수와 기준선")
+    rule_ids = [h for h in ctx.eval("JSON.stringify(Qoo10Check.RULES.map(function(r){return r.id;}))").replace('"', '').strip('[]').split(',') if h]
+    check("규칙 28종", len(rule_ids) == 28, str(len(rule_ids)))
+    check("규칙 id 중복 없음", len(set(rule_ids)) == len(rule_ids), "")
 
     print()
     print(f"총 {checks}건 · 실패 {len(failures)}건")

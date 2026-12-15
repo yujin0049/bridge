@@ -5,6 +5,7 @@
 결과물: work/qoo10-compliance/dist/test-*.png (스크린샷)
 """
 import os
+import re
 import sys
 
 from playwright.sync_api import sync_playwright
@@ -107,7 +108,55 @@ def main():
         check("가로 스크롤 없음", ow <= 392, f"scrollWidth={ow}")
         page.screenshot(path=os.path.join(OUT, "test-05-mobile.png"), full_page=True)
 
-        print("U09 콘솔 에러 없음")
+        print("U09 규칙 버전·자동 검증일 배지")
+        page.set_viewport_size({"width": 1280, "height": 1000})
+        page.wait_for_timeout(200)
+        ver = page.text_content("#rbVersion").strip()
+        check("배지 버전 형식", re.match(r"^v\d+\.\d+\.\d+$", ver) is not None, ver)
+        verified = page.text_content("#rbVerified").strip()
+        check("배지 검증일", re.match(r"^\d{4}-\d{2}-\d{2}", verified) is not None, verified)
+        nxt = page.text_content("#rbNext").strip()
+        check("다음 점검일", re.match(r"^\d{4}-\d{2}-\d{2}", nxt) is not None, nxt)
+        check("상태 표시 정상", page.text_content("#rbState").strip() == "정상", page.text_content("#rbState"))
+        check("검수기 내 규칙 표시", ver in page.text_content("#toolRulePill"), page.text_content("#toolRulePill"))
+        srcs = page.text_content("#rbSources").strip()
+        check("자동 점검 원천 수", re.match(r"^\d+/\d+곳", srcs) is not None, srcs)
+        page.screenshot(path=os.path.join(OUT, "test-06-badge.png"), full_page=False)
+
+        print("U10 규칙 업데이트 이력 섹션")
+        nlog = page.eval_on_selector_all("#changelog .upd-item", "els => els.length")
+        check("변경 로그 1건 이상", nlog >= 1, str(nlog))
+        nsrc = page.eval_on_selector_all("#srcTable tbody tr", "els => els.length")
+        check("원천 표 4행 이상", nsrc >= 4, str(nsrc))
+        nwatch = page.eval_on_selector_all("#watchList li", "els => els.length")
+        check("사람 확인 2건 이상", nwatch >= 2, str(nwatch))
+        check("점검 각주", "점검 간격" in page.text_content("#checkNote"), page.text_content("#checkNote"))
+        body = page.text_content("#updates")
+        check("자동/비자동 구분", "자동으로 하는 것" in body and "자동으로 하지 않는 것" in body)
+        page.locator("#updates").screenshot(path=os.path.join(OUT, "test-07-updates.png"))
+
+        print("U11 월 구독 오퍼 섹션")
+        nplan = page.eval_on_selector_all("#subTiers .tier", "els => els.length")
+        check("플랜 3개", nplan == 3, str(nplan))
+        subtext = page.text_content("#subscribe")
+        for token in ("39,000", "190,000", "390,000", "월 단위"):
+            check(f"'{token}' 표시", token in subtext, "")
+        check("규칙 갱신 반영 문구", "규칙 업데이트 자동 반영" in subtext)
+        check("스토어 상시 점검 문구", "상시 리스크 알림" in subtext)
+        note = page.text_content("#subNote")
+        check("설계값 고지", "설계값" in note, note[:60])
+        check("결제 미연결 고지", "결제 연결은 아직 없" in note, note[:60])
+        check("구독 CTA 링크 없음", page.eval_on_selector_all("#subscribe a", "els => els.length") == 0)
+        page.locator("#subscribe").screenshot(path=os.path.join(OUT, "test-08-subscribe.png"))
+
+        print("U12 결과에 적용 규칙 표기")
+        page.fill("#src", "【公式】美白化粧水 シミが消える")
+        page.click("#runBtn")
+        page.wait_for_timeout(300)
+        applied = page.text_content(".applied-rule").strip()
+        check("적용 규칙 버전 표시", ver in applied and "자동 검증" in applied, applied)
+
+        print("U13 콘솔 에러 없음")
         check("pageerror 0", len(errors) == 0, "; ".join(errors))
 
         browser.close()

@@ -1,0 +1,265 @@
+{
+  "schema": "qoo10-compliance.rules/2",
+  "product": "큐텐 재팬 약기법 1차 검수 — 규칙 DB",
+  "note": "판정 규칙의 본문은 src/engine.js 에 있습니다. 이 파일은 그 규칙이 어떤 원천을 근거로 언제 검증됐는지(버전·검증일·원천 해시·변경 로그)를 기록합니다. scripts/check_updates.py 가 이 파일과 engine.js 의 RULES_META 블록을 함께 갱신합니다. 원천을 자동으로 읽을 수 없는 곳은 manual_watch 에 두고 사람이 확인한 날짜만 남깁니다.",
+  "version": "1.1.0",
+  "released_at": "2026-12-15",
+  "last_verified_at": "2026-12-15T11:19:23+09:00",
+  "last_checked_at": "2026-12-15T11:19:23+09:00",
+  "next_check_at": "2026-12-22T11:19:23+09:00",
+  "check_interval_days": 7,
+  "review_pending": false,
+  "review_pending_since": null,
+  "version_policy": {
+    "patch": "대조 완료 확인, 표기·설명 수정 (판정 로직 불변)",
+    "minor": "원천 변경 감지, 규칙·56항목·금지어 목록 변경 → 재대조 필요",
+    "major": "56항목 자체 개정처럼 기존 판정 결론이 바뀌는 변경 (사람이 --bump major 로 올린다)"
+  },
+  "engine": {
+    "file": "src/engine.js",
+    "marker_start": "/*__RULES_META_START__*/",
+    "marker_end": "/*__RULES_META_END__*/"
+  },
+  "engine_baseline": {
+    "sha256": "5ec5f8f63f3d628d3dddc3f0fc388b14273f540bed1024603d0d2ecc62c85b61",
+    "bytes": 26764,
+    "rule_count": 28,
+    "rule_ids": [
+      "Y01",
+      "Y02",
+      "Y03",
+      "Y04",
+      "Y05",
+      "Y06",
+      "Y07",
+      "Y08",
+      "Y09",
+      "Y10",
+      "Y11",
+      "Y12",
+      "Y13",
+      "Y14",
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "P01",
+      "P02"
+    ],
+    "mhlw_items": 56
+  },
+  "sources": [
+    {
+      "id": "mhlw-hanni-pdf",
+      "name": "厚生労働省「化粧品の効能の範囲」薬食発0721第1号 (PDF)",
+      "authority": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/kesyouhin_hanni_20111.pdf",
+      "kind": "pdf",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "MHLW_56",
+        "PASS_RULES"
+      ],
+      "what": "화장품이 말할 수 있는 효능 56항목의 원문(별표 제1). 이 파일이 바뀌면 엔진의 56항목 표와 PASS 규칙을 다시 대조해야 한다.",
+      "review_hint": "PDF 1~3쪽 별표의 항목 수(56)와 문구를 engine.js 의 MHLW_56 과 한 줄씩 대조한다. 항목이 늘거나 문구가 바뀌면 규칙·대체안·근거 표기를 함께 고치고 --bump major 로 올린다.",
+      "min_bytes": 50000,
+      "expect_magic": "%PDF",
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "http_status": 200,
+      "last_seen_sha256": "47d5a1734b1f2ac03a6a6cbc806a461eb27b666b3ba33cfbc96cb2858112663b",
+      "last_seen_bytes": 111865,
+      "last_modified": "Mon, 18 Jun 2018 02:59:52 GMT",
+      "baseline_sha256": "47d5a1734b1f2ac03a6a6cbc806a461eb27b666b3ba33cfbc96cb2858112663b",
+      "status": "first_seen",
+      "status_note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "mhlw-cosmetics-index",
+      "name": "厚生労働省 化粧品・医薬部外品等ホームページ (기준·관련 통지 목록)",
+      "authority": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/keshouhin/index.html",
+      "kind": "html",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "MHLW_56",
+        "basis"
+      ],
+      "what": "56항목 통지(薬食発0721第1号)와 그 취급 통지가 실려 있는 목록. 새 통지·개정 고지가 붙는지 본다.",
+      "review_hint": "「化粧品の効能の範囲」 관련 통지의 날짜·번호가 바뀌었는지 확인한다. 새 번호가 생기면 그 통지 원문을 읽고 56항목과의 관계를 정리한다.",
+      "expect": [
+        "化粧品の効能の範囲",
+        "薬食発0721第1号"
+      ],
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "http_status": 200,
+      "last_seen_sha256": "b003d4f43ce7edb8618e7048493cc0dc3992cca8407ae32993e89256d1f79803",
+      "last_seen_bytes": 71505,
+      "last_modified": null,
+      "baseline_sha256": "b003d4f43ce7edb8618e7048493cc0dc3992cca8407ae32993e89256d1f79803",
+      "status": "first_seen",
+      "status_note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "caa-stealth-marketing",
+      "name": "消費者庁 ステルスマーケティング(景品表示法) 規制ページ",
+      "authority": "消費者庁",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+      "kind": "html",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "P01",
+        "P02"
+      ],
+      "what": "대가를 받은 게시물의 PR 표기 규칙(2023-10-01 시행)과 운영 기준. P01·P02 규칙의 근거.",
+      "review_hint": "시행일·적용 범위·표시 방법이 바뀌었는지 확인한다. 바뀌면 P01 의 why·alt 문장과 'PR 표기' 안내를 고친다.",
+      "expect": [
+        "ステルスマーケティング",
+        "景品表示法"
+      ],
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "http_status": 200,
+      "last_seen_sha256": "88618fc92bc3c14a0e98b6473fbb16d4c977a229865852c18d59c1fe616b2417",
+      "last_seen_bytes": 47585,
+      "last_modified": "Mon, 09 Nov 2026 11:52:53 GMT",
+      "baseline_sha256": "88618fc92bc3c14a0e98b6473fbb16d4c977a229865852c18d59c1fe616b2417",
+      "status": "first_seen",
+      "status_note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "caa-fair-labeling",
+      "name": "消費者庁 景品表示法(表示規制) ページ",
+      "authority": "消費者庁",
+      "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/",
+      "kind": "html",
+      "required": true,
+      "impact": "rules",
+      "affects": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "K03",
+        "K04"
+      ],
+      "what": "優良誤認·有利誤認(5조) 판단 기준과 최근 개정·처분 동향. 1위·수치·보증 표현 규칙의 근거.",
+      "review_hint": "새 가이드라인·처분 사례가 1위·수치 표시 기준을 바꾸는지 확인한다. 바뀌면 S·K 계열 규칙의 why·alt 를 고친다.",
+      "expect": [
+        "景品表示法"
+      ],
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "http_status": 200,
+      "last_seen_sha256": "d7cad826641d8a053385cc300b940064bca05a0890b290e53d1170623dccb0ff",
+      "last_seen_bytes": 59679,
+      "last_modified": "Wed, 11 Nov 2026 02:30:24 GMT",
+      "baseline_sha256": "d7cad826641d8a053385cc300b940064bca05a0890b290e53d1170623dccb0ff",
+      "status": "first_seen",
+      "status_note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    },
+    {
+      "id": "qoo10-prohibited-pdf",
+      "name": "Qoo10 Japan「販売禁止商品」가이드 (PDF)",
+      "authority": "Qoo10 Japan (eBay Japan)",
+      "url": "https://doc.image-qoo10.jp/sqm/JP/guide_kinsisyohin_JP.pdf",
+      "kind": "pdf",
+      "required": false,
+      "impact": "platform",
+      "affects": [
+        "listNotes",
+        "footer"
+      ],
+      "what": "Qoo10 이 판매 금지·부적합으로 보는 상품과 표시(허위·과장 광고, 스팸 키워드, 허위 리뷰). 검수기 안내 문구의 근거.",
+      "review_hint": "금지 항목이 늘었는지 확인한다. 늘면 검수기 하단·상품명 노트에 그 항목을 추가한다.",
+      "min_bytes": 100000,
+      "expect_magic": "%PDF",
+      "last_checked_at": "2026-12-15T11:19:23+09:00",
+      "http_status": 200,
+      "last_seen_sha256": "e4c6acda2da8260be3c907bd88c678925e424ff49bc2e02f784d0264538b269d",
+      "last_seen_bytes": 662166,
+      "last_modified": "Thu, 17 Feb 2022 00:32:30 GMT",
+      "baseline_sha256": "e4c6acda2da8260be3c907bd88c678925e424ff49bc2e02f784d0264538b269d",
+      "status": "first_seen",
+      "status_note": "기준선 없음 — 이번 내용을 기준선으로 기록"
+    }
+  ],
+  "manual_watch": [
+    {
+      "id": "qoo10-notice-megawari",
+      "name": "Qoo10 재팬 공지 · 메가와리 회차 일정·참가 조건",
+      "where": "QSM 공지 · Qoo10大学 · 메가와리 특설 페이지",
+      "cadence": "주 1회",
+      "why": "로그인·브라우저 세션과 사람의 판단이 필요한 화면이라 자동 점검 대상이 아니다. 확인한 날짜와 바뀐 내용을 사람이 이 항목에 적는다."
+    },
+    {
+      "id": "qoo10-security-list",
+      "name": "Qoo10 재팬 安全取引センター「取り扱い禁止および規制商品」",
+      "where": "https://www.qoo10.jp/gmkt.inc/CS/NHelpSecurityList.aspx",
+      "cadence": "주 1회",
+      "why": "2026-12-15 확인: 요청에 따라 접근 제한/오류 페이지(약 4.8KB)와 본문(약 262KB)을 오가고, 본문에도 동적 마크업이 섞여 해시가 흔들린다. 자동 점검에서 빼고 사람이 브라우저로 확인한다."
+    },
+    {
+      "id": "jcia-guideline",
+      "name": "日本化粧品工業連合会「化粧品等の適正広告ガイドライン」",
+      "where": "업계 자율 기준(공개 자료)",
+      "cadence": "분기 1회",
+      "why": "법령이 아니라 업계 자율 기준이다. 판정의 보조 근거로만 쓰고, 개정 여부는 분기마다 사람이 확인한다."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-15",
+      "kind": "init",
+      "title": "수동 규칙 기준선 — 56항목 + 검수 규칙 28종",
+      "items": [
+        "엔진 규칙 28종(Y01~Y14 · K01~K04 · S01~S04 · F01~F04 · P01~P02)과 56항목 표를 근거 원문과 대조해 작성",
+        "이 시점까지 원천 자동 점검 기록 없음 — 버전·검증일은 사람이 관리"
+      ],
+      "source_ids": []
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-15",
+      "kind": "baseline",
+      "title": "자동 점검 체계 도입 — 원천 기준선 수립",
+      "items": [
+        "원천 5곳의 첫 해시를 기준선으로 기록했습니다 — 전부 응답 정상(HTTP 200).",
+        "engine.js 기준선: 규칙 28종 · 56항목 56개 · 지문 5ec5f8f63f3d",
+        "규칙 문구는 바꾸지 않았습니다. 이 기록은 '지금 무엇을 근거로 판정하는지'를 고정한 것입니다."
+      ],
+      "source_ids": [
+        "mhlw-hanni-pdf",
+        "mhlw-cosmetics-index",
+        "caa-stealth-marketing",
+        "caa-fair-labeling",
+        "qoo10-prohibited-pdf"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "at": "2026-12-15T11:19:23+09:00",
+      "version": "1.0.0",
+      "statuses": {
+        "mhlw-hanni-pdf": "first_seen",
+        "mhlw-cosmetics-index": "first_seen",
+        "caa-stealth-marketing": "first_seen",
+        "caa-fair-labeling": "first_seen",
+        "qoo10-prohibited-pdf": "first_seen"
+      },
+      "changed": [],
+      "failed": [],
+      "required_failed": []
+    }
+  ]
+}

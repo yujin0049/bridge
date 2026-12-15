@@ -241,10 +241,10 @@ source_of_truth: "충돌 시 우선순위 — ① 운영자의 대화 지시 ②
 
 ## 3.3 지식 시스템 (`vault/`)
 
-- 노트 **80개**: research 38 · raw 20(수집함 19 + 인덱스) · module 12(모듈 11 + MOC) · offer 2 · asset 2 · content 1.
+- 노트 **88개**(점검 기준·템플릿 제외): research 43 · raw 24(수집함 23 + 인덱스) · module 14(모듈 13 + MOC) · offer 3 · asset 3 · content 1.
 - **깨진 링크 0 · 고아 노트 0 · `raw` 0(미판정 없음)** — `promoted` 17 · `held` 2.
 - **09:00 / 21:00 자동 크롤링 25회차** 누적. 회차마다 `05-raw` 판정 → `70-research`·`10-modules` 승격.
-- 모듈 11 + 오퍼 2 + 템플릿 4(`T-case`·`T-client`·`T-content`·`T-lead`).
+- 모듈 13 + 오퍼 3 + 템플릿 4(`T-case`·`T-client`·`T-content`·`T-lead`).
 
 ## 3.4 콘텐츠·크리에이티브 산출물
 

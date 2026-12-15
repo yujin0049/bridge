@@ -31,6 +31,10 @@
     {
       "type": "file_write",
       "detail": "STATE.md — Latest 1건(2호 모듈 신설) + Last updated/Last touched by · HANDOFF.md — 세션 1건(계기·반영·검증·주의·이월)"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER §3.3 노트 카운트(80→88 · research 38→43 · module 14 · offer 3 · asset 3 · 모듈 13+템플릿 4) · 00-index 머리말 «트랙 11개»→«12개» — 모듈 신설로 어긋난 집계 2곳 정정"
     }
   ],
   "commands": [
@@ -54,7 +58,7 @@
     },
     {
       "path": "vault/00-index.md",
-      "sha256": "4449f6002bbe0c6072da89892923da46bbb9275797039a13286ab6ee4584a53d"
+      "sha256": "cd551683abf00473b7611c5486f93d755f1c7611202ceeca57e1762d0d3979ef"
     },
     {
       "path": "vault/20-offers/O-pricing-2026Q4.md",
@@ -62,7 +66,7 @@
     },
     {
       "path": "BUSINESS_MASTER.md",
-      "sha256": "e4a6e42e33a3beaa7745b7f30ba38af52b90c8847cb63b59cbe27cf610dc37c4"
+      "sha256": "7174e5430cacd78051dc54b9b6449e3be375404779c5f5456a29cb93397bdaf4"
     },
     {
       "path": "STATE.md",

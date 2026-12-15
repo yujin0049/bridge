@@ -39,6 +39,10 @@
     {
       "type": "file_write",
       "detail": "STATE.md — Latest 1건 + Last updated/Last touched by · HANDOFF.md — 세션 1건"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261215-001.md §2 — 트랙 배분을 실행 팩(05-4주-캘린더)과 맞춤: W3는 1호 마무리+3호 콘티만(실물 촬영은 재료 확보·G1 전 금지), W4 = 2호 화면 영상. 완료 조건의 5편에도 «3호 실물 컷은 재료 확보 후» 단서."
     }
   ],
   "commands": [
@@ -70,7 +74,7 @@
     },
     {
       "path": "tasks/inbox/TASK-20261215-001.md",
-      "sha256": "fbbc3537b6433b1205f92d2013b7a2da35c7595ad04a1cac4a010457e2d72dd1"
+      "sha256": "4b6e4f0d347a925e419b48a7f99a27878c095e42a9f789fe857190f6f437117e"
     },
     {
       "path": "vault/00-index.md",

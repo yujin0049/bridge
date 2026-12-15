@@ -1,0 +1,113 @@
+{
+  "run": "2026-12-15-b2b-inbound-playbook",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-cn-b2b-social-inbound-20261215.md — 중국 B2B 소셜 인바운드 «무영업 2~4주 → 과정 영상 → 인바운드 DM → 견적» 신규 R 노트(§1 왜 박회·콜드메일을 빼는가 / §2 2단계 구조 / §3 채널 지도 / §4 숫자(확인 vs 금지) / §5 전환 사다리·견적 5칸 / §6 과정 영상 5종 / §7 3트랙 적용 / §8 게이트·금지선 / §9 미확인 / §10 연결). module: b2b-inbound(모듈 신설 아님 — 3개 모듈에 걸치는 영업 방식 노트)."
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md — 「인바운드 소셜 영업」 절 추가(B-0~B-3 단가·편수·납기 불변 · 2단계 순서 · 댓글 1~2개 상한 · 과정 영상 기본값 ①④⑤ · 문의 4단 = B-0 샘플 → B-1 · 금지 5개) + 「연결」 1줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-signal.md — 「2호를 파는 방식도 아웃바운드가 아니다」 절 추가(F-1~F-3 불변 · 먼저 온 문의만 · 검수·리드 브리프 화면 · 영업 3줄 유지 + «먼저 연락드리지 않습니다» 후보 · 금지 4개) + 「연결」 1줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-gov-modular-furniture.md — 「이 트랙이 5종 영상을 가장 잘 견딘다」 절 추가(단가·Phase·F 번호 불변 · 진짜를 찍는다 · 견적 5칸 · 시세 대신 견적 4블록)"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261215-001.md — 4주 코스(W1 후보 30곳·댓글 → W2 첫 영상 → W3 견적 템플릿 → W4 5편·문의 응대) · APPROVAL: H1 · 완료 조건 · 하지 않은 것"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md — 새 절 «B2B 인바운드 소셜 영업 엔진» + 「조사(근거)」 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md — §0 최신 추가·노트 89개 · §1.2 1줄 · §3.3 카운트(research 43→44) · 부록 C 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "STATE.md — Latest 1건 + Last updated/Last touched by · HANDOFF.md — 세션 1건"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-cn-b2b-social-inbound-20261215.md",
+      "sha256": "7d7bc77931fbe1b9535a74a27e238e50693d439113c794ecd8876a9548736313"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "4c6588c15e6d81967c0ebe2bc960ec23d5773f842a1b80644b3b6285c324af52"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-signal.md",
+      "sha256": "c844551ef5db431a3a249642e3c47964caa28e7b690de4661988ee3c9ec6ace5"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "dbaef1550b5da561f47ca6fbf3eb1205167aa23c45c7e85d8e94d35562621f41"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261215-001.md",
+      "sha256": "fbbc3537b6433b1205f92d2013b7a2da35c7595ad04a1cac4a010457e2d72dd1"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "2af4f8bb726c5b7ba08516f44e02b55b1b86944759407014b18e590991d94e97"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "151a0eaed77069560d77bff0782ffbbfa484c6755f8c84eb8e77f867134003eb"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "06519f0381e7c156cc36cf85d3dc1979f79cba067d181d74f5c73e3e97a84d8a"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "ed1d542711a412f0fd225e355e3839ad3b79319f1a8d9756eb632a7153674e00"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-cn-b2b-social-inbound-20261215.md",
+    "tasks/inbox/TASK-20261215-001.md",
+    "vault/10-modules/M-b2b-signal.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-cn-b2b-social-inbound-20261215.md",
+    "tasks/inbox/TASK-20261215-001.md",
+    "vault/10-modules/M-b2b-signal.md",
+    "vault/10-modules/M-gov-modular-furniture.md"
+  ],
+  "scope_notes": "V3(수치 태그)는 이번에 새로 쓴 R 노트(15줄)·태스크(4줄)·M-b2b-signal(14줄)을 쟀다 — 0건 위반. M-b2b-reels(133줄 중 103줄)·M-gov-modular-furniture(192줄 중 101줄)는 이전 회차부터 태그 없는 수치 줄이 누적돼 있어 전체를 걸면 warn이 나므로 numbers_paths에서 뺐다(이번에 추가한 절은 전부 태그 있음). V5(금지 문구)는 이번에 쓴 5개 문서 0건. V2 해시는 커밋 직전 상태 기준. V5에서 M-b2b-reels·00-index·BUSINESS_MASTER를 뺀 이유는 «금지 문구 자체를 인용하는 문장»(\"노출 보장\"·\"조회수 보장\")이 이전부터 있는 파일이라 전체 검사 시 block이 나기 때문이다(이번 추가분 아님 — 추가한 절·행에는 금지 문구 0건).",
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

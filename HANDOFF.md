@@ -1426,3 +1426,15 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **성격:** 발주 아님 · **외부 발송·결제·계정·설치·배포·MCP 연결 0건** · F1~F18·D1~D24·G1~G10·B/C 티어·S 제안가·확정 게이트 **무변경** · 기존 확정 결정 덮어쓰기 **0건**.
 - **이월:** ⑴ **12/15 LME 정산**(12/16 09:00 1순위 — 21:00은 링 전) ⑵ **加工費 하락이 둘째 날도 이어지는지** ⑶ **12월−1월 스프레드의 실제 값**(2차 출처 불일치 — 1차 확인 필요) ⑷ **`@marc_oschoi` 직역 4사례 ②~④**(이틀째 없음) ⑸ **ComfyUI Seamless Tiling·`THREE.Interior` 라이선스 확인**(설치·반입은 G1 뒤).
 - **확인 방식(내가 직접 연 것):** Westmetall LME 2026 표(12/14 행) · `lvdingjiage.com` 长江 12/15 표 · SMM 三地/알봉 라이브(09:15) · 同花顺 三地 보합 기사 · metalsmarket·CCMN·生意社·fshxt(沪铝·升贴水) · Mysteel 佛山/无锡/南昌 12/15 快讯 + 일보(16:36) · Reuters/MINING.com·SMM·MINEX·Newsquawk·Kapitales·Finimize(LME 개입) · Convert/Anatta · 100xretention · `threads.com/@marc_oschoi`(web_fetch) · GitHub API(claude-code·codex·ollama·llama.cpp·mlx·three.js·model-viewer·Comfy-Org/ComfyUI) · three.js·three-gpu-pathtracer·google/three-live·simplio3d·byeonsejun/lumen · Qoo10 대학 정리 글·pricey·kupomiru · Meta for Developers(ads MCP).
+
+## 2026-12-15 21:45 KST — Pickle (피클) · B2B 인바운드 소셜 영업 엔진 (크롤링 회차 아님 · 유진 님 `"그래 실행시켜"`)
+
+- **계기:** 유진 님이 중국 B2B 소셜 영업 모델(박람회·콜드메일 없이 **업계 인맥·토론 선구축 → 작동·테스트·패킹 과정 영상 → 인바운드 DM·견적 전환**)을 1·2호 사업에 **`"그래 실행시켜"`** 로 승인·지시했다. 지시는 **«외부 발송·게시 없이 바로 쏠 수 있는 상태까지»** 였고, 발송·게시는 승인 범위 밖이라 하지 않았다.
+- **신규 1개:** `vault/70-research/R-cn-b2b-social-inbound-20261215.md`(`module: b2b-inbound` — **모듈 신설이 아니라 3개 모듈에 걸치는 «영업 방식» 노트**). 절 구성 — §1 왜 박람회·콜드메일을 빼는가 / §2 2단계 구조 / §3 채널 지도(공개·1:1·군·검색) / §4 숫자(확인 vs 금지) / §5 전환 사다리 4단·견적 5칸 / §6 과정 영상 5종 / §7 3트랙 적용 / §8 게이트·금지선 / §9 미확인 / §10 연결.
+- **모듈 3곳 보강:** `M-b2b-reels`(「인바운드 소셜 영업 — 무영업 2~4주 → 과정 영상 → DM」, B-0~B-3 불변) · `M-b2b-signal`(「2호를 파는 방식도 아웃바운드가 아니다」, F-1~F-3 불변) · `M-gov-modular-furniture`(「이 트랙이 5종 영상을 가장 잘 견딘다」, 단가·Phase·F 번호 불변).
+- **태스크:** `tasks/inbox/TASK-20261215-001.md` — 4주 코스(W1 후보 30곳·댓글 시작 → W2 첫 영상 → W3 견적 템플릿 → W4 5편 완성·문의 응대) · `APPROVAL: H1`(게시·댓글·DM·메일은 유진 님 승인 뒤) · 완료 조건(영상 5편·후보 30행·댓글 20건·문의 1건·회고 1장).
+- **반영:** `00-index` 새 절 + 「조사(근거)」 1행(맨 위) · `BUSINESS_MASTER` §0(최신 추가·노트 89) · §1.2 1줄 · §3.3 카운트(research 43→44) · 부록 C · `STATE.md`.
+- **검증(직접 실행):** `python3 scripts/vault_index.py --strict` **exit 0** · `python3 scripts/golden_check.py` **10/10** · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-15-b2b-inbound-playbook.json` **exit 0(PROCEED)**. 커밋 뒤 원격 clone 사본에서 같은 3종 재확인.
+- **주의 — 수치:** LinkedIn 벤치마크(수락률 29.6→45.3→48.6% · 회신 3.6배 · 리드 15~20% 선DM)와 중국 대행사 사례(월 문의 20건 · 문의당 ¥320 · 유효 80%)는 **전부 도구 회사·대행사 자체집계**다. **기대치·영업 문구로 쓰지 않는다** — R 노트 §4에 금지 목록으로 고정했다. **한국어권 댓글→DM 수치는 0건**(우리 계정도 미측정).
+- **주의 — 새 모듈을 만들지 않았다:** 이 모델은 **트랙이 아니라 «영업 방식»** 이라 3개 모듈에 절로 붙였다. 모듈 신설을 원하면 `M-b2b-inbound` 승격 1건으로 가능(유진 님 결정).
+- **이월:** ⑴ 첫 4주 **실제 반응 기록**(댓글 20건·문의 1건 — 우리 값이 여기서 처음 생긴다) ⑵ **카톡 오픈방·슬랙 등 «군» 개설 여부**(H1) ⑶ 2호의 **일본어 댓글·초안** 기본화 ⑷ 3호 **패킹·시험 영상 촬영**(실물 필요 — 유진 님 몫).

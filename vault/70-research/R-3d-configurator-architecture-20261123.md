@@ -807,3 +807,29 @@ created: 2026-11-23
 - **#35975 `WebGPU: isCompatibilityAvailable()`** — WebGPU **호환 모드** 가용 여부를 코드로 묻는 API. → 우리 뷰어의 **WebGPU/WebGL2 분기**를 «기기 추측»이 아니라 **기능 질의**로 바꿀 수 있다.
 - **#35962 `BatchedMesh`: raycast에서 bounding sphere 먼저** — 배치 메시 클릭 판정의 비용 절감. 우리 **모듈 선택(클릭)** 이 BatchedMesh라면 그대로 이득.
 - **#35945·#35963 `NodeMaterialObserver` 색인 기반 속성 비교** · **#35966 SSRNode 확률적 SSR 문맥 이동** — 재질·후처리 쪽 정리. **r187이 최신 릴리스(변동 없음)**.
+
+## §4.28 구글이 «목공 카탈로그»를 코드로 열었다 — `THREE.Interior` 52스타일 · 그리고 «WebGPU에서 drei Line이 깨진다» (2026-12-15 21:0x 확인 · 저장소·사례)
+
+### 4.28-1. `google/three-live` PR #198(12/11 머지) — **목공·인테리어가 «생성자»가 됐다** `[확인·1차·저장소]`
+
+- **규모:** `THREE.Interior` **15개 constructors** · **52 curated styles/variants**(fluted·slim-shaker·glass·gola·L코너 캐비닛 · 워터폴 런 · 패널레디 가전 · plaster hood · linear/halo 조명 · 벽난로 3종 · 워크인 클로짓 · 온열 타월레일 · 플루티드 더블 플로팅 세면대+백라이트 아치 거울 · 커틀리스 샤워 · 욕조 9종 · 벽걸이/탱크리스 변기 · farmhouse/workstation/pedestal/trough 싱크 · 수도꼭지 14종 · **어쿠스틱 우드슬랫 벽**) → 카탈로그 총 **73 constructors · 207 styles**.
+- **인터랙티브 컨피규레이터:** `examples/kits/index.html` 안에 **드롭다운(스타일·도어·하드웨어·마운트)** + **폭/높이/깊이 슬라이더** + **불리언 토글** + **PBR 피니시 프리셋 스와치**(`THREE.Interior.materials(geom, ...)`) — 변경마다 **복사 가능한 JS/HTML을 다시 생성**.
+- **썸네일:** 52장 재생성 **평균 6.0KB WebP** · 최소 대비 **4.08:1** · `catalog-data.js`가 **카탈로그=데이터**(39회차 Tenjam과 같은 문법).
+- **우리 쓰임(결정 아님):** ⑴ **«옵션 축»을 비교할 기준이 생겼다** — 우리 2020 모듈 사양서의 선택지(문·손잡이·조명·벽)를 **«생성자 + 프리셋» 2단**으로 적으면 견적 코드와 표가 같은 출처를 쓴다 ⑵ **«변경마다 복사 가능한 코드»** = 사양서·BOM 자동 생성 UI의 문법(`bom.json` 방향) ⑶ **어쿠스틱 슬랫·halo 조명**은 관공서·도서관 제안서 그림 후보.
+- **가져오지 않을 것:** **Google 코드를 우리 납품물에 복사**(라이선스 확인 전) · 52스타일을 **«시장 표준»** 으로 · 썸네일 6KB를 **우리 자산 규격**으로.
+
+### 4.28-2. three-gpu-pathtracer **v0.0.31**(12/10) — «사진 렌더»가 WebGPU에서 안정화 중 `[확인·1차·저장소]`
+
+- **WebGPUPathTracer 수정 6건:** 모프 타깃 무시(스킨 아닌 메시) · **Firefox 컴파일 실패**(storage texture를 함수 인자로 못 받음) · **uv1 채널 텍스처가 단일 텍셀** · 알파 0 텍셀 컷 · **인덱스 버퍼 공유 메시 형상 누락** · 스킨 메시+다중 재질에서 첫 재질만. + **three-mesh-bvh 0.10.1 요구**.
+- **의미:** 37회차가 기록한 **«버튼 누르면 480spp 사진»**(0장 사전 렌더·서버 0)이 **WebGPU 경로에서 «깨지는 자리»를 지우는 중**이다 → 우리 후보 스펙(`render_on_demand`)의 **전제가 굳는다**. **버전 고정·설치 0건 유지**.
+
+### 4.28-3. `@simplio3d/viewer` 0.6.3 — **three.js peer 0.180~0.200 확인** → 40회차 미확인 #11 **닫음** `[확인·1차·벤더]`
+
+- 공식 글(12/09): *"three.js is a peer dependency (**version 0.180 up to 0.200**), so a page that already uses it shares one copy"* · **번들 ~80KB gz(+three)** · CDN standalone **~330KB gz(three 포함)** · **API 키 없음**(공개 share 링크를 읽는다) · `viewer.blocks`·`visibility`·`select()`·`setState()` · 투명 PNG 스냅샷.
+- **우리 판정:** 우리 뷰어가 **0.187**이므로 **peer 범위 안** → **같은 three 사본 공유 가능**. 단 **프로덕션은 «테스트한 버전 고정»**(원문 권고) — 우리는 **CDN 링크 대신 자체 호스팅**.
+
+### 4.28-4. 국내 구현 하나 — **`byeonsejun/lumen`**: «WebGPU에서 drei `Line`이 깨진다» `[확인·1차·저장소]`
+
+- **스택:** Next.js 16 · React 19 · **three 0.187 `WebGPURenderer` + TSL** · R3F 9 · drei · zustand · Prisma 7 · 토스페이먼츠(테스트). **생성 2026-11-02 · ★0**(참고용).
+- **실측 메모 3개:** ⑴ **렌더러를 `WebGPURenderer` 하나로 통일**하니 GLSL 효과를 못 써서 **bloom·AO를 TSL로 다시 붙였다** ⑵ **치수선을 drei `Line`으로 그렸더니 WebGPU에서 깨져 «얇은 막대 메시»로 교체** ⑶ **WebGPU → WebGL2 → 이미지** 3단 폴백(이미지로 떨어져도 이름·가격·링크는 읽힌다).
+- **우리 쓰임:** 우리 뷰어의 **치수선·가이드**도 같은 함정을 만난다 → **Line 대신 «씬 단위 막대 메시 + 두께 스케일»** 을 기본으로 두는 후보. **폴백 3단은 우리 F10~F13과 같은 방향**(불변).

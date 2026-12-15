@@ -1171,4 +1171,27 @@ created: 2026-11-21
 - `mlxrunner`: **Qwen MoE routed-expert Metal 커널**(#20340) · **Qwen4·3.8 flash next의 sparse attention용 QSA fused Metal 커널**(#20342) · **Qwen4 PLE 행을 host file에서 MLX 스레드 밖에서 스테이징**(#20343).
 - **실패 스트림 노출**(#20107 *surface failed llama-server streams*) — **자동화에서 «조용한 실패»를 줄이는 변경**(우리 스케줄 작업이 가장 자주 만나는 실패 형태다).
 - 모델: `gemma4: Nemotron Bolt` · `inkling2: Inkling 2 Small` 지원 추가.
-- **의미:** 0.40.22(§42)가 **디스크 페이징**이었다면, 이번 rc는 **«MoE 라우팅·sparse attention을 Metal 커널로»** — **같은 메모리에서 더 빠르게** 쪽으로 이동. **정식 릴리스 전 `[미확인]`**(rc0).
+- **의미:** 0.40.22(§42)가 **디스크 페이징**이었다면, 이번 rc는 **«MoE 라우팅·sparse attention을 Metal 커널로»** — **같은 메모리에서 더 빠르게** 쪽으로 이동. **정식 릴리스 전 `[미확인]`**(rc0). → **21:0x 재확인: 여전히 `v0.40.23-rc0`**(12/14 20:48Z) — **정식 아님** 유지.
+
+## §45 하루에 다섯 빌드 — «초안 모델과 본 모델이 버퍼를 같이 쓴다», 그리고 ComfyUI가 «이음새 없는 텍스처»를 노드로 넣었다 (2026-12-15 21:0x 확인 · GitHub Releases)
+
+### 45-1. llama.cpp **b13299 → b13331**(하루 5빌드) — 메모리가 줄고, gguf 메타데이터가 «덜 생략»된다 `[확인·1차·저장소]`
+
+| 커밋 | 변경(요지) | 우리에게 |
+|---|---|---|
+| **#34202** `llama: draft context의 compute buffer를 target과 공유` | speculative decoding에서 **초안 모델·본 모델이 연산 버퍼를 공유** | **같은 RAM에 더 큰 모델·더 긴 문맥** — 맥 스튜디오 36GB 예산표 재산정 근거 `[해석]` |
+| **#31845** `gguf: 모든 텐서 차원을 항상 기록` | 차원 생략 메타데이터 제거 | **도구 간 호환** — 변환·병합 스크립트 재현성(우리 파이프라인 잠금에 유리) |
+| **#34647** `Qwen4-Exp Hadamard-folded weights` | 실험 모델 가중치 경로 | **Qwen4 계열 전용** — 우리 미설치(G1) |
+| **#34769**·**#33137**·**#33356**·**#34392** | CUDA **Blackwell MoE MMQ 타일** · BF16 RMS_NORM 2049~4096행 · BF16 rope+cast 융합 · short-row BF16 mat-vec | **NVIDIA 경로** — 맥(MLX)과 무관 |
+| **#34265** `webgpu: ROPE src 바인딩 aliasing · BF16 src0 오버플로` | WebGPU 정확성 버그 | **브라우저 내 추론**을 쓸 때만 |
+| **#34789** `metal: FA kv_rows gather (head size 16 배수 아님)` · **#34260·#34756·#28027** OpenCL | Metal 어텐션 · OpenCL MoE GEMM OOB·is_causal·RMSNorm 제곱 누락 | **맥에서 non-16 헤드 크기 모델** 정확성 |
+| **#34414** `rpc: 단일 op SUPPORTS_OP` · **#34282** `AGENTS.md: 요청 없는 서드파티 PR 리뷰 금지` | RPC 기능 질의 · **에이전트 행동 규범** | 후자는 **우리 에이전트 운영 원칙(«맡은 것만»)과 같은 문법** |
+
+- **변동 없음:** **Claude Code 2.1.347** · **MLX 0.32.5** · **three r187** · **Codex 정식 0.177.4**(알파만 **0.179.0-alpha.3**, 12/15 04:06Z · **본문 없음**) · **Ollama 0.40.23-rc0**.
+
+### 45-2. ComfyUI **v0.49.0**(12/15 01:20Z = 10:20 KST) — **Seamless Tiling** 노드와 «구형 GPU에서 되는» Spark attention `[확인·1차·공식]`
+
+- **Seamless Tiling / Seamless Tiling (VAE)** — 이음새 없는 텍스처 생성. 지원 모델군: **Flux · Ideogram · Krea · MOSS · Qwen Image · Z image · Minimax Image**.
+- **Spark attention이 20·16 시리즈 GPU에서도 동작** — *"속도 이득, 품질 일부 희생"*(공식 문구). → **우리 회사컴·구형 노트북**에서도 시도 가능.
+- 그 밖: **ACE Music V1 Flash** · **FLUX 3.1 Video 파트너 노드** · **Meshy Edit Model/Rigging Check** · 프론트 **1.61.17** · 터링 GPU의 Ideogram 크래시 임시 회피.
+- **우리 쓰임(설계 아님·후보) `[설계]`:** 3D에 입힐 **우드그레인·페브릭 텍스처**를 «타일 이음새 없이» 만들 때 — 지금은 텍스처 1장이 지오메트리 절감분을 덮는 것이 병목(§4.5). **설치 0건(G1) · D14·D16 보류 유지**.

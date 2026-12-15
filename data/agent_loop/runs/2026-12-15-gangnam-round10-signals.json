@@ -1,0 +1,84 @@
+{
+  "run": "2026-12-15-gangnam-round10-signals",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md — 강남 4채널 10회차(2026-12-15) 신호 원장: 채널1 크린토피아 3곳 · 채널2 코지네스트/위시 가든 · 채널3 올리브랩스·에피트리·한국딥러닝·와이어드컴퍼니 · 채널4 백화점 K자·제임스펄스. 1~9회차는 scheduled-actions notes.md 원본만(중복 사본 0)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-qoo10-detail.md — 「포지션 3」 추가: 1호 영업 문장을 '검수기'가 아니라 '검수 부담을 치워 드립니다'로, 진단표는 '확인 필요 항목만 근거와 함께', S 티어는 '규칙 최신성' 설명. 티어·단가·18h 파이프라인·최종 판단 경계 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-opaline-editorial-commerce.md — 「7-1」 추가: 케어 카드 후보(중성세제·직사광선·급온급냉·파손 시 교체/수리), 8.9만~45만 대역의 기프트 세트·금액 구간 사은, 팝업 3단(체험→조건→한정 실물), 로고리스 소재 문구 유지. 3층 사다리·본품 하한 8.9만·G1~G3 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md §1.2 1줄 — '툴을 바꾸지 않고 옆에 붙는 도구가 자본을 받는다'(올리브랩스·에피트리·한국딥러닝·와이어드컴퍼니, 근거 노트 §3·§5)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md — 새 절(강남 소비·VC 신호 10회차 → 1호·2호·OPALINE 포지션 검증) + 「조사(근거)」 1행 · STATE.md Latest · HANDOFF.md 세션 1건"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md",
+      "sha256": "95a36a64e44574ec6ebe18a1b1ff17ba369de01ca15402f6d482ca0cbe7e0eae"
+    },
+    {
+      "path": "vault/10-modules/M-qoo10-detail.md",
+      "sha256": "f5390cbaf4b7bf073b16598436a3f0e124df0f0eeb6884e4bef911b0a149ac1b"
+    },
+    {
+      "path": "vault/10-modules/M-opaline-editorial-commerce.md",
+      "sha256": "5cc65039dd23a090d9ff355291696bce804bab3ca315cc623952c72ba5104656"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "e8d31c7b7174176d9821dc30333abadd95e0dfe044691cf7de5fdc34cf6cb074"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "6e4c9d632d81a1357d60fd2b55c842d711d51a679ed6f6eba82c130c14cdb752"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-gangnam-consumer-vc-signals-20261215.md"
+  ],
+  "scope_notes": "V5(금지 문구)는 이 회차 신규 문서(R-노트)만 쟀다. M-qoo10-detail 은 HEAD(편집 전) 23행에 이미 '노출 보장·위 보장 금지'라는 금지 문구 자체가 있어 기존부터 V5가 block으로 잡힌다(우리가 추가한 문장이 아니다). 이번 회차 추가분 2개 모듈은 git diff 신규 줄만 골라 금지 12종을 grep하여 0건 확인.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

@@ -137,6 +137,7 @@ created: 2026-11-21
 ## 기존 자산 연결 (새로 만들지 말 것)
 - `data/detail_page_kit/` (TASK-20261119-003) — 인테이크 12문·컴포넌트 14종·템플릿 3종·motion·`export.py`. **국내 기준이므로 800px/1MB 큐텐 규격으로 변환하는 어댑터만 추가**하면 A-1 골격은 재사용 가능.
 - `data/proposal_kit/` — 다크 제안서 레이아웃(KPI 퍼널·문제-해결-지표). A-3 발주 제안서에 재사용.
+- **`projects/qoo10-compliance/`** (2026-12-15) — **돌아가는 약기법 1차 검수기**(56항목 원문 대조·규칙 28종·단일 HTML). 납품 전 검수와 **영업 첫 접촉의 '무료 1컷'**에 재사용. 자산 노트는 [[qoo10-compliance-checker]]. 배포·문의 채널 연결은 대표 승인 사항.
 
 ## 연결
 - 근거: [[R-marc-oschoi]], [[R-qoo10-spec]], [[R-qoo10-jp-localization-b2b-20261121]]

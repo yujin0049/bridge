@@ -143,5 +143,6 @@ created: 2026-12-16
 
 - **모듈:** [[M-b2b-reels]] 「저비용 AI 영상 파이프라인」 절 · [[M-opaline-editorial-commerce]] §5 연결 · [[M-agent-loop-graph]](MCP 보안 §13)
 - **원문:** [[2026-12-16-lowcost-ai-video-pipeline]] (promoted)
+- **코드 레이어·검수 도구 후보(2026-12-17):** [[R-cinetic-v3-motion-skill-20261217]] — Cinetic v3 Studio `review.py`·`tempo.py`·`fx.py`(한글 폰트 없음·실측 전)
 - **관련 리서치:** [[R-code-motion-pipeline-20261123]] §12(영상 모델 단가·큐) · [[R-local-ai-stack]] §13~§14·§19(로컬 영상·미디어 API 단가) · [[R-crazygames-html5-sdk-20261216]](트레일러 15~20초) · [[R-gangnam-clinic-lounge-b2b-20261216]](클리닉 릴스) `[설계]`
 - **공식·1차 출처:** Higgsfield pricing.md `higgsfield.ai/pricing.md` (Last updated 2026-12-16) · Alibaba Cloud Model Studio wan3.0-video 단가(2026-12-13~15 확인) · Pollo API HappyWan · Fal/SeedVR2-ComfyUI 문서 · `GTKottman/Blender-Cam`

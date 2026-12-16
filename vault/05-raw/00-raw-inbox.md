@@ -9,7 +9,7 @@ created: 2026-11-21
 
 > **던지는 즉시 여기 쌓는다. 판단은 여기서 하지 않는다.** 승격(위키화)은 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 이 폴더를 읽고 한다.
 > 점검: `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**
-> (2026-12-16 21:00 기준: `promoted` 25 · `held` 2 · `raw` 0 · `discarded` 0 — 43회차(21:00) 신규 1건([[2026-12-16-rachidsettas-geo-b2b]] → [[R-geo-b2b-ai-recommendation-20261216]] 신설) · 직전 기준 15:40: promoted 24.)
+> (2026-12-17 08:20 기준: `promoted` 26 · `held` 2 · `raw` 0 · `discarded` 0 — 2026-12-17 08:20(크롤링 회차 아님 · 유진 님 지시) 신규 1건([[2026-12-17-cinetic-v3]] → [[R-cinetic-v3-motion-skill-20261217]] 신설) · 직전 기준 2026-12-16 21:00(43회차): promoted 25.)
 
 ## 1. 왜 2단인가
 
@@ -110,8 +110,11 @@ tags: [raw, umx-lab]
 | 2026-12-16 | [[2026-12-16-gangnam-clinic-vip-lounge-b2b]] — 강남 피부과·성형외과 VIP 라운지 오브제 + 콘텐츠 B2B(CBRE 2026-12-15 · 사이 도산) | 유진 님 지시(2026-12-16 11:11·14:56) · CBRE 코리아 「리테일 인사이트 노트 Vol.3 서울」 2026-12-15 보도 | gangnam-clinic-vip-lounge-b2b | `promoted` | **[[R-gangnam-clinic-lounge-b2b-20261216]] 신설** + [[M-opaline-editorial-commerce]] · [[M-b2b-reels]] · [[M-gov-modular-furniture]] |
 | 2026-12-16 | [[2026-12-16-lowcost-ai-video-pipeline]] — 저비용 AI 영상 파이프라인 «Blender 프리비즈 → Wan 480p → 업스케일·AE»(X 게시물 `@asyours_` + 답글 + 공식 가격표 팩트체크) | 유진 님 공유(2026-12-16 15:23) `https://x.com/asyours_/status/2133064504565236175` · Higgsfield pricing.md(2026-12-16) · Wan 3.0 API 단가(2026-12-13~15) | lowcost-ai-video-pipeline | `promoted` | **[[R-lowcost-ai-video-pipeline-20261216]] 신설** + [[M-b2b-reels]] · [[M-opaline-editorial-commerce]] |
 | 2026-12-16 | [[2026-12-16-rachidsettas-geo-b2b]] — ChatGPT·Gemini 추천으로 수출 문의 2배(중국 정밀부품 공장 사례 · 유진 님 공유) | 유진 님 공유(2026-12-16) `https://x.com/rachidsettas/status/2132875834524606499` (@RachidSettas · 2026-12-16 01:30 KST · 게시물·댓글 9건 열람) | geo-b2b-ai-recommendation | `promoted` | **[[R-geo-b2b-ai-recommendation-20261216]] 신설** + [[M-b2b-reels]] · [[R-aeo-newsletter-inflow-20261123]] §4.7 |
+| 2026-12-17 | [[2026-12-17-cinetic-v3]] — Cinetic v3 «코딩 에이전트용 모션 디자인 스킬» B2B 릴스 파이프라인 반영 요청(저장소 직접 열람) | 유진 님 지시(2026-12-17 08:11) `https://github.com/Leonxlnx/cinetic` (v3.0.0 = `ba59853` · 2026-12-17 00:27 KST 릴리스) | cinetic-v3 | `promoted` | **[[R-cinetic-v3-motion-skill-20261217]] 신설** + [[M-b2b-reels]] · [[R-code-motion-pipeline-20261123]] · [[R-lowcost-ai-video-pipeline-20261216]] |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
+
+- **2026-12-17 08:20(유진 님 지시 · 크롤링 회차 아님): 신규 `raw` 1건 + 같은 세션 `promoted`** — [[2026-12-17-cinetic-v3]] → **[[R-cinetic-v3-motion-skill-20261217]] 신설**(Cinetic v3 · 저장소 직접 열람). 다음 회차(12-17 09:00)에 읽을 `raw`는 0건. **새 모듈·가격·티어·게이트 0건** · 설치·계정·결제·게시 0건 · 0원 · **설치·실행은 G1** · 한글·CJK 지원 0건·번들 폰트 0개 · 우리 환경 실측 `[미측정]`.
 
 - **2026-12-16 21:00(43회차): `raw` 0건 · 신규 `raw` 1건 + 같은 회차 `promoted`** — [[2026-12-16-rachidsettas-geo-b2b]] → **[[R-geo-b2b-ai-recommendation-20261216]] 신설**(유진 님 공유 X 게시물 — 같은 날 회차에서 판정·승격). **다음 회차(12-17 09:00)에 읽을 `raw`는 0건**.
 

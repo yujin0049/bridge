@@ -75,6 +75,8 @@ created: 2026-11-23
 > **결정:** ⑴ **Remotion을 본체**로 두고 ⑵ **Python 경로를 보험**으로 같은 `spec.json`에서 돌린다 ⑶ MoviePy는 **연결**에만 ⑷ Manim은 보류. `[설계]`
 > 이유: 같은 spec에 백엔드가 둘이면 **회사컴(설치 제약)·맥(macOS 버전)·클라우드** 어디서든 한쪽이 돈다. 어느 쪽이든 산출물 규격·검사는 같다.
 
+- **2026-12-17 추가 검토 — Cinetic v3 Studio `3.0.0`**(MIT · 렌더러 중립 스킬 · Python 3.10+·FFmpeg): 연출 규칙 문서 + 합성 8종(`fx.py`)·활자(`lettering.py`·`kinetic.py`)·렌더(`stage.py`)·수출 검수(`review.py`·`tempo.py`). **한글 폰트 없음·우리 환경 실측 0** → 본체 교체 아님, **검수 도구부터** `[설계]` → [[R-cinetic-v3-motion-skill-20261217]].
+
 ---
 
 ## 5. 라이선스 사실 — **기존 레포 기록 1건을 정정한다**
@@ -284,3 +286,4 @@ created: 2026-11-23
 - [[M-gov-modular-furniture]] — 쇼룸 three.js 씬을 Remotion으로 렌더하는 경로
 - [[R-local-ai-stack]] §13 — 실사 영상의 실제 속도·품질(코드 칸과 나란히 읽는다)
 - [[2026-11-23-unjeon-auto-code-motion]] — 계기 원문 기록
+- [[R-cinetic-v3-motion-skill-20261217]] — Cinetic v3 Studio(2026-12-17): 렌더러 무관 검수·연출 도구 후보

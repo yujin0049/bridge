@@ -9,7 +9,7 @@ created: 2026-11-21
 
 > **던지는 즉시 여기 쌓는다. 판단은 여기서 하지 않는다.** 승격(위키화)은 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 이 폴더를 읽고 한다.
 > 점검: `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**
-> (2026-12-16 15:05 기준: `promoted` 23 · `held` 2 · `raw` 0 · `discarded` 0 — 42회차(09:00) 판정 0건 + 유진 님 «사업에 추가»로 같은 세션 승격 2건(CrazyGames SDK 부업 · 강남 피부과·성형외과 VIP 라운지 오브제 B2B).)
+> (2026-12-16 15:40 기준: `promoted` 24 · `held` 2 · `raw` 0 · `discarded` 0 — 42회차(09:00) 판정 0건 + 유진 님 «사업에 추가»·«사업에 넣어»로 같은 세션 승격 3건(CrazyGames SDK 부업 · 강남 피부과·성형외과 VIP 라운지 오브제 B2B · 저비용 AI 영상 파이프라인).)
 
 ## 1. 왜 2단인가
 
@@ -108,8 +108,11 @@ tags: [raw, umx-lab]
 | 2026-12-10 | [[2026-12-10-goprep-ugc-geo-arbitrage]] — GoPrep(카자흐스탄) 선지급 0원 UGC·지역 차익($0.40 CPM)·포맷 포화·48시간 피벗(도메인 없는 제품 → GoSpeak) | `https://www.threads.com/share/BAVDVx-TOf` · `https://gtmsauce.com/episodes/2026-12-03-ace-altay-he-built-a-5m-year-app-with-no-money` | ugc-geo-arbitrage | `promoted` | **[[R-ugc-geo-arbitrage-20261210]] 신설** + [[M-b2b-reels]] 「포맷 포화·포맷 웨이브·3~5일 귀속」 · [[M-content-crm-sprint]] 「질문 1줄·48시간」 · [[M-opaline-editorial-commerce]] §5 · [[M-digital-note-kit]] §3 |
 | 2026-12-16 | [[2026-12-16-crazygames-html5-sdk]] — CrazyGames HTML5 미니게임 SDK 부업(공유글 + 공식 약관·문서 팩트체크) | 유진 님 공유글(2026-12-16 14:55) · `https://files.crazygames.com/documents/developer_terms_20260414.pdf` · `https://docs.crazygames.com/` | crazygames-html5-sdk | `promoted` | **[[R-crazygames-html5-sdk-20261216]] 신설** + [[M-3d-minitool]] · [[M-b2b-reels]] · [[M-agent-loop-graph]] |
 | 2026-12-16 | [[2026-12-16-gangnam-clinic-vip-lounge-b2b]] — 강남 피부과·성형외과 VIP 라운지 오브제 + 콘텐츠 B2B(CBRE 2026-12-15 · 사이 도산) | 유진 님 지시(2026-12-16 11:11·14:56) · CBRE 코리아 「리테일 인사이트 노트 Vol.3 서울」 2026-12-15 보도 | gangnam-clinic-vip-lounge-b2b | `promoted` | **[[R-gangnam-clinic-lounge-b2b-20261216]] 신설** + [[M-opaline-editorial-commerce]] · [[M-b2b-reels]] · [[M-gov-modular-furniture]] |
+| 2026-12-16 | [[2026-12-16-lowcost-ai-video-pipeline]] — 저비용 AI 영상 파이프라인 «Blender 프리비즈 → Wan 480p → 업스케일·AE»(X 게시물 `@asyours_` + 답글 + 공식 가격표 팩트체크) | 유진 님 공유(2026-12-16 15:23) `https://x.com/asyours_/status/2133064504565236175` · Higgsfield pricing.md(2026-12-16) · Wan 3.0 API 단가(2026-12-13~15) | lowcost-ai-video-pipeline | `promoted` | **[[R-lowcost-ai-video-pipeline-20261216]] 신설** + [[M-b2b-reels]] · [[M-opaline-editorial-commerce]] |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
+
+- **2026-12-16 1건 신규 `raw` + 같은 세션 `promoted`** — [[2026-12-16-lowcost-ai-video-pipeline]] → **[[R-lowcost-ai-video-pipeline-20261216]] 신설**. 유진 님 **«사업에 넣어»**(15:23) 지시로 **수집과 승격을 같은 세션**에 했다(11/23·12-07·12-10과 같은 예외). 다음 09:00 회차는 `raw`만 읽으므로 이 건은 다시 판정되지 않는다. **새 모듈·가격·티어·게이트 0건** · 480p Wan 3.0 품질·프레임레이트 `[미측정]` · HappyWan 단가는 엔드포인트별 · 설치·결제·계정·게시 0건 · 0원.
 
 - **2026-12-16 2건 신규 `raw` + 같은 세션 `promoted`** — [[2026-12-16-crazygames-html5-sdk]] → **[[R-crazygames-html5-sdk-20261216]] 신설** · [[2026-12-16-gangnam-clinic-vip-lounge-b2b]] → **[[R-gangnam-clinic-lounge-b2b-20261216]] 신설**. 유진 님 «사업에 추가» 지시로 **수집과 승격을 같은 세션**에 했다(11/23·12-07·12-10과 같은 예외). 다음 09:00 회차는 `raw`만 읽으므로 이 2건은 다시 판정되지 않는다. **모듈 신설·가격·티어·게이트 0건** · CrazyGames 보상 비율(%) 미공개 · 강남 23만 원은 도산 외국인 카드 결제 전체 업종 평균 · 계정·게시·발주·외부 발송 0건.
 

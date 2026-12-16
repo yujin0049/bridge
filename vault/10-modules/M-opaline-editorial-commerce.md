@@ -256,5 +256,6 @@ created: 2026-12-06
 
 - 소싱·가격·배송 실측: [[R-opaline-sourcing-20261206]]
 - 드랍 프로토콜: [[M-72h-gonggu]] · 릴스 제작: [[M-b2b-reels]] · 가격표 규칙: [[O-pricing-2026Q4]]
+- **릴스 제작 원가 절감(2026-12-16):** 실사 컷은 [[M-b2b-reels]] 「저비용 AI 영상 파이프라인」 — Blender 프리비즈 → Wan 3.0 480p → 업스케일 → AE 색보정·문구. 팩트체크·단가표는 [[R-lowcost-ai-video-pipeline-20261216]]. **3층 사다리·G1~G3·퍼널 불변** `[설계]`.
 - 같은 '중국 소싱 + 무드' 트랙의 선례(의류): [[R-ai-model-apparel-import-20261204]] — **통관·라벨·AI 표시 3개**를 먼저 읽고 온다.
 - 브랜딩·배포 법칙: [[R-threads-branding-benchmark-20261121]]

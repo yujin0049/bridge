@@ -9,7 +9,7 @@ created: 2026-11-21
 
 > **던지는 즉시 여기 쌓는다. 판단은 여기서 하지 않는다.** 승격(위키화)은 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 이 폴더를 읽고 한다.
 > 점검: `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**
-> (2026-12-16 15:40 기준: `promoted` 24 · `held` 2 · `raw` 0 · `discarded` 0 — 42회차(09:00) 판정 0건 + 유진 님 «사업에 추가»·«사업에 넣어»로 같은 세션 승격 3건(CrazyGames SDK 부업 · 강남 피부과·성형외과 VIP 라운지 오브제 B2B · 저비용 AI 영상 파이프라인).)
+> (2026-12-16 21:00 기준: `promoted` 25 · `held` 2 · `raw` 0 · `discarded` 0 — 43회차(21:00) 신규 1건([[2026-12-16-rachidsettas-geo-b2b]] → [[R-geo-b2b-ai-recommendation-20261216]] 신설) · 직전 기준 15:40: promoted 24.)
 
 ## 1. 왜 2단인가
 
@@ -109,8 +109,11 @@ tags: [raw, umx-lab]
 | 2026-12-16 | [[2026-12-16-crazygames-html5-sdk]] — CrazyGames HTML5 미니게임 SDK 부업(공유글 + 공식 약관·문서 팩트체크) | 유진 님 공유글(2026-12-16 14:55) · `https://files.crazygames.com/documents/developer_terms_20260414.pdf` · `https://docs.crazygames.com/` | crazygames-html5-sdk | `promoted` | **[[R-crazygames-html5-sdk-20261216]] 신설** + [[M-3d-minitool]] · [[M-b2b-reels]] · [[M-agent-loop-graph]] |
 | 2026-12-16 | [[2026-12-16-gangnam-clinic-vip-lounge-b2b]] — 강남 피부과·성형외과 VIP 라운지 오브제 + 콘텐츠 B2B(CBRE 2026-12-15 · 사이 도산) | 유진 님 지시(2026-12-16 11:11·14:56) · CBRE 코리아 「리테일 인사이트 노트 Vol.3 서울」 2026-12-15 보도 | gangnam-clinic-vip-lounge-b2b | `promoted` | **[[R-gangnam-clinic-lounge-b2b-20261216]] 신설** + [[M-opaline-editorial-commerce]] · [[M-b2b-reels]] · [[M-gov-modular-furniture]] |
 | 2026-12-16 | [[2026-12-16-lowcost-ai-video-pipeline]] — 저비용 AI 영상 파이프라인 «Blender 프리비즈 → Wan 480p → 업스케일·AE»(X 게시물 `@asyours_` + 답글 + 공식 가격표 팩트체크) | 유진 님 공유(2026-12-16 15:23) `https://x.com/asyours_/status/2133064504565236175` · Higgsfield pricing.md(2026-12-16) · Wan 3.0 API 단가(2026-12-13~15) | lowcost-ai-video-pipeline | `promoted` | **[[R-lowcost-ai-video-pipeline-20261216]] 신설** + [[M-b2b-reels]] · [[M-opaline-editorial-commerce]] |
+| 2026-12-16 | [[2026-12-16-rachidsettas-geo-b2b]] — ChatGPT·Gemini 추천으로 수출 문의 2배(중국 정밀부품 공장 사례 · 유진 님 공유) | 유진 님 공유(2026-12-16) `https://x.com/rachidsettas/status/2132875834524606499` (@RachidSettas · 2026-12-16 01:30 KST · 게시물·댓글 9건 열람) | geo-b2b-ai-recommendation | `promoted` | **[[R-geo-b2b-ai-recommendation-20261216]] 신설** + [[M-b2b-reels]] · [[R-aeo-newsletter-inflow-20261123]] §4.7 |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
+
+- **2026-12-16 21:00(43회차): `raw` 0건 · 신규 `raw` 1건 + 같은 회차 `promoted`** — [[2026-12-16-rachidsettas-geo-b2b]] → **[[R-geo-b2b-ai-recommendation-20261216]] 신설**(유진 님 공유 X 게시물 — 같은 날 회차에서 판정·승격). **다음 회차(12-17 09:00)에 읽을 `raw`는 0건**.
 
 - **2026-12-16 1건 신규 `raw` + 같은 세션 `promoted`** — [[2026-12-16-lowcost-ai-video-pipeline]] → **[[R-lowcost-ai-video-pipeline-20261216]] 신설**. 유진 님 **«사업에 넣어»**(15:23) 지시로 **수집과 승격을 같은 세션**에 했다(11/23·12-07·12-10과 같은 예외). 다음 09:00 회차는 `raw`만 읽으므로 이 건은 다시 판정되지 않는다. **새 모듈·가격·티어·게이트 0건** · 480p Wan 3.0 품질·프레임레이트 `[미측정]` · HappyWan 단가는 엔드포인트별 · 설치·결제·계정·게시 0건 · 0원.
 

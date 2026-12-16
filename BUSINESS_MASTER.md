@@ -25,7 +25,7 @@ source_of_truth: "충돌 시 우선순위 — ① 운영자의 대화 지시 ②
 | 현재 상태 | 설계·리서치·프로토타입은 두껍고, **매출·납품·발주는 0건**. 외부 발송·결제·계정·배포도 0건 |
 | 첫 트랙 | **3D 웹 쇼룸 + 비주얼 릴스 패키지**(2026-11-22 확정). 데모는 로컬에 있고, 실물 1호 SKU는 **2020 프로파일 옷걸이+협탁**(2026-12-03 확정) |
 | 최신 추가 | **저비용 AI 영상 파이프라인**(2026-12-16 15:40 · 유진 님 «사업에 넣어») — Blender MCP 프리비즈(0크레딧) → **Wan 3.0 480p**(공식 $0.05/s · 30초 1패스 $1.50) → 업스케일(FlashVSR $0.0005/MP · SeedVR2 $0.001/MP · 로컬 ComfyUI $0) → AE 색보정·자막. 30초 3패스 파이프라인 $3.59~$5.43 vs Higgsfield Seedance 2.5 $24.66~$44.34·Veo 3.1 $35.25~$63.33 `[설계]`. 정본 `vault/70-research/R-lowcost-ai-video-pipeline-20261216.md` · 모듈 보강 2곳(`M-b2b-reels`·`M-opaline-editorial-commerce`) · 새 모듈·가격·게이트 0건 · 0원. / **트랙 후보 2건**(2026-12-16 · 유진 님 «사업에 추가») — ⑴ **CrazyGames HTML5 미니게임 SDK 부업**: 등록비 0원이나 **Basic Launch는 광고 비활성·수익 0**, 7~21일·500플레이·수동 QA로 **Full Launch**에 올라가야 수익. Blender+AE+Three.js로 **단일 웹게임 1종** 조립 안 `[설계]` ⑵ **강남 피부과·성형외과 VIP 라운지 오브제 + 콘텐츠 B2B**: 강남대로 매출 58.9%가 의료·미용(CBRE 12/15). OPALINE 아트글라스·자개 오브제·프리즘 아크릴 사인물 + 1호 릴스 번들. 정본 `vault/70-research/R-crazygames-html5-sdk-20261216.md` · `vault/70-research/R-gangnam-clinic-lounge-b2b-20261216.md` · 모듈 신설·가격·게이트 0건 |
-| 지식 시스템 | `vault/` 노트 100개(템플릿 포함 · 점검 95개) · 깨진 링크 0 · `python3 scripts/vault_index.py --strict` **exit 0** · 09:00/21:00 자동 크롤링 **42회차** 누적 |
+| 지식 시스템 | `vault/` 노트 102개(템플릿 포함 · 점검 97개) · 깨진 링크 0 · `python3 scripts/vault_index.py --strict` **exit 0** · 09:00/21:00 자동 크롤링 **43회차** 누적 |
 | 저장소 | `yujin0049/bridge` — **Public**. 그래서 이 문서에도 개인정보·키·계좌·연락처를 쓰지 않는다 |
 
 **한 줄:** *"설계는 이미 12개, 만들어진 코드·데모는 10여 개, 현금화는 아직 0. 다음 한 수는 「무엇을 먼저 팔 것인가」다."*
@@ -245,7 +245,7 @@ source_of_truth: "충돌 시 우선순위 — ① 운영자의 대화 지시 ②
 
 ## 3.3 지식 시스템 (`vault/`)
 
-- 노트 **95개**(점검 기준·템플릿 제외): research 47 · raw 27(수집함 26 + 인덱스) · module 14(모듈 13 + MOC) · offer 3 · asset 3 · content 1.
+- 노트 **97개**(점검 기준·템플릿 제외): research 48 · raw 28(수집함 27 + 인덱스) · module 14(모듈 13 + MOC) · offer 3 · asset 3 · content 1.
 - **깨진 링크 0 · 고아 노트 0 · `raw` 0(미판정 없음)** — `promoted` 24 · `held` 2.
 - **09:00 / 21:00 자동 크롤링 25회차** 누적. 회차마다 `05-raw` 판정 → `70-research`·`10-modules` 승격.
 - 모듈 13 + 오퍼 3 + 템플릿 4(`T-case`·`T-client`·`T-content`·`T-lead`).

@@ -863,3 +863,19 @@ created: 2026-11-23
 - **`MODULA`**(threejsresources 마켓 · 2026-11-29): React/R3F/TS · **5 템플릿**(낮은 사이드보드·높은 책장·미디어 콘솔·디스플레이 캐비닛·모듈 수납벽) · **2D 구성 편집기 ↔ 3D 동기** · undo/redo · **JSON 입출력 · GLB · PNG** · 스튜디오/룸 모드 · 유료(가격 미확인).
 - → **«컨피규레이터 자체가 상품»** 이라는 시장이 있다(우리 F17 후보와 같은 자리). **가격 미확인** → 매출 추정 금지.
 - **가져오지 않을 것:** flo7up의 **임계값·가격** · MODULA의 **템플릿 구조를 그대로**(우리는 «모듈 가구» 도메인이고 치수·공차가 다름).
+
+## §4.30 React Three Fiber **v10.0.0-beta.1** — «`/webgpu` 엔트리가 사라지고 WebGPU가 기본 진입점» (2026-12-16 21:0x 확인 · GitHub Releases)
+
+### 4.30-1. 무엇이 바뀌나 `[확인·1차·공식]`
+
+- **릴리스:** `@react-three/fiber` **v10.0.0-beta.1** (2026-12-05 21:29Z · `@pmndrs/scheduler` **0.3.1** 최소). 전날까지의 우리 노트(42회차)엔 없던 항목.
+- **Breaking:** **`@react-three/fiber/webgpu` · `@react-three/test-renderer/webgpu` 엔트리 삭제** — 이제 **루트 엔트리(`@react-three/fiber`)가 WebGPU로 렌더**한다. 이전 WebGPU 전용 타입 이름이 바뀐다(`WebGPURootState`→루트의 `RootState` 등 · `TextureEntry`/`TextureNode` 별칭 삭제 · `createTextureOperations` 비공개 → `useTextures()`). ESLint 플러그인 `no-removed-imports`가 `--fix`로 임포트를 고친다.
+- **수정 중 우리에게 닿는 것:** ⑴ **마지막 `<Canvas>`가 언마운트되면 루트·상태·렌더러가 메모리에 남던 것**(스케줄러가 비운 루트를 캐시된 실행 순서에 두고 있었음 · scheduler 0.3.1) ⑵ **drei `ScrollControls` 같은 남의 이벤트 타깃을 Canvas가 재렌더에서 유지** ⑶ `onDoubleClick`이 Chrome에서 안 되던 것 ⑷ `<Environment frames={n}>`이 n−1 프레임만 찍고 리렌더 때 다시 찍던 것 ⑸ `<Environment ground map>`이 쓰지도 않는 큐브 6장을 로드하던 것 ⑹ **비동기 렌더러 준비 즉시 씬 마운트**(Suspense 폴백의 300ms 지연 제거) ⑺ `onFramed`/`onVisible`이 group·light에서 안 되던 것.
+- **무대 변동:** **three.js r187**(10/30) npm latest·변동 없음. 본체 `main`은 12/16에도 **WebGPU 노드 정리** — TAAUNode(히스토리·리졸브 교체 · 샘플 커버리지 가중치) · DenoiseNode(NaN 수정) · CSMShadowNode(`updateFrustums`) · Meshlet/VisibilityBuffer 파이프라인 #36002~#36005 · FSR1Node #36008 `[확인·1차·저장소]`. `@simplio3d/viewer` **0.6.3** 그대로.
+
+### 4.30-2. 우리 적용 `[설계]`
+
+- **납품본 v1.1은 현행 핀 유지** — **three r187 + R3F 9**. v10은 **beta**이고 breaking change 가 있어 **이번 회사 단계에서 올리지 않는다**. «WebGPU가 루트 기본»은 **R3F 10 안정 전까지** 참고만.
+- **올릴 때의 체크 3개:** ⑴ `/webgpu` 임포트 제거·타입 이름 변경 ⑵ **scheduler 0.3.1 이상** ⑶ **언마운트 메모리 누수**·`onDoubleClick`·`Environment` 수정이 우리 뷰어에 실제로 필요한지.
+- **«three r187에 WebGPU 노드가 계속 들어온다»** — 우리는 **정적 물리 뷰어**가 먼저고, WebGPU 파이프라인은 **F7(A→C) 전환 후** 판단.
+- **가져오지 않을 것:** **beta를 납품본에** · `@simplio3d/viewer`·`THREE.Interior`를 **라이선스·검수 전 복사** · **WebGPU «고화질» 마케팅 문장**.

@@ -1217,3 +1217,39 @@ created: 2026-11-21
 - 기존 네 칸: **RAM · 양자+KL · 과업당 토큰 예산 · 동시 요청**(37회차 §41-4). → **다섯째: KV 형식(q8_0 / q4_0 / 비대칭)**.
 - **읽는 법:** 문서 검색·요약처럼 **입력이 길고 출력이 짧은** 워크로드는 **모델을 더 줄이기 전에 KV를 줄이는 것이 먼저**일 수 있다(KV가 컨텍스트에 비례해 커지므로) `[해석]`. **우리 실측 0회** → 벤치 인용 금지.
 - **금지 유지:** rc0 설치(**G1**) · 벤치 수치 인용 · D14·D16(모델·기기 확정) 보류 그대로.
+
+## §47 llama.cpp가 «v1.2.0»이 됐다 — 서비스 모드(.sock)와 MoE 캐시 정리, 그리고 2.1.347의 회귀를 하루 만에 고친 Claude Code 2.1.348 (2026-12-16 21:0x 확인 · GitHub Releases)
+
+### 47-1. llama.cpp — **v1.2.0** 태그(12/16 10:52Z) + **b13359→b13370** `[확인·1차·공식]`
+
+- **버전 범프:** b13368 **#34894 «llama.cpp : bump version to 1.2.0»**(12/16 10:53Z) → GitHub **Latest** 가 `v1.2.0`(12/16 10:52Z). 42회차의 `b13358`은 **그 전날 밤(12/15 23:19Z)** 빌드.
+- **v1.2.0 릴리스 개요에 적힌 줄(우리에게 닿는 것):** ⑴ **`llama-server` 서비스 모드** — `--service-sock` · `llama service` 명령 · `/service/*` 라우트(#31489) = **상주 서비스에 소켓으로 제어**(우리 로컬 서버 구성의 새 선택지) ⑵ **`/models/unload?wait=1`** · `--models-max`/`--models-memory-margin` 존중(#34351·#34328) ⑶ **MoE 캐시** — 그래프 내 expert lookup(#33963) · **prefill 스크래치 공간을 decode에 재사용**(#33473) · pipelined direct I/O · **pinned host experts(`-lm auto`) · iOS/macOS direct I/O**(#33698·#33612·#34038·#34226·#33966) ⑷ **초안·본 모델 compute buffer 공유**(#34202 — 41회차) ⑸ **새 모델** clef-2 · Cohere Transcribe 2.0 · **NVIDIA Nemotron 3.5 Decision 8B** · DSpark draft · **Kolibri→Bienenelfe** 이름 변경(#34301) ⑹ **Llama Chat 재설계** — **MCP를 내장 확장으로** · 사이드바·설정 · **툴 권한 모드** · 자동 압축 · Hugging Face 로그인 ⑺ **ggml v1.3.0** · 멀티모달 이미지 디코딩 **Wuffs** · Reverb·Phonon·Fish Audio TTS.
+- **빌드 b13359→b13370에서 새로 보이는 것:**
+
+| 빌드 | 내용 | 우리에게 |
+|---|---|---|
+| b13370 | **moe-cache: 루프드 MoE 레이어의 물리 expert bank 중복 제거**(#33130) | **MoE 메모리 ↓** |
+| b13369 | Vulkan: **fused snake를 element grid로 디스패치**(#34678) — 텐서가 bounds를 넘으면 assert | Vulkan 안정 |
+| b13364 | Vulkan: **Honeykrisp(Asahi Linux)** 스칼라 flash attention에서 **K/V를 shared memory에 스테이징**(#34428) | Apple GPU Linux |
+| b13363 | Metal: **im2col BF16 dst_type**(#34283) | macOS·BF16 |
+| b13362 | ggml: **SSM_CONV·GATED_DELTA_NET의 q/k/v를 BF16**(CPU/CUDA · #34215) | SSM·GDN 메모리 |
+| b13361 | CUDA: **BF16 residual을 MMVQ/MMVF에 fuse**(#33381) | NVIDIA 속도 |
+| b13360 | SYCL: ESIMD dequant GEMM k 루프를 **grouped_gemm_core로 공유**(#32733) | Intel GPU |
+| b13359 | SYCL: **멀티타일 PVC에서 타일별 메모리 보고·VRAM 초과 버퍼 거부**(#34435) | Intel GPU |
+
+- **Ollama 0.40.23은 여전히 프리릴리스 `rc2`**(12/14 20:48Z) · Latest는 **0.40.22** → **정식 아님** 유지. **ComfyUI v0.49.0**(12/15) · **MLX 0.32.5** · **three r187** 변동 0.
+- **판정:** v1.2.0은 **이름의 마일스톤**(버전 범프·서비스 모드·Llama Chat)이고, **우리 로컬 추론의 방향은 그대로 «메모리»** — MoE 캐시·KV·buffer 공유. **모델 표 다섯 축(RAM·양자+KL·과업당 토큰 예산·동시 요청·KV) 유지** · **설치 0건(G1)**.
+
+### 47-2. Claude Code **2.1.348**(12/15 20:07Z) — **2.1.347의 회귀를 하루 만에** `[확인·1차·공식]`
+
+- **2.1.347이 만든 회귀로 적힌 것:** ⑴ **HTTP MCP 서버가 짧은 네트워크 끊김 뒤 툴을 잃는 것** ⑵ **게이트웨이·클라우드 프록시가 새 베타 헤더를 403으로 거부하면 모든 메시지가 실패** ⑶ **게이트웨이가 400·422로 거부할 때 같은 메시지를 최대 13번 재전송** ⑷ **auto mode 밖에서 재개한 세션이 비-Claude 모델에서 400**.
+- **2.1.347에서 이어진 «경로·권한» 계열 수정:** auto mode가 **방금 승인한 계획을 막던 것** · `package.json` 같은 흔한 프로젝트 파일의 **첫 편집을 PreToolUse 훅 때문에 거부** · **중단한 백그라운드 명령·에이전트를 재시작 후 다시 시작** · **«기억해 줘» 한 비밀번호를 auto memory에서 삭제** · **`/compact` 직후 재개가 이전 파일 백업을 덮어쓰던 것** · **`/cd` 뒤 서브에이전트가 새 폴더의 CLAUDE.md를 못 받는 것**.
+- **새 기능:** **`UserPromptSubmit` 훅 입력에 `attachments`**(프롬프트에 함께 보낸 이미지·문서 경로) · **`CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`**(`~/.claude.json` 손상 시 `claude -p`가 최신 정상 백업으로 복구) · Windows Git Bash 직접 입력의 **홈 폴더 `rm` 거부**(스크립트·`bash -c`·PowerShell은 아님 — 40회차 규칙 연장).
+- **교훈 1줄:** **하네스 업데이트는 «직전 버전의 회귀»를 먼저 본다** — 40회차 «경로에서 새는 권한» 3건의 다음 날이 **회귀 수정**이었다. **우리 스크립트·훅을 고칠 때도 «전날 바뀐 것»을 먼저 본다.**
+
+### 47-3. Codex **0.178.0**(12/15 22:13Z) — «권한을 fork에 물려준다» · 지출 경고 `[확인·1차·공식]`
+
+- **새 기능:** 새 대화의 **기본 모델이 GPT-6.3 Astra**(해당 소비자·비즈니스 계정 · 모델이 설정 안 된 경우 · «Try in this thread»로 저장 기본값 변경 없이 전환) · **`/goal` 단독 후 과제 전송** · **`/persistent` 토글 · `Tab`으로 잠자는 턴에 개입** · **`/status` 월 지출 표시**(70%·85% 경고) · `/statusline`에서 **커스텀 MCP 푸터** · `codex exec --json`이 **툴 호출·훅 프롬프트·서브에이전트 활동**을 이제 보고.
+- **버그 수정(우리 규칙과 같은 자리):** **전환·재개·포크가 각 채팅의 권한과 작업 폴더를 보존** · 재연결 후 권한 변경을 확인 못 하면 **대기 메시지를 보류** · Linux/macOS 샌드박스가 **쓰기 가능 폴더가 겹쳐도 보호 메타데이터는 읽기 전용** · 로컬 MCP 서버가 남긴 **자식 프로세스를 종료 시 정리**.
+- **알파:** `0.179.0-alpha.5`(12/16 02:26Z) · `0.180.0-alpha.2`(12/16 04:53Z) — **본문 없음**.
+- **판정:** **«권한·워크스페이스의 계승»** 이 또 강화됐다(36회차 «예측의 승인 상속» → **전환·포크의 권한 상속**). **설치·업그레이드 0건(G1)** · 우리 `gate_check`·`vault_index` 구조는 그대로.

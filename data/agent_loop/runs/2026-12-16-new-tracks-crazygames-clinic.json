@@ -1,0 +1,102 @@
+{
+  "run": "2026-12-16-new-tracks-crazygames-clinic",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-crazygames-html5-sdk-20261216.md 신설 — CrazyGames HTML5 미니게임 SDK 부업(트랙 후보, 모듈 신설 전). 공식 Terms 2026-04-14 §5.3~5.6·Docs 팩트체크 + 냉정 리스크 + 조립 안 [설계]"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-gangnam-clinic-lounge-b2b-20261216.md 신설 — 강남 피부과·성형외과 VIP 라운지 오브제 + 콘텐츠 B2B(트랙 후보). CBRE 데이터·사이 도산 레퍼런스·2단계 구조·영업 경로·금지선"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-16-crazygames-html5-sdk.md · vault/05-raw/2026-12-16-gangnam-clinic-vip-lounge-b2b.md 신설(status promoted, promoted_to=R 노트)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 «신규 사업 트랙 2건» + 조사(근거) 2행 + 수집함 기준일(promoted 23). vault/05-raw/00-raw-inbox.md 기준일·§6 표 2행·§7"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md §0 최신 추가·노트 93 · §2.7 트랙 후보 2줄 · §3.3 카운트 · 부록 C · STATE.md Latest · HANDOFF.md 세션 1건"
+    },
+    {
+      "type": "file_write",
+      "detail": "미니앱 부업·수익 총집합(c4780a6d-d429-421a-9cd5-5248f7592b1d) mini-apps/benefit-gift-box/index.html — BUSINESS_TRACKS 13→15개(trk-crazygames hold·검증대기 / trk-cliniclounge hold·설계완료). 레포 밖 파일."
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-16-new-tracks-crazygames-clinic.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-crazygames-html5-sdk-20261216.md",
+      "sha256": "9eb040ac2ace768055fd1db567d1d2985cf8fba6278813b4792a416952b0042b"
+    },
+    {
+      "path": "vault/70-research/R-gangnam-clinic-lounge-b2b-20261216.md",
+      "sha256": "dfe3ce9a5afb5aa4ca305a81f12479be619b30ada3ae527d5e538ca7fbffd097"
+    },
+    {
+      "path": "vault/05-raw/2026-12-16-crazygames-html5-sdk.md",
+      "sha256": "874c8bae8e96c1aba470cf8600332da652dd24bee7fd9502933eacf86345666b"
+    },
+    {
+      "path": "vault/05-raw/2026-12-16-gangnam-clinic-vip-lounge-b2b.md",
+      "sha256": "ede9754b7ebaacfcb09238b79968a1a2fd929acbe9a6216db2f152ffbb7d0b88"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "71d985f643738716d67177c011f5cb7e66c86f67b436f173c8a49b48f3ec7bed"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "d54d624812ddc18a6d1f71d634010531fdf8aed3f08bba55388646dd120bbe7c"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "2b74c4e1b84cfbd7945caed0748c537cbf424340008bf89c14d9e3c9fa25575e"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-crazygames-html5-sdk-20261216.md",
+    "vault/70-research/R-gangnam-clinic-lounge-b2b-20261216.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-crazygames-html5-sdk-20261216.md",
+    "vault/70-research/R-gangnam-clinic-lounge-b2b-20261216.md"
+  ],
+  "scope_notes": "V3·V5는 이 회차 신규 R 노트 2개만 쟀다(00-index·BUSINESS_MASTER는 기존부터 태그 없는 표 행이 다수라 이전 회차 관례처럼 numbers_paths에서 제외). 신규 raw 2개도 태그 점검 0건. 외부 발송·계정·결제·설치·게시 0건.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

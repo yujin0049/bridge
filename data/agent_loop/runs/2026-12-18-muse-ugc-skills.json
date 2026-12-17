@@ -1,0 +1,98 @@
+{
+  "run": "2026-12-18-muse-ugc-skills",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-muse-ugc-7step-pipeline-20261218.md 신설 — Frio99/muse-ugc-skills(MIT · 생성 2026-12-05 · ★100·포크 18·커밋 4·릴리스 0 · 20개 파일 전부 열람) 직접 확인: 단계 문서 8개(0 준비 + 1~7) · 영어 프롬프트 템플릿 4종 · Python 스크립트 3개(+공용 1, 표준 라이브러리 + ffmpeg, py_compile exit 0) · muse2api 동시성 패치. 핵심 3개(모도 1장 고정 · 프레임 대조 검수 · 지적→규칙 누적·졸업). 우리 자리 [설계]: 실사 칸의 1인 셀피형 사람 컷, review_sheet.py 검수 시트, 단어 기준 편집표. 한국어口播 커버 밖 · muse2api 비공식(세션 쿠키·패치 버전 핀) 주의 · 냉정 리스크·미확인"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-18-muse-ugc-skills.md 신설(status promoted, promoted_to=R-muse-ugc-7step-pipeline-20261218) — X @dbnnvvsh 링크 본문 HTTP 403 [미확인] 명시"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 「Muse 7단계 실사 UGC」 절 신설 + 역할 분담 표 실사 칸 1줄 + 연결 1줄 · vault/70-research/R-lowcost-ai-video-pipeline-20261216.md 연결 1줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 «Muse 7단계 실사 UGC» + 조사(근거) 1행 + M-b2b-reels 요약 1줄 + 수집함 기준일(promoted 30) · vault/05-raw/00-raw-inbox.md 기준일·§6 1행·§7"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md §0 최신 추가·노트 112개 · §1.2 1줄 · §3.3 카운트 · §3.4 1줄 · 부록 C"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-muse-ugc-skills.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-muse-ugc-7step-pipeline-20261218.md",
+      "sha256": "279f197acce81b72fac5546368dc287a881e78ca55cbff9d38ef820eb80e84bf"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-muse-ugc-skills.md",
+      "sha256": "35c0f4a51d81df337b33b0eb7288a333c39957686c942eedae61c7667f2016a5"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "99f941b3eef489bf25af73aa2a8e775c5f4c6d6ec9867816f8f81efd3be9969d"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "91c83e43e30753dcb7410a79904e3f6092e17a1b407fb97d30aeb24f5cf29d1b"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "101534001ad5879b8c4b561ca213d33f4084f9e7b113852fbed76775ea96cecc"
+    },
+    {
+      "path": "vault/70-research/R-lowcost-ai-video-pipeline-20261216.md",
+      "sha256": "39b0fc2c3884e2ec4e2457a238373feb028d103c3ac1f80adf5edbd97ed1ebd4"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "c0a600e8d417837268402f48fb59e6dcfabe4426be64726cb6c017ac35aa93f7"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-muse-ugc-7step-pipeline-20261218.md",
+    "vault/05-raw/2026-12-18-muse-ugc-skills.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-muse-ugc-7step-pipeline-20261218.md",
+    "vault/05-raw/2026-12-18-muse-ugc-skills.md"
+  ],
+  "scope_notes": "V3·V5는 이 회차 신규 R 노트·raw 노트 2개만 쟀다(00-index·BUSINESS_MASTER·모듈·raw-inbox는 기존부터 태그 없는 표 행이 다수라 이전 회차 관례처럼 numbers_paths에서 제외). 설치·계정·결제·게시·외부 발송 0건 · 0원. 이미지·영상 생성 0회(키·계정·크레딧 없음) — 저장소 코드는 py_compile·--help까지만 실행했다.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

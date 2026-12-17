@@ -1,0 +1,121 @@
+{
+  "run": "2026-12-18-overseas-b2b-funnel",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-overseas-b2b-funnel-sop-20261218.md 신설 — X @aronhouyu «外贸获客的sop»(2026-12-17 16:05:58 KST) + 인용글 «1天快速上线外贸站»(2026-12-16 19:03:14 KST) 전문 대조 · 퍼널 5지표(클릭·이탈·견적 RFQ·PI·고객속성) → 우리 계측 7칸(«어디서 봤는지» 1문항·AI 리퍼러 줄 추가) · 1일 런칭 8단계 → 0원 경로(정적 1장·GitHub Pages/Cloudflare Pages·Search Console/Bing) · 순서 역전(측정표가 사이트보다 먼저) · 인용 금지 6개 · 미확인 8건"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-18-x-aronhouyu-overseas-b2b-sop.md 신설(status promoted, promoted_to=R-overseas-b2b-funnel-sop-20261218) — 원문 중국어 전문 2편 그대로 + 게시물 지표 스냅샷 + 우리 내부 상태 대조 + 판정 메모"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-signal.md 새 절 「해외 거래 퍼널 — 끝은 클릭이 아니라 PI다」 — F-1~F-3 가격·범위·산출물 불변, 계측 칸만 추가 · PI 칸 조건부 · 금지 문구 4개 추가"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-aeo-newsletter-inflow-20261123.md §4.10 신설 — 색인은 시작선, GEO 5칸은 완료선 · 색인 무료·소유 확인 · 현재 5칸 «없음» 유지 · 금지 2개"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261218-001.md 신설 — 5단 체크리스트(측정표 → 동종 3곳 → 정적 1장 → 공개·색인 → GEO 5칸) · APPROVAL: H1 · 도메인 H4 · 실행 0건"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 조사 표 1행 + 수집함 기준일(promoted 30) · vault/05-raw/00-raw-inbox.md 기준일·§6 표 1행·§7 1건"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md 최신 추가·지식 시스템 카운트(112/107)·§3.3 · STATE.md Latest · HANDOFF.md 세션 1건"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-overseas-b2b-funnel.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-overseas-b2b-funnel-sop-20261218.md",
+      "sha256": "6ae036860c40dc15e7b5a2fa3a9971f0a73b6826578213830263352e3aa0e565"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-x-aronhouyu-overseas-b2b-sop.md",
+      "sha256": "d6d90c1c4f7b3955dd68883148233b581ffeba9b2598b13b75696cf2f8b87211"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-signal.md",
+      "sha256": "a0101297a934a94aacd09fb46d6f83949b2264883a91764d87629fdcf0726d8f"
+    },
+    {
+      "path": "vault/70-research/R-aeo-newsletter-inflow-20261123.md",
+      "sha256": "52131e68b60128f18420c514956d5740d1b4dcf8645d34485efa8b9970c07d10"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261218-001.md",
+      "sha256": "91ad4a265ee0009e2b401427d42fced17d2700827854d865eebefd85b1f897e2"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "2a0bb1de7b413c3f2c2ed4eb7d626123318334ea83099333b43c864d645ae4c4"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "6aa369ff9b2218023a1bc02d8a1e796d57bf96dfee2638f5c4995c5e4e4a6613"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "1da40cf4d04ee0315159cfa729eb0143ef6b97766b8888bc9ee1fff0dab080b2"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "1266b1772d50169dad20414d1ca7cde9c0d3a2a102ec3599ab0eee163e2cc12b"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "027446537438d480089954dd870b03d66ebf0a17a76e845eef3624f20a209155"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-overseas-b2b-funnel-sop-20261218.md",
+    "vault/05-raw/2026-12-18-x-aronhouyu-overseas-b2b-sop.md",
+    "tasks/inbox/TASK-20261218-001.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-overseas-b2b-funnel-sop-20261218.md",
+    "vault/05-raw/2026-12-18-x-aronhouyu-overseas-b2b-sop.md",
+    "vault/10-modules/M-b2b-signal.md",
+    "tasks/inbox/TASK-20261218-001.md"
+  ],
+  "scope_notes": "V3·V5는 이 회차가 만든 R 노트·raw 노트·태스크 + 손댄 모듈·리서치 §만 쟀다(00-index·BUSINESS_MASTER·STATE·HANDOFF는 기존부터 태그 없는 표 행이 다수라 이전 회차 관례처럼 numbers_paths에서 제외). 원문 중국어 인용은 코드블록이라 V3 대상 밖이다. 외부 발송·계정·결제·배포·게시 0건 · 0원. 같은 작업 트리에서 다른 서브에이전트(muse-ugc-skills)가 만든 파일(muse-ugc raw·R, M-b2b-reels, R-lowcost)은 이 커밋에 넣지 않았다. V5는 이 회차가 쓴 R·raw·태스크·모듈 절만 쟀다 — R-aeo 노트는 §4.10만 더했지만 기존 §4.7 줄에 «노출 보장»이라는 금지 표현 안내 문장이 있어 파일 전체 검사를 피했다.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

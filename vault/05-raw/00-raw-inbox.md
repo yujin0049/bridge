@@ -9,7 +9,7 @@ created: 2026-11-21
 
 > **던지는 즉시 여기 쌓는다. 판단은 여기서 하지 않는다.** 승격(위키화)은 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 이 폴더를 읽고 한다.
 > 점검: `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**
-> (2026-12-18 07:2x 기준: `promoted` 29 · `held` 2 · `raw` 0 · `discarded` 0 — 2026-12-18 07:2x(크롤링 회차 아님 · 유진 님 지시 «이거 사업») 신규 1건([[2026-12-18-free-home-line-residential-ip]] → [[R-residential-ip-gate-pattern-20261218]] 신설) · 직전 2026-12-18 07:0x 신규 1건([[2026-12-18-x-short-usd-hardware-gtm]]) · 2026-12-17 21:00(45회차): **변동 없음 — 판정 0건** · 2026-12-17 11:55 신규 1건([[2026-12-17-humanoit-tiktok]]).)
+> (2026-12-18 07:3x 기준: `promoted` 30 · `held` 2 · `raw` 0 · `discarded` 0 — 2026-12-18 07:3x(크롤링 회차 아님 · 유진 님 «ㄱ») 신규 1건([[2026-12-18-x-aronhouyu-overseas-b2b-sop]] → [[R-overseas-b2b-funnel-sop-20261218]] 신설) · 직전 2026-12-18 07:2x 신규 1건([[2026-12-18-free-home-line-residential-ip]]) · 직전 2026-12-18 07:0x 신규 1건([[2026-12-18-x-short-usd-hardware-gtm]]) · 2026-12-17 21:00(45회차): **변동 없음 — 판정 0건** · 2026-12-17 11:55 신규 1건([[2026-12-17-humanoit-tiktok]]).)
 
 ## 1. 왜 2단인가
 
@@ -114,8 +114,11 @@ tags: [raw, umx-lab]
 | 2026-12-17 | [[2026-12-17-humanoit-tiktok]] — Humanoit «오픈소스 3D 캐릭터 에디터» × 틱톡 온라인(손 춤·반지·네일·Hugging Face·Interastra 지시) | 유진 님 지시(2026-12-17) `https://x.com/azakhary/status/2133222828396724334` · `https://github.com/azakhary/humanoit` (`8930d80`) | humanoit | `promoted` | **[[R-humanoit-3d-character-tiktok-20261217]] 신설** + [[M-b2b-reels]] · [[M-opaline-editorial-commerce]] · [[M-3d-minitool]] |
 | 2026-12-18 | [[2026-12-18-x-short-usd-hardware-gtm]] — `@short_usd` «10 genius hardware go-to-market campaigns»(8장 열람) → «이런식으로 사업 ㄱ» | 유진 님 지시(2026-12-18 07:04) `https://x.com/short_usd/status/2133381671881752742` · Kickstarter 공식 자격·블로그 · 와디즈 도움말·메이커센터 | zero-capital-gtm | `promoted` | **[[R-zero-capital-gtm-8patterns-20261218]] 신설** + [[M-b2b-reels]] · [[M-gov-modular-furniture]] |
 | 2026-12-18 | [[2026-12-18-free-home-line-residential-ip]] — free-home-line «무료 가정용 IP 인프라»(URnetwork 무료 출구 + VLESS-over-WS 중계 + 4중 판정·fail-closed) → «이거 사업» | 유진 님 지시(2026-12-18 07:24) `https://x.com/Jonnyhlkw/status/2133095273874571328` + 아티클 `2132824836065869825` · `https://github.com/Jonnyhlkw/free-home-line` (`1f69c08`) · URnetwork 약관·공식 문서 | residential-ip-infra | `promoted` | **[[R-residential-ip-gate-pattern-20261218]] 신설** + [[M-b2b-reels]] 「해외 테스트 채널」 · [[R-local-ai-stack]] §50 · [[M-agent-loop-graph]] |
+| 2026-12-18 | [[2026-12-18-x-aronhouyu-overseas-b2b-sop]] — `@aronhouyu` «外贸获客的sop»(퍼널 5지표·EDM·SEO/GEO) + «1天快速上线外贸站»(8단계) → «ㄱ» | 유진 님 지시(2026-12-18 07:3x) `https://x.com/aronhouyu/status/2133458664841445453` · 인용글 `2133140891141603608` | overseas-b2b-funnel | `promoted` | **[[R-overseas-b2b-funnel-sop-20261218]] 신설** + [[M-b2b-signal]] 「해외 거래 퍼널」 · [[R-aeo-newsletter-inflow-20261123]] §4.10 · `TASK-20261218-001` |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
+
+- **2026-12-18 07:3x(유진 님 «ㄱ» · 크롤링 회차 아님): 신규 `raw` 1건 + 같은 세션 `promoted`** — [[2026-12-18-x-aronhouyu-overseas-b2b-sop]] → **[[R-overseas-b2b-funnel-sop-20261218]] 신설**(`@aronhouyu` SOP 2건 — 퍼널 5지표 + 1일 사이트 8단계). 다음 회차에 읽을 `raw`는 0건. **새 모듈·가격·티어·게이트 0건** · 계정·결제·배포·게시·외부 발송 0건 · 0원 · **EDM 대량·링크드인 군발은 불채택**(기존 금지선) · **퍼널 5칸 현재 값 전부 0** · 원문 조회·좋아요는 성과 근거 아님.
 
 - **2026-12-18 07:2x(유진 님 지시 · 크롤링 회차 아님): 신규 `raw` 1건 + 같은 세션 `promoted`** — [[2026-12-18-free-home-line-residential-ip]] → **[[R-residential-ip-gate-pattern-20261218]] 신설**(free-home-line · 저장소 직접 열람 + URnetwork 약관·공식 문서 대조). 다음 회차에 읽을 `raw`는 0건. **새 모듈·가격·티어·게이트 0건** · 계정·설치·결제·배포·외부 발송 0건 · 0원 · **프록시·구독 재판매는 약관 §1.a·§2.e가 직접 금지** · 무료는 **1계정 1출구**(30 GiB/일·동시 2기기) · **자원봉사 회선은 속도·수명 통제 불가** → 주력 계정 연결 금지 · 자동 우회(`solve_cloudflare`) 코드 불채택 · 레포 코드 실행 0회 `[미측정]`.
 

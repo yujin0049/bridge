@@ -1,0 +1,125 @@
+{
+  "run": "2026-12-17-crawl-44",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-aluminum-acrylic-actual-20261123 §4.58(5항) + 견적 체크 41번 + §7 미확인 89~95 — LME 12/16 정산(현물 2,925.00·3M 2,690.50·백워데이션 234.50) · 沪铝 2702 최종 18,915 정정(43회차 18,990은 13:30 스냅샷) · Alcoa Portland 추가 shape · 국내 벽등 9.8만~36.2만·아크릴 적층(레이어)"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-meta-creative-supply-20261122 §4.42 + M-b2b-reels 성과 필터 32번 — Cyber 5 «선물 구매자가 1월 학습을 오염»(Adspire 12/16 · Northbeam·AdMake 인용) · 선물 태그·시드 교체"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-22 — @marc_oschoi 12/17 새벽 새 글 4건 «디엠 준 20~30명 전부 세일즈 포인트를 모른다»·WHY·타겟팅 · R-local-ai-stack §48 + M-agent-loop-graph §44 — llama.cpp b13377→b13394(8빌드)·Claude Code 2.1.349(+.350·.351)"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-3d §4.31 — three r187·R3F v10 beta·drei alpha 그대로 · main WebGPU 노드 커밋 8건 · R-aeo §4.8 — 우리 GEO 유무 체크(공개 페이지 0·실측 0·한계치 초안 3·Q/A 0) + 미확인 11 닫음 · M-gov ㊱ + 조달·공차 2줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 44회차 절 + 수집함 기준일(promoted 26) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001.md §39 · STATE.md Latest · HANDOFF.md 세션 1건 · BUSINESS_MASTER 44회차"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-17-crawl-44.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "d1f4f7b39372c04a13928f15d236a4416fd5f98510ea90e22dad106ee3c994d8"
+    },
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "0d6b42ffa0ef860edd1e4bd9117d28692a4315b794dc5a4d0c15110873d07e77"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "d9fb5e5b82d7606d6fb87a4d23be2deb331e0df01aa8dffb76f4fe72b557e980"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "e59889d81092be3e3d1f392638f1f073f4a80a0854dc74cba5203a5f5f9b87ae"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "13e63ec73772bc9f9cfc2a319a041fc4fe9ca1488be175587ecf497fbc1220f0"
+    },
+    {
+      "path": "vault/70-research/R-aeo-newsletter-inflow-20261123.md",
+      "sha256": "c306009af5b7e7741130fb6827de0a60e2b49f866e77eb517314bf7b99a3d396"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "cc33f7f0d52072ad04504dd62f2925a36870ad2e41de623d0082c90ab6c5f387"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "3d19ff36aff3a68a626553033ac2c182f88bf419faf5d13fdd57e035e1be0f33"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "c23433fc6c3148d5afd36f7db023286c23b60456cf36b516e7876177cf20465b"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "b6dc642f1b880b90f5a77c9b1870f3d91b98820838f70bc270a8952f6a15f48d"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "38e1d9767f4a6a84430ea211e0c4eaf9939b73498a1b875a744efe9aa8ef14d2"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "e583e95ea54d13f6bed362f5c89aab1f6e9497f4b509a4eb6141e9dac36c374c"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "ca8ba83a72afbf670ce3f584de8b25cc1225063c03bf8c731f16134bf30856c9"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "be29cf435c41f11823fffc6c159047ffb85ee1b2f6beff9f54a73250d1e07835"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "cdf29757eb5027dd16aa95ae9b0335526379c679e2b7892fb048b06a4dc52830"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "44회차는 신규 노트 0(기존 노트 § 보강만) → V3(수치 태그)·V5(금지 문구)는 검사 대상 없음(not_checked)로 정직 표기. 외부 발송·계정·결제·설치·게시 0건 · 0원.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

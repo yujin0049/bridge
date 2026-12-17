@@ -879,3 +879,9 @@ created: 2026-11-23
 - **올릴 때의 체크 3개:** ⑴ `/webgpu` 임포트 제거·타입 이름 변경 ⑵ **scheduler 0.3.1 이상** ⑶ **언마운트 메모리 누수**·`onDoubleClick`·`Environment` 수정이 우리 뷰어에 실제로 필요한지.
 - **«three r187에 WebGPU 노드가 계속 들어온다»** — 우리는 **정적 물리 뷰어**가 먼저고, WebGPU 파이프라인은 **F7(A→C) 전환 후** 판단.
 - **가져오지 않을 것:** **beta를 납품본에** · `@simplio3d/viewer`·`THREE.Interior`를 **라이선스·검수 전 복사** · **WebGPU «고화질» 마케팅 문장**.
+
+## §4.31 three.js main은 WebGPU 노드 정리 계속 — VolumetricLighting·Meshlet DAG·VisibilityBuffer 버퍼 분리 · R3F v10 beta 그대로 (2026-12-17 09:0x 확인 · GitHub commits)
+
+- **릴리스 변동 없음:** three 태그 최신 **r187**(10/30) · `@react-three/fiber` **v10.0.0-beta.1**(12/05) · drei **v11.0.0-alpha.8**(12/03) — 43회차와 동일 `[확인·1차·공식]`.
+- **three.js main 12/16 커밋 8건(전부 WebGPU·TSL 계층):** #36020 StackNode `ElseIf()` 조건을 else 블록에서 평가 · #36016 VisibilityBufferDrawingPipeline **depth/payload 버퍼 분리** · #36015·#36014 VolumetricLightingModel **광선을 볼륨 bbox에서 시작**·`depthNode` 사용 시 레이 마칭 품질 · #36009 MeshletDrawingPipeline **per-region LOD용 DAG** · #34235 Counting Sort **병렬 prefix sum** · #35993 RenderTarget **depth-only 타깃의 depth 텍스처 resize** · #36001 TAAUNode **현재 프레임 재구성에 Lanczos2**(고충실도) `[확인·1차·저장소]`.
+- **우리 적용 `[설계]`:** 납품본 v1.1 핀 **three r187 + R3F 9 유지** 그대로. WebGPU 노드·메시렛·볼륨메트릭은 **우리 정적 물리 뷰어에 해당 없음** → 참고만. **«r187이 최신»이 «안정»을 뜻하지 않는다** — WebGPU 노드는 main에서 계속 바뀐다(r188 전까지 고정).

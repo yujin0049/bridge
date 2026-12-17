@@ -723,3 +723,13 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Codex 0.178.0(12/15) — «권한과 폴더의 계승»:** 전환·재개·포크가 **각 채팅의 권한·작업 폴더를 보존** · 재연결 후 권한 변경을 확인 못 하면 **대기 메시지를 보류** · Linux/macOS 샌드박스가 **쓰기 폴더가 겹쳐도 보호 메타데이터는 읽기 전용** · 로컬 MCP가 남긴 **자식 프로세스를 종료 시 정리** · `/status` **월 지출 70%·85% 경고**. → 36회차 «예측의 승인 상속»의 연장 — **승인은 대화 밖(전환·포크·재개)으로도 따라간다**.
 - **«에이전트가 읽는 글»:** GEO 사례([[R-geo-b2b-ai-recommendation-20261216]])에서 AI가 추천하는 근거는 **구체적 수치·사례·한계치**였다. → 우리 볼트·사양서도 **에이전트의 입력**이다 — **수치에 태그·출처, 한계는 «안 쓴 것»까지 적는다**(V3 규칙과 같은 자리).
 - **금지:** rc·beta 설치(**G1**) · 벤치 인용 · «업데이트하면 좋아진다»를 약속으로 · «서비스 모드»를 **검증 없이 상주 서버로 돌리기**.
+
+## §44 하네스 «회귀 수정 둘째 날» — Claude Code 2.1.349(+.350·.351) · llama.cpp b13377→b13394(8빌드, Vulkan IQ 정수 도트·epilogue codegen) (2026-12-17 09:0x · 44회차)
+
+> 근거: [[R-local-ai-stack]] **§48** · GitHub Releases(2026-12-17 09:0x 확인) `[확인·1차·공식]`.
+
+- **llama.cpp 8빌드(b13377→b13394 · 12/16 16:19Z~12/17 00:02Z):** ⑴ **Vulkan IQ1/IQ2 정수 도트 matmul**(#34096) — Arc A770M에서 Qwen4-35B-A3B IQ2_S pp512 444→619 t/s(+38.8%) · 8B +138~165% ⑵ **양자화 K/V prefill에 Intel xe_fa 커널**(#34246) ⑶ **생성형 epilogue 융합**(#33412 · `GGML_VULKAN_CODEGEN` 기본 ON · `GGML_VK_DISABLE_CODEGEN`) ⑷ **Qwen4-35B-A3B DFlash2 지원**(#33695) ⑸ 서버·테스트 수정(#34908·#34907·#34879·#32432).
+- **Claude Code 2.1.349 — «전날 회귀» 또 수정:** 10,000자 초과 Bash가 heredoc의 deny 규칙 문구로 차단되던 것(2.1.347 회귀) · Bedrock·Agent Platform Opus 조건(2.1.348 회귀) · 샌드박스 `$PWD`(2.1.348 회귀) · macOS `rm` 권한 대화(2.1.347 회귀) · 재개 세션이 같은 명령·편집을 다시 실행 · 유휴 Ctrl+C가 백그라운드 에이전트를 영구 정지 · **서브에이전트가 동시 fetch 웹 페이지의 사실을 섞음** · `context: fork` 스킬 마지막 텍스트 · `.claude/settings.local.json`의 additionalDirectories 신뢰 폴더 · MCP 서버가 망가진 툴 하나로 모든 툴 상실 · 플러그인 `.mcpb`/`.dxt` `args` 누락. **새 기능:** MCP 서버 이벤트 구독(Pro·Max·Ultra opt-in beta) · Claude Platform 플러그인 · MCP 인증 프롬프트 · `CLAUDE_CODE_WEB_SEARCH_MODEL`. 2.1.350·2.1.351은 "Bug fixes and reliability improvements".
+- **Codex:** Latest **0.178.0**(12/15) 그대로 · 알파 변동 없음. **Ollama 0.40.23 여전히 rc**(12/14) · MLX 0.32.5 · ComfyUI 0.49.0 변동 없음.
+- **우리 적용 `[설계]`:** **«하네스 릴리스 노트는 `regression in 2.1.34x` 줄을 먼저 읽는다»** — 2.1.347 → .348 → .349/.350/.351 = 사흘에 네 버전. 우리 훅·스크립트는 «긴 heredoc + deny 규칙» 함정을 피해 문장을 잘게 쓴다.
+- **금지:** rc·beta 설치(**G1**) · Arc A770M 벤치를 **우리 장비 성능**으로 · «업데이트하면 좋아진다»를 약속으로.

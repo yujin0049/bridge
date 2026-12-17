@@ -1253,3 +1253,24 @@ created: 2026-11-21
 - **버그 수정(우리 규칙과 같은 자리):** **전환·재개·포크가 각 채팅의 권한과 작업 폴더를 보존** · 재연결 후 권한 변경을 확인 못 하면 **대기 메시지를 보류** · Linux/macOS 샌드박스가 **쓰기 가능 폴더가 겹쳐도 보호 메타데이터는 읽기 전용** · 로컬 MCP 서버가 남긴 **자식 프로세스를 종료 시 정리**.
 - **알파:** `0.179.0-alpha.5`(12/16 02:26Z) · `0.180.0-alpha.2`(12/16 04:53Z) — **본문 없음**.
 - **판정:** **«권한·워크스페이스의 계승»** 이 또 강화됐다(36회차 «예측의 승인 상속» → **전환·포크의 권한 상속**). **설치·업그레이드 0건(G1)** · 우리 `gate_check`·`vault_index` 구조는 그대로.
+
+## §48 하루 아침에 8빌드 — llama.cpp Vulkan이 «IQ1/IQ2 정수 도트»와 «생성형 epilogue 융합»으로, Qwen4 DFlash2 지원 · Claude Code 2.1.349 + 2.1.350·351 (2026-12-17 09:0x 확인 · GitHub Releases)
+
+### 48-1. llama.cpp b13377 → b13394(8빌드 · 12/16 16:19Z ~ 12/17 00:02Z) `[확인·1차·공식]`
+
+- **b13377(#34908)** server `d1_number_groups` stringop-overflow 경고 수정 · **b13378(#34907)** 테스트 disk cache 로그 UTF-8·mtime 정렬 · **b13385(#34879)** server `-hf`일 때 model path가 빈 상태의 enc-dec GGUF probe 생략(benign error 제거) · **b13394(#32432)** test-backend-tensor non-system-ggml 의존 제거.
+- **b13382(#33695) qwen4: Qwen4-35B-A3B DFlash2 지원** — RadixArk DFlash2 source checkpoint 변환 · draft export에 Qwen4 tokenizer · drafter가 기대하는 mixed attention 입력 캡처 · 범용 fast tokenizer(Transformers 4) 로드 `[확인·1차·공식]`.
+- **b13391(#34096) vulkan: IQ1/IQ2를 integer-dot matmul로** — iq2_s/xs/xxs·iq1_s/m용 block_a_cache 타일링·grid decode(타일당 32값 · block scale은 int32 누산기 옆에) · **Arc A770M 실측 Qwen4-35B-A3B IQ2_S pp512 444 → 619 t/s(+38.8%)** · **단일 타입 8B pp512 +138~165%** · perplexity CPU 대비 1% 이내 · MUL_MAT/MUL_MAT_ID 테스트 통과.
+- **b13392(#34246) vulkan: 양자화 K/V prefill에 Intel xe_fa 커널** — q8_0·q4_0 dequant_transpose shader 결과를 f16 scratch에 풀어 xe_fa에 전달(gqa>16/32·batch 8·비정렬 tail·mixed K/V 테스트 추가).
+- **b13393(#33412) vulkan: 생성형 epilogue 융합(codegen)** — 큰 연산(MUL_MAT·MUL_MAT_ID·RMS_NORM·ROPE 등) 뒤 elementwise를 런타임 Shaderc로 epilogue 컴파일·융합 · `GGML_VULKAN_CODEGEN`(빌드 기본 ON) · `GGML_VK_DISABLE_CODEGEN`(런타임 off).
+- **Ollama**: **0.40.23 여전히 pre-release**(12/14 20:48Z) · Latest 0.40.22(12/05) — 변동 없음 · MLX 0.32.5 · ComfyUI 0.49.0 변동 없음 `[확인·1차·공식]`.
+
+### 48-2. Claude Code **2.1.349 → 2.1.350 → 2.1.351** — «회귀 수정 둘째 날» `[확인·1차·공식]`
+
+- 2.1.350·2.1.351은 **"Bug fixes and reliability improvements"** 한 줄. 실내용은 **2.1.349** `[확인·1차·공식]`.
+- **새 기능:** **MCP 서버 이벤트 구독**(Pro·Max·Ultra opt-in beta) · **Claude Platform 내장 플러그인**(API 문서 검색) · 툴 호출 중 MCP 서버·claude.ai 커넥터가 인증을 요구하면 **로그인 프롬프트** · `CLAUDE_CODE_WEB_SEARCH_MODEL` env.
+- **수정 — «전날·그제의 회귀»가 또 있다:** ⑴ **10,000자 초과 Bash 명령**이 헤레독·커밋 메시지에 deny/ask 규칙 문구가 들어 있다는 이유만으로 차단·질문받던 것(2.1.347 회귀) ⑵ Amazon Bedrock·Google Cloud Agent Platform에서 Opus가 없고 `deniedModels`가 Sonnet을 막을 때 메시지 실패(2.1.348 회귀) ⑶ 샌드박스 on에서 큰따옴표 alias의 `$PWD`가 `/`로 펼쳐지던 것(2.1.348 회귀 · macOS/Linux) ⑷ macOS 관리 Mac에서 홈 폴더 `rm` 반복 권한 대화(2.1.347 회귀).
+- **수정 — «중단·재개·서브에이전트»:** 툴·크래시 뒤 재개한 세션이 같은 명령·편집을 **다시 실행**하던 것 · 유휴 프롬프트 Ctrl+C가 백그라운드 에이전트를 **영구 정지**시키던 것(이제 이어감) · 서브에이전트가 큰 시작 프롬프트를 auto-compaction에 잃거나 자기 백그라운드 에이전트를 멈추지 못하던 것 · **동시에 fetch한 웹 페이지의 사실을 서브에이전트가 섞던 것** · `context: fork` 스킬이 마지막 텍스트 대신 «Skill execution completed»를 반환하던 것 · `.claude/settings.local.json`의 `permissions.additionalDirectories` 신뢰 폴더에서 스킬·에이전트를 못 불러오던 것 · `--fork-session` 사본이 원본의 `/goal`에서 동작하던 것.
+- **수정 — 파일·MCP·플랫폼:** 유니코드 이스케이프(`\u00e9`)를 파일·편집·명령에 쓰면 문자로 바꾸던 것 · idle compaction off 상태의 복귀에서 긴 대화가 요약으로 바뀌던 것 · `@-mention` 뒤 작은 파일 편집 덮어씀 · VS Code·`forkSession()` 포크가 매우 긴 메시지 뒤 이전 메시지를 잃던 것 · **MCP 서버가 망가진 툴 하나 때문에 모든 툴을 잃던 것** · MCP 로그인이 서버가 말한 scope를 안 묻던 것 · 플러그인 `.mcpb`·`.dxt`에 `args`가 빠지면 서버가 안 뜨던 것 · 닫힌 뚜껑의 MacBook이 짧은 깨어짐마다 같은 긴 요청을 재전송해 사용량을 소진하던 것 · Linux에서 파일 watch 소진으로 개발 서버가 «No space left on device»로 죽던 것.
+- **Codex**: Latest **0.178.0**(12/15) 그대로 · 알파(`0.179.0-alpha.5`·`0.180.0-alpha.2`)는 본문 없음 — 변동 없음 `[확인·1차·공식]`.
+- **우리 적용 `[설계]`:** **«하네스 릴리스 노트는 `regression in 2.1.34x` 줄을 먼저 읽는다»** — 2.1.347 → .348 → .349/.350/.351 = 사흘에 네 버전, 둘째 날도 회귀 수정. **설치·업그레이드 0건(G1)** · 우리 훅·스크립트는 «긴 heredoc + deny 규칙» 함정을 피해 문장을 잘게 쓴다.

@@ -1,0 +1,121 @@
+{
+  "run": "2026-12-17-crawl-45",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.59(5항) + 견적 체크 42번 — LME 12/17 218,025(−375)·등록 208,375(0) «사흘 입고 종료» · 沪铝 2702 종 19,235(+2.02%)·결산 18,975(260 차)·미결 −23,031 «숏 커버» · 加工費 佛山 590(0)/无锡 550(−50)/南昌 630(−20) · Mysteel 590 ↔ SMM 620 «집계원 20~30元 격차» · 알봉 9.3만 t 연중 최저 · 상기소 仓单 28,948(−149)"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aeo §4.9 + 미확인 12~15 — Agentic Readiness 가중치 endpoint 20/catalog 40/structured 25/crawler 15 · 밴드 0~39/40~74/75+ · `/.well-known/ai-catalog.json`(specVersion 1.0) 실물 → GEO «기계가 읽는 5칸» · §6 llms.txt 판단은 재검토 후보로만"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-3d §4.32 — three.js 12/17 12커밋 중 6건 키 주입·프로토타입 오염 방어(r188 전) · `Monolith3D/BuildThrough`(MIT·★6) STEP→조립 가이드+BOM+다운로드 · 에이전트 저작(MCP/CLI)"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai §49 + M-agent-loop §45 — llama.cpp b13394→b13414(20빌드, Adreno Android 커널·Gate/Up/Swiglu 융합·b13410 스레드풀 회귀) · Ollama v0.40.23 정식(«rc» 표기 종료)·decision 모델 `--ask/--choice` · ComfyUI [미확인]"
+    },
+    {
+      "type": "file_write",
+      "detail": "M-gov ㊲ + 「조달·공차」 신설 절(견적 체크 42번) · M-b2b-reels 유입 1줄 · M-b2b-signal 판정기 절 · 00-index 45회차 절 + 수집함 기준일 · 05-raw 기준일 · TASK-20261122-001 §40 · STATE/HANDOFF/BUSINESS_MASTER"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-17-crawl-45.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "9f9df09d7c4ed2c5a0e7c1f7ba9c898786838d1b1c8f8386867eb8e0833235fe"
+    },
+    {
+      "path": "vault/70-research/R-aeo-newsletter-inflow-20261123.md",
+      "sha256": "d12686ee1594ad78978206694a1e3a285e59d7914f5284ae9256de0410bc5202"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "085207e7b9ac9098f6c6e4b0d309926db5633959e5347161afd399ca8e4d95e3"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "ff0b4438d52ef134258365a73a4c6a6633b9f9b4548e75b4abb402bbfbea74ac"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "d09068aaee63db5c47aa58059d8d1451be3453a2cb0e6654ba97459194f6f643"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "9a0f7c94f3f3ed878388a9ec9f2d1b4b25398fc29b2546916de8bd61bd7b1e8a"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "37a99802954e32d425895850cb588b71dbc1f26cda7f61f61aa01aa94b588b12"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-signal.md",
+      "sha256": "a68818a8cbfa15f6ee695eaaca9b8620e9a6fa83150f941d3cee508d05483f23"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "7c89fffb3a62f068264b76d8030623a46d4eb78e21c3f65bad31ba773209e33d"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "8ceadd3f5f7025133dab41a22f7aaaef3a2ab1f8f60f068777f54fed7c4ba0dd"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "47b72714878a30eb4c387195ebf38cef948b4e386ba37910a846ca69c03b1690"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "7159b491a881b8166e554752b8995a0478cf40577aab0870e57d65ad8faee9f8"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "302e9d190ef9847d8db85156f2f01cb035f5924cadd3bd05da23a9b5ebf389a2"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "ed26b158cb1fada7f627874e0559685c4dc9b139124c1c321bce88fb66b10c95"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "45회차는 신규 노트 0(기존 노트 § 보강만). V3/V5는 파일 단위 검사라 **이번 회차가 새로 쓴 구간만 따로 검사**했다 — R-aluminum §4.59·R-local-ai §49·R-3d §4.32·M-gov ㊲·M-agent-loop §45·M-b2b-signal 판정기 절: **태그 없는 수치 0줄**(수정 4줄 포함). 전체 파일로 켜면 V3가 **1,382/2,015줄**을 잡는데 이는 11~12월 회차가 남긴 기존 문장이고, V5의 14건도 전부 **«금지어를 인용·금지하는 문장»**(예: «노출 보장» 금지 · «무조건 올린다» 주의)이라 **부분문자열 규칙의 오탐**이다 → 게이트 스크립트에 «부정·인용 문맥 제외» 규칙이 필요(개선 후보, 이번 회차 산출물 문제 아님). 외부 발송·결제·계정·설치·게시 0건 · 0원. 웹검색·브라우저 크레딧 소진(energy_exhausted)으로 @marc_oschoi·해외 CRO·국내 디자인 신규 수집 미완 — 추정으로 채우지 않았다.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

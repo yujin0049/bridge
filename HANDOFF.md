@@ -1535,3 +1535,13 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **검증:** `vault_index.py --strict` exit 0(노트 101 · 점검 96 · 깨진 링크 0 · 고아 0 · `promoted` 27 · `held` 2) · `golden_check.py` 10/10 · `gate_check.py data/agent_loop/runs/2026-12-17-humanoit-tiktok.json` exit 0(PROCEED) · `/tmp` 새 클론 재검증.
 - **성격:** 발주 아님 · **새 모듈·가격·티어·게이트 0건** · **설치·결제·계정·게시·외부 발송 0건** · **0원**.
 - **이월(미확인):** 실제 로컬 구동(Companion·Epic 팩) · MediaPipe 핸드 트래킹→손가락 본 리타게팅 · FBX/GLB 손 춤 클립 retarget 품질 · 반지·네일 파츠 소켓 부착 · GLB→Three.js/Blender 렌더 비용 · MetaHuman Speech 라이선스·립싱크 품질 · 틱톡·도우인 라이브/틱톡샵(한국) 조건 · 에셋 라이선스 조합 법률 검토 · HF Space 사양 · Interastra 세부.
+
+---
+
+## 2026-12-17 21:35 KST — Pickle (피클) · 45회차 크롤링
+
+- `05-raw` 판정 **0건**(`raw` 0 · `promoted` 27 · `held` 2) — 새 원문 없음. **신규 노트 0**, 전부 기존 노트 § 보강.
+- **갱신:** [[R-aluminum-acrylic-actual-20261123]] **§4.59** + **견적 체크 42번** · [[R-aeo-newsletter-inflow-20261123]] **§4.9** + 미확인 12~15 · [[R-3d-configurator-architecture-20261123]] **§4.32** · [[R-local-ai-stack]] **§49** · [[M-gov-modular-furniture]] **㊲** + 「조달·공차」 신설 절 · [[M-agent-loop-graph]] **§45** · [[M-b2b-reels]] 유입 1줄 · [[M-b2b-signal]] **판정기** 절 · `tasks/inbox/TASK-20261122-001.md` **§40** · `00-index` 45회차 절 · `STATE.md` · `BUSINESS_MASTER.md`.
+- **핵심:** ⑴ **LME 12/17 재고 218,025(−375) — 등록 208,375 변동 0** = 사흘 입고 종료 ⑵ **沪铝 2702 종 19,235(+2.02%)·결산 18,975** = 260 차, **미결 −23,031** = 숏 커버 ⑶ **加工費 2지역 하락·1지역 보합(590/550/630)** + **같은 날 佛山 Mysteel 590 ↔ SMM 620** → **집계원 20~30元 격차** ⑷ **알봉 9.3만 t 연중 최저인데 加工費가 오른다** ⑸ **Agentic Readiness 가중치(카탈로그 40%)·`ai-catalog.json`** → **GEO «기계가 읽는 5칸»** ⑹ **three.js 6커밋이 키 주입 방어**(r188 전) ⑺ **`BuildThrough` STEP CAD→조립 가이드+BOM** ⑻ **llama.cpp 20빌드 · Ollama 0.40.23 정식(decision 모델)**.
+- **PC 클로드가 이어서 할 것:** ⑴ 1호 SKU 사양서에 **«조립 단계 수·단계당 부품 수·BOM 총수량» 3칸** 신설(도구 없이) ⑵ 우리 뷰어 코드에서 **사용자·공급사 문자열을 키로 쓰는 곳**을 `Object.create(null)`/`Map`으로 바꾸는 목록 뽑기 ⑶ 공급사에 **STEP 파일 제공 가능 여부** 1문(파일럿 전제).
+- **하지 않은 것:** 외부 발송·결제·계정·설치·배포 **0건 · 0원** · 기존 확정 결정 **덮어쓰기 0건** · **웹검색·브라우저 크레딧 소진**으로 `@marc_oschoi`·해외 CRO·국내 디자인 신규 수집 **미완**(12/18 09:00 이월).

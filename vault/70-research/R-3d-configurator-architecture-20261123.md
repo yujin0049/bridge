@@ -885,3 +885,24 @@ created: 2026-11-23
 - **릴리스 변동 없음:** three 태그 최신 **r187**(10/30) · `@react-three/fiber` **v10.0.0-beta.1**(12/05) · drei **v11.0.0-alpha.8**(12/03) — 43회차와 동일 `[확인·1차·공식]`.
 - **three.js main 12/16 커밋 8건(전부 WebGPU·TSL 계층):** #36020 StackNode `ElseIf()` 조건을 else 블록에서 평가 · #36016 VisibilityBufferDrawingPipeline **depth/payload 버퍼 분리** · #36015·#36014 VolumetricLightingModel **광선을 볼륨 bbox에서 시작**·`depthNode` 사용 시 레이 마칭 품질 · #36009 MeshletDrawingPipeline **per-region LOD용 DAG** · #34235 Counting Sort **병렬 prefix sum** · #35993 RenderTarget **depth-only 타깃의 depth 텍스처 resize** · #36001 TAAUNode **현재 프레임 재구성에 Lanczos2**(고충실도) `[확인·1차·저장소]`.
 - **우리 적용 `[설계]`:** 납품본 v1.1 핀 **three r187 + R3F 9 유지** 그대로. WebGPU 노드·메시렛·볼륨메트릭은 **우리 정적 물리 뷰어에 해당 없음** → 참고만. **«r187이 최신»이 «안정»을 뜻하지 않는다** — WebGPU 노드는 main에서 계속 바뀐다(r188 전까지 고정).
+
+## §4.32 three.js가 «키 주입»을 막기 시작했다(하루 12커밋) · 그리고 CAD→조립 가이드+BOM을 에이전트가 쓰는 `BuildThrough` (2026-12-17 21:0x 확인 · GitHub API)
+
+### 4.32-1. 오늘 three.js main은 «기능»이 아니라 «프로토타입 오염·키 주입»을 고쳤다 `[확인·1차·저장소]`
+
+- **릴리스 변동 없음:** three 태그 최신 **r187**(10/30) · `@react-three/fiber` **v10.0.0-beta.1**(12/05) · drei **v11.0.0-alpha.8**(12/03) — 44회차와 동일 → **납품본 핀 three r187 + R3F 9 유지** `[확인·1차·저장소]`.
+- **12/17 main 커밋 12건 중 6건이 «사용자 데이터가 키가 되는 자리»** `[확인·1차·저장소]`: **#36030 `PropertyBinding`: unsafe key 거부·없는 인덱스 거부** · **#36031 Addons: 파일 데이터를 키로 쓰는 조회표를 `Map`으로** · **#35970 Addons: 동적 딕셔너리에서 상속 속성 조회 회피** · **#36032 `AnimationMixer` 내부 캐시를 `Map`으로** · **#36034 `SVGLoader` 그라디언트 딕셔너리를 null-prototype으로** · **#36033 Manual: 에디터를 로컬 예제로 제한·인라인 파라미터 escape**.
+- **나머지 6건은 정확성:** #36028 TrackballControls 핀치 시작 위치·pointercancel · #36024 CapsuleGeometry 극점 UV · #36023·#36019 `VolumeNodeMaterial` 산란 이방성·흡수/투명도 물리 정확도 · #35995 LoadingScreen 레이아웃 `[확인·1차·저장소]`.
+- **읽는 법:** `PropertyBinding`은 **트랙 이름 문자열을 객체 경로로 해석**하고, Addons 딕셔너리는 **파일에서 온 이름**을 키로 쓴다. 우리 뷰어는 **옵션 ID·GLB 노드 이름·조립 단계 ID를 사전 키로** 쓰므로 **같은 자리**다 → **r188 전에 이 6건이 들어간다** `[확인·1차·저장소]` `[해석]`.
+- **우리 적용 `[설계]`:** ⑴ 우리 코드에서 **사용자·공급사가 준 문자열을 키로 쓰는 곳은 `Object.create(null)` 또는 `Map`** — `__proto__`·`constructor`·`toString`이 «옵션»으로 들어오면 조용히 오염된다 ⑵ `PropertyBinding`에 **외부 문자열을 그대로 넘기지 않는다**(클립 이름·트랙 경로는 우리가 만든 것만) ⑶ **r188 승격 시 이 6건이 포함된 뒤에** 올린다 ⑷ `SVGLoader`를 **공급사 도면 SVG 미리보기**에 쓰는 안은 **null-prototype 수정 이후**로 미룬다 `[설계]`.
+- **가져오지 않을 것:** «보안 패치됐으니 지금 올린다»(r187 핀 유지) · 이 커밋들을 **CVE**로 부르기(공개 CVE·GHSA 미확인 `[미확인]`).
+
+### 4.32-2. `Monolith3D/BuildThrough` — **CAD(STEP)에서 «조립 가이드 + BOM + 파일 다운로드»를 코딩 에이전트가 만든다** `[확인·1차·저장소]`
+
+- **실체:** `github.com/Monolith3D/BuildThrough` — **MIT · TypeScript · 2026-12-09 생성 · 12/16 push · ★6·포크 1** · 라이브 `build.monolith3d.xyz` · Node **24** + pnpm, 저작·테스트에 **Python 3.11+** `[확인·1차·저장소]`.
+- **두 개의 얼굴 `[확인·1차·README]`:** ⑴ **구매자·시공자용 웹 가이드** — 브라우저에서 **구성(configuration)을 고르고**, 3D로 **조립 단계를 따라가고**, **부품 목록(BOM)과 파일을 내려받는다**. *\"This is the only user interface.\"* ⑵ **에이전트용 headless 저작 툴킷** — *\"There is no editor to click in. A coding agent takes your CAD apart through BuildThrough's tools (an MCP server and a command line), and you steer it by watching the guide play.\"*
+- **저작 규칙이 우리 사양서 언어와 같다 `[확인·1차·docs/AUTHORING.md]`:** ⑴ **CAD가 부품을 물고 있는 «겹침(insert·thread·press fit·clamped seat)»은 설계다 — 충돌로 세지 않는다** ⑵ **«Earlier decisions stand»** — 선호·지식 폴더·조인 이유를 먼저 읽는다 ⑶ **«Findings inform, never refuse»** — *\"`unchecked` is never a pass\"* ⑷ **권위는 한 방향(CAD·모션·카메라·텍스트)** — *\"Never flip or move a part to show a face\"* ⑸ **확인 게이트는 4(구성·BOM)·5(단계 순서)·7(카메라 스타일) 셋뿐** ⑹ **허가 없이 웹 검색 금지** `[확인·1차·문서]`.
+- **데이터 모델:** `<project>/model/decision_matrix.json`(옵션·유효 조합·부품 매핑) · `seats`/`anchors`(**베이스가 선언한 고정 장착점** — 애드온을 여러 자리에 «한 세트씩» 놓고 **BOM·다운로드는 자리마다 1세트로 센다**) · `pin`·`from`+`map`(애드온 필드가 베이스 필드를 따라감) · 측정은 **OpenCascade** `[확인·1차·문서]`.
+- **우리에게 값이 있는 이유 `[해석]`:** 우리 납품물에는 **3D 뷰어·사양서·도면**은 있어도 **«납품 후 조립 설명서»와 «BOM·파일 다운로드»가 없다**. 이 도구의 골격 — **결정행렬(옵션) → 좌석/앵커(장착점) → 역순 분해를 뒤집어 조립 단계 → BOM 수량** — 은 **1호 SKU의 사양서·견적 체크 3·5번 표**와 같은 언어다. 게다가 저작 주체가 **코딩 에이전트**라 **1인 체제에서 설명서를 만드는 비용**을 낮춘다 `[설계]`.
+- **냉정 — 지금은 파일럿 후보일 뿐 `[확인·1차·저장소]`:** ⑴ **★6 · 생성 1주 · \"first standalone release\"**(*\"needs hardening … Expect rough edges\"*) ⑵ **입력은 STEP이어야 한다** — 우리 중국 압출·아크릴 공급사가 **STEP을 주는지 `[미확인]`**(지금까지 받은 것은 도면·PDF·샘플) ⑶ Node 24·pnpm·OpenCascade venv = **설치 부담**(G1 승인 뒤) ⑷ 우리 환경 실행 **0회** `[미측정]`.
+- **우리 적용 `[설계]`:** ⑴ **사양서에 «조립 단계 수·단계당 부품 수·BOM 총수량» 3칸**을 먼저 만든다(도구 없이도 쓸 수 있는 산출물) ⑵ 파일럿은 **1호 SKU 1개**로, **에이전트가 만든 단계 순서를 사람이 검수**하는 조건에서만 ⑶ 라이선스 **MIT** 확인 — 다만 **납품물에 코드를 포함하는 결정은 유진 님**(G·F 게이트 불변) `[설계]`.

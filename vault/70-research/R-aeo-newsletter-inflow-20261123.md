@@ -174,6 +174,19 @@ created: 2026-11-23
 - **남은 순서(결정 아님):** ⑴ **1호 샘플 실측** → `[설계]`를 `[실측]`으로 ⑵ **FAQ 6문**을 실제 질문 문장으로(가격·납기 확정 뒤) ⑶ 공개 전 **«변경일»** 한 줄 ⑷ 공개 뒤 **AI 도메인 리퍼러 + «어디서 보고 왔는지» 1문항**.
 - **금지:** 한계치 «초안 있음»을 **«GEO 완료»**로 · 실측 0건 상태의 **치수·공차를 «실측»**으로 · «문의 2배»·«AI 1순위 보장».
 
+## 4.9 «Agentic Readiness»라는 새 측정 문법 — 가중치가 공개됐다: 카탈로그 데이터 40% (2026-12-17 21:00 크롤링)
+
+> **계기:** 44회차 §4.8에서 «우리 GEO 유무 0»을 확인한 뒤, **업계가 무엇을 재는지**를 1차로 확인했다. 대상은 Shopify CRO 대행사 **100xretention**이 12/17 공개한 무료 진단 도구 **`/agentic-check/`** 와 그 사이트의 **`/.well-known/ai-catalog.json`** 실물 `[확인·1차·열람]`.
+
+- **도구가 재는 것 `[확인·1차·도구 자체 규칙]`:** *"See what ChatGPT, Perplexity and Gemini get when they look for your products. We test your agent endpoint, scan up to 750 products and check your structured data and crawler access."* — 점수는 4개 범주 가중합 — **agent endpoint 20% · catalog data quality 40% · structured data 25% · AI crawler access 15%** · 밴드 **0~39 Invisible / 40~74 At risk / 75+ Ready** · 스캔 **약 30초** · 표본 **최대 750 SKU**에서 **alt text·GTIN·PDP 마크업**을 보고 나머지는 추정 `[확인·1차·도구 자체 규칙]`.
+- **스스로 밝힌 한계 — 우리가 그대로 쓸 문장 `[확인·1차·도구]`:** ⑴ *"Does a high score mean I'm eligible for agentic checkout? **No.** The score uses external signals only."* ⑵ *"Is fixing these issues enough to get recommended? … **We don't promise rankings.**"* ⑶ headless 스토어는 **`.myshopify.com` 주소로 검사**(*"your main domain points away from Shopify"*) ⑷ 공식 자격은 **Shopify 어드민 › Sales channels › Agentic** 에서 확인한다고 적는다 `[확인·1차·도구]`.
+- **`/.well-known/ai-catalog.json` 실물 `[확인·1차·파일]`:** `specVersion: 1.0` · `host.identifier: did:web:www.100xretention.com` · `entries` 4건 — ⑴ **MCP server card**(`application/mcp-server-card+json` → `/.well-known/mcp/server-card.json`, *"Read-only MCP server: services, pages as Markdown, blog search, case studies and booking link"*) ⑵ **API catalog**(`application/linkset+json`) ⑶ **agent skill**(`text/markdown` → `/.well-known/agent-skills/<name>/SKILL.md`) ⑷ **`llms.txt`**(`text/plain`). 각 항목에 **`representativeQueries`**(예: *"find a Shopify CRO agency"*)를 붙인다 `[확인·1차·파일]`.
+- **읽는 법 — «가중치»가 곧 업계의 자기 판단이다:** 이 대행사가 가장 무겁게 보는 것은 **카탈로그 데이터 품질(40%)** 이고, 그 다음이 구조화 데이터(25%), 엔드포인트(20%), 크롤러 접근(15%)이다. → **«AI에 잘 보이려면 글을 잘 써야 한다»보다 «상품 데이터가 기계가 읽을 수 있어야 한다»** 쪽에 4할이 걸려 있다 `[확인·1차·도구 자체 규칙]` `[해석]`.
+- **우리 적용 — §4.8 표에 «기계가 읽는 5칸»을 추가한다 `[설계]`:** ⑴ `llms.txt` ⑵ `/.well-known/ai-catalog.json`(또는 동등한 엔드포인트 서술) ⑶ **JSON-LD `Product`**(SKU·재질·치수·마감) ⑷ **AI 크롤러 접근**(robots·봇 차단 여부) ⑸ **Q/A 블록**. 현재 우리 상태는 **5칸 전부 «없음»**(공개 페이지 자체가 0 — §4.8) 이므로 **«GEO 완료» 금지** 유지.
+- **⚠️ 충돌 표시 — 기존 결정을 덮지 않는다:** §6은 `TASK-20261120-007`의 **«`llms.txt` 제외 판단»** 을 유지한다고 적고 있다. 이번 근거는 그 판단을 **뒤집으라는 명령이 아니라 «재검토 후보»** 다 — 업계 도구가 `llms.txt`를 **채점 4항목 중 하나의 하위 항목**으로 넣었다는 사실만 추가하고, **채택 여부는 유진 님 결정**으로 `tasks/inbox`에 올린다 `[확인·1차·파일]` `[설계]`.
+- **가져오지 않을 것:** 이 도구의 점수를 **«AI 노출 지표»** 로 · «75+ = 추천된다» · **«Shopify Agentic 채널»을 우리 채널로**(국내 자사몰 무관) · 가중치를 **«표준»** 으로(제정 주체가 대행사다).
+- **`[미확인]`:** `ai-catalog.json` 스펙(`specVersion 1.0`)의 **제정 주체·공개 스펙 문서** · **Shopify 어드민 «Agentic» 채널의 공식 문서** · 이 도구의 **점수 재현성**(같은 스토어 재검사 이력 0) · 국내 스토어에 대한 적용 여부.
+
 ## 5. 미확인
 
 1. **한국 사업자의 Business Hub claim 가능 여부** — "ChatGPT가 제공되는 위치" 조건의 실제 판정. **가장 먼저 확인할 1건.**
@@ -187,6 +200,10 @@ created: 2026-11-23
 9. **한국 고객 페이지의 인용 가독성 측정 수단**(§4.5-3) — Adobe Citation Readability Score는 **미국 리테일 기준**이고 공개 도구 접근 여부 미확인. → **점수 주장 대신 항목 유무 체크**로만.
 10. **Adobe·Shopify의 AI 트래픽 정의·분모**(§4.6-1·2) — *"clicking on a link"*·*"AI channels"* 의 **포함 범위가 비공개**. **"AI 유입 +91%"는 클릭 기준**이라는 단서 필수.
 11. **GEO 사례의 «문의 2배»**(§4.7) — 분모·기간·전환율·회사명·화면 없는 **술자리 자기서술**. **인용 금지.** **우리 페이지의 실측·한계치·Q/A 유무** → **닫음(12/17 09:00 §4.8): 공개 페이지 0 · 실측 표 0 · 한계치 초안 3 · Q/A 0 · 변경일 0**.
+12. **`ai-catalog.json` 스펙의 제정 주체·공개 문서**(§4.9) — `specVersion 1.0`·`did:web` 표기만 확인. **표준으로 인용 금지.**
+13. **Shopify «Agentic» 세일즈 채널의 공식 문서**(§4.9) — 대행사 도구의 안내 문구에만 등장. **국내 자사몰과 무관** → 채널 존재를 우리 전제로 쓰지 않는다.
+14. **Agentic Readiness 가중치(20/40/25/15)의 근거**(§4.9) — 대행사 자체 규칙. **업계 표준 아님.**
+15. **`llms.txt` 채택 여부**(§6 `TASK-20261120-007` «제외» 판단) — 12/17 새 근거로 **재검토 후보**만 올렸다. **결정 변경은 유진 님.**
 
 ## 6. 파생
 
@@ -197,3 +214,4 @@ created: 2026-11-23
 - [[00-raw-inbox]] §7 다음 덤프 후보 — **세 레터 웹 아카이브 링크**(구독 아님)
 - **§4.5 AI 추천 트래픽** → [[M-b2b-reels]] 「유입」에 **3줄**(Adobe readability 대응 5항목 · 금지 문구 2개 추가 · Bain 0.4% 기대치) (2026-11-29 21:00). **B 티어·패키지 불변**
 - **§4.6 BFCM 결산** → 같은 절에 **인용 체크 6번(AI 채널 분리 집계)** + 금지 문구 2개 · [[M-b2b-reels]] 「성과 리포트」 **8번 필터**와 연결(2026-12-02). **추가 제작 0 · B 티어 불변**
+- **§4.9 Agentic Readiness** → §4.8 표에 **«기계가 읽는 5칸»**(llms.txt·ai-catalog.json·JSON-LD Product·AI 크롤러·Q/A) 추가 · [[M-b2b-reels]] 「유입」 1줄 · `tasks/inbox/TASK-20261122-001.md` §40(재검토 후보) (2026-12-17 21:00)

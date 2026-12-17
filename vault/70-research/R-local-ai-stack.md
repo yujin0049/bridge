@@ -1274,3 +1274,25 @@ created: 2026-11-21
 - **수정 — 파일·MCP·플랫폼:** 유니코드 이스케이프(`\u00e9`)를 파일·편집·명령에 쓰면 문자로 바꾸던 것 · idle compaction off 상태의 복귀에서 긴 대화가 요약으로 바뀌던 것 · `@-mention` 뒤 작은 파일 편집 덮어씀 · VS Code·`forkSession()` 포크가 매우 긴 메시지 뒤 이전 메시지를 잃던 것 · **MCP 서버가 망가진 툴 하나 때문에 모든 툴을 잃던 것** · MCP 로그인이 서버가 말한 scope를 안 묻던 것 · 플러그인 `.mcpb`·`.dxt`에 `args`가 빠지면 서버가 안 뜨던 것 · 닫힌 뚜껑의 MacBook이 짧은 깨어짐마다 같은 긴 요청을 재전송해 사용량을 소진하던 것 · Linux에서 파일 watch 소진으로 개발 서버가 «No space left on device»로 죽던 것.
 - **Codex**: Latest **0.178.0**(12/15) 그대로 · 알파(`0.179.0-alpha.5`·`0.180.0-alpha.2`)는 본문 없음 — 변동 없음 `[확인·1차·공식]`.
 - **우리 적용 `[설계]`:** **«하네스 릴리스 노트는 `regression in 2.1.34x` 줄을 먼저 읽는다»** — 2.1.347 → .348 → .349/.350/.351 = 사흘에 네 버전, 둘째 날도 회귀 수정. **설치·업그레이드 0건(G1)** · 우리 훅·스크립트는 «긴 heredoc + deny 규칙» 함정을 피해 문장을 잘게 쓴다.
+
+## §49 «반나절에 20빌드» — llama.cpp이 모바일 OpenCL과 MLP 융합으로 갔고, Ollama 0.40.23은 **정식**이 되면서 «decision 모델»을 들고 왔다 (2026-12-17 21:0x 확인 · GitHub Releases)
+
+### 49-1. llama.cpp **b13394 → b13414**(12/17 00:02Z~11:39Z · 20빌드) — 오늘의 축은 «Adreno OpenCL»과 «gate/up 융합» `[확인·1차·공식]`
+
+- **새 기능/성능 `[확인·1차·공식]`:** ⑴ **b13400 Adreno 바이너리 커널 라이브러리를 Android ARM64에서도 받는다**(Qualcomm이 `libadreno-opencl-kernels.so` · **Adreno 840·850** 공개 · SHA256 검증 · *\"pp512 is 1.6-2.3x faster with it on the 840\"*) ⑵ **b13412 Gate/Up/Swiglu fusion**(#34973) — MLP 세 연산을 한 커널로 ⑶ **b13407** X2E 전용 기본값을 **Adreno A8X**에도(공유-k dp4a GEMM · dense dp4a prefill) ⑷ **b13408·b13409** SYCL `internal_top_k_rows`·스칼라 transpose ⑸ **b13406** server가 `127.0.0.1` 대신 **localhost**로 URL 출력.
+- **정확성·회귀 수정 `[확인·1차·공식]`:** **b13410** `ggml-cpu`가 **건너뛴 노드를 graph_plan에서 무시** — *\"Since #34579 … every decode token woke the whole threadpool\"*(혼합 임베딩 분기의 DUP·SET_ROWS가 CPU split에 남아 있던 것) · **b13413** Metal 메모리 범위 겹침 판정(`mr.p1 >= cmp.p0` → 반열림 구간) · **b13398** CUDA one-column `MUL_MAT_ID`가 **expert 행을 넘어 저장**하던 경계 · **b13405** OpenCL MoE GEMV 배리어 발산 · **b13411** ggml-alloc **0바이트 블록**을 free list에 넣지 않음 · **b13404·b13401** mtmd 얇은 이미지 realloc · **b13397** fused `group_norm_mul_add` · **b13399** q8_0 FA 부분 쓰기/NaN 타일 · **b13396** Adreno A7x FA.
+- **읽는 법:** 12시간에 **20빌드**(44회차는 하루 8빌드) — 야간 빌드가 **모바일 GPU(Adreno)·Metal·CUDA 경계**로 넓어졌다. 우리 납품 스택은 **핀 고정**이므로 **추종하지 않는다**. 다만 **«decode마다 스레드풀이 깨던» b13410류 회귀**는 **v1.2.0 계열을 쓰는 경우 반드시 포함**할 항목 `[해석]` `[설계]`.
+- **실측 0:** 우리 장비 벤치 **0회**(Arc A770M 수치는 **PR 작성자 값** — 인용 금지 유지) `[미측정]`.
+
+### 49-2. Ollama **v0.40.23 정식 출시**(12/14 20:48Z) — 44회차까지 «rc»였던 항목을 **닫는다** `[확인·1차·공식]`
+
+- **정정:** 40~44회차는 *\"Ollama 0.40.23은 여전히 rc\"* 라고 적었다. GitHub Releases에서 **`v0.40.23`은 프리릴리스가 아닌 정식 릴리스**(2026-12-14 20:48Z)로 확인됐다 → **미확인 항목 종료** `[확인·1차·공식]`.
+- **무엇이 들어왔나 — «decision 모델»과 `--ask`/`--choice` `[확인·1차·공식]`:** ⑴ **Nemotron 3.5 Decision 8B**(NVIDIA 첫 오픈 decision 모델 — 텍스트를 받아 **선택지·yes/no 확률·점수** 반환 · **7.2GB**) ⑵ **clef-2**(Cloudflare · **Qwen4-35B-A3B 기반 멀티모달 decision** — 텍스트·JSON·이미지 → 허용한 답의 확률 · 기본 태그 **35GB** · Apple silicon 지원) ⑶ **d3.1-nano**(2.2B · 텍스트·이미지 다지선다·평점 · **2.6GB**) ⑷ 예: `ollama run d3.1-nano '…' --ask 'Which team should handle this ticket?' --choice billing='…' --format json` ⑸ 그 밖에 **Apple silicon에서 Qwen4·Qwen3.8 Flash Next·Qwen3.6·Qwen3.5 속도 개선** · GGUF 답변이 잘린 경우 **오류로 표시**(완료로 보이던 것) · Nemotron Bolt 툴콜 개선 · SDK 스트림에 **타이밍·토큰 수**.
+- **우리에게 값이 있는 자리 `[설계]`:** 2호 [[M-b2b-signal]]의 **fit/timing/capacity/evidence 점수**와 문의 분류는 지금 **LLM 프롬프트**로 한다. decision 모델은 **같은 입력에 «확률·선택지»를 돌려주는 작은 로컬 판정기**라 ⑴ **판정이 재현 가능**(같은 입력 → 같은 확률) ⑵ **api 비용 0** ⑶ **원문이 기기 밖으로 안 나간다**(B2B 리드 원문 보호) — 세 가지가 우리 제약과 맞는다 `[설계]`.
+- **냉정:** ⑴ **정확도·캘리브레이션 `[미확인]`**(모델 카드 미열람 · 우리 데이터 라벨 0) ⑵ **7.2~35GB** → 맥 메모리·디스크 부담, clef-2는 **35GB**라 사실상 서버급 ⑶ **설치·실행 0회**(G1 승인 뒤) ⑷ decision 모델은 **«고르기»에는 강하고 «쓰기»에는 약하다** — 우리는 **분류·점수에만** 쓰고 **문장 생성은 기존 모델** `[설계]`.
+- **가져오지 않을 것** `[설계]`: «로컬 판정기가 LLM보다 정확하다» · 점수 밴드(A≥80 등)를 **모델 출력으로 대체** · 35GB 모델을 **노트북 기본값**으로.
+
+### 49-3. 나머지 스택은 그대로 · 이번 회차에 확인하지 못한 것 `[확인·1차·공식]`
+
+- **Claude Code 2.1.351**(12/16 23:15Z) 최신 — 44회차와 동일(새 릴리스 없음) · **Codex `rust-v0.179.0-alpha.5.1`**(12/17 02:05Z · 알파 · 정식 **0.178.0** 유지) · **MLX 0.32.5**(11/25) 그대로 · **three r187** · **R3F v10.0.0-beta.1** · **drei v11.0.0-alpha.8** `[확인·1차·공식]`.
+- **ComfyUI 버전 `[미확인]`:** 이번 회차에 GitHub API 응답을 받지 못했다(조회 실패). **추정하지 않는다** → 12/18 09:00 회차 `[미확인]`.

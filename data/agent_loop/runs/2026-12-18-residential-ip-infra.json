@@ -1,0 +1,107 @@
+{
+  "run": "2026-12-18-residential-ip-infra",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-residential-ip-gate-pattern-20261218.md 신설 — free-home-line(Jonnyhlkw/free-home-line · MIT · 1f69c08) 직접 확인 + URnetwork 약관(2026-11-13)·공식 문서 대조: 안 되는 것(§1.a personal use·§2.e 제3자 제공 금지로 프록시·구독 재판매 불가 · 1계정 1출구 · 자원봉사 회선 속도·수명 통제 불가 · solve_cloudflare 자동 우회 불채택 · 원문 내부 충돌 «실명 원칙 ↔ 도메인 이메일 다계정»), 가져올 4패턴(등급마다 쓰임 · fail-closed «배포 거부·이전 판 유지» · 측정 실패는 중단(6초·25MB·직접+Tor·서버≠폰·IPPure 0점 버그) · 성공률 창), 우리 자리 2개(해외 테스트 채널·해외 공개 웹 수집), «0원»의 조건, 미확인·법률 검토"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-18-free-home-line-residential-ip.md 신설(status promoted, promoted_to=R-residential-ip-gate-pattern-20261218)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 수집함 기준일(promoted 29) + 승격처 1건 + 조사 1행 · vault/05-raw/00-raw-inbox.md 기준일·표 1행·§7 1건"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 「해외 테스트 채널 — IP 위생 · fail-closed · 측정 분리」 절 · vault/70-research/R-local-ai-stack.md §50"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md 최신 추가·2.7 «트랙 아님 — 인프라 패턴»·3.3 카운트·지식 시스템 카운트 · STATE.md Latest · HANDOFF.md 세션 1건"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-residential-ip-infra.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-residential-ip-gate-pattern-20261218.md",
+      "sha256": "18ba9c3a6aecfa82e9e73a7382c6d968221bb87b9d2f35ebc89703ab44747e5e"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-free-home-line-residential-ip.md",
+      "sha256": "fb7202273b4458804102f06ff259ce75f0e0f28411af4fe03b2037ec1b5ebebf"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "ce5a675f98cf0352195dc7cfab528862f7c038d14948ffd177b523fe1828ed17"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "14ccee31e7302ec0ea12ebaf0215612877b0a6f7009822e5fede2982c1f47849"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "dfe8644ab94ad81d6cff4b053adffc0629eda790ae35f1e5cef2c305813ffb26"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "d46a1e04bfbc87942a84c126bc88237e77208ffa91b717e3c98cdc4119e5a0d9"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "e4b47a6ccba97a181bf5b480eb213ac84e46c5009a975bd4bd7067886109f908"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "b0cb4b2288857f59e67d4ab922ec2d060c09dc56ccded2de262dc5925cd84c4c"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "01a9410d1a88ed9b17b775e2d1b38afd2dd830d29aefe0da1aaf2619302fdd92"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-residential-ip-gate-pattern-20261218.md",
+    "vault/05-raw/2026-12-18-free-home-line-residential-ip.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-residential-ip-gate-pattern-20261218.md",
+    "vault/05-raw/2026-12-18-free-home-line-residential-ip.md",
+    "vault/70-research/R-local-ai-stack.md"
+  ],
+  "scope_notes": "V3·V5는 이 회차 신규 R·raw 노트 2개 + 보강한 R §50을 쟀다(00-index·BUSINESS_MASTER·STATE·HANDOFF는 기존부터 태그 없는 표 행이 다수라 이전 회차 관례처럼 numbers_paths에서 제외). V5에서 vault/10-modules/M-b2b-reels.md는 제외했다 — 이번에 추가한 「해외 테스트 채널」 절은 금지 문구 0건이지만, 기존 유입 절의 «노출 보장 없음» 같은 **부정문**이 리터럴 목록에 걸려 파일 단위로는 오탐이 난다(기존 확정 문장은 덮어쓰지 않는다). 외부 발송·계정·결제·설치·배포·게시 0건 · 0원.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

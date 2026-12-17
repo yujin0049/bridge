@@ -135,6 +135,13 @@ created: 2026-12-18
 ## 11. 연결
 
 - **모듈:** [[M-b2b-reels]] 「Muse 7단계 실사 UGC — 캐릭터 모도 고정 · 프레임 대조 검수 · 수동→자동」 절 · [[M-agent-loop-graph]](G1·H1·H4)
-- **같은 칸의 다른 경로:** [[R-lowcost-ai-video-pipeline-20261216]](제품·공간·질감 — 프리비즈 → 480p → 업스케일) · [[R-code-motion-pipeline-20261123]](글자·숫자·표 — Remotion/Pillow) · [[R-cinetic-v3-motion-skill-20261217]](연출·수출 검수)
+- **같은 칸의 다른 경로:** [[R-lowcost-ai-video-pipeline-20261216]](제품·공간·질감 — 프리비즈 → 480p → 업스케일) · [[R-code-motion-pipeline-20261123]](글자·숫자·표 — Remotion/Pillow) · [[R-cinetic-v3-motion-skill-20261217]](연출·수출 검수) · [[R-reel-replica-and-instagram-hooks-20261218]](참고 릴스 «분해→복제» 2단 — `rea-video` → `ai-video-replica` · 인스타 후킹 포맷 2종)
 - **원문:** [[2026-12-18-muse-ugc-skills]] (`promoted`)
 - **공식·1차 출처:** `https://github.com/Frio99/muse-ugc-skills` — README.md · README.en.md · `skills/muse-ugc-video/SKILL.md` · `steps/0-setup~7-edit.md` · `templates/prompts.md` · `scripts/*.py` · `skills/photo-reverse-prompt/SKILL.md` · `muse2api-patch/*` · LICENSE · GitHub API(repo) — 2026-12-18 07:4x KST 확인.
+
+## 12. 옆자리 — 참고 릴스 «분해 → 복제» 2단 (`rea-video` · `ai-video-replica`) (2026-12-18 추가)
+
+- **같은 «사람 컷» 칸의 이웃이다** `[확인·1차·저장소]`: 이 노트의 7단계가 **모도 1장 고정 + 프레임 대조 검수(`review_sheet.py`)** 를 정한다면, [[R-reel-replica-and-instagram-hooks-20261218]]의 **`ai-video-replica`**(`hiwise/qm-muse-skill` · MIT · **코드 0줄 절차 115줄**)는 **규격 잠금 · 연속성 표 · 축자 프롬프트 아카이브 · 컷별 3프레임 · 0.10초 음성 끝 · 압축 시뮬레이션**을 더한다. 둘을 합쳐 **«모도 + 프롬프트 아카이브 + 연속성 표» 1벌**로 우리 사람 검수표에 넣는다 `[설계]`.
+- **분해는 `JuneYaooo/rea-video`**(Apache-2.0 · ★19,868 · 포크 2,808 · Python ≥3.10 · ffmpeg · 11종 제작 방식 판정 · `VIDEO.md`)가 맡는다 — 참고 릴스의 **컷·리듬·자막·사운드 구조만** 뜯어 우리 15초 정본에 이식하고 내용은 우리 것으로 바꾼다 `[설계]`. **한국어 리포트는 없다**(`--lang zh|en` 뿐) · 한국어 숏폼 정확도 `[미측정]`.
+- **«Muse 전용» 코드가 아니다** `[확인·1차·저장소]`: qm-muse-skill 본문에 `Muse` 단어 **0건** — 저장소 이름뿐이고 *"任意支持参考图/文生视频的模型或平台均可"* 라고 적는다. 이 노트 §7의 **muse2api(비공식 웹 래핑)** 와는 별개 경로이므로, X 게시물의 «Muse에 설치해 자동 복제»는 **어느 쪽도 자동으로 연결해 주지 않는다**.
+- **금지선은 같다:** 타인 저작물·초상·상표·워터마크 무단 도용 금지 · 가상 컨셉은 «AI 시안» 명시 · AI 생성 표시 라벨 유지 · 성과·보장 문구 금지 · 외부 발송·자동 DM = H1 `[설계]`.

@@ -1,0 +1,100 @@
+{
+  "run": "2026-12-18-reel-replica-hooks",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-reel-replica-and-instagram-hooks-20261218.md 신설 — 참고 릴스 «분해→복제» 2단 + 인스타 후킹 포맷 2종. 직접 확인: JuneYaooo/rea-video(Apache-2.0 · GitHub API · main 트리 952파일 ≈ 80.9 MB · raw 문서 16개 · shallow clone HTTP 413) · hiwise/qm-muse-skill(MIT · 커밋 1개 3544c4f · 8파일 479줄 직접 클론 열람) · X @lwssfxhj x read · 인스타 @reels.go.hard·@eomneun.zip 브라우저 열람. 정정: «Muse 전자동 백만 대박»은 게시자 수사 — Muse 전용 코드 0건·벤더 비종속·ai-video-replica 코드 0줄 절차 115줄. 윤리 경계 8줄(타인 저작물·초상·상표·워터마크 금지 · 가상 컨셉 «AI 시안» 명시 · AI 표시 · 자동 DM=H1) · 미확인·다음 확인"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-18-reel-replica-and-hooks.md 신설(status promoted, promoted_to=R-reel-replica-and-instagram-hooks-20261218)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 「참고 릴스 «분해 → 복제» 2단 + 인스타 후킹 포맷 2종」 절 신설 + 연결 1줄 · vault/70-research/R-muse-ugc-7step-pipeline-20261218.md §12 연결 신설 — B-0~B-3 단가·규격 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 조사 1행 + M-b2b-reels 요약 1줄 + 수집함 기준일(promoted 32) · vault/05-raw/00-raw-inbox.md 기준일·§6 1행·§7"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md 최신 추가·노트 116개·§1.2 1줄·§3.3 카운트·§3.4 1줄·부록 C · STATE.md · HANDOFF.md"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-reel-replica-hooks.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-reel-replica-and-instagram-hooks-20261218.md",
+      "sha256": "31d3cd4adfa244d40779377a45e39d45403877a80dd89116329a0c411d67cb35"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-reel-replica-and-hooks.md",
+      "sha256": "e056efc3141efe2b5c704f708803e8be51035d10ef6bab310f6c4c44b7663793"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "4bfce48751475ee9cbe04c4ca771dd55d7808565b3073ce4e77ceb871b892960"
+    },
+    {
+      "path": "vault/70-research/R-muse-ugc-7step-pipeline-20261218.md",
+      "sha256": "cbcb7a5196e1cd88384b7e8d474ccf51003b01f384c770ffab4ad73a8942cc43"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "687af38531308fb89e245378ed9bc43647aeebbca5b06a9434ab4a17c846ef08"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "aeca221f658bafc48486333d5808fe457d27029b6a846e86562ebcb9fbc5d98a"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "e5cff9917f0dd906874fa71fc8abba8b829ec064baa12f872f1e3800600171da"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-reel-replica-and-instagram-hooks-20261218.md",
+    "vault/05-raw/2026-12-18-reel-replica-and-hooks.md",
+    "vault/70-research/R-muse-ugc-7step-pipeline-20261218.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-reel-replica-and-instagram-hooks-20261218.md",
+    "vault/05-raw/2026-12-18-reel-replica-and-hooks.md",
+    "vault/70-research/R-muse-ugc-7step-pipeline-20261218.md"
+  ],
+  "scope_notes": "V3·V5는 신규 R·raw 노트와 이번에 수정한 R-muse 노트만 쟀다(00-index·BUSINESS_MASTER·M-b2b-reels·00-raw-inbox는 기존부터 태그 없는 표 행이 다수라 이전 회차 관례처럼 numbers_paths에서 제외). 설치·계정·결제·게시·외부 발송 0건 · 0원. rea-video는 shallow clone HTTP 413으로 GitHub API·raw 문서 열람만, qm-muse-skill은 클론해 8파일 전부 열람 · 영상 생성 0회 [미측정].",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

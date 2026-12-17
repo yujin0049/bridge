@@ -1,0 +1,110 @@
+{
+  "run": "2026-12-18-zero-capital-gtm",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-zero-capital-gtm-8patterns-20261218.md 신설 — X @short_usd 8장 직접 열람(anduril·bambu lab x1·flipper zero·snapmaker u1·pebble·playdate·coolest cooler·apple i) · 먼저 안 되는 것(킥스타터 한국 크리에이터 불가 25개국·물건·오디언스 0·숫자는 남의 실적) · 와디즈 대안(개인 가능·12%+3%+99,000원·목표 미달 0·선정산 최대 80%·오픈예정 7~25일) · 4동작 · 우리 환경 필터 표 · 변형 6개(A~F) · 받아도 되는 돈/안 되는 돈 · 인용 금지 목록 · 미확인"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-18-x-short-usd-hardware-gtm.md 신설(status promoted, promoted_to=R-zero-capital-gtm-8patterns-20261218) — 이미지 8장 원문 문장 + 제도 확인 2건"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 새 절 「무자본 GTM — 한 곳·한 날·결과 먼저」 + 연결 1줄 (B-0~B-3 단가·편수·납기 불변)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-gov-modular-furniture.md 새 절 「무자본 선발주 — 발주서가 자재값을 앞선다」(계약 전 자재 선구매 금지·비율은 협상 값·와디즈 선정산)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 조사 표 1행 + 수집함 기준일(promoted 28) · vault/05-raw/00-raw-inbox.md 기준일·§6 표 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md 최신 추가·지식 시스템 카운트(108/103)·§3.3·updated·부록 C 1행 · STATE.md Latest · HANDOFF.md 세션 1건"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-zero-capital-gtm.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-zero-capital-gtm-8patterns-20261218.md",
+      "sha256": "a61a16e72e7dcb833bef900dd4c66b6745107724b66461ed844afdc06e952336"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-x-short-usd-hardware-gtm.md",
+      "sha256": "15ea5a3d565c2c65ed0a599bf8dff15d5b2377c30591076764a754deab3a482b"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "4be4cf1f376307759364dca49a0a6e3676625b58ecd321cb49f45e3ef5f9e643"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "eb8beb3802d95991674be3d19bcc88bdc93f12e1aba5c02968901fe9b1ce2507"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "7cd1892ae75494d8def349c7e4a3a0d62c371eed6401f7d6c19ba4219a3e150c"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "1665ab25e842d1b0b9f7bf383ad845c6e386ba93dcfbee3190f505c8a4bd017c"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "a17a4fbf6d0514c3591c20285fa678628022ba55061cc30c730db14d35d01c8e"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "3357d5b3ccd52a9ea65049f34c1317a920d7eb4ea86275512ce478f93dbf21c0"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "c8684f6c3ec4f008381d8c54983b631214b9cca8aaec08fd13ca533fb1af75d6"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-zero-capital-gtm-8patterns-20261218.md",
+    "vault/05-raw/2026-12-18-x-short-usd-hardware-gtm.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-zero-capital-gtm-8patterns-20261218.md",
+    "vault/05-raw/2026-12-18-x-short-usd-hardware-gtm.md"
+  ],
+  "scope_notes": "V3·V5는 이 회차 신규 R 노트·raw 노트 2개만 쟀다(00-index·BUSINESS_MASTER·STATE·HANDOFF는 기존부터 태그 없는 표 행이 다수라 이전 회차 관례처럼 numbers_paths에서 제외). 외부 발송·계정·결제·발주·설치·게시 0건 · 0원.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

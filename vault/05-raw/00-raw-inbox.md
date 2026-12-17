@@ -9,7 +9,7 @@ created: 2026-11-21
 
 > **던지는 즉시 여기 쌓는다. 판단은 여기서 하지 않는다.** 승격(위키화)은 매일 **09:00 / 21:00** `🕷️ 사업 실전 정보 자동 크롤링` 회차가 이 폴더를 읽고 한다.
 > 점검: `python3 scripts/vault_index.py --strict` → **exit 0 · 깨진 링크 0 · 고아 0**
-> (2026-12-17 21:00 기준: `promoted` 27 · `held` 2 · `raw` 0 · `discarded` 0 — 2026-12-17 21:00(45회차): **변동 없음 — 판정 0건**. 직전 2026-12-17 11:55(크롤링 회차 아님 · 유진 님 지시) 신규 1건([[2026-12-17-humanoit-tiktok]] → [[R-humanoit-3d-character-tiktok-20261217]] 신설) · 직전 기준 2026-12-17 08:20: promoted 26 · 2026-12-17 09:00(44회차): 변동 없음 — 판정 0건.)
+> (2026-12-18 07:0x 기준: `promoted` 28 · `held` 2 · `raw` 0 · `discarded` 0 — 2026-12-18 07:0x(크롤링 회차 아님 · 유진 님 지시 «이런식으로 사업 ㄱ») 신규 1건([[2026-12-18-x-short-usd-hardware-gtm]] → [[R-zero-capital-gtm-8patterns-20261218]] 신설) · 직전 2026-12-17 21:00(45회차): **변동 없음 — 판정 0건** · 2026-12-17 11:55 신규 1건([[2026-12-17-humanoit-tiktok]]).)
 
 ## 1. 왜 2단인가
 
@@ -112,6 +112,7 @@ tags: [raw, umx-lab]
 | 2026-12-16 | [[2026-12-16-rachidsettas-geo-b2b]] — ChatGPT·Gemini 추천으로 수출 문의 2배(중국 정밀부품 공장 사례 · 유진 님 공유) | 유진 님 공유(2026-12-16) `https://x.com/rachidsettas/status/2132875834524606499` (@RachidSettas · 2026-12-16 01:30 KST · 게시물·댓글 9건 열람) | geo-b2b-ai-recommendation | `promoted` | **[[R-geo-b2b-ai-recommendation-20261216]] 신설** + [[M-b2b-reels]] · [[R-aeo-newsletter-inflow-20261123]] §4.7 |
 | 2026-12-17 | [[2026-12-17-cinetic-v3]] — Cinetic v3 «코딩 에이전트용 모션 디자인 스킬» B2B 릴스 파이프라인 반영 요청(저장소 직접 열람) | 유진 님 지시(2026-12-17 08:11) `https://github.com/Leonxlnx/cinetic` (v3.0.0 = `ba59853` · 2026-12-17 00:27 KST 릴리스) | cinetic-v3 | `promoted` | **[[R-cinetic-v3-motion-skill-20261217]] 신설** + [[M-b2b-reels]] · [[R-code-motion-pipeline-20261123]] · [[R-lowcost-ai-video-pipeline-20261216]] |
 | 2026-12-17 | [[2026-12-17-humanoit-tiktok]] — Humanoit «오픈소스 3D 캐릭터 에디터» × 틱톡 온라인(손 춤·반지·네일·Hugging Face·Interastra 지시) | 유진 님 지시(2026-12-17) `https://x.com/azakhary/status/2133222828396724334` · `https://github.com/azakhary/humanoit` (`8930d80`) | humanoit | `promoted` | **[[R-humanoit-3d-character-tiktok-20261217]] 신설** + [[M-b2b-reels]] · [[M-opaline-editorial-commerce]] · [[M-3d-minitool]] |
+| 2026-12-18 | [[2026-12-18-x-short-usd-hardware-gtm]] — `@short_usd` «10 genius hardware go-to-market campaigns»(8장 열람) → «이런식으로 사업 ㄱ» | 유진 님 지시(2026-12-18 07:04) `https://x.com/short_usd/status/2133381671881752742` · Kickstarter 공식 자격·블로그 · 와디즈 도움말·메이커센터 | zero-capital-gtm | `promoted` | **[[R-zero-capital-gtm-8patterns-20261218]] 신설** + [[M-b2b-reels]] · [[M-gov-modular-furniture]] |
 
 ## 7. 다음 덤프 후보 (아직 `05-raw/`에 안 넣은 것)
 

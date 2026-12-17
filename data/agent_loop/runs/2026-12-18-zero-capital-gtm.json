@@ -50,7 +50,7 @@
   "artifacts": [
     {
       "path": "vault/70-research/R-zero-capital-gtm-8patterns-20261218.md",
-      "sha256": "a61a16e72e7dcb833bef900dd4c66b6745107724b66461ed844afdc06e952336"
+      "sha256": "87a9eb7e07d3268c8872231db8886bea51fdb8ed8b342b0e84a97bab579c6c8d"
     },
     {
       "path": "vault/05-raw/2026-12-18-x-short-usd-hardware-gtm.md",

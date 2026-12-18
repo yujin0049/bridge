@@ -31,6 +31,10 @@
     {
       "type": "file_write",
       "detail": "projects/atelier-sourcing/ 신설 — 로컬 봇(버드/Orca/Claude Code) 발행 팩: README·rules·public-package·facts·fear-hooks·reels-sns-20·publish-queue.csv(30행)·blog-20/(20편). 공개분만(협상 문구 C01~C10·공장 직링크·매입 원가표·내부 링크·개인 신상 제외) · 게시는 사람 승인(H1)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-ai-governance-gateway-20261123.md §4.7 「중앙 시크릿 금고 — 키를 앱마다 뿌리지 않는다」 신설 + SECURITY.md 「Central secret vault」 + 00-index 조사 1줄 · STATE/HANDOFF — 패턴 5요소·Azure Key Vault 공식 확인·우리 적용 4줄·금지 6개, 실제 키·엔드포인트 0건"
     }
   ],
   "commands": [
@@ -62,7 +66,7 @@
     },
     {
       "path": "vault/00-index.md",
-      "sha256": "abda2e5ed1985c74cee92da1e80921ef38ccc251120bf96225ec3bde14951bdf"
+      "sha256": "c20ae849bdd25d2a9bf79aed8cd2071d1a4ba3962e3142f171abf80dd9a75c3a"
     },
     {
       "path": "vault/05-raw/00-raw-inbox.md",
@@ -74,11 +78,11 @@
     },
     {
       "path": "STATE.md",
-      "sha256": "03e184a2e1e7c7d7308e92242c47ab3dd127df02bff514cff3149b135a113689"
+      "sha256": "76a6a2fed1891311be7d3b0ec0786886210abfb8c6d1f456a404cd413dad8a9a"
     },
     {
       "path": "HANDOFF.md",
-      "sha256": "7d4df345ebd3bb644681c0e9d194dcd91237c63a2f7dd8c7a8ea6bae8e4f3128"
+      "sha256": "28baf3e0825b35db093ca9a81876a45525cb5a685990ea206348ee65e605ad20"
     },
     {
       "path": "projects/atelier-sourcing/README.md",
@@ -187,6 +191,14 @@
     {
       "path": "projects/atelier-sourcing/rules.md",
       "sha256": "3d5ea01e4c15b256c0a58059847092f35912af6234e9dcef0dd6b9a3ccd7ff37"
+    },
+    {
+      "path": "vault/70-research/R-ai-governance-gateway-20261123.md",
+      "sha256": "bc84a689f20fbc9afbebee453b4c6a81125909167f30ad80e8a7e2172fbc653a"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "e12362654ab8bc1526c5cd68542ed22c602bd6c0a96f544523bcff873d8daaaa"
     }
   ],
   "numbers_paths": [

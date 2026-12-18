@@ -27,6 +27,16 @@ The GitHub `repo` scope is coarse: full read-write on every repo the user can to
 
 Quarterly: review and rotate all connected tokens. Log the date in STATE.md. Tokens persist until manually revoked, so a breach of one platform exposes standing access to everything else.
 
+## Central secret vault (2026-12-18)
+
+**Agents do not hold values; they hold names.** Multi-agent apps read their keys from **one** central store (Azure Key Vault, or an OS keychain / password-manager CLI locally) instead of carrying copies per app. The repo holds **variable names only** — never values.
+
+- Read access is **identity-based and least-privilege**; prefer a **separate credential per agent** so one leak is not a full leak.
+- **Rotation first:** a leak is handled by rotating in **one place** — rehearse that procedure once, or `revoke` is only a sentence.
+- **Fail closed:** if the store cannot be read, stop — never fall back to a default or a stale value.
+- **Never** put keys in prompts, chat, screenshots, logs, URLs, or `/.env` committed files. Session cookies are credentials too.
+- Design note and limits: `vault/70-research/R-ai-governance-gateway-20261123.md` §4.7.
+
 ## Data residency
 
 Connected data can flow into prompts, caches, summaries, and training-adjacent artifacts, sometimes via downstream subprocessors. Mitigations: keep this repo private, put no secrets or personal data in repo files, only references to a vault, prefer connectors with documented retention policies, and audit what each platform has indexed.

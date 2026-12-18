@@ -31,7 +31,8 @@ status: draft
 - **CTA 링크는 글당 1개**: `https://yujin0049.github.io/atelier-sourcing/`
 - **익명 톤**: 실명·재직 기관·학교·연락처·계좌를 쓰지 않는다.
 - **숫자**: `facts.md`에 있는 값만, 기준일과 함께. 환율은 `1위안 = 199.62원`(2026-12-18 11:23 하나은행) — 발행일 환율이 다르면 다시 계산하거나 «예시» 표기.
-- **사진 2~3장**(검색 화면·상세 스펙·포장/검수) · 글 끝에 **다음 편 예고 한 줄**.
+- **사진 2~3장**(검색 화면·상세 사양·포장/검수) · 글 끝에 **다음 편 예고 한 줄**.
+- **블로그 톤 = X식 훅**(2026-12-18 유진 님 «x식으로 올려»): 첫 1~2줄은 단정·숫자로 꽂는 훅, 본문은 1~2줄마다 줄바꿈한 짧은 구어체(반말), 어려운 용어·한자어는 빼고 숫자 비교만. 중국어는 복붙 한 줄만.
 
 ## 3. 이 폴더에 없는 것 (의도적으로)
 
@@ -64,4 +65,4 @@ python3 -c "import csv;print(sum(1 for _ in csv.DictReader(open('projects/atelie
 - 원고 원본: 워크스페이스 `downloads/naver_blog_sourcing_20posts.md` · `downloads/sourcing_sns_hooks_and_china_prompts.md`(§0~②, §④, §⑤) · `downloads/sourcing_share_master_package_20261218.md`
 - 반영 결정·근거: `vault/70-research/R-fear-scarcity-offer-ladder-20261218.md`
 - 사이트 소스: `projects/yujin0049.github.io/atelier-sourcing/index.html` (별도 레포)
-- 이 팩은 **원고를 고치지 않고 옮겼다**. 문구를 바꾸려면 원본을 먼저 고치고 여기로 다시 옮긴다.
+- 이 팩은 `downloads/naver_blog_sourcing_20posts.md`의 **현재 본문(X식 훅 버전)**을 그대로 옮긴다. 문구를 바꾸려면 원본을 먼저 고치고 여기로 다시 옮긴다(2026-12-18 2차 리라이트 반영).

@@ -1303,3 +1303,29 @@ created: 2026-11-21
 - **우리 스택으로 가져올 것 `[설계]`:** ⑴ **측정 실패는 중단** — 못 잰 점수로 후보를 자르지 않는다(원문: 판정 타임아웃 **6초** · 속도 판정 **25MB**) ⑵ **fail-closed + 이전 판 유지** — 계정·결제 경로가 비면 빈 길로 새지 않고 멈춘다 ⑶ **성공률 창으로 재시작** — «느리지만 가끔 성공»을 연속 실패 카운터가 놓친다.
 - **참고 구조 `[확인·1차·코드]`:** VLESS-over-WS 중계(Node + `ws`) · `CONFIG_URL` **5분** 갱신 · 헤지 다이얼·웜 풀·자가 재시작 · 거절은 실패로 안 센다.
 - **정본 [[R-residential-ip-gate-pattern-20261218]]** · 레포 코드 실행 **0회** `[미측정]` · 설치·계정·결제 0건 · **0원**.
+
+## §51 «반나절에 또 6빌드» — llama.cpp은 MoE 캐시를 스스로 고르고, Ollama는 «브라우저 에이전트»를 rc로, Claude Code는 `/code-review --stack` (2026-12-18 09:0x 확인 · GitHub Releases)
+
+### 51-1. llama.cpp **b13414 → b13435**(12/17 12:11Z~19:03Z · 6빌드) `[확인·1차·공식]`
+
+- **태그 6개:** b13415 · b13417 · b13418 · b13432 · b13433 · b13435 (중간 번호는 릴리스 없음) `[확인·1차·공식]`.
+- **b13435 `--moe-cache-fit`**(#34318): *"pick the MoE cache arguments"* — **주지 않은 인자만** 자동 설정(expert CPU 유지 수·`--moe-cache-mib`·`--moe-cache-cpu-share`·`--load-mode`·threads·ubatch) · **`--fit`이 쓰는 no-alloc 로드의 메모리 사용량을 읽어** 빈 장치 메모리로 결정 `[확인·1차·공식]`. → 45회차 §49-1의 *"MoE 캐시 스크래치 재사용"* 다음 단계 = **«캐시 크기를 사람이 고르지 않는다»**.
+- **b13415** quantize: **degrade-one delta-KL 자동 타입 배분**(#33794) · `--keep-bpw-state` · 텐서 처리 병렬화 `[확인·1차·공식]`. **b13433** Aion Instruct 지원(#34205 · Metal fusion 기준선) · **b13418** RDNA3 J=32 MMQ 레지스터 스필 회피(#31751) · **b13417** CUDA 버연속 입력 argmax·cross entropy(#34591 · CPU·WebGPU `_supports_op`) · **b13432** CUDA·ggml 컴파일러 경고 정리(#34896) `[확인·1차·공식]`.
+- **우리 적용 `[설계]`:** 여전히 **핀 고정·추종 없음**. «v1.2.0+이면 b13410 포함» 유지 · MoE 모델을 노트북에서 돌릴 때는 `--moe-cache-fit`을 **실측 없이 켜지 않는다**(우리 장비 측정 0회 `[미측정]`).
+
+### 51-2. Ollama **v0.40.24-rc0**(12/17 22:05Z · 프리릴리스) — **MolmoWeb2 «스크린샷으로 웹을 조작하는 브라우저 에이전트»** `[확인·1차·공식]`
+
+- **새 모델:** Ai2 **molmoweb2**(2B·4B·9B·27B — *"complete tasks on websites by reading screenshots"* · **Ai2의 Chrome 확장**으로 구동) · `ollama pull molmoweb2:9b` `[확인·1차·공식]`.
+- **변경:** **clef-2가 Windows·Linux에서도**(#20602) · `ollama launch pi`(Pi 플러그인 경유 · #19798) · **OpenAI 호환 API 툴 호출 안정화**(#20564·#20587) · Qwen이 툴 요청 없이 잘못된 툴콜을 반환해도 오류 안 냄(#20597) · **Apple silicon에서 Qwen4를 draft 모델과 로드하던 크래시 수정**(#20592) · macOS 메모리 추적 개선 `[확인·1차·공식]`.
+- **냉정 `[설계]`:** **«브라우저 에이전트»** 는 *"브라우징 자동화"* 다 — 우리는 **계정 로그인·외부 발송 자동화 금지(H1)** · Chrome 확장 필요·품질 `[미확인]` · **rc는 설치 안 함(G1)** `[설계]`.
+- **정식 최신은 0.40.23 그대로**(12/14) `[확인·1차·공식]`.
+
+### 51-3. Claude Code **2.1.352**(12/17 18:35Z) · Codex **0.179.0**(12/17 22:51Z) · ComfyUI **0.49.0** · three.js main 5커밋 `[확인·1차·공식]`
+
+- **Claude Code 2.1.352 — 새 기능:** **`/code-review --stack`**(브랜치와 그 위 스택까지 한 번에 · `--comment`면 각 브랜치 PR에 코멘트) · **MCP 툴 «한 파라미터»만에 deny/ask 규과**(`mcp__github__create_pull_request(repo:acme*)`) · `pluginRedirects`(조직이 검증된 마켓플레이스 플러그인으로 이동) · `/diff` 탭(세션의 저장소별) · `sandbox.network.allowLocalPorts`(macOS) · **Google Cloud의 Claude에서 `/fast`** · `OTEL_LOG_TOOL_NAMES`(MCP·스킬·플러그인 이름만 로그) · Rust 프로젝트에서 `/claude-api`가 Rust SDK 권장 · `CLAUDE_CONFIG_DIR`가 `~`로 시작할 때 경고 `[확인·1차·공식]`.
+- **2.1.352 — «또 전 버전 회귀 수정»:** 2.1.349 회귀(Claude in Chrome가 `/compact` 뒤 다른 사이트 요청 시 입력 중 페이지를 더 자주 교체 · 홈 아래 git 저장소에서 매번 질문) · 2.1.348 회귀(`CLAUDE_CODE_SHELL` 래퍼 때 `builtin: not found`) · 2.1.333 회귀(`X=1; ls` 같은 변수 설정이 반복 권한 질문) · **headless·SDK·클라우드 세션이 재개 때 앞 대화를 잃던 것** · **`/clear` 직후 보낸 메시지 유실** · **Esc로 거절 메시지 뒤 같은 일을 두 번 하던 것** · 워크플로 에이전트가 사용량 리셋 뒤 처음부터 다시 · `claude -p` 결과가 답의 마지막 부분만 남던 것 `[확인·1차·공식]`.
+- **Codex 0.179.0 — 새 기능:** `Ctrl+X` 뒤 `o`로 사이드바 둘 다 숨김 · **Vim 모션으로 트랜스크립트 복사·Enter로 링크 열기** · Cloud 작업 핀 · TUI 사이드바에서 파일 열기·파인더/파일관리자에서 보기(macOS·Linux) · 묶인 트랜스크립트 명령 펼치기 · `/mcp login` 서버 이름 자동완성 `[확인·1차·공식]`.
+- **Codex 0.179.0 — «샌드박스·승인»:** **샌드박스 제한 없이 샌드박스 명령을 재시도할 때 별도 승인 요구** · **심링크로 디렉토리 접근 시 읽기 전용 샌드박스 유지** · **HTTP 시작 실패 뒤 다음 턴에서 MCP 툴 복원** · WSL에서 PNG만 있는 클립보드 이미지 붙여넣기 · Cloud 재연결 뒤 중복·불완전 답변 방지. 알파 `0.180.0-alpha.3`(12/17 21:39Z) `[확인·1차·공식]`.
+- **ComfyUI 0.49.0(12/15 01:20Z) — 45회차 `[미확인]` 닫음:** ACE Music V1 Flash · **Seemless Tiling**(Flux·Ideogram·Krea·MOSS·Qwen Image·Z image·Minimax Image) · **Spark attention 20·16 시리즈 GPU까지**(*"Model Sparse Attention"* 노드) `[확인·1차·공식]`. **MLX 0.32.5 변동 없음**.
+- **three.js main(12/17 14:0x~14:4xZ 5커밋):** #36027 ShadowNode `context.shadowFilter` · #36026 ImpostorAtlas `impostorBlendNode`·메시렛 LOD 전환 · #36025 VolumetricLightingModel «불투명 볼륨에서 광선 정지» · **#36035 MeshPhysicalMaterial `reflectivity` 리팩터** · #36011 WebGLUniforms float uniform 캐시 박싱 제거 `[확인·1차·저장소]`. **태그 r187 · R3F v10.0.0-beta.1 · drei v11.0.0-alpha.8 그대로** → **납품본 핀 three r187 + R3F 9 유지**. `reflectivity`는 유리·아크릴 물리 재질의 톤에 닿는 자리라 **r188 승격 뒤에만** 본다 `[설계]`.
+- **하네스에 주는 한 줄 `[설계]`:** Claude Code 2.1.352의 **MCP 툴 «한 파라미터» deny/ask** 는 우리 H1(외부 발송·결제)을 **도구 이름이 아니라 인자 단위로** 막을 수 있는 자리다 — 설정 검토만(설치·적용 0건 · G1).

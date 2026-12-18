@@ -1,0 +1,117 @@
+{
+  "run": "2026-12-18-crawl-46",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.60(5항) + 견적 체크 43번 — LME 12/17 공식 정산 현물 2,872.50(−52.50·−1.79%) · 3M 2,706.00(+15.50) → 백워데이션 166.50(−68.00) · 유럽 P1020 duty unpaid $100~130/t(−56.2%) · duty paid $240~260(−31.5%) · European Aluminium 12/17 LME CEO 서한 · 12/15 발효 조치 · «cash-3M flat 상한» · 夜盘 沪铝 +1.92% · SMM A00 19,890(+50) · 12/18 중국 현물·加工費 [미확인] · 스프레드 3층"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.43 + M-b2b-reels 성과 필터 33번 — Brolik 12/17 max volume($81 CPA·$428 AOV·5.95 ROAS) ↔ max value($237 CPA·$767 AOV·3.24 ROAS) → 상품가 하한 필터($100 → ROAS 11.8) · @itsTeko0 12/14 랜딩 5점 검사(390px·저속 4G) · EcommifyHub Shopify 4.1x(전년 동월) · 무료배송 문턱 1센트 아래"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai §51 · M-agent-loop §46 · R-3d §4.33 — llama.cpp b13414→b13435(6빌드·--moe-cache-fit) · Ollama 0.40.24-rc0(MolmoWeb2·clef-2 Win/Linux) · Claude Code 2.1.352(/code-review --stack·MCP 툴 한 파라미터 deny/ask·회귀 수정) · Codex 0.179.0(샌드박스 재시도 승인·심링크·MCP 툴 복원) · ComfyUI 0.49.0 · three main 5커밋(reflectivity)"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-23(@marc_oschoi 새 글 없음) · M-gov ㊳ + 조달·공차 1절(FLOS Nocturne·Maap·Seki-Han · Artemide Sylt · Mooielight) · 00-index 46회차 절 + 수집함 기준일 · 05-raw 기준일 · TASK §41 · STATE · HANDOFF · BUSINESS_MASTER"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-crawl-46.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "3818ec42995b6b98de60e44b9114695455fe5342f3ef62712f30201429f21413"
+    },
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "020fb77c0119d5bb7d7c17e114ea0106a1b845d9efcab7d48b4ea5d9bc53aefb"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "fa700592fa0083bafba184358c69e3de596bbd59c660d876f6394af4e66f2c7e"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "469ebf021a9b9e28cd72f3702c07a3d2c6c511dff80feab4a171b04f88af9a24"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "e27c0e2758b337575b2d296a53e8b086f90f38404cf5e4330eb04759aaed4c46"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "2a1101753a1db6ce51cdc0d2c8eb486751c4da4e4606b4df0d5f2cba2f278418"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "b3b5fbf62226a608dc8fb9b95ef86514683fdd9aeb670bc76f090e205dec224e"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "86f8eb313adf4613cbf0c6ccb6bf08f7779aad7563c2b278caa1956064831118"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "c263f989e8cc449a846f1a119afcc4e3394adcd88c93a766044de9e7807840d7"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "d8a0a9389a1f60229b2a32dd36365ad972d1ec8efea19d3ad872f18f0e34c708"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "4b828a0c897cc6593569af6e7104e77b9f8dfc54cf28f3f76a3e2e2cd091ac6a"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "85cff670cd5b6627604dd6fb652e4de47dbc8d861cb8874c8094afad79c15f88"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "026e97ec0a34160f88136a8e09f0d92901fef52c62461583ef997a7e5092f3c8"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "38811bb913ddbabbe870d402bc7c76665309bdd82276b57f3cf1eaddb0404fef"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "46회차는 신규 노트 0(기존 노트 § 보강만). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — git diff 추가 줄 기준 수치+단위 있는 줄 48개 중 태그 없는 새 문장 0줄(수정 5줄: STATE 요약·TASK 하지 않는 것·00-index 성격·다음 회차·M-b2b-reels 금지 / 기존 줄 2건은 45→46회차 숫자만 교체). 전체 파일로 켜면 11~12월 기존 문장이 대량으로 잡히고 V5의 금지어도 «금지·인용 문맥» 오탐이 있어(45회차 scope_notes와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/18 중국 현물·加工費와 LME 12/18 재고는 이 시각(09:0x KST) 이전 미게시 — [미확인] 표기, 추정 없음.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

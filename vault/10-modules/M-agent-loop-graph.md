@@ -740,3 +740,15 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Ollama v0.40.23 정식(12/14)** `[확인·1차·공식]` — 44회차까지의 «rc» 표기를 **닫는다**. 핵심은 속도가 아니라 **decision 모델 + `--ask`/`--choice`**: 같은 입력에 **선택지·확률·점수**를 돌려준다(Nemotron 3.5 Decision 8B 7.2GB · clef-2 35GB · d3.1-nano 2.6GB) → **판정이 재현되고, api 비용 0, 원문이 기기 밖으로 안 나간다** `[확인·1차·공식]`.
 - **하네스 설계에 주는 한 줄 `[설계]`:** H1(외부 발송은 사람) · V0~V5(검증 없는 «했다» 금지)와 같은 자리에 **«판정은 작은 로컬 분류기, 생성은 큰 모델»** 을 놓는다 — 점수·라벨은 **확률로 남기고**, 문장은 사람이 승인한 뒤에만 나간다. 정확도·캘리브레이션은 `[미확인]`이라 **자동 차단·자동 승격에는 쓰지 않는다**.
 - **변동 없음** `[확인·1차·공식]`: Claude Code **2.1.351** · Codex 정식 **0.178.0**(알파 0.179.0-alpha.5.1) · MLX **0.32.5**. **ComfyUI `[미확인]`**.
+
+## §46 «하네스가 도구 인자를 막는다» — Claude Code 2.1.352 · Codex 0.179.0 · Ollama 0.40.24-rc0 · llama.cpp b13435 (2026-12-18 09:0x · 46회차)
+
+> 근거: [[R-local-ai-stack]] **§51** · GitHub Releases(2026-12-18 09:0x 확인) `[확인·1차·공식]`.
+
+- **Claude Code 2.1.352(12/17 18:35Z)** `[확인·1차·공식]`: **`/code-review --stack`**(브랜치와 그 위 스택까지 · `--comment`은 각 브랜치 PR에) · **MCP 툴 «한 파라미터»만에 deny/ask 규칙** — 예 `mcp__github__create_pull_request(repo:acme*)` · `pluginRedirects` · `/diff` 저장소 탭 · `sandbox.network.allowLocalPorts` · Google Cloud `/fast` · `OTEL_LOG_TOOL_NAMES`(툴 인자 없이 이름만) · Rust용 `/claude-api` · **또 전 버전 회귀 수정**(2.1.349·2.1.348·2.1.333) — headless·SDK 재개 대화 유실 · `/clear` 직후 메시지 유실 · Esc 거절 뒤 두 번 실행 · 워크플로 재시작 · `claude -p` 결과 잘림.
+- **Codex 0.179.0(12/17 22:51Z)** `[확인·1차·공식]`: **샌드박스 제한 없이 재시도할 때 별도 승인 요구** · **심링크 경유 시 읽기 전용 샌드박스 유지** · **HTTP 시작 실패 뒤 다음 턴에 MCP 툴 복원** · Vim 모션 복사 · TUI에서 파일 열기/보기(macOS·Linux) · Cloud 작업 핀. 알파 `0.180.0-alpha.3`.
+- **Ollama v0.40.24-rc0(12/17 22:05Z)** `[확인·1차·공식]`: **MolmoWeb2**(Ai2 · 2B/4B/9B/27B · 스크린샷을 읽어 웹을 조작하는 브라우저 에이전트 · Chrome 확장) · clef-2 Windows/Linux · `ollama launch pi` · OpenAI 호환 툴 호출 안정화 · Apple silicon Qwen4+draft 크래시 수정. **«브라우저 에이전트»는 로그인·외부 발송 자동화(H1) 밖** — 설치 안 함(G1) `[설계]`.
+- **llama.cpp b13414→b13435(6빌드)** `[확인·1차·공식]`: **`--moe-cache-fit`**(#34318 — MoE 캐시를 자동 선택) · quantize **degrade-one delta-KL 자동 타입**(#33794) · Aion Instruct · RDNA3 J=32 MMQ 스필 회피 · CUDA 버연속 argmax·cross entropy.
+- **ComfyUI 0.49.0**(12/15) `[확인·1차·공식]` — 45회차 `[미확인]` **닫음**(ACE Music V1 Flash · Seemless Tiling · Spark attention) · **MLX 0.32.5** · **three r187** · **R3F v10.0.0-beta.1** · **drei v11.0.0-alpha.8** 그대로.
+- **우리 적용 `[설계]`:** ⑴ **«파라미터 단위 deny»** 는 H1(외부 발송·결제)을 **도구 이름이 아니라 인자로** 거는 자리 — 설정 검토만(적용 0 · G1) ⑵ **«샌드박스 없이 재시도 = 새 승인»**(Codex)은 우리 V5 «검증 없는 했다 금지»와 같은 결 ⑶ **«MCP 툴이 다음 턴에 복원»**(Codex) — 망가진 툴 하나로 전부 잃던 2.1.349 수정과 같은 자리: **툴 상실을 «도구 없음»으로 해석하지 않는다** ⑷ **«회귀 수정을 먼저 읽는다»** 유지.
+- **금지:** rc·beta 설치(G1) · 벤치 인용 · «업데이트하면 좋아진다»를 약속으로 · 브라우저 에이전트를 **우리 계정 자동화**로.

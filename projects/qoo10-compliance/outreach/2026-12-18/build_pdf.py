@@ -63,7 +63,7 @@ def md_to_html(md, meta):
     if meta.get("brand"):
         out.append(f'<p class="brand">{esc(meta["brand"])}</p>')
     out.append(f"<h1>{esc(meta.get('title') or title)}</h1>")
-    out.append('<p class="sub">Qoo10 Japan · 상품명·상세 문구 1차 스크리닝 · 열람 2026-12-18</p>')
+    out.append('<p class="sub">Qoo10 Japan · 상품명·상세 문구 1차 스크리닝 · {}</p>'.format(esc(meta.get("seen","2026-12-18"))))
     if meta.get("product"):
         out.append(f'<div class="product">상품명: {esc(meta["product"])}'
                    + (f'<br>Qoo10: {esc(meta["url"])}' if meta.get("url") else "") + "</div>")

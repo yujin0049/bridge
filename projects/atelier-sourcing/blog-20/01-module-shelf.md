@@ -18,7 +18,7 @@ source: downloads/naver_blog_sourcing_20posts.md
 ### 본문
 
 성수에서 15만 원에 팔린 그 선반.
-중국 공장은 32위안에 줍니다.
+중국 공장은 32위안입니다.
 
 같은 철제 선반임.
 

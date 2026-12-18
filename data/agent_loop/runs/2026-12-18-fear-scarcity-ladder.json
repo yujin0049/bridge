@@ -1,0 +1,214 @@
+{
+  "run": "2026-12-18-fear-scarcity-ladder",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-fear-scarcity-offer-ladder-20261218.md 신설 — @dietthatgirl 공개 글 2,305건 전수(누적 조회 9,643,887·좋아요 63,645·답글 31,069)·전환 타임라인·상품 3종 가격(99,000/149,400, 99,000/199,000/690,000→990,000 예정)·가져올 4/걸러낼 6·공포 후킹 5프레임 F01~F05와 금지 6줄·소싱 3단 사다리(0원→9,900원→29~99만 원)·유진 님 결정 3건·미확인 6건"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-18-dietthatgirl-revenue-ladder.md 신설(status promoted, promoted_to=R-fear-scarcity-offer-ladder-20261218) — 원문 문장 인용·월별 게시량·상품 가격·판정 메모(구매자 수·매출은 본인 표기로 표시)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 새 절 「공포·결핍 — 공포는 15초, 해소는 같은 영상 안에」 + 연결 1줄 — F01~F05 표·규칙 3개·금지 6줄·3단 사다리 요약, B-0~B-3 단가·편수·납기 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 조사 표 1행 + 수집함 기준일(promoted 33) · vault/05-raw/00-raw-inbox.md 기준일·§6 표 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md 최신 추가·지식 시스템 카운트(118/113)·§3.3 · STATE.md Latest · HANDOFF.md 세션 1건"
+    },
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/ 신설 — 로컬 봇(버드/Orca/Claude Code) 발행 팩: README·rules·public-package·facts·fear-hooks·reels-sns-20·publish-queue.csv(30행)·blog-20/(20편). 공개분만(협상 문구 C01~C10·공장 직링크·매입 원가표·내부 링크·개인 신상 제외) · 게시는 사람 승인(H1)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-fear-scarcity-ladder.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-fear-scarcity-offer-ladder-20261218.md",
+      "sha256": "fb17e9eb3c30946d890787060c35a4f05b0e4deada1dea7fdf78cd70ae1ca69e"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-dietthatgirl-revenue-ladder.md",
+      "sha256": "e5f868dedde91e7329aa2f367b295c5695fb02c655b6c6fdf62ec8547e78ad78"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "018ccf7cf6d4eaee476252f44180e20905701f2d0fef7fe4f0e8b10ec0f6845d"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "abda2e5ed1985c74cee92da1e80921ef38ccc251120bf96225ec3bde14951bdf"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "97a13e24be355969788e4c40928e5787a14beb7696665d07ff99f768c747f0be"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "5b6c04c77a033d067609625f33891b97584b94d4cbe3b1889f928b350642b761"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "03e184a2e1e7c7d7308e92242c47ab3dd127df02bff514cff3149b135a113689"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "37303d5ee3be4ad5436c4baaf1969b7662a1233fd228e2f0245d733d7d9516c9"
+    },
+    {
+      "path": "projects/atelier-sourcing/README.md",
+      "sha256": "526ba8c956fd5ac28efea52d5ffec90e1273cdbe03a2ce4eac575d24f31a5ef4"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/01-module-shelf.md",
+      "sha256": "7796952b891b15d58c8cea02530992161e880841750029e034b648f7ea2560f7"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/02-mushroom-lamp.md",
+      "sha256": "f53ba16d5f15f7dfe3e36232b5051cb9c7a1da69c1ac4b0b612bc952b3142bed"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/03-acrylic-object.md",
+      "sha256": "13347e1abb5d59a44b124768092099ab704f4ea0828dc9455a57296099a4cf20"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/04-wood-frame-pack.md",
+      "sha256": "97edde1ab06af85e835cfe76a7c41e205e637535eea1952a60fa16a8e97b7b2f"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/05-sea-lcl.md",
+      "sha256": "d45a2c51aaffdd4ad5f8c74606d2e2b8c87aff388eae0c691d3d3d6fc547b03c"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/06-guangzhou-sewing.md",
+      "sha256": "fd7b1b92655e88f56c3a645389913bb7b36083838b8326493b16510e5c0a794f"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/07-custom-earhat.md",
+      "sha256": "fd9969aeb6f8f6cefcd171511b772d6027fe4295087215209441764e0b2709dd"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/08-tweed-sample.md",
+      "sha256": "ee61b61083638b9139cd05ae6448e74ee81582920172c86313b08dfce433cbaf"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/09-faux-fur-cost.md",
+      "sha256": "e75d85be4373416b7cb3dadb07e459f43b16cc3cb8193b581b0ea51b57a81328"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/10-couture-landed.md",
+      "sha256": "6be8c551a589fed21106952ddaa76c08c30e758d17cdf69a202552d691a9c30b"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/11-bold-ring-gap.md",
+      "sha256": "6830f63e5e46b9d4e554f1c9cc11d892181c2a8f661fdfbbdce523cbf471a1d9"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/12-aqua-splash.md",
+      "sha256": "030a4b90b1bbe89848ff1f236910b8eb4f43a2b924aac73f519ef30c5ea09549"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/13-baroque-pearl.md",
+      "sha256": "e672c481f17dcfc7b20fbbfe033956c4d9c12afc72abfb48a8bf282d56dc9b20"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/14-glass-object.md",
+      "sha256": "074ae35a365ad7b98462c6bb1e2190aade27be8375b69aabb3a310ac1ca292e9"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/15-ring-claim.md",
+      "sha256": "fb0ca7bd45d6bd763803f5ae314a16aff1a5fcfd1cf69fd6985de0b94052c815"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/16-press-on-nail.md",
+      "sha256": "a6b89f2d07e328b73a640d31efab4a8168e63641e6d68b1a81334875d0bd9a0f"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/17-nail-parts.md",
+      "sha256": "77926cab78e8020c72bfbb8a50c6fa3c26f4b7430c144114342df56590866bc9"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/18-nail-negotiation.md",
+      "sha256": "a59006b6f7ea5c594cd6a3efdfed895bca23a21417c873c8d7f33c5182e41420"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/19-pixel-nail-spec.md",
+      "sha256": "aa2efb43b11f269ca04384181a14d9d0316d41da542aa881fab55fed28c1ee05"
+    },
+    {
+      "path": "projects/atelier-sourcing/blog-20/20-one-person-routine.md",
+      "sha256": "7ecb7640fc68c7e9bb55746c5aaf8f900a67f9ab8d1fc1597cd6d938c936a939"
+    },
+    {
+      "path": "projects/atelier-sourcing/facts.md",
+      "sha256": "adfd5d8d97e5b3b21a7ec9113345de0ed4e106c0b8c5054ec942835abbdd5352"
+    },
+    {
+      "path": "projects/atelier-sourcing/fear-hooks.md",
+      "sha256": "610ef495fad56a00374578b04b7508dfe7c0f7a2670cdcf5de6c4849c4ed5818"
+    },
+    {
+      "path": "projects/atelier-sourcing/public-package.md",
+      "sha256": "330c2b76ee93eb80cfeea09752d07f562e27bf948b82c18954446c1607b382e3"
+    },
+    {
+      "path": "projects/atelier-sourcing/publish-queue.csv",
+      "sha256": "e999ea9ce0d8547d7648cfd05e77f8580b9ff70ee0856960f825954154179322"
+    },
+    {
+      "path": "projects/atelier-sourcing/reels-sns-20.md",
+      "sha256": "ae089e5ceb68578d18dd9bc42825ace8b01e5ce0838dde5b464d61f7edb1d042"
+    },
+    {
+      "path": "projects/atelier-sourcing/rules.md",
+      "sha256": "3d5ea01e4c15b256c0a58059847092f35912af6234e9dcef0dd6b9a3ccd7ff37"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-fear-scarcity-offer-ladder-20261218.md",
+    "vault/05-raw/2026-12-18-dietthatgirl-revenue-ladder.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-fear-scarcity-offer-ladder-20261218.md",
+    "vault/05-raw/2026-12-18-dietthatgirl-revenue-ladder.md"
+  ],
+  "scope_notes": "V3·V5는 이 회차가 만든 R 노트·raw 노트만 쟀다(00-index·BUSINESS_MASTER·STATE·HANDOFF·M-b2b-reels는 기존부터 태그 없는 표 행과 기존 문장이 다수라 이전 회차 관례처럼 제외). 특히 M-b2b-reels에는 이번에 손대지 않은 기존 문장에 «노출 보장» 표현이 2곳 있어 파일 전체 V5 검사를 피했다 — 새로 쓴 절에는 금지 문구 0건(별도 grep 확인). 새 노트의 수치 줄은 전부 출처 태그를 붙였다. 외부 발행·결제·계정·게시 0건 · 0원. projects/atelier-sourcing/는 원고를 옮긴 발행 팩이라 numbers_paths에서 제외했다(수치 출처는 같은 폴더 facts.md 표에 있고, 원본 downloads 파일과 동일). project 파일 전체 V5 grep 결과 금지 문구 0건 · 개인정보 0건.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

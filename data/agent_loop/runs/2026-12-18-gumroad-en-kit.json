@@ -1,0 +1,143 @@
+{
+  "run": "2026-12-18-gumroad-en-kit",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "downloads/atelier_sourcing_master_db_en_20261218.html 신설 — 영문 마스터 DB(글로벌 에디션): 4대 취향 20품목 카드(A1~A5·B1~B5·C1~C5·D1~D5) · 1688 중국어 검색어 100개(품목당 5개, 원클릭 Copy + Copy all 5) · 실측 단가·MOQ·근거 · USD 착지원가 계산기(항공/특송/해상·관세 프리셋·FX ¥7.28=US$1·US Section 321 de minimis 토글·대행 견적 20%·권장 판매가 ×3.5/×4.5) · 중국어 협상 문구 10종(중국어 원문 + 영문 설명) · 체크리스트·리스크·워크플로·수수료·수입 체크. 한글 0자·₩/KRW/Korea 0건."
+    },
+    {
+      "type": "file_write",
+      "detail": "downloads/READ_ME_EN.md 신설 — 구매자용 2분 안내(여는 법·구성·계산기 공식·가격 읽는 법·라이선스)."
+    },
+    {
+      "type": "file_write",
+      "detail": "downloads/atelier_sourcing_en_kit_20261218.zip(42 KB, 2파일) · downloads/atelier_sourcing_en_bundle_20261218.zip(49 KB, 3파일) — zip 내부 바이트 = 원본 파일 일치 확인."
+    },
+    {
+      "type": "file_write",
+      "detail": "downloads/ATELIER_SOURCING_AI_PROMPT_PACK_EN_20261218.md 신설 — $19 번들용 AI 소싱 프롬프트 12종(공급자 문의·견적 정규화·PO 스펙·샘플 검수·착지원가 점검·가격 협상·컴플라이언스 질문·클레임 스캔·상품 카피·공방 역검색·재주문 일정·의뢰 트리아지)."
+    },
+    {
+      "type": "file_write",
+      "detail": "downloads/gumroad_listing_copy_en_20261218.md 신설 — $12 단품·$19 번들 상품명·한 줄 요약·SEO 설명·상세 설명·Additional details·태그 10개·카테고리·업로드 체크리스트(§3)."
+    },
+    {
+      "type": "file_write",
+      "detail": "downloads/gumroad_cover_1280x720_20261218.png · downloads/gumroad_thumbnail_1024x1024_20261218.png — 기존 atelier_sourcing_cover_20261218.png(1344×756, 텍스트 없음)를 Gumroad 규격 1280×720·1024×1024로 파생(원본 보존)."
+    },
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/gumroad-en/{README.md, facts.md} 신설 · projects/atelier-sourcing/README.md 읽는 순서 ⑧ 추가 — 상품 2종·해시·검증·경계. 유료 상품 원본은 공개 저장소에 커밋하지 않음."
+    },
+    {
+      "type": "file_write",
+      "detail": "STATE.md · HANDOFF.md 갱신 — Gumroad 영문 상품 패키지 요약·다음 단계(유진 님 업로드만 남음)."
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-gumroad-en-kit.json --strict-numbers",
+      "exit": 0
+    },
+    {
+      "cmd": "LD_LIBRARY_PATH=/workspace/.pwlibs/root/usr/lib/x86_64-linux-gnu python3 /workspace/work/atelier-gumroad-en/test_html.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 /workspace/work/atelier-gumroad-en/build_master_db_en.py",
+      "exit": 0
+    }
+  ],
+  "numbers_paths": [
+    "projects/atelier-sourcing/gumroad-en/README.md",
+    "projects/atelier-sourcing/gumroad-en/facts.md"
+  ],
+  "phrase_paths": [
+    "projects/atelier-sourcing/gumroad-en/README.md",
+    "projects/atelier-sourcing/gumroad-en/facts.md",
+    "projects/atelier-sourcing/README.md",
+    "/workspace/downloads/atelier_sourcing_master_db_en_20261218.html",
+    "/workspace/downloads/READ_ME_EN.md",
+    "/workspace/downloads/ATELIER_SOURCING_AI_PROMPT_PACK_EN_20261218.md",
+    "/workspace/downloads/gumroad_listing_copy_en_20261218.md"
+  ],
+  "artifacts": [
+    {
+      "path": "projects/atelier-sourcing/gumroad-en/README.md",
+      "sha256": "31e801d5a5bc9dfe3b938f2b54c04b778e87e044e346661ab6836f854412e040"
+    },
+    {
+      "path": "projects/atelier-sourcing/gumroad-en/facts.md",
+      "sha256": "677a017d687417b06a21693676b7d1c9a9c4071be1c3ec8ec9cd564e16798059"
+    },
+    {
+      "path": "projects/atelier-sourcing/README.md",
+      "sha256": "efa4fa64ccf4a992ded1b3f9a421cddd7a8ed8fed287f3b0995ecf166fa1cd75"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "cecd12527956e0ccfc1f82bf1bc134e5eac7a2e8e17e8b2afd85e463ee9829d2"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "09217a772aa8760e6501d721f16e8010de3ba936c073df17a6e92b0d3bd3fd1e"
+    },
+    {
+      "path": "/workspace/downloads/atelier_sourcing_master_db_en_20261218.html",
+      "sha256": "64aa1dd6e8b10c26c0efbd9fd10e6bd5b5032509ab0e224237753c58ef166eb7"
+    },
+    {
+      "path": "/workspace/downloads/READ_ME_EN.md",
+      "sha256": "77e3b2e33e7e7c210964ee937c73e38c0a85d91def61c940311d4e47432f086c"
+    },
+    {
+      "path": "/workspace/downloads/ATELIER_SOURCING_AI_PROMPT_PACK_EN_20261218.md",
+      "sha256": "fddc819a0ea29845ed93b221dc07286128a5c668dd44a9ffa5c0e33cb6e968ef"
+    },
+    {
+      "path": "/workspace/downloads/atelier_sourcing_en_kit_20261218.zip",
+      "sha256": "095577c696bf42e5b46c8d96a2f5cb454a2abc84d9d93b91bcb9a1269bebef5a"
+    },
+    {
+      "path": "/workspace/downloads/atelier_sourcing_en_bundle_20261218.zip",
+      "sha256": "e6413dd8bc8749e69a8b9913b5133da88367a7578ff2f50900342deb27ef82e1"
+    },
+    {
+      "path": "/workspace/downloads/gumroad_listing_copy_en_20261218.md",
+      "sha256": "67cd385e2227daf2634c20eb69fc348ecb957e0b04d132b7581e05cdb23b1db6"
+    },
+    {
+      "path": "/workspace/downloads/gumroad_cover_1280x720_20261218.png",
+      "sha256": "fc1bc857ecdd42899894a3e48a181741908b03c3c9f2bc65f2943bacc5be51f9"
+    },
+    {
+      "path": "/workspace/downloads/gumroad_thumbnail_1024x1024_20261218.png",
+      "sha256": "28b3763b5d17a381322b0ced95d1e1e727123b3eb60d29f6f7775176266bc676"
+    }
+  ],
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  },
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  }
+}

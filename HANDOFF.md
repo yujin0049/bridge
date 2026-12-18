@@ -1680,3 +1680,24 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 
 **하지 않은 것:** 계정·가입·결제·게시·외부 발송 **0건** · 지출 **0원** · 기존 확정 결정 덮어쓰기 0건.
 **검증:** `vault_index.py --strict` exit 0 · `golden_check.py` 10/10 · `gate_check.py data/agent_loop/runs/2026-12-18-global-pivot-en-hooks.json` exit 0(PROCEED · V0~V5 전부 PASS).
+
+## 2026-12-18 13:2x KST — Pickle (피클) — Gumroad 영문 마스터 DB 상품 패키지($12 단품 · $19 번들) · 복붙 키트 · 커버 · bridge 반영
+
+**유진 님 지시:** 해외 달러 판매 채널(1순위 Gumroad)용 **영문 마스터 DB 상품 패키지** 제작 «어» 승인 (2026-12-18)
+
+**한 것**
+- **단품 $12** `downloads/atelier_sourcing_en_kit_20261218.zip` — `READ_ME_EN.md` + `atelier_sourcing_master_db_en_20261218.html` (오프라인 영문 마스터 DB: 카드 20개 · 중국어 검색어 100개 · 문구 10종 · 원클릭 복사 버튼 130개 · USD 착지원가 계산기 + US Section 321 토글 · 검수 체크·리스크·워크플로·수입 체크). 원화·한글·한국 개인정보 0건.
+- **번들 $19** `downloads/atelier_sourcing_en_bundle_20261218.zip` — 단품 + `ATELIER_SOURCING_AI_PROMPT_PACK_EN_20261218.md` (AI 소싱 프롬프트 12종).
+- **복붙 키트** `downloads/gumroad_listing_copy_en_20261218.md` — 두 상품의 상품명·한 줄 요약·SEO 설명·상세 설명·Additional details·태그 10개·카테고리·파일 업로드 체크리스트(§3).
+- **커버** `downloads/gumroad_cover_1280x720_20261218.png`(1280×720) · **썸네일(선택)** `downloads/gumroad_thumbnail_1024x1024_20261218.png` — 기존 `atelier_sourcing_cover_20261218.png`(1344×756, 텍스트 없음) 재사용·파생.
+- **bridge 노트** `projects/atelier-sourcing/gumroad-en/{README.md, facts.md}` — 상품 2종·해시·검증·경계. `projects/atelier-sourcing/README.md` 읽는 순서 ⑧ 추가. run 기록 `data/agent_loop/runs/2026-12-18-gumroad-en-kit.json`.
+- **STATE.md** · **HANDOFF.md** 갱신.
+
+**핵심 (다음 에이전트·사람이 이어받을 것)**
+1. **남은 건 유진 님 손뿐**: Gumroad 가입·KYC·상품 게시·파일 업로드. 복붙 키트 §1·§2 블록을 그대로 붙여넣고, Content 탭에 zip, Cover에 1280×720 PNG, Share 탭 태그 10개.
+2. **상품 원본은 공개 저장소에 없다** — bridge는 공개 상태이므로 유료 상품(HTML·zip·프롬프트 팩·커버)은 `/workspace/downloads/`에만 둔다. 해시는 `projects/atelier-sourcing/gumroad-en/facts.md`.
+3. **가격 산수**: Gumroad `10% + $0.50` → $12 순 $10.30 · $19 순 $16.60. Discover 경유 +30%.
+4. **검증**: 헤드리스 Chromium(`file://`)에서 계산기·복사 130버튼·필터·검색 동작, 콘솔 오류 0. `vault_index.py --strict` exit 0 · `golden_check.py` 10/10 · `gate_check.py … --strict-numbers` exit 0(PROCEED).
+
+**하지 않은 것:** Gumroad 계정 생성·KYC·게시·결제·외부 발송 **0건** · 지출 **0원** · 기존 확정 결정 덮어쓰기 0건.
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-gumroad-en-kit.json --strict-numbers` exit 0(PROCEED · V0~V5 PASS).

@@ -1,0 +1,140 @@
+{
+  "run": "2026-12-18-today-links-batch2",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-embeddinggemma-biomed-20261218.md 신설 — 구글 HAI-DEF EmbeddingGemma for Biomedicine(2026-12-17 17:00 UTC) 직접 확인: 768차원 · 텍스트 270M(약 550MB) · 텍스트+이미지 440M(약 880MB) · 통합 740M(오디오 300M 미적응) · 8,192 토큰 · MRL 512d/256d · LiteRT-LM 200MB 미만 · 오프라인·병원 서버·폰 · MLX·llama.cpp·Ollama·GGUF. 자사 벤치 32/33 · MedSigLIP 26/27 · 단일세포 6/6 · RAG 10/10 · QA 95.0%(상한 97.4%). 가중치는 HAI-DEF 약관(코드만 Apache 2.0) — 임상·의료기기 제조자·자동 결정 금지 · 호스팅 서비스도 Distribution. 우리 자리 [설계]: 모델이 아니라 «880MB·오프라인·출처 인용 검색» 상품 형태 → 프라이빗 로컬 AI 세팅의 오프라인 데모(의료 상품 아님)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-ai-taste-vs-slop-20261218.md 신설 — Threads @columbiaskool(DhDQULsFQ13) 브라우저 열람: 캡션·워터마크 有想象力的汤圆·라벨 AI生成/人工智能生成·조회 5.0만·좋아요 1천·댓글 46·리포스트 60. 댓글 원문 8건 — 1등(35) «누구나 AI를 쓰지만 안목 있는 사람의 AI가 낫다» ↔ 같은 댓글 «가까이 보면 틀린다», 반박 «퇴보»(3)·«표절 같다». 앞선 답변의 «칭찬 일색» 요약 정정. 고능 규칙 6줄(키프레임 고정·3~5초 동작·사운드 먼저·텍스트는 AE·AI 라벨 유지·조회수 미보장). «고능»=B-3 기본 톤, 새 상품·단가 인상 근거 아님"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw 5건 신설(status promoted) — 2026-12-18-embeddinggemma-biomed · -columbiaskool-ai-taste · -raycast-agents · -roblox-claude-one-person · -easy-analogy-copy. promoted 32→37"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-local-ai-stack.md §52(Raycast Agents — 맥·혼자 무료·BYOS·iOS TestFlight·Windows 내부 개발·H1 가드레일) + §53(EmbeddingGemma 포인터) · vault/70-research/R-crazygames-html5-sdk-20261216.md §9(Roblox — Studio MCP 내장·공식 플러그인·44%·DevEx 30,000 Robux·0.0038·70/30·$4,500 역산·디스커버리 리스크) · vault/10-modules/M-b2b-reels.md 「고능 영상 — 미감이 원가를 이긴다」·「3초 비유 카피」 2절 + 연결 2줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 4 + 조사 2행 + 수집함 기준일(promoted 37) · vault/05-raw/00-raw-inbox.md 기준일·표 5행·§7 1건 · BUSINESS_MASTER.md §0 최신 추가·§1.2 1줄·노트 123·점검 118·조사 40 · STATE.md · HANDOFF.md"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-today-links-batch2.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-embeddinggemma-biomed-20261218.md",
+      "sha256": "549d9dd74c337246582a677aad26c8ae5775b49453fb19f09cfb2c4071d97395"
+    },
+    {
+      "path": "vault/70-research/R-ai-taste-vs-slop-20261218.md",
+      "sha256": "b5dd6aead640c27fd825e3dc70af487cbcb19766df952e461ca4737355052760"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-embeddinggemma-biomed.md",
+      "sha256": "75659eb0b9434b715864ff6cc326dbbc88962a8253e14e4ff06ce71b34c9934f"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-columbiaskool-ai-taste.md",
+      "sha256": "015e28b165ab248ae365da82e2cdf63da1ac7c416d4a418bfae494f48c707e7b"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-raycast-agents.md",
+      "sha256": "59cf1dd3b4baf8ac8211ec1f7da67496b19086badb206125ea517c1b748f92f9"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-roblox-claude-one-person.md",
+      "sha256": "b4d26efb99027717fb692d06ddab6ebd5f78f0c02964b2796dcc6a985c95bb05"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-easy-analogy-copy.md",
+      "sha256": "9ac802171094158533fb250f3c01d0aa1079a32896cc782551d3dbeed2ccbd3b"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "5dfc1b6fe0beb1a2991036b2116b72bfa50ecf9814ddcc99612b1cbe002c08ff"
+    },
+    {
+      "path": "vault/70-research/R-crazygames-html5-sdk-20261216.md",
+      "sha256": "5937ff6739f81dc6fb2ef85afa6e86fb46dfb3a1a8df70b854b44eed8190509d"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "55aef9cdfa8be7e9211d98b674f566f9845396af0d98aaf8ea5c76bded049e80"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "2a66cd71d9b4114bf4ec13930ca8debad523ee44b7c4ca62a18fa5ab09641203"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "11392f9ce478d10c4f016da7ee5e2977d4897769373e6dd97c1b6516cc1a96d6"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "3854e2968fed1e0fb24a8541378841347f702f1756fbfe72258f9a9d163cacf0"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "17969067aae4ba9c89316b2364be8d6eec30f3fb3d92991bf2a8d8dc6e452276"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "37303d5ee3be4ad5436c4baaf1969b7662a1233fd228e2f0245d733d7d9516c9"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-embeddinggemma-biomed-20261218.md",
+    "vault/70-research/R-ai-taste-vs-slop-20261218.md",
+    "vault/05-raw/2026-12-18-embeddinggemma-biomed.md",
+    "vault/05-raw/2026-12-18-columbiaskool-ai-taste.md",
+    "vault/05-raw/2026-12-18-raycast-agents.md",
+    "vault/05-raw/2026-12-18-roblox-claude-one-person.md",
+    "vault/05-raw/2026-12-18-easy-analogy-copy.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-embeddinggemma-biomed-20261218.md",
+    "vault/70-research/R-ai-taste-vs-slop-20261218.md",
+    "vault/05-raw/2026-12-18-embeddinggemma-biomed.md",
+    "vault/05-raw/2026-12-18-columbiaskool-ai-taste.md",
+    "vault/05-raw/2026-12-18-raycast-agents.md",
+    "vault/05-raw/2026-12-18-roblox-claude-one-person.md",
+    "vault/05-raw/2026-12-18-easy-analogy-copy.md"
+  ],
+  "scope_notes": "V3·V5는 이 회차가 새로 쓴 7개 노트만 쟀다(00-index·BUSINESS_MASTER·모듈·기존 연구 노트는 기존부터 태그 없는 표 행이 다수라 이전 회차 관례처럼 numbers_paths에서 제외). 설치·계정·결제·게시·외부 발송 0건 · 0원. 모델 다운로드·실행 0회(승인 전 G1), Roblox 계정·게임 제작 0건, 영상 생성 0건.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

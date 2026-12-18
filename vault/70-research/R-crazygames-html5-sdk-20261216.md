@@ -99,4 +99,17 @@ created: 2026-12-16
 - **원문:** [[2026-12-16-crazygames-html5-sdk]] (promoted)
 - **가격·계약:** [[O-pricing-2026Q4]] · [[O-contract-clauses]]
 - **공식 출처:** CrazyGames Developer Portal Terms and Conditions (Last updated 2026-04-14) `files.crazygames.com/documents/developer_terms_20260414.pdf` · CrazyGames Docs `docs.crazygames.com` (Introduction, Requirements intro, Technical, Advertisement, Game, Game covers, Payouts, Basic Launch metrics, FAQ)
-- **관련 리서치:** [[R-ugc-geo-arbitrage-20261210]](출구 다중화) · [[R-20261121-master-synthesis]]
+- **관련 리서치:** [[R-ugc-geo-arbitrage-20261210]](출구 다중화) · [[R-20261121-master-synthesis]] · §9 Roblox([[2026-12-18-roblox-claude-one-person]] · Claude + Studio MCP)
+
+## 9. 형제 트랙 — Roblox «Claude + Studio MCP» 1인 게임 (2026-12-18 추가 · [[2026-12-18-roblox-claude-one-person]])
+
+> **계기:** 유진 님이 **2026-12-18 08:21 KST** X `@ashdev__` 글(*\"Claude + Roblox is going to create a bunch of one-person businesses this year… my game earned ~$4,500\"* · 좋아요 **338** · 조회 **35,355** · **작성자 바이오가 «Roblox로 첫 $1,000» 강의 판매** `[확인·X API]`)을 보냈다. 같은 «게임 부업» 축의 **두 번째 출구**라 이 노트에 붙인다. **새 모듈·가격·티어·게이트 0건** · 계정·게시·결제 **0건** · **0원**.
+
+- **«Claude 연결»은 실제 기능이다** `[확인·1차·공식]`: Roblox Studio에 **MCP 서버가 내장** · 공식 플러그인 `Roblox/roblox-studio-agent-plugin`(생성 2026-10-07)이 **Claude Code·Claude 데스크톱(Cowork)·ChatGPT 데스크톱·Codex CLI**를 연결 · quick connect에 Cursor·Gemini CLI·VS Code·Antigravity. **웹·모바일 Claude는 연결 불가**(서버가 내 PC에서 돈다).
+- **Roblox가 밝힌 채택률** `[확인·1차·공식·자사 발표]`: 상위 1,000 크리에이터 중 **44%** 가 Assistant 또는 MCP 기반 외부 AI 사용(2026-03-06~04-07) · 6월 30일 이후 상위 크리에이터 AI 사용 시간 **3배** · MCP 서버 **일일 활성 사용자 약 5배**.
+- **출금(DevEx) 조건** `[확인·1차·공식]`: 최소 **30,000 Earned Robux** · 표준 **$0.0038/Robux**(30,000 → **$114**; 2025-09-05 이전 적립분 **$0.0035** → **$105**) · **미국 18세 이상 인증 결제 $0.0054**(2026-06-08~) · **달력 월 1회** · **공개 게임 유지**(비공개면 거절) · 13세 이상 · 인증 이메일 · **W-9/W-8**.
+- **수수료** `[확인·1차·공식]`: 게임패스·개발자 제품·프라이빗 서버·Robux 구독·유료 입장 = **크리에이터 70% / Roblox 30%**.
+- **$4,500의 역산** `[계산]`: **약 118만 Earned Robux** → 플레이어 지출 **약 169만 Robux**(70% 배분 전) → Robux 구매 단가로 **약 $1.7만~2.1만**. **«작은 게임 하나»로 나오는 값이라면 상위권**이다.
+- **디스커버리 리스크** `[확인·1차·공식 → 설계]`: Roblox 수익화 문서가 직접 *\"you are not guaranteed to be able to effectively monetize your game\"* 라고 적고, 유저가 싫어하는 과금은 **다운보트**된다고 경고한다. 노출은 **체류·동시접속·업데이트 주기**로 결정되는 구조라 **출시 첫 주에 아무도 안 들어오면 그대로 묻힌다** — 썸네일·첫 5분·업데이트 주기가 게임 자체보다 중요하다.
+- **우리 자리 `[설계]`:** ⑴ **Blender 3D 에셋 → 게임패스 1개**가 가장 짧은 경로([[M-3d-minitool]] · 미술 전공) ⑵ 트레일러 15~20초는 [[M-b2b-reels]] 파이프라인 ⑶ **약점은 게임 기획·리텐션·라이브옵스 경험 0** — «게임을 만든다»가 아니라 **«에셋·UI를 잘 만든다»에서 시작**한다 ⑷ 대상이 **13세 이상 아동·청소년**이라 톤·과금·개인정보 규칙이 다르다 ⑸ 계정 생성·게시는 **H1** · 해외 소득·W-8 세무는 **세무사 확인 전 단정 금지** `[미확인]`.
+- **하지 말 것:** ⑴ «$4,500처럼 벌 수 있다» 문구(자기 신고·미검증) ⑵ 다중 계정·어뷰징 ⑶ 타 게임 에셋·아이콘 복제 ⑷ 첫 주 유입 없이 업데이트만 반복.

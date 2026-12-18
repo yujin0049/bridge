@@ -2,33 +2,49 @@
 title: "atelier-sourcing — 취향 특수 소싱 데스크 발행 팩 (공개분)"
 kind: publish-pack
 updated: 2026-12-18
-audience: "유진 님 로컬 봇(버드/Orca/Claude Code) — 네이버 블로그·릴스·스레드·X 발행용"
+audience: "유진 님 로컬 봇(버드/Orca/Claude Code) — 영문 X·Threads·Reddit 발행용 (한국 네이버·한국 SNS는 2026-12-18 중단)"
 status: draft
 ---
 
 # atelier-sourcing 발행 팩 — 공개분만
 
-취향 특수 소싱 데스크(`https://yujin0049.github.io/atelier-sourcing/`)의 **공개 원고·발행 큐·규칙·사실표**다. 로컬 봇이 이 폴더만 읽고 **블로그 20편 + 릴스·스레드·X 20종**을 순서대로 발행할 수 있게 정리했다.
+취향 특수 소싱 데스크(`https://yujin0049.github.io/atelier-sourcing/`)의 **공개 원고·발행 큐·규칙·사실표**다. 로컬 봇이 이 폴더만 읽고 **영문 바이럴 훅 20편 + (중단된) 블로그 20편·릴스 20종**을 순서대로 다룰 수 있게 정리했다.
 
 > **경계 1줄:** 이 폴더에는 **공개해도 되는 것만** 있다. 중국 공장 협상 문구(C01~C10) · 공장 직링크 · 매입 원가 원본 · 마진 구조 · 내부 링크는 **여기에 없다**(내부 전용, `downloads/sourcing_share_master_package_20261218.md` §🔒).
+
+## 0. 2026-12-18 결정 — 한국 트랙 중단, 해외(영문) 전면 전환
+
+유진 님이 **2026-12-18** `«한국인묻으면 한철장사 및 알고리즘변화로인한 피로도대폭증가라 ㅎㅎ 해외가좋음 / 야그냥 블로그 닫고해외타깃하자»` 라고 결정했다.
+
+| 항목 | 결정 |
+|---|---|
+| 네이버 블로그 20편 | **중단** — `publish-queue.csv` 1~20행 `status: paused` · 초안 파일은 보존(삭제 안 함) |
+| 한국어 릴스·스레드·X 10쌍(R01~R10) | **중단** — 21~30행 `status: paused` · 초과 보존 |
+| 새 기본 채널 | **영문 X · Threads · Reddit** + 영문 랜딩 `https://yujin0049.github.io/atelier-sourcing/en/` |
+| 새 원고 | `global-hooks-20/` — 영문 바이럴 훅 20편(USD 표기) |
+| 다시 켜는 방법 | 해당 행 `status`를 `draft`로 돌리고 `planned_date`를 다시 잡는다 |
+
+전환 이유는 유진 님 판단 그대로다 — **한국인 상대는 «한철장사»** 이고, **네이버 알고리즘 변화로 같은 노력 대비 피로도가 급증**했다. 이 결정은 되돌릴 수 있지만, 되돌리려면 유진 님이 직접 말해야 한다(봇 임의 재개 금지).
+
 
 ## 1. 읽는 순서
 
 | 순서 | 파일 | 무엇 |
 |---|---|---|
+| ⓪ | `global-hooks-20/` | **지금 쓰는 것** — 영문 바이럴 훅 20편(X·Threads·Reddit) + 복사용 HTML·큐 |
 | ① | `rules.md` | 발행 규칙·금지·검수 5줄. **먼저 읽는다** |
-| ② | `publish-queue.csv` | 30행 발행 큐(블로그 20 + 릴스·스레드·X 10쌍) · `planned_date`·`status` |
-| ③ | `blog-20/01-*.md` ~ `20-*.md` | 네이버 블로그 20편. 각 파일 프론트매터에 제목·키워드·타깃·CTA |
-| ④ | `reels-sns-20.md` | 릴스 15초 대본 10종(R01~R10) + 스레드·X 10종(S01~S10) |
+| ② | `publish-queue.csv` | 30행 발행 큐(블로그 20 + 릴스·스레드·X 10쌍) — **30행 전부 `paused`** · `planned_date`·`status` |
+| ③ | `blog-20/01-*.md` ~ `20-*.md` | 네이버 블로그 20편(중단·보존). 각 파일 프론트매터에 제목·키워드·타깃·CTA |
+| ④ | `reels-sns-20.md` | 릴스 15초 대본 10종(R01~R10) + 스레드·X 10종(S01~S10) — 한국어(중단·보존) |
 | ⑤ | `fear-hooks.md` | 공포·결핍 후킹 F01~F05(릴스·캡션·스레드·X 각 5벌) |
 | ⑥ | `facts.md` | 공개 가능한 수치·출처·확인일 표. **여기 없는 수치는 쓰지 않는다** |
 | ⑦ | `public-package.md` | 외부 공개 4종 목록·자가점검 5줄·내부 전용 제외 목록 |
 
 ## 2. 발행 규칙 요약
 
-- **하루 1편**(블로그) · **2~3주 분산** — 20편 동시 발행은 저품질이다.
-- **릴스·스레드·X는 같은 번호를 짝으로**(R01 ↔ S01) 같은 날 1토픽.
-- **CTA 링크는 글당 1개**: `https://yujin0049.github.io/atelier-sourcing/`
+- **영문 채널이 기본**(2026-12-18~): X · Threads · Reddit + `/en/` 랜딩. 한국어 블로그·SNS는 `paused`.
+- **하루 1~2편**, 같은 훅을 X·Threads에 동시에 올리지 않고 **문장을 바꿔** 쓴다(플랫폼 중복 감점).
+- **CTA 링크는 글당 1개**: `https://yujin0049.github.io/atelier-sourcing/en/` — X는 첫 리플, Threads는 본문 끝, Reddit은 본문 안 1개.
 - **익명 톤**: 실명·재직 기관·학교·연락처·계좌를 쓰지 않는다.
 - **숫자**: `facts.md`에 있는 값만, 기준일과 함께. 환율은 `1위안 = 199.62원`(2026-12-18 11:23 하나은행) — 발행일 환율이 다르면 다시 계산하거나 «예시» 표기.
 - **사진 2~3장**(검색 화면·상세 사양·포장/검수) · 글 끝에 **다음 편 예고 한 줄**.
@@ -57,7 +73,9 @@ status: draft
 python3 scripts/vault_index.py --strict      # 링크·상태값 (이 폴더는 vault 밖이라 영향 없음)
 python3 scripts/golden_check.py              # 10/10
 ls projects/atelier-sourcing/blog-20 | wc -l  # 20
+ls projects/atelier-sourcing/global-hooks-20  # hooks-20-en.md · hooks-20-en.html · queue-en.csv
 python3 -c "import csv;print(sum(1 for _ in csv.DictReader(open('projects/atelier-sourcing/publish-queue.csv'))))"  # 30
+python3 -c "import csv;print(set(r['status'] for r in csv.DictReader(open('projects/atelier-sourcing/publish-queue.csv'))))"  # {'paused'}
 ```
 
 ## 6. 원본·정본

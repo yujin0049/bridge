@@ -1,0 +1,36 @@
+order,channel,no,hook_id,title,category,planned_date,status,note
+1,x,EN01,01,"The $113 shelf that is a $10 shelf",furniture,2026-12-19,draft,X 1 + first reply link · 일 1편
+2,threads,EN01b,01,"The $113 shelf that is a $10 shelf",furniture,2026-12-19,draft,Threads 문장 다르게 · 링크 본문 끝
+3,x,EN02,06,"One factory will tell you anything",couture,2026-12-19,draft,
+4,reddit,EN02r,06,"Sample from three factories at once",couture,,draft,r/ecommerce 또는 r/fashionbusiness · 룰 확인 후
+5,x,EN03,11,"The $119 ring is a $2 casting",jewelry,2026-12-20,draft,
+6,threads,EN03b,11,"The $119 ring is a $2 casting",jewelry,2026-12-20,draft,
+7,x,EN04,16,"¥1.5 and ¥15 look identical in the photo",nails,2026-12-20,draft,
+8,reddit,EN04r,16,"How to tell handmade from machine press-ons",nails,,draft,r/Nails · 룰 확인 후
+9,x,EN05,02,"The mushroom lamp in every Seongsu photo",furniture,2026-12-21,draft,
+10,threads,EN05b,02,"The mushroom lamp in every Seongsu photo",furniture,2026-12-21,draft,
+11,x,EN06,07,"Three buildings, three prices",couture,2026-12-21,draft,
+12,x,EN07,12,"The S925 stamp is not a test",jewelry,2026-12-22,draft,
+13,threads,EN07b,12,"The S925 stamp is not a test",jewelry,2026-12-22,draft,
+14,x,EN08,17,"One county makes 70% of China's handmade nails",nails,2026-12-22,draft,
+15,reddit,EN08r,17,"China's handmade nail industry is one county",nails,,draft,r/smallbusiness · 룰 확인 후
+16,x,EN09,03,"Stop searching with style words",method,2026-12-23,draft,
+17,threads,EN09b,03,"Stop searching with style words",method,2026-12-23,draft,
+18,x,EN10,08,"""Mink"" is a word. 100% poly is a number.",couture,2026-12-23,draft,
+19,x,EN11,13,"Gold is two prices, not one",jewelry,2026-12-24,draft,
+20,threads,EN11b,13,"Gold is two prices, not one",jewelry,2026-12-24,draft,
+21,x,EN12,18,"Nobody's first order should be 500",nails,2026-12-24,draft,
+22,x,EN13,04,"The number that decides if your shelf survives",freight,2026-12-25,draft,
+23,threads,EN13b,04,"The number that decides if your shelf survives",freight,2026-12-25,draft,
+24,x,EN14,09,"You do not need 100 pieces to test a style",couture,2026-12-26,draft,
+25,reddit,EN14r,09,"You can test apparel styles at 2-10 pieces",couture,,draft,r/ecommerce · 룰 확인 후
+26,x,EN15,14,"With pearls, the setting costs more than the pearl",jewelry,2026-12-26,draft,
+27,x,EN16,19,"The texture is the product",nails,2026-12-27,draft,
+28,threads,EN16b,19,"The texture is the product",nails,2026-12-27,draft,
+29,x,EN17,05,"$800 is a line, not a discount",customs,2026-12-28,draft,
+30,threads,EN17b,05,"$800 is a line, not a discount",customs,2026-12-28,draft,
+31,x,EN18,10,"The $30 jacket that lands at $52",couture,2026-12-29,draft,
+32,x,EN19,15,"One turquoise stone is a product",jewelry,2026-12-29,draft,
+33,threads,EN19b,15,"One turquoise stone is a product",jewelry,2026-12-29,draft,
+34,x,EN20,20,"The five things that actually decide a sourcing order",method,2026-12-30,draft,
+35,reddit,EN20r,20,"Five things that decide whether a first China order makes money",method,,draft,r/importing 또는 r/ecommerce · 룰 확인 후

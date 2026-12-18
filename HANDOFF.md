@@ -1661,3 +1661,22 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 - **미확인:** 가격·약관·soft-delete/purge 설정 상세 · 비Azure 환경의 동등물(로컬 키체인·1Password CLI) 운영 비용 · 유료 저장소 도입은 **H4 밖**이다.
 - **냉정:** 중앙화는 «안전»이 아니라 **폭발 반경을 한 곳으로 모으는 것** — 그 한 곳이 털리면 전부이므로 안전은 **회전 속도·권한 분리·감사 로그**에서 나온다. 그래서 **에이전트마다 다른 자격증명**을 규칙으로 적었다.
 - **성격:** 발주 아님 · **새 모듈·가격·티어·게이트 0건** · 계정·결제·설치·외부 발송 **0건** · **0원** · 레포에 **실제 키·토큰·엔드포인트·볼트 이름 0건**(원칙·구조만).
+
+## 2026-12-18 13:1x KST — Pickle (피클) — 해외 타깃 피벗: 한국 블로그 철수 · 영문 20훅 · 달러 정산 채널
+
+**유진 님 지시:** «한국인묻으면 한철장사 및 알고리즘변화로인한 피로도대폭증가라 ㅎㅎ 해외가좋음 / 야그냥 블로그 닫고해외타깃하자»
+
+**한 것**
+- `projects/atelier-sourcing/publish-queue.csv` **30행 전부 `paused`**(네이버 블로그 20 + 한국어 릴스·스레드·X 10쌍) · **초안 파일 삭제 0건** · `rules.md` §0(결정)·§I(영문 규칙 5줄) · `README.md` §0(결정 표)
+- `projects/atelier-sourcing/global-hooks-20/` 신설 — **영문 훅 20편 × X·Threads·Reddit = 원고 60개**. X 164~236자 · CTA `/en/` 1개 · `$ 먼저 ¥ 병기` · 금지어 0건. `hooks-20-en.md`(정본) → `build_hooks_html.py` → `hooks-20-en.html`(복사 버튼 60개·카테고리 필터·X 글자수 실시간) · `queue-en.csv`(35행 순서)
+- 워크스페이스 사본 `downloads/global_sourcing_20hooks_en.{md,html}` · 채널 조사 `downloads/global_sales_channels_20261218.md`
+- vault: [[R-global-pivot-en-channels-20261218]] 신설 · raw [[2026-12-18-global-pivot-en-hooks]] · [[M-b2b-reels]] 「해외 타깃 전환」 절 · `00-index` 새 절 + 조사 1행 + 수집함 `promoted` 39
+
+**핵심 결론(다음 에이전트가 이어받을 것)**
+1. **정산이 관문이다.** 한국 개인(사업자등록 없음) 기준 **Gumroad**가 유일하게 «개인 + 한국 은행 KRW» 조합을 공식 표에 갖는다(`Individual` · KRW 최소 40,000원 · 수요일 · 10% + $0.50 · MoR).
+2. **Lemon Squeezy는 지웠다** — 2026-11-16 신규 가입 종료, 2027-03-31 결제 종료. 대안은 **Polar**(5%+$0.50 · Stripe Connect Express로 Korea 지원).
+3. **Stripe에 한국이 없어서** Payhip·Ko-fi는 **PayPal 경로만** 남고, PayPal 한국은 **4.40% + $0.30** + 환전이 붙는다. «플랫폼 수수료 5% vs 10%» 비교는 무의미하다.
+4. **남은 건 사람 손**: 계정 생성·KYC(신분증)·W-8BEN·상품 공개·첫 게시. 봇은 문구·가격·파일 구성까지 준비 가능.
+
+**하지 않은 것:** 계정·가입·결제·게시·외부 발송 **0건** · 지출 **0원** · 기존 확정 결정 덮어쓰기 0건.
+**검증:** `vault_index.py --strict` exit 0 · `golden_check.py` 10/10 · `gate_check.py data/agent_loop/runs/2026-12-18-global-pivot-en-hooks.json` exit 0(PROCEED · V0~V5 전부 PASS).

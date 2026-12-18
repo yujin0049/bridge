@@ -1,0 +1,142 @@
+{
+  "run": "2026-12-18-global-pivot-en-hooks",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/publish-queue.csv — 30행 전부 status: paused(네이버 블로그 20 + 한국어 릴스·스레드·X 10쌍) · 초안 파일 보존 · note에 2026-12-18 한국 트랙 중단·해외(영문) 피벗 사유 기재"
+    },
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/rules.md — §0 2026-12-18 결정 블록(중단 범위·이유·재개 방법) + §I 영문 채널 규칙 5줄(짧은 영어·USD 우선·채널별 링크 위치·현지 과장 금지·실명 0건) + applies_to에 x-en/threads-en/reddit 추가"
+    },
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/README.md — §0 결정 표 · 읽는 순서 ⓪ global-hooks-20 · 검증 명령에 status=={'paused'} 추가"
+    },
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/global-hooks-20/ 신설 — hooks-20-en.md(영문 훅 20편 × X·Threads·Reddit = 원고 60개 · X 164~236자 · CTA /en/ 1개 · 새 숫자 0개) · hooks-20-en.html(원클릭 복사 버튼 60개 · 카테고리 필터 · X 글자수 표시) · queue-en.csv(35행 발행 순서) · build_hooks_html.py(md→html 생성기, 재생성 가능)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-global-pivot-en-channels-20261218.md 신설 — 피벗 결정·큐 30행 paused·영문 20편 구조·정산 팩트체크(Gumroad Individual+KRW 최소 40,000원·10%+$0.50·MoR / Lemon Squeezy 2026-11-16 신규 종료 / Stripe 한국 없음 / PayPal KR 4.40%+$0.30 / Polar·Paddle 대안 / 외환규정) · 미확인 5건"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-18-global-pivot-en-hooks.md 신설(status promoted, promoted_to=R-global-pivot-en-channels-20261218) — 유진 님 원문 지시 + 앞선 지시 3건 + 공식 페이지 12건 확인 표"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 새 절 「해외 타깃 전환 — 한국어 채널은 어휘가 아니라 시장이 문제다」 (원고는 번역하지 않는다·채널별 링크 위치·Reddit 별도 작성·금지어)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 수집함 기준일(promoted 39) + 조사(근거) 표 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "워크스페이스 사본 — downloads/global_sourcing_20hooks_en.md · downloads/global_sourcing_20hooks_en.html · downloads/global_sales_channels_20261218.md"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-global-pivot-en-hooks.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "0d0c910e492c21e480654532caba0c63fd53d0688022227bf1ca27303f33cc31"
+    },
+    {
+      "path": "vault/05-raw/2026-12-18-global-pivot-en-hooks.md",
+      "sha256": "dbe4af24ab574dd5f9c9e815ed8a99ae693d6d1934b3260d400f099a1fb12405"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "4516cda94430c07f58690ec507392661963468a1c3317e572535fed2c1a06bbe"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "965d083bf4cf4f0d2c235699304092e540e19c5dcb351cf64b84b0ab93cad424"
+    },
+    {
+      "path": "projects/atelier-sourcing/publish-queue.csv",
+      "sha256": "0a500a6370a6f3dcfdb27a69fa6c1b810496cc5d5d79af7aa443c53c7d8e7709"
+    },
+    {
+      "path": "projects/atelier-sourcing/rules.md",
+      "sha256": "fae66edcb5d7ad1d077ed61df2d2446c88ea79d2508eb8e8d3f3c277b3f13233"
+    },
+    {
+      "path": "projects/atelier-sourcing/README.md",
+      "sha256": "c1b201f169946d7b5f4526079688906d0d99fdbd17f8e3776cd38ac32366afd9"
+    },
+    {
+      "path": "projects/atelier-sourcing/global-hooks-20/hooks-20-en.md",
+      "sha256": "e6cbcad0dabb955ea6c93bf69a241dd5b634a705bfdfee96c2c02afcda4dfc61"
+    },
+    {
+      "path": "projects/atelier-sourcing/global-hooks-20/hooks-20-en.html",
+      "sha256": "9147b7f856bd9f5fb07c3c5a53ac882d940b1619662b5831ccf86da55978c36d"
+    },
+    {
+      "path": "projects/atelier-sourcing/global-hooks-20/queue-en.csv",
+      "sha256": "b11086bc92aa9eb86307a3c9896240dc6fa9c9574f765e01ace4f3c4be41df27"
+    },
+    {
+      "path": "projects/atelier-sourcing/global-hooks-20/build_hooks_html.py",
+      "sha256": "ef33e80eafe6978e5d8bcb263f2daa2455ba57b086775e2ab9e262f275fe1842"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "fbdbb16f31a1510a94820a53fa4220157564875dbeab9c9d0027bc7eb0980eb5"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "7d20dbdebe22487f243e41793863041b596fcfc36a134ae168b57e30f6c6ea62"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "e784cedcd8af886a56bbe24acb4c6eaa29d15324657a2a942e2552c2fc038b96"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-global-pivot-en-channels-20261218.md",
+    "vault/05-raw/2026-12-18-global-pivot-en-hooks.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-global-pivot-en-channels-20261218.md",
+    "vault/05-raw/2026-12-18-global-pivot-en-hooks.md"
+  ],
+  "scope_notes": "V3·V5는 이번 회차 신규 R 노트·raw 노트 2개만 쟀다(00-index·M-b2b-reels·README·rules는 기존부터 태그 없는 표 행이 다수). 계정·가입·결제·게시·외부 발송 0건 · 0원.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

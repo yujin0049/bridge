@@ -1,0 +1,124 @@
+{
+  "run": "2026-12-19-aviation-maint-b2b",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-aviation-maint-education-b2b-20261219.md 신설 — 국내외 항공정비 교육기관 5대 고충 & B2B 사업 틈새 2종(출처 성격 · «(옛 자료)» 표기 보존 · 국내 커뮤니티 행정 담당자 토로 글 미확인 · B2B 틈새 Top 2 국내 B2B 트랙/백로그 · 3D 파라메트릭 비행장 시뮬레이터 레포 참조 0건 · PoC 150~300만 원은 가정)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-19-aviation-maint-b2b-gaps.md 신설(status promoted) — 유진 님 붙여넣기 원문(그대로) + 출처 성격 + 판정 메모"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-aviation-maint-b2b.md 신설(status draft) — 국내 항공정비 교육기관 B2B(국내 전용 트랙 · 해외 USD 피벗과 분리 · 가격 미정 · 경계 7줄)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 수집함 기준일(promoted 42) + 상품 모듈 (11)→(12) + 모듈 1행 + 조사 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/00-raw-inbox.md 기준일(promoted 42) + §6 표 1행 + §7 1줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261219-008.md 신설 — 틈새 1(법정 2,410h·출석·휴보강 자동 대조 + 감사 점검 증빙 묶음) 요구사항 1장 초안"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261219-009.md 신설 — 틈새 2(웹 3D 항공기 외부점검·착빙·결함 실습 PoC) 1페이지 기획 + 샘플 위치 확인"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md(§0 모듈 13개·최신 추가·노트 133개 · §1 트랙 13개 · §2.1 13번 행 · §2.7 1줄 · §3.3 카운트 · 부록 C) · STATE.md · HANDOFF.md 갱신"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-aviation-maint-b2b.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-aviation-maint-education-b2b-20261219.md",
+      "sha256": "2933de857a3db092015764339e77836d0fc6b4a63af5670dd01a7b89eae71c64"
+    },
+    {
+      "path": "vault/05-raw/2026-12-19-aviation-maint-b2b-gaps.md",
+      "sha256": "76f66316ee636af5c59f89c5e0903a2f934f2f36b71b8f0eae8305e6b9a0fc0d"
+    },
+    {
+      "path": "vault/10-modules/M-aviation-maint-b2b.md",
+      "sha256": "69a1051a50e7384bf3d1050d117f7c11dfe1a07b96522f1905ee5e1ff3996090"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "7b9b4135c5ddf3cd24e485d8bdb174e9e15e6ba8d88d088d2993e3ec63f0bc16"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "4d7a17f851ffeb855311f47805a67488c52be193729f5fcb86c7a66408f8ba0a"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-008.md",
+      "sha256": "1cb8fbaaa002aa0abbdbcba95bea462a7114a094690fa7b800265b36a139d9b9"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-009.md",
+      "sha256": "e6f61378e3bb03f1b2789a1f35261855d605b8528fa68ea3535b7f143c07586b"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "1fcb042e330f3328df76a7b19c6de05d7acb1154f5c6d4b0643a1ab1734ccc02"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "eead403c9ecaef694cb522443defb0286ca4f22402373c1381f70c883b8ef44c"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "b6dec878150b7bd59bb405e1df32bf8ec1dae03d3ef7d95d98188fb72fe4d6ba"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-aviation-maint-education-b2b-20261219.md",
+    "vault/05-raw/2026-12-19-aviation-maint-b2b-gaps.md",
+    "vault/10-modules/M-aviation-maint-b2b.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-aviation-maint-education-b2b-20261219.md",
+    "vault/05-raw/2026-12-19-aviation-maint-b2b-gaps.md",
+    "vault/10-modules/M-aviation-maint-b2b.md"
+  ],
+  "scope_notes": "V3·V5는 이번 회차 신규 노트 3개만 쟀다(00-index·BUSINESS_MASTER·STATE·HANDOFF 등은 기존부터 태그 없는 표 행이 다수). 해외 USD 피벗($12/$19·정보 시간차 6트랙·네이버 블로그 30행 paused·소싱 3단 결정) 덮어쓰기 0건 · 원문 링크 재검색 0건 · 교육원 내부 데이터·개인정보 0건 · 외부 발송·계정·결제·설치 0건 · 0원. 「3D 파라메트릭 비행장 시뮬레이터」는 이 레포에 참조 0건(미연결).",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

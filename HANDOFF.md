@@ -1742,3 +1742,23 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **원문은 작자·링크·게시일 없음** → «한 달 1만 위안+»·«경쟁자 99%» 등은 **`[미확인·원문 주장]`** — 어디에도 인용하지 않는다.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-gfw-info-tollbooth.json --strict-numbers` exit 0(PROCEED).
+
+
+## 2026-12-19 20:0x KST — Pickle (피클) — 국내 B2B 항공교육원 트랙 신설 — «국내외 항공정비 교육기관 5대 고충 & B2B 사업 틈새 2종» (신규 모듈 M-aviation-maint-b2b)
+
+**유진 님 지시:** 채팅에 리서치 요약문 «결론: 경남항공교육원의 5대 고충…» 을 붙여넣기(2026-12-19 20:05 KST · 별도 지시어 없음 · 받은 글은 «사업» 으로 끝남) → 메인 에이전트 핸드오프(`handoffs/🌉-항공정비-교육기관-b2b-틈새-bridge-반영`)로 `bridge` 반영·커밋·검증.
+
+**한 것 (같은 세션 · 같은 커밋)**
+- **신규 노트 3개** — `vault/70-research/R-aviation-maint-education-b2b-20261219.md` · `vault/05-raw/2026-12-19-aviation-maint-b2b-gaps.md`(`promoted`) · **모듈 신설** `vault/10-modules/M-aviation-maint-b2b.md`(`draft` · 국내 B2B 백로그 · 가격 미정 · `promoted` 41→42)
+- **연결** — `vault/00-index.md` 새 절 + 「상품 모듈 (11)→(12)」·모듈 1행 + 조사 1행 + 수집함 상태 · `vault/05-raw/00-raw-inbox.md` 상태·§6 표 1행·§7 1줄 · `BUSINESS_MASTER.md`(§0 모듈 13개·최신 추가·노트 133개 · §1 트랙 13개 · §2.1 13번 행 · §2.7 1줄 · §3.3 카운트 · 부록 C) · `STATE.md` · `HANDOFF.md`
+- **인박스 2개** — `tasks/inbox/TASK-20261219-008.md`(틈새 1 · 요구사항 1장 초안) · `TASK-20261219-009.md`(틈새 2 · PoC 1페이지 기획 + 샘플 위치 확인)
+- **회차 기록** — `data/agent_loop/runs/2026-12-19-aviation-maint-b2b.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **출처 성격을 먼저 말한다** — 해외 Reddit(`r/AircraftMechanics`·`r/flying`) + 업계 보고서·팟캐스트(ATEC·Aviation Week MRO Podcast·SimpliTrain) + 국내 언론·제도 자료(에너지경제·시사위크 등). **국내 커뮤니티·팟캐스트에서 행정 담당자가 직접 토로한 글은 미확인**. **1개월 이상 지난 자료의 «(옛 자료)» 표기를 원문 그대로 보존** — 벗기지 않는다. 원문은 **요약문**이라 **개별 링크·작성자 없음** · 이 세션에서 **원문 재조회 0건** `[미확인·원문 요약]`.
+2. **5대 고충**(원문): ① 실습 기자재 한계(`r/AircraftMechanics` «Part 147 Rant» 2026-10-24, 옛 자료 — 무딘 드릴날·흔들리는 바이스·매뉴얼 누락) ② 상시 감사 압박(«Why does this cost 40k» 2026-11-12, 옛 자료 — FAA 상시 감사) ③ 출석·보강 스트레스(2024-08-07, 옛 자료 «20시간 빠지면 끝» · ATEC «Missed Material» 2019, 옛 자료 — 분 단위 보강) ④ 수기 기록 악몽(`r/flying` 2026-05, 옛 자료, **비행학교** — 종이↔SW 수기 이기 · FSP 고비용) ⑤ 국내 **2,410시간**·정기점검 적발(에너지경제 2024-05-17, 옛 자료 · 지정 기준 정리 2026-11-30 — 국내 인가 정비기관 **36곳 안팎**, 법정 **2,410시간** = FAA 1,900시간 대비 +510 · 시사위크 2025-05-16, 옛 자료, **조종기관**).
+3. **팟캐스트·보고서:** ATEC 2026 Pipeline Report 보도(2026-10-01, 옛 자료) — 1위 시설·공구·장비 예산 부족 · 2위 교원 채용·유지 실패(학생 +13% vs 교관 +5% · 정원 충족률 62% · 대기자 보유 44%) · Aviation Week MRO Podcast «Barriers To Entry»(2026-04-07, 옛 자료) — MRO가 채용박람회에서 교관 스카우트 · ATEC 합격률 제출 질의(2026-01-29, 옛 자료) · ATEC-Xennial Digital VR 제휴(2025-07-31, 옛 자료). **기존 툴 구멍:** Talon ETA·FlightLogger·FSP는 비행 예약·청구 중심 · SimpliTrain(2026-10-30, 옛 자료) 정비학교 다수는 단절된 엑셀+파일철 · 국내 **2,410시간 + 휴보강 + 강사료 검산 + 지출 증빙** 통합 툴 부재.
+4. **B2B 틈새 Top 2 → 국내 B2B 항공교육원 트랙/백로그로 분리** (`M-aviation-maint-b2b` · `draft` · 해외 USD 피벗과 다른 고객·통화·채널): ⑴ **법정 훈련시간(2,410h)·출석·휴보강 자동 대조 + 감사 점검 증빙 묶음** — 국내 약 36곳 타깃 · `hj-attend`·행정 경험 구조만 추상화(내부 원본 데이터·개인정보·비공개 문서 금지) `TASK-20261219-008` ⑵ **웹 3D 항공기 외부점검·착빙·결함 실습 PoC** — ATEC 1위 고충 직결 · 「3D 파라메트릭 비행장 시뮬레이터」가 첫 영업 샘플(지만 **레포·워크스페이스 검색 참조 0건** — 미연결 `[미확인·레포 참조 0건]`) · **PoC 150~300만 원 단가는 시장 검증 전 가정** `[가정]` `TASK-20261219-009`.
+5. **하지 않은 것:** **해외 USD 피벗 상태 그대로**($12/$19 Gumroad · 정보 시간차 6트랙 · 네이버 블로그 30행 `paused` · 소싱 3단 결정) · 원문 링크 재검색 0건 · 교육원 내부 데이터·개인정보 0건 · 외부 발송·계정·결제 0건 · **0원** · **근무지(경남항공교육원) 영업은 겸업·이해충돌 검토 전 금지.**
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0(노트 133 · research 61 · raw 45 · module 15 · 깨진 링크 0 · 고아 0 · `promoted` 42 · `held` 2) · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-aviation-maint-b2b.json --strict-numbers` exit 0(PROCEED).

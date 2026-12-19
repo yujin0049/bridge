@@ -1762,3 +1762,26 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **하지 않은 것:** **해외 USD 피벗 상태 그대로**($12/$19 Gumroad · 정보 시간차 6트랙 · 네이버 블로그 30행 `paused` · 소싱 3단 결정) · 원문 링크 재검색 0건 · 교육원 내부 데이터·개인정보 0건 · 외부 발송·계정·결제 0건 · **0원** · **근무지(경남항공교육원) 영업은 겸업·이해충돌 검토 전 금지.**
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0(노트 133 · research 61 · raw 45 · module 15 · 깨진 링크 0 · 고아 0 · `promoted` 42 · `held` 2) · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-aviation-maint-b2b.json --strict-numbers` exit 0(PROCEED).
+
+
+## 2026-12-19 21:3x KST — Pickle (피클) — 48회차 크롤링 — MoR 5곳 공식 문서 재검증 · 토요일 휴장 · `@marc_oschoi` 새 글 7건(상세페이지 기본 단가) · 필터 35번 · llama.cpp b13507 · bob/rattle
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-19 21:00 KST 정기 실행(48회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 42 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-global-pivot-en-channels-20261218]] **§9** (MoR 5곳 공식 문서 재검증 — Lemon Squeezy 종료 타임라인 · Stripe Managed Payments 한국 불가 · 채널별 요금·출금·한국 조건 · $12/$19 실수령표 · 2차 후보 순위 갱신)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.62** (토요일 휴장 — 새 고시 없음 · 47회차 `[미확인]` 2건 종결)
+- [[R-threads-branding-benchmark-20261121]] **§4-24** (`@marc_oschoi` Threads 프로필 직접 열람 · 새 글 7건 · 상세페이지 «기본 단가») · [[M-b2b-reels]] 「상세페이지 기본 단가」 절
+- [[R-meta-creative-supply-20261122]] **§4.46** + [[M-b2b-reels]] **성과 필터 35번**
+- [[R-local-ai-stack]] **§55** · [[R-3d-configurator-architecture-20261123]] **§4.35** · [[M-agent-loop-graph]] **§48**
+- `vault/00-index.md` 48회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§43** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-19-crawl-48.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **MoR 재검증 `[확인·1차·공식]`:** Lemon Squeezy — 2026-11-16 신규 가입 중단 · 2026-12-02 이전 도구 · 2027-01 중순 마지막 시작 · **2027-03-31 결제 처리 종료**(구독 갱신 포함 · 연장 없음). **Stripe Managed Payments 지원 사업체 소재지에 한국 없음**(북미 캐나다·미국 · 유럽 · APAC 호주·홍콩·일본·싱가포르). 공식 요금: Creem **3.9%+$0.40**(국제 카드 추가 없음 · 최소 $50 · 1·15일 · 출금 $7 또는 1% · 7~12일 보류 · 한국 포함) · Dodo **4%+$0.40**(미국 외 +1.5% · 최소 $100($50까지) · $1,000 미만 출금 $5 · USD SWIFT $25 · **한국 포함 · Kakao Pay·Naver Pay·PAYCO·한국 카드(KRW)**) · Paddle **5%+$0.50**(국제 추가 없음 · 월 1회 · 최소 $100 · **KRW 출금 없음** · 일부 국가 $15 SWIFT) · Polar Starter **5%+50¢**(미국 외 +1.5% · 최소 KRW $40 · 출금 0.25%+$0.25 · 크로스보더 0~1.25% · $2 · 분쟁 $15 · **AUP AI 콘텐츠 생성 도구는 «추가 심사»**) · Gumroad 10%+$0.50+2.9%+$0.30. **$19 실수령:** Gumroad $15.75(17.1%) · Creem $17.86(6.0%) · Dodo $17.56(7.6%) · Paddle $17.55(7.6%) · Polar $17.27(9.1%) — 출금 고정비·환전 별도 → **2차 후보 순위 갱신(제안 · 결정 아님): Creem → Polar → Paddle → Dodo**. **Gumroad 1순위 · `Individual` · KRW · `$12/$19` 불변.**
+2. **토요일 휴장 `[확인·열람]`:** LME 12/19 재고·워런트 발표 없음(최신 12/18 **218,350 · +325** 그대로) · 중국 12/19 고시 없음 → **다음 값 12/22(월)** · 견적서 날짜는 **12/18로 고정**.
+3. **`@marc_oschoi` Threads 새 글 7건 `[확인·열람·자기서술]`:** **기본 단가 공개 — 상세페이지 1만 픽셀 기준 기획 ₩150,000 · 디자인 ₩260,000 · 현지 일본 맞춤형 번역/디자인 세팅 ₩150,000**(미국 아마존 동일 · GIF·AI 연출·전문 촬영 별도) · **1월 스케줄 마감 시작** · «일본 2월 팝업 전 큐텐 업로드» · «한국어→일본어 직역 100% 어색» · **AI는 연출·키비주얼에만 · 스레드 텍스트는 AI 없이 직접** · «체험단 약 1,200건» `[자기서술]` → **«우리 가격» 아님**.
+4. **CRO — 성과 필터 35번 `[확인·2차·자기보고]`:** `@oliverkenyon` 12/18 — 7-figure skincare PDP에서 **설명 블록·«skin journey» 탭 숨김** → **+8.5% 전환율 · +7.6% 방문자당 매출 · +6.4% 장바구니 추가율 · 2,300+ 주문** · 대조군·기간 없음 → **방향만** · «내용 더하기만 후보가 아니다».
+5. **스택·3D `[확인·1차·공식]`:** llama.cpp **b13468→b13507 = 10빌드**(**Metal k-quant `MUL_MAT_ID` #34822** · VNNI 타일 #34472 · TQ1_0/TQ2_0 #31512 · MXFP4 #34768 · WebGPU wg_size #33423 · server UI MCP 설정 이동 #35112 · Ubuntu ROCm 비활성 #35140) · **Ollama 0.40.25-rc0**(mlxrunner **NemoChonk(Mistral 5)** #20649 · 단일 검증 뒤 드래프트 #20590 · 정식은 0.40.24) · **Claude Code 2.1.353 · Codex 0.180.0-alpha.8 · MLX 0.33.0 변동 없음** · three **r187 태그 그대로** + **«TSL Guide: Update for r188»(#36067)** · **`Bndrwe/bob`**(12/18 · MIT · ★285 · Rattle · 3D 모델링·렌더 · x86-64 Linux만) · **`anthropics/rattle`**(12/17 · Apache-2.0 · ★15,590 · 연구 프리뷰·감사 전) → **설치 0 · 우리 맥 실행 0**.
+6. **남은 `[미확인]`:** Polar 개인 계정 한국 개설 · Polar 한국 크로스보더 요율 · Dodo 한국 출금 경로 · Paddle 한국 $15 SWIFT 해당 여부 · Creem 환전 요율 · Gumroad 출금 수수료 유무 · three r188 태그 · 12/22(월) LME·중국 값.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0(노트 133 · research 61 · raw 45 · module 15 · 깨진 링크 0 · 고아 0 · `promoted` 42 · `held` 2) · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-crawl-48.json` exit 0(PROCEED · V3·V5 not_checked).

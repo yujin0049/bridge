@@ -1,0 +1,125 @@
+{
+  "run": "2026-12-19-crawl-48",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §9 — MoR 5곳 공식 문서 재검증(12/19 21:0x): Lemon Squeezy 종료 타임라인(2026-11-16 신규 가입 중단 · 2026-12-02 이전 도구 · 2027-01 중순 마지막 시작 · 2027-03-31 결제 처리 종료 · 이전 프로모션 1.5%) · Stripe Managed Payments 지원 사업체 소재지에 한국 없음(MP 수수료 3.5%+처리비 · 디지털 상품만) · Creem 3.9%+$0.40(국제 카드 추가 없음 · 최소 $50 · 1·15일 · 출금 $7 또는 1% · 7~12일 보류 · 한국 포함) · Dodo 4%+$0.40(+1.5% 미국 외 · 최소 $100($50까지) · $1,000 미만 $5 · SWIFT $25 · 한국 포함 · Kakao Pay·Naver Pay·PAYCO·한국 카드 KRW) · Paddle 5%+$0.50(국제 추가 없음 · 월 1회 · 최소 $100 · KRW 출금 없음 · 일부 국가 $15 SWIFT) · Polar Starter 5%+50¢(+1.5% 미국 외 · 최소 KRW $40 · 출금 0.25%+$0.25 · 크로스보더 0~1.25% · $2 · 분쟁 $15 · AUP AI 콘텐츠 생성 도구 추가 심사) · Gumroad 10%+$0.50+2.9%+$0.30 → $12/$19 실수령표(Gumroad $9.65/$15.75 · Creem $11.13/$17.86 · Dodo $10.94/$17.56 · Paddle $10.90/$17.55 · Polar $10.72/$17.27) · 출금 고정비 · 2차 후보 순위 갱신(제안): Creem → Polar → Paddle → Dodo · Gumroad 1순위·Individual·KRW·$12/$19 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.62 — 토요일 휴장: LME 12/19 재고·워런트 발표 없음(Westmetall·TrueSource 최신 = 12/18 218,350 · +325 그대로) · 중국 12/19 고시 없음 → 다음 12/22(월) · 47회차 [미확인] 2건 «발표 없음» 종결 · 견적서 날짜는 12/18 고정"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-24 + M-b2b-reels 「상세페이지 기본 단가」 — @marc_oschoi Threads 프로필 직접 열람 · 새 글 7건(24분~4시간 전) · 팔로워 6,140명 · 기본 단가 공개: 상세페이지 1만 픽셀 기준 기획 ₩150,000 · 디자인 ₩260,000 · 현지 일본 맞춤형 번역/디자인 세팅 ₩150,000(미국 아마존 동일 · GIF·AI 연출·전문 촬영 별도) · 1월 스케줄 마감 시작 · «한국어→일본어 직역 100% 어색» · AI는 연출에만 · 스레드 텍스트는 AI 없이 직접 · «체험단 약 1,200건» [자기서술]"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.46 + M-b2b-reels 성과 필터 35번 — @oliverkenyon 12/18: 7-figure skincare PDP에서 설명 블록·«skin journey» 탭 숨김 → +8.5% 전환율 · +7.6% 방문자당 매출 · +6.4% 장바구니 추가율 · 2,300+ 주문(대조군·기간 없음 → 방향만) · «내용 더하기만 후보가 아니다»"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai §55 + M-agent-loop §48 + R-3d §4.35 — llama.cpp b13468→b13507 10빌드(Metal k-quant MUL_MAT_ID #34822 · VNNI 타일 #34472 · TQ1_0/TQ2_0 #31512 · MXFP4 #34768 · WebGPU wg_size #33423 · server UI MCP 설정 이동 #35112 · Ubuntu ROCm 비활성 #35140) · Ollama 0.40.25-rc0(mlxrunner NemoChonk(Mistral 5) #20649 · 단일 검증 뒤 드래프트 #20590 · 정식은 0.40.24) · Claude Code 2.1.353 · Codex 0.180.0-alpha.8 · MLX 0.33.0 변동 없음 · three r187 태그 그대로 + «TSL Guide: Update for r188»(#36067) · SSRPass·SubsurfaceScatteringShader 제거 · Bndrwe/bob(12/18 · MIT · ★285 · Rattle · x86-64 Linux만) · anthropics/rattle(12/17 · Apache-2.0 · ★15,590 · 연구 프리뷰·감사 전) → 설치 0"
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 48회차 절 + 수집함 기준일 · 05-raw 기준일 · TASK §43 · STATE · HANDOFF · BUSINESS_MASTER(부록 C·카운트)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-crawl-48.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "99e61e14d3b23ddf428da990d19ddd359daddcbe16dea583e9047a6776f7ec73"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "44695670a92dd4098307f463de9d38db4bd3fb990c16344d462cc1f3a5f65428"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "412520a207f5733650cbac26ba1cd2a601a2744033da0da77205ab541e241885"
+    },
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "4e7976c13d96d7cbec184ce0515929a1204b096356af1a13cf80d848d4ab48e1"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "24f133728493963344d6bc12fbed65c90180f20a0f30c1af44353160162b2ff5"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "727a66a27625d0509e8832fe913a264c9b647350cf74860ee3977af6e0194201"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "6811c4f5ee0b4e4ade0809c5d3bb6ad72c8eadc1209839558011be7339babdd6"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "2d7ebcfb74c09e2bf12fc186813be64882d4210aef84fbcbdab15e89c884115a"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "710d28473aa977db52f8e037376f3c1b09d550f8a4773bd354db0a34e557616b"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "38fd4bc70dacbbaf153bf660d905cc256026aaa7868c5b3cad7ef33dc8d1e459"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "f12ada9f65ec2afb4768d516a48f94ea99fa67c1d2be9b89c0e9c5e33915164e"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "8337676a13acc7308fee17753fd3a6956a5dd121a107ae8558b5881ca137076a"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "76b4b0bd9dc4737b8f1c20df7ca74cfb94e98543ce78c52696b855139f41fd1d"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "c53e85a178ecbb464e4c450a32dc3f02d6562ccbd1eb62dab62f64c9984b3f3d"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "48회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — git diff 추가 줄에서 수치+단위가 있는 줄 55개 중 태그 없는 줄 5개는 BUSINESS_MASTER·HANDOFF·00-index의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 42 · held 2»)뿐이고, 리서치·모듈에 새로 쓴 수치 줄은 전부 [확인·1차/2차/계산/설계/미확인/열람/자기서술] 태그가 붙어 있다. 전체 파일로 켜면 11~12월 기존 문장이 대량으로 잡히고 V5의 금지어도 «금지·인용 문맥» 오탐이 있어(45~47회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/19는 토요일로 LME 재고·중국 고시가 없어 [확인·열람]으로 표기했고 12/22(월)로 이월했다(추정 없음).",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

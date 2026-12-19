@@ -1398,3 +1398,38 @@ created: 2026-11-21
 - ⑶ **스킬이 GA가 됐다고 자동 신뢰하지 않는다** — 45회차 규칙(서버 고정 · `ask` · 발송/결제/삭제 스킬 **deny** · 스킬 본문도 데이터) 유지.
 - ⑷ **정리 스크립트에 `find … -prune -delete` 조합 금지** — 런타임이 거부하는 조합이 우리 스크립트에 남아 있으면 조용히 실패한다.
 - **금지:** rc·알파 설치(G1) · «GA니까 안전» · «정식이니까 좋아졌다» 를 약속으로 · 벤치 인용.
+
+## §55 12/19 21:0x — llama.cpp 하루 10빌드(Apple Silicon Metal k-quant `MUL_MAT_ID`·CPU VNNI 타일) · Ollama 0.40.25-rc0 «mlxrunner NemoChonk(Mistral 5)» · Claude Code·MLX·Codex 변동 없음 (2026-12-19 21:0x · 48회차)
+
+### 55-1. llama.cpp b13468 → b13507 — 10빌드 `[확인·1차·공식 GitHub Releases]`
+
+- 빌드: **b13489 · b13491 · b13492 · b13494 · b13501 · b13502 · b13504 · b13505 · b13506 · b13507** (12/19 01:04Z ~ 12:03Z) = **10빌드** `[확인·1차·공식]`.
+- **봐둘 것 `[확인·1차·저장소]`:**
+  - **Metal: k-quant `MUL_MAT_ID` mat-vec에서 simdgroup당 행 수 확대**(#34822) → **Apple Silicon MoE·양자화 matvec**에 닿는 변경.
+  - **ggml-cpu: 타일형 VNNI 마이크로커널**(#34472 · weight/scale 브로드캐스트).
+  - **CUDA: `TQ1_0`·`TQ2_0` 지원**(#31512) · **MXFP4 few-row MMQ**(#34768).
+  - **WebGPU: MMVQ 경로 `wg_size` 튜닝**(#33423) · **Vulkan: FA 스크래치 버퍼 확대 단위**(#34871) · Vulkan codegen 레이블 세미콜론(#35034).
+  - **server UI: MCP를 설정으로 옮기고 끌 때 확인** · 표시 설정 4개 정리(#35112).
+  - **split 모드 tensor에서 compute buffer 공유 제거**(#34863) · **Ubuntu ROCm 빌드 비활성화 + HIP 압축 되돌림**(#35140 · 릴리스 노트).
+  - 그 밖: jinja member numerics(#35114) · T5 decoder layer 수 검증(#35076) · SYCL bf16 GEMV(#34671) · OpenCL group norm 수정(#35169) · vocab regex match 초기화(#35193) · Glimmer 1.5 vision·video(#35153 · 47회차 기록).
+- **우리 적용:** «Apple Silicon에서 빨라졌다»를 **측정 없이 쓰지 않는다**(실측 0 · 설치 금지 G1) — #34822가 직접 닿는 지점이라 **D14·D16 후보 노트에 1줄**만 추가. UI MCP 위치 이동(#35112)은 우리 사용법 문서의 **«서버 UI의 MCP» 경로만 갱신 후보**.
+
+### 55-2. Ollama v0.40.25-rc0 (12/19 09:09Z) `[확인·1차·공식]`
+
+- **mlxrunner: NemoChonk(Mistral 5) quantized trunk import**(#20649) — **Apple Silicon(MLX) 러너**에 새 모델 계열.
+- **mlxrunner: 단일 검증 뒤 다음 블록 드래프트**(#20590) — 투기적 디코딩 계열.
+- **headless Linux 로그인 때 브라우저 안 열기**(#20662) · **제어 토큰 철자를 텍스트로 토큰화**(#20661).
+- llama.cpp **b13494** 범프(#20676) · **muse-glimmer-1.5** 추가(#20680).
+- **정식은 0.40.24 그대로** — rc 설치 금지(G1).
+
+### 55-3. Claude Code · Codex · MLX · ComfyUI — 변동 없음 `[확인·1차·공식]`
+
+- **Claude Code**: npm `@anthropic-ai/claude-code` latest **2.1.353** · CHANGELOG 최상단 **2.1.353**(47회차 값 그대로) → 새 버전 없음.
+- **Codex**: 정식 **0.179.0** · 알파 **0.180.0-alpha.8**(12/18 22:17Z · 릴리스 본문 없음) 그대로.
+- **MLX**: **v0.33.0** 정식(12/18 07:28Z) 그대로 · 12/18 07:00Z 이후 커밋 0.
+- **ComfyUI**: 47회차 값(0.49.0) 유지 — 이번 회차 재조회는 하지 않았다 `[미확인·이번 회차 미열람]`.
+
+### 55-4. 우리 적용 `[설계]`
+
+- ⑴ **«rc·알파·최신 빌드»는 기록만 · 설치 0**(G1) ⑵ **Apple Silicon 쪽 변경(Metal #34822 · mlxrunner #20649·#20590)이 이번엔 세 건** — 장비 실측 전에는 «빨라졌다» 문장 금지 ⑶ **MCP 위치 변경(#35112)** 같은 UI 변화는 **사용법 문서의 경로를 낡게 만든다** → 사용법 문서 갱신은 정식 뒤 1회.
+- **금지:** rc·알파 설치 · «새 빌드니까 좋아졌다» · 벤치 인용.

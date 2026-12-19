@@ -913,3 +913,14 @@ created: 2026-11-23
 - **12/17 14:0x~14:4xZ 5커밋** `[확인·1차·저장소]`: #36027 **ShadowNode `context.shadowFilter`**·볼륨 단일 그림자 샘플 · #36026 **ImpostorAtlas `impostorBlendNode`**·MeshletDrawingPipeline LOD 전환 · #36025 VolumetricLightingModel **불투명 볼륨에서 광선 정지** · **#36035 MeshPhysicalMaterial `reflectivity` 리팩터** · #36011 WebGLUniforms **float uniform 캐시 박싱 제거**.
 - **우리 적용 `[설계]`:** ⑴ `MeshPhysicalMaterial.reflectivity`는 **유리·아크릴·금속의 반사 톤**에 닿는다 → **r188 전에는 올리지 않고**, 올릴 때 우리 재질 4종(투명 아크릴·샌딩·알루미늄 아노다이징·유리)으로 **스크린샷 대조** 1회 ⑵ 나머지 4건은 WebGPU·볼륨·메시렛 계층으로 **우리 정적 물리 뷰어(v1.1) 해당 없음** ⑶ 45회차의 **키 주입 방어 6건**(#36030 등)은 r188에 들어간다 → **승격 조건 불변**.
 - **가져오지 않을 것:** «main이 바뀌었으니 올린다» · `reflectivity` 변화를 **«시각 품질 개선»** 으로(리팩터는 동작·기본값이 바뀔 수 있다 · 실측 0 `[미측정]`).
+
+## §4.34 12/19 09:0x — r188의 방향은 «삭제»다 — three.js 12/18 15커밋: 레거시 애드온 5종 제거 · WebGPU «베이킹» 예제 개편 · `backgroundBlurriness` (2026-12-19 09:0x · 47회차)
+
+- **태그 불변** `[확인·1차·저장소]`: **r187이 최신 태그**(r186·r185·r184·r183 순) — **r188 미출시**. R3F·drei 버전 확인은 이번 회차에 하지 않았다(46회차 값 유지: **R3F v10.0.0-beta.1 · drei v11.0.0-alpha.8**) `[미확인·이번 회차 미열람]`.
+- **12/18 커밋(14:14Z~19:09Z)의 성격 = 제거·이름 정리** `[확인·1차·저장소]`:
+  - **애드온 제거:** `Refractor`·`Water2`(#36047) · **`TAARenderPass`**(#36049) · **`ProgressiveLightMap`**(#36061) · `TriangleBlurShader`(#36050) · 미사용 셰이더(#36048).
+  - **예제 정리:** `webgl_gpgpu_birds_gltf`(#36051) · `webgl_postprocessing_advanced` → `webgl_postprocessing_effects`(#36054).
+  - **WebGPU «베이킹» 계열로 이름 통일:** `webgpu_baking_lightprobe`(#36059) · `webgpu_baking_vertex`(#35765) · `webgpu_lightmap_baking` → `webgpu_baking_lightmap`(#36060) · `webgpu_shadowmap_progressive` → `webgpu_baking_shadowmap`(#36062).
+  - **렌더러:** `backgroundBlurriness`를 **BackgroundBlurGenerator**로 개선(#36041) · WebGLRenderer가 **effects에 `deltaTime` 전달**(#36057).
+- **우리 적용 `[설계]`:** ⑴ **승격 체크리스트에 «사라지는 애드온» 칸을 추가** — r188로 올리는 날 grep 1회: `Refractor` · `Water2` · `TAARenderPass` · `ProgressiveLightMap` · `TriangleBlurShader` ⑵ 우리 뷰어가 쓰는 것은 `GLTFLoader`(+Meshopt) · `OrbitControls` · `RoomEnvironment`/`PMREMGenerator` · `EffectComposer` 정도로 **제거 5종에 해당 없음** — 다만 **유리 굴절 데모 후보였던 `Refractor`가 r188에 없다**는 점은 **조명·유리 SKU 실험 설계에 영향** ⑶ `backgroundBlurriness`는 우리 배경이 단색이라 **해당 없음** ⑷ **납품본 핀 three r187 + R3F 9 유지 · r188 승격은 태그 확인 뒤 1회**(45회차 키 주입 방어 6건 포함 여부 확인과 같은 조건).
+- **가져오지 않을 것:** «main이 정리됐으니 가볍다» · «제거됐으니 대체가 좋다» — **대체 경로·성능 수치는 이번 회차에 열지 않았다** `[미확인]`.

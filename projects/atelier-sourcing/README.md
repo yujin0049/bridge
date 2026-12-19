@@ -95,3 +95,15 @@ python3 -c "import csv;print(set(r['status'] for r in csv.DictReader(open('proje
 - **수익 사다리(전자책·가이드·강의·코칭) 4계층 `[제안]`:** Tier 0 **0원**(`1688-keyword-tool`·3분 숏폼·X 스레드·무료 AI 한도) → Tier 1 **$12~$19**(`ATELIER SOURCING` 영문 DB·프롬프트·키트 — **확정 가격 그대로**) → Tier 2 **$49~$99 / ₩59,000~₩99,000**(«1인 크로스보더 소싱·AI 아비트라지 워크플로» 강의·PDF — **1~6트랙 증명 뒤**) → Tier 3 **$150~$500**(1:1 세팅·맞춤 리서치) — **지어낸 실적·수강생 수 0** · «수익·조회수 약속» 금지 · 영문(세계) 우선 · `TASK-20261219-007`.
 - **트랙 1~6 인박스:** `tasks/inbox/TASK-20261219-001.md`~`007.md` · 정본 `vault/70-research/R-gfw-info-tollbooth-6tracks-20261219.md` · 모듈 `vault/10-modules/M-b2b-reels.md` 「정보 시간차 요금소 6트랙」.
 - **경계:** 게시·의뢰 응대·결제·계정은 **H1(유진 님)** · 이번 반영에서 계정·결제·게시·외부 발송 **0건** · **0원**.
+
+## 8. 2026-12-19 — 랜딩·1688 툴 오류 3건 수정 (관세 정정 · 포지셔닝 · 체크아웃)
+
+- **커밋:** `yujin0049/yujin0049.github.io` `5e8ab39` (2026-12-19) · 수정 파일 `atelier-sourcing/en/index.html` · `1688-keyword-tool/en/index.html`(신규) · `1688-keyword-tool/index.html`(EN 링크) · `1688-keyword-tool/README.md`.
+- **관세 정정 (2026-12-19 확인):**
+  - **US de minimis($800·Section 321) 전 국가 정지** — 2025-08-29 EO 14324 → 2026-06-24 CBP 규정(91 FR 37789 / 37801, 우편 규정 91 FR 66638로 2027-01-20 연장) → 2027-07-01 법정 폐지(P.L. 119-21 §70531(b)). 모든 상업 화물이 informal/formal entry + 전액 CIF 과세. 면세로 남은 것은 정당한 선물(≤$100)·여행자 휴대품(≤$200)뿐.
+  - **미·중:** IEEPA 관세는 2026-02-23 종료 → Section 122 10% surcharge(2026-02-24~07-24) 종료 → 2026-07-24부터 **Section 301 강제노동 관세 +12.5%**(HTS 9903.05.31) + 기존 Lists 1–3 +25% / List 4A +7.5%. 2026-12-03 USTR 초과생산능력 제안(최대 20%/40%, 의견 ~2027-01-05), truce 조치·exclusions·항만수수료 정지는 2027-01-09/10 만료 예정으로 연장 공표 전(트럼프 12/10·중국 상무부 12/17 연장 의사 언급).
+  - **EU:** 2026-07-01 €150 관세 면세 폐지(Council Reg (EU) 2026/382) → **€3/item line 정액 관세**(2026-07-01~2028-07-01) + 수입 VAT €0부터(IOSS ≤€150).
+  - **UK:** VAT £0부터 · **£135 관세 relief 유지**(폐지 2028-10 이전, GOV.UK 2026-10-28).
+- **사이트 변경:** ⑴ `atelier-sourcing/en/` — 계산기 목적국 모드(US/EU/UK/Other)로 교체(구 `$800 면세` 로직 삭제), **04 Verification Brief** 섹션 신설(*1-Item Factory vs Middleman Verification & Current Landed Cost Brief*) + **체크아웃 영역**(Tally 직결 · Gumroad 실 URL `atelier-sourcing-master-db` $12 / `-bundle` $19 · 무료 1688 체커 링크). Gumroad 상품 2건은 `Unpublished`(PayPal 정산 연결 후 Publish 시 활성) — `GUMROAD_URL_TBD` 주석 유지. ⑵ `1688-keyword-tool/en/` — 영문 글로벌판 신설(US·EU·UK 통관 체커, 한국어판 $150·KC는 한국어 탭 전용), 한·영 전환 링크.
+- **사실 정정 메모:** Klips는 **$9.99/mo(세금 포함) · 30일 $1,895 · 누적 $1,909 · MRR $1,804 · 구독 209**(TrustMRR/Stripe 12/16) — `$12.99` · `MRR $1,851` 아님. 정본은 `downloads/six_tracks_live_research_20261219.md`.
+- **⚠ 후속:** `global-hooks-20/hooks-20-en.md` **#05($800 문장)·#10·#20** 과 `rules.md` 21번에 구 de minimis 전제가 남아 있음 — 게시 전 재작성 필요(사이트에는 구 문구 0건).

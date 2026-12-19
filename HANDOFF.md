@@ -1721,3 +1721,24 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 
 **하지 않은 것:** 계정·결제·게시·설치·외부 발송 **0건** · 지출 **0원** · 기존 확정 결정 덮어쓰기 **0건**(정정 2건은 **우리 산수·`[미확인]` 종결**).
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-crawl-47.json` exit 0(PROCEED).
+
+## 2026-12-19 09:4x KST — Pickle (피클) — 정보 시간차 요금소 6트랙(전부 활성) + BJD·소규모 공방·앤틱 «리서치 검증 리포트» + 수익 사다리(전자책·강의·코칭) + AgentKey Tier-2
+
+**유진 님 지시:** 중국어 게시물 «장성 정보차 요금소» 번역문 붙여넣기 + **«적용해»** → **«이거 참고해서 해보자»** → **«아니 전부다 적용할건데»** · 후속 니치 «인형이라던지소규모공방등»·«그리고 국내못구하는»·«그런 엔틱 상품들» · **«이런거 강의 팔이도 해야하니까»·«전자책팔이»·«세계에»** · 바로 앞 링크 `agentkey.app`(X `@Kira199601`) (2026-12-19 09:19~09:28 KST)
+
+**한 것 (같은 세션 · 같은 커밋)**
+- **신규 노트 3개** — `vault/70-research/R-gfw-info-tollbooth-6tracks-20261219.md` · `vault/05-raw/2026-12-19-gfw-info-arbitrage-6tracks.md` · `vault/05-raw/2026-12-19-agentkey.md` (`promoted` 39→41)
+- **모듈 1곳 보강** — `vault/10-modules/M-b2b-reels.md` 「정보 시간차 요금소 6트랙」 절(6트랙 전부 활성 · 니치 리포트 · 수익 사다리 · 금지 7줄)
+- **연결** — `vault/70-research/R-global-pivot-en-channels-20261218.md` §8(결정 불변) · `projects/atelier-sourcing/README.md` §7 · `vault/00-index.md` 새 절 + 조사 1행 · `vault/05-raw/00-raw-inbox.md` 표 2행 · `BUSINESS_MASTER.md` · `STATE.md`
+- **인박스 7개** — `tasks/inbox/TASK-20261219-001.md`~`006.md`(6트랙 각 1건) · `TASK-20261219-007.md`(수익 사다리 Tier 2 강의·가이드 목차)
+- **회차 기록** — `data/agent_loop/runs/2026-12-19-gfw-info-tollbooth.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **방향은 뒤집기다 — 중국 공급망·AI·트렌드 → 글로벌 USD(영문) + 한국.** 중국 내수 판매 3곳(셴위·샤오홍슈 개인점·위챗 미니프로그램)은 중국 실명·결제·배송이 필요해 **지금은 막힘** `[확인·2차]` — 6트랙 자체는 전부 활성(인박스 001~006).
+2. **유진 님 니치 = BJD·인디돌·소규모 공방·앤틱 «리서치 검증 리포트»** — 단순 샤오홍슈 소개·구매대행 아님. **면책 1줄 고정**(«사진 기반 리서치 참고용이며 최종 진품(정품) 보증이 아닙니다») · 가격 후보 **₩15,000~30,000 / $15~$45** `[제안]` — 아직 유진 님 확정 전.
+3. **수익 사다리 4계층 `[제안]`:** Tier 0 0원 → Tier 1 `$12~$19`(**확정 그대로**) → Tier 2 `$49~$99`/`₩59,000~₩99,000`(강의·PDF — **1~6트랙 증명 뒤**) → Tier 3 `$150~$500`(1:1·맞춤 리서치) · **지어낸 실적·수강생 수 0** · «수익·조회수 약속» 금지 · 영문(세계) 우선.
+4. **AgentKey(`agentkey.app`)** — Chainbase 통합 데이터 게이트웨이(MCP+REST) · Free(카드 불필요) · Lite $12.9 · Pro $39.9 · Max $129.9/월(연간 $9.9/$29.9/$99.9 · 월 크레딧 500/1,500/6,000) · 약관 2026-07-27(중개 라우팅·사용자 책임·우회/PII/재판매 금지) → **Tier-2 보류 — 첫 USD Gumroad 매출 뒤 재검토 · 가입·결제 0.** 현 스택 Apify + Azure Key Vault(`SECURITY.md`).
+5. **하지 않은 것:** 계정·결제·게시·설치·외부 발송 **0건** · **0원** · **$12/$19 가격·네이버 블로그 30행 `paused`·소싱 3단(R1/R2) 결정 불변**.
+6. **원문은 작자·링크·게시일 없음** → «한 달 1만 위안+»·«경쟁자 99%» 등은 **`[미확인·원문 주장]`** — 어디에도 인용하지 않는다.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-gfw-info-tollbooth.json --strict-numbers` exit 0(PROCEED).

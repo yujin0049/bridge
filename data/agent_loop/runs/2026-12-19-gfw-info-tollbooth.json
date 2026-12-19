@@ -1,0 +1,168 @@
+{
+  "run": "2026-12-19-gfw-info-tollbooth",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-gfw-info-tollbooth-6tracks-20261219.md 신설 — 정보 시간차 요금소 6트랙(전부 활성 · 중국 내수 3곳 차단 · 뒤집은 6트랙 매핑) · BJD·소규모 공방·앤틱 «리서치 검증 리포트» 계층 `[제안]`(면책 1줄) · 수익 사다리 4계층(전자책·강의·코칭) `[제안]` · AgentKey Tier-2 보류"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-19-gfw-info-arbitrage-6tracks.md 신설(status promoted) — 유진 님 붙여넣기 원문(번역문) + 09:24~09:28 후속 대화(니치·강의) + 공식·약관 확인 표 + 판정 메모"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-19-agentkey.md 신설(status promoted) — X @Kira199601 원문 + agentkey.app/docs/pricing/terms 확인 + 판정 메모(Tier-2 보류 · 가입·결제 0)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 새 절 「정보 시간차 요금소 6트랙」 + 연결 1줄 (6트랙 전부 활성 · 니치 리포트 · 수익 사다리 · 금지 7줄)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-global-pivot-en-channels-20261218.md §8 연결(결정 불변 — $12/$19·paused 그대로)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 수집함 기준일(promoted 41) + 조사 1행"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/00-raw-inbox.md 기준일(promoted 41) + §6 표 2행 + §7 다음 덤프 후보 1줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/README.md 읽는 순서 ⑨ + §7 후보(BJD·소규모 공방·앤틱 «리서치 검증 리포트» · 수익 사다리)"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261219-001~006.md 신설 — 6트랙 각 1건(활성 · APPROVAL write-only · 0원)"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261219-007.md 신설 — 수익 사다리(전자책·가이드·강의·코칭) Tier 2 강의·PDF 목차 초안"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md · STATE.md · HANDOFF.md 갱신"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-gfw-info-tollbooth.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-gfw-info-tollbooth-6tracks-20261219.md",
+      "sha256": "66ec3fbea2ed5d6feab77af8ccf735e34992ffb698168e46ba13cc7505ff3829"
+    },
+    {
+      "path": "vault/05-raw/2026-12-19-gfw-info-arbitrage-6tracks.md",
+      "sha256": "a0613029df19a46ba2561582e0bc28e573c8c220f30bc259e9154e3ab5ea51ee"
+    },
+    {
+      "path": "vault/05-raw/2026-12-19-agentkey.md",
+      "sha256": "c4cf77e845e3e7d1292abc6b9ab2d6ab89509e903c6cf819cf7aa58329b9548d"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "1336a63625b25a2f1ea9afb6d3adcf2791748fcaad279532eca01813a4428c91"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "c9391c87d4e701230f663d16dd5f80d32b8e9e4139d8679bdda65c3a773d72e9"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "a09d09a72311132545951720651205863604ccf142689292536fb7cba983e4ef"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "b30a348aeb43449a9ca8c6e6c52722330c3fa7eef5c614124efd8982dceec470"
+    },
+    {
+      "path": "projects/atelier-sourcing/README.md",
+      "sha256": "993e4a9b75ed17e82be491610fd4460bc4741951313bffca1f551a46221f83f1"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-001.md",
+      "sha256": "cf4c957d8ae04b7f9070f9f5ddb4e7053e55748e101648e2dd50d86ee8eefdcf"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-002.md",
+      "sha256": "983f97aab43c1379c4bcfbf075cf96962788a2bcf383c2356794fdba6a1c94e3"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-003.md",
+      "sha256": "9e9b32c1c3b329cc3679968a0c9e0705c4ac52bba95b2f926701f9fcddca1424"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-004.md",
+      "sha256": "9bd76897c8ff75627db8f9e7c7f4509f9f76207d2966a736b24439ed053cf525"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-005.md",
+      "sha256": "31f19d69d5c6d03eb22eae0b69f1e41adc6ea64f75f2d0414537652e081b837e"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-006.md",
+      "sha256": "847b3f709290f002adf92453c479bcd36771f2216d984da1fe83f630ae8bb69c"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261219-007.md",
+      "sha256": "41216f756f4dd15849cddbfbb5f1d4506dfc4fc87fc5e5c93df08850c6475a0f"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "489a03fda0e7884abc1e9bbd28c7f7bd5dc0f6e8437b4c10a1062659404e19c8"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "4313f34f28c3d94cd296a90a25c4142d1f35d5be2fbcf111171dc29960c4bdab"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "12449290e182fc6fa9ff722da1fc0a550660324a4f89872a0427d2ecd3de6cdb"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-gfw-info-tollbooth-6tracks-20261219.md",
+    "vault/05-raw/2026-12-19-gfw-info-arbitrage-6tracks.md",
+    "vault/05-raw/2026-12-19-agentkey.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-gfw-info-tollbooth-6tracks-20261219.md",
+    "vault/05-raw/2026-12-19-gfw-info-arbitrage-6tracks.md",
+    "vault/05-raw/2026-12-19-agentkey.md"
+  ],
+  "scope_notes": "V3·V5는 이번 회차 신규 노트 3개만 쟀다(00-index·M-b2b-reels·README·BUSINESS_MASTER 등은 기존부터 태그 없는 표 행이 다수). 계정·가입·결제·게시·설치·외부 발송 0건 · 0원 · 기존 확정($12/$19 가격·네이버 블로그 30행 paused·소싱 3단 결정) 덮어쓰기 0건.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

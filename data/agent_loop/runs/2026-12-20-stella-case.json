@@ -1,0 +1,128 @@
+{
+  "run": "2026-12-20-stella-case",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-stella-manifest-app-case-20261220.md 신설 — Stella(Stella - Manifest Anything · Sarah Perl @hhpriestess) 사례 팩트체크: App Store·Starter Story 2026-07-12·ProvenStartups·Horizontal·Fortune 2024-02-04 열람 · 매출은 창업자 자기보고(독립 감사 없음·순이익/리텐션 미확인) · 글이 뺀 조건(출시 전 TikTok 280만+Instagram 120만≈400만 팔로워 · 2024 Fortune 코칭 사업 $1M 근접) · 저장 유도 훅 + ManyChat 댓글→DM · 우리 적용(라이브 Gumroad $12/$19에 먼저 붙여 팔로워 0에서 7~14일 퍼널 기계 검증 · 자동 DM은 규칙 변경+H1)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-20-stella-manifest-app.md 신설(status promoted) — 유진 님 붙여넣기 원문(그대로) + «사업» + 출처 성격 + 판정 메모"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 「Stella 사례 — 저장 유도 훅 + 댓글 키워드 DM을 라이브 Gumroad $12/$19에」 절 + 연결 1줄 추가"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 조사 1행 + 수집함 기준일(promoted 43)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/00-raw-inbox.md 기준일(promoted 43) + §6 표 1행 + §7 1줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "tasks/inbox/TASK-20261220-001.md 신설 — 저장 유도 영문 숏폼 + 댓글 키워드→자동 DM 7~14일 검증 초안(0원 · 계정·게시·DM 0건)"
+    },
+    {
+      "type": "file_write",
+      "detail": "projects/atelier-sourcing/gumroad-en/README.md·facts.md — 2026-12-18 «게시 0건»을 2026-12-19 10:03 KST 게시 완료(한국 은행 계좌 KRW 정산 · $12/$19 Published · 공개 URL · 판매 0건)로 갱신"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md(최신 추가·노트 135개·조사 노트 62개·§3.3 카운트·부록 C) · STATE.md · HANDOFF.md 갱신"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-stella-case.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-stella-manifest-app-case-20261220.md",
+      "sha256": "20a208e0a1aee8e38632c54cbe94abb183c3d09252ab292dc09a09de908197e2"
+    },
+    {
+      "path": "vault/05-raw/2026-12-20-stella-manifest-app.md",
+      "sha256": "4edb4c96d0010984bcdb4c98d0f2705ec7c12d0aa21f3ed5a1d182ba793346f3"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "d238af000ebf217e72417226cda0f80dd479fea66acd51948c9d02d6e907e578"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "d526c6b9c722b49b96667505cec3e28094cced5323ca4fb239e6152fbde10176"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "6d422a7b2312ada69a3419658adab627df9806be665fe696e5f5603817ce07d9"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261220-001.md",
+      "sha256": "75b6a4d39bb00ba9609a70bbb95ddde0c8278b6f58ab674dc738204d93d1fb30"
+    },
+    {
+      "path": "projects/atelier-sourcing/gumroad-en/README.md",
+      "sha256": "0d483cd10ddead4d9ffd3bd7107f960e273882ad775fd4814049adaff5a93d0f"
+    },
+    {
+      "path": "projects/atelier-sourcing/gumroad-en/facts.md",
+      "sha256": "2582691ea57b5ad91ee73311473b0a3275b5c4fa7bdfb7eafc34da994265d9ba"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "4f26619e6b6cf7c27cb4d9bee0ae9bc0249848e75edecf83599fd03c34edeec6"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "d89a621d55cfac84a25a4074b89fe2978d38d7662475f0ec7e9bec62cf9b9df4"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "2ea199949e617c327be8947421b94d681cfb7714ebf32783462ead41c3f15e22"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-stella-manifest-app-case-20261220.md",
+    "vault/05-raw/2026-12-20-stella-manifest-app.md",
+    "tasks/inbox/TASK-20261220-001.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-stella-manifest-app-case-20261220.md",
+    "vault/05-raw/2026-12-20-stella-manifest-app.md",
+    "tasks/inbox/TASK-20261220-001.md"
+  ],
+  "scope_notes": "V3·V5는 이번 신규 문서 2개(R·raw)+인박스 1개만 쟀다(M-b2b-reels는 기존부터 태그 없는 표 행이 다수 · 00-index·BUSINESS_MASTER·STATE·HANDOFF는 기존부터 태그 없는 행이 다수). 기존 확정 결정(해외 USD 피벗 · Gumroad 1순위 · $12/$19 · 정보 시간차 6트랙 · 네이버 블로그 30행 paused) 덮어쓰기 0건 · 새 모듈·가격·티어·게이트 0건 · 앱 개발·설치 0건 · ManyChat·인스타·틱톡 계정/연동 0건 · 게시·댓글·DM·결제·외부 발송 0건 · 0원. 자동 DM은 projects/atelier-sourcing/rules.md §G·README.md §4(«자동 댓글·자동 DM 하지 않는다»)와 부딪혀 규칙 변경+H1 전에는 금지. ManyChat 약관·요금·인스타 자동화 정책·atelier-sourcing 인스타/틱톡 계정 보유는 미확인.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

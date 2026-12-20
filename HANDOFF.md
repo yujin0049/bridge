@@ -1809,3 +1809,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** 12/22(월) LME·중국 값 · Polar 개인 계정 한국 개설·한국 크로스보더 요율 · Dodo 한국 로컬 송금 가능 여부 · Paddle 개인 판매자 자격 · Creem 환전 요율 · Gumroad 출금 수수료 유무 · three r188 태그 · MLX 0.33.0 우리 맥 실측.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-crawl-49.json` exit 0(PROCEED · V3·V5 not_checked).
+
+
+## 2026-12-20 10:2x KST — Pickle (피클) — Stella 매니페스테이션 앱 사례 팩트체크 — «월 $300K 앱»의 조건은 이미 400만 팔로워 · 저장 유도 훅 + 댓글 키워드 DM
+
+**유진 님 지시:** 채팅에 바이럴 글(*«처음에는 틱톡에서 타로를 읽으며 시작했다… 지금은 앱으로 한 달에 약 340,000달러를 벌고 있다…»*)을 붙여넣고 마지막에 **`사업`** 이라고 적음(2026-12-20 10:11 KST · 링크·작성자·게시일 없음) → 메인 에이전트 핸드오프(`handoffs/🌉-stella-사례-팩트체크-bridge-반영`)로 `bridge` 반영·커밋·검증.
+
+**한 것 (같은 세션 · 같은 커밋)**
+- **신규 노트 2개** — `vault/70-research/R-stella-manifest-app-case-20261220.md` · `vault/05-raw/2026-12-20-stella-manifest-app.md`(`promoted` · `promoted` 42→43)
+- **모듈 보강 1곳** — `vault/10-modules/M-b2b-reels.md` 「Stella 사례 — 저장 유도 훅 + 댓글 키워드 DM을 라이브 Gumroad `$12/$19`에」 + 연결 1줄
+- **연결** — `vault/00-index.md` 새 절 + 조사 1행 + 수집함 상태 · `vault/05-raw/00-raw-inbox.md` 상태·§6 표 1행·§7 1줄 · `BUSINESS_MASTER.md`(노트 135개 · 조사 노트 · §3.3 카운트 · 부록 C) · `STATE.md` · `HANDOFF.md`
+- **라이브 상태 반영** — `projects/atelier-sourcing/gumroad-en/README.md`·`facts.md`: 2026-12-18 «게시 0건» → 2026-12-19 10:03 KST 게시 완료(한국 은행 계좌 KRW 정산 연결 · `$12` 단품 · `$19` 번들 Published · 공개 URL `yujinspire67.gumroad.com/l/atelier-sourcing-master-db` · `…-bundle` · 판매 0건)
+- **인박스 1개** — `tasks/inbox/TASK-20261220-001.md`(저장 유도 숏폼 + 댓글 키워드 → 자동 DM 7~14일 검증 초안)
+- **회차 기록** — `data/agent_loop/runs/2026-12-20-stella-case.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **사례는 실재** `[확인·1차·공식]`: 앱 **`Stella - Manifest Anything`**(App Store · Perl Productions LLC · 무료·인앱 결제 · 별점 4.7(평가 6천 개) · Health & Fitness #129 · 165.4 MB · 2026-12-20 열람) · 창업자 **Sarah Perl**(`@hhpriestess`) · **Starter Story 2026-07-12** «She Built This $300K/Month App in 60 Days» · ProvenStartups(캡처 2026-09-26 · Founder-reported) · Horizontal(등재 2026-10-28 · Self-reported).
+2. **매출 숫자는 창업자 자기보고** `[확인·창업자 진술]` / `[미확인·독립 감사 없음]`: 출시 2개월 내 월 `$300K` MRR → 인터뷰 당시 «약 $350~360K» MRR · 유료 고객 `12,000명` · 다운로드 `200,000+`. 영상에서 Stripe 화면을 제시했지만 **제3자 감사 아님** · 순이익·리텐션 미확인.
+3. **바이럴 글이 뺀 조건** `[확인·원문 진술]` / `[확인·2차·Fortune 2024-02-04]`: 출시 시점에 이미 **TikTok 280만 + Instagram 120만 ≈ 400만 팔로워** · **2024년 Fortune: 23세에 TikTok 200만+ · 코칭·강의(`Manifest Magic`) 사업 매출이 그해 `$1M`에 근접(Fortune이 본 문서 기준)** · 창업자 본인 «전환율이 높은 건 퍼스널 브랜드, 사람들이 이미 나를 믿고 산다» · Horizontal «어려운 건 앱이 아니라 유통».
+4. **실제 스택·퍼널** `[확인·원문 진술]`: MVP 약 2일 / 전체 앱 2~3개월 · **Claude Code + Claude + Google AI Studio** · **저장 유도 훅**(«7일간 반복 / 3번 듣기» → 저장 → 참여도 상승) · **ManyChat** 인스타그램 «comment download» → 자동 DM → 앱 다운로드 · 앱 사용 장면을 보여준 영상이 더 잘 전환 · «콘텐츠·유통 먼저, 제품은 나중».
+5. **우리 적용 `[설계]`:** 앱을 먼저 2~3개월 개발하지 말고 **2026-12-19 게시된 Gumroad `$12/$19`** 에 **저장 유도형 영문 숏폼 + 댓글 키워드 → 자동 DM** 을 먼저 붙여 **팔로워 0에서 7~14일** 동안 «댓글 → DM → 링크 클릭 → Gumroad 조회/판매» 측정 — 매출 증명이 아니라 **퍼널 기계 작동** 확인. 조회 부족은 «안 팔린다»가 아니라 «도달이 없었다»로 읽는다.
+6. **⚠️ 경계:** `projects/atelier-sourcing/rules.md` §G·`README.md` §4는 현재 **«자동 댓글·자동 DM 하지 않는다»** — ManyChat 같은 키워드 자동 DM은 제3자 도구가 유진 님 계정 이름으로 메시지를 보내는 것 → **규칙 변경 + H1(유진 님) 승인** 필요. ManyChat 약관·요금·인스타그램 자동화 정책·atelier-sourcing 인스타/틱톡 계정 보유 `[미확인]`. **«`$300K/월`»을 우리 문구에 쓰지 않는다.**
+7. **하지 않은 것:** 새 모듈·가격·티어·게이트 0건 · 해외 USD 피벗(`$12/$19`·Gumroad 1순위·정보 시간차 6트랙·블로그 30행 `paused`) 덮어쓰기 0건 · 앱 개발·계정·ManyChat 연동·게시·댓글·DM·결제·외부 발송 0건 · **0원**.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-stella-case.json --strict-numbers` exit 0(PROCEED).

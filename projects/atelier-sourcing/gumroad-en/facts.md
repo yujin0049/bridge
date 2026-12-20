@@ -74,6 +74,7 @@ python3 scripts/gate_check.py data/agent_loop/runs/2026-12-18-gumroad-en-kit.jso
 
 ## 6. 경계
 
-- Gumroad 계정 생성 · KYC · 상품 게시 · 결제: 0건. `[확인·자체]`
+- **2026-12-18 제작 시점:** Gumroad 계정 생성 · KYC · 상품 게시 · 결제 0건. → **2026-12-19 10:03 KST 게시 완료:** 한국 은행 계좌(KRW) 정산 연결 · 두 상품 **Published** · 판매 0건 `[확인·자체·2026-12-19 게시 보고]`.
+  - `$12` 단품 `https://yujinspire67.gumroad.com/l/atelier-sourcing-master-db` · `$19` 번들 `https://yujinspire67.gumroad.com/l/atelier-sourcing-master-db-bundle` `[확인·자체·2026-12-19]`
 - 공개 저장소(bridge)에 유료 상품 원본·zip·커버는 커밋하지 않는다 — 저장소가 공개 상태이기 때문. 파일은 `/workspace/downloads/`에만 둔다. `[설계]`
 - 가격·수수료·정산·규격은 **2026-12-19 열람 값**(수수료·정산은 12-19 정정 반영)이며 Gumroad 정책 변경 시 재확인. `[확인·공식 도움말]` · 남은 `[미확인]`: 첫 정산 실환율·입금액 · 40,000원의 달러 환산이 $100 미만인지 · 전환율(판매 0건).

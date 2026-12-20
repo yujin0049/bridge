@@ -1473,3 +1473,18 @@ created: 2026-11-21
 
 - three **r188 태그** · **MLX 0.33.0 int8 NAX 우리 24GB 맥 성능**(실측 0) · **`bob`·`rattle` 우리 맥 실행**(x86-64 Linux만 · 설치 0) · **Ollama 0.40.25 Apple Silicon 실측** · **MolmoWeb2 우리 과제 성공률**. `[미확인]`
 - **금지:** rc·알파·nightly 설치(G1) · 저자 벤치(+5.6%·75.3%) 인용 · «정식이면 안전». `[설계]`
+
+## §57 12/20 저녁 — llama.cpp b13527→b13543 17빌드 «하루» · Metal BF16 연산자 지원(#33989) · 나머지 스택 변동 없음 · three r187 태그 그대로 + #36074 (2026-12-20 21:0x · 50회차)
+
+### 57-1. llama.cpp b13526 → b13543 = 17빌드 (12/20 06:37Z~11:47Z = 15:37~20:47 KST) `[확인·1차·공식]`
+
+- **Apple(Metal)에 닿는 것:** **b13530 metal BF16 operator support(#33989)** — unary·binary·GLU·RMS_NORM·ROPE·SET_ROWS·XIELU에 BF16 커널 · 저자 벤치 Apple **M5 Ultra** test-backend-ops **24,643/24,643**(BF16 케이스 1,826건 추가 통과) `[확인·1차·저자]` · **b13540** CONV_TRANSPOSE_1D 연속 입력 요구(#35121) · **b13541** Metal 전치 복사 타일(#34426) · **b13542** Metal **TQ1_0 ternary** matmul(#35093).
+- **그 밖:** b13527 Vulkan 8-bit pack/unpack Adreno 오컴파일 회피(#30821) · b13528 GGUF pooling_type 검증(#35171) · b13529 CUDA Q3_K→Q8_0 업캐스트(#35144) · b13531 vocab Unicode 케이스 분리 수정(#35163) · b13532~34·36·39·43 **OpenCL Adreno 850 coopmat·decode GEMV·speculative verify·IM2COL BF16** · b13535 mtmd 임베딩 직접 전달(#35055) · b13537 SYCL 경고 억제(#35186) · b13538 DFlash 드래프트 기기 확인(#35226).
+- **우리 쪽 `[설계]`:** Apple에 닿는 것은 **BF16 연산자·TQ1_0 ternary·CONV_TRANSPOSE_1D 가드** — **실측 0 · «빨라졌다» 문장 금지** `[미확인]`.
+
+### 57-2. 변동 없음 · 3D `[확인·1차·공식]`
+
+- **Ollama v0.40.25**(12/19 09:09Z) 그대로 — 신규 릴리스 없음 · **ComfyUI v0.49.0**(12/15) 그대로 · **MLX v0.33.0**(12/18) 그대로 · **Claude Code v2.1.353**(12/18 20:34Z) 그대로 · **Codex 0.180.0-alpha.8**(12/18 22:17Z) 그대로.
+- **three.js — r187 최신 태그 그대로(r188 미태그)** · main에 **12/20 09:51Z 1커밋**: `70e9e3f6` «WebGLRenderer: Add missing viewport/scissor `round()`»(#36074) → 납품본 r187 핀 유지.
+- **참고(오늘 저녁 공개 기술 동향 — 사실만) `[미확인]`:** `@elder_plinius`가 Mistral NemoChonk-Flash-422B-A24B-Preview의 단일 레이어 거절 해제(abliteration) 패치를 **2,817바이트 QR 이미지**로 공개(본인 발표 10ms·JBB-20 0%→90%·원복 시 0.0) — **소스 없음·독립 재현 없음·신원 모르는 바이너리 QR 스캔 경계**. **우회 방법·패치·QR 수록 안 함.** `@cu30rry_` 논점(«프롬프트 스킬보다 아키텍처와 자동 검증기»)은 [[M-agent-loop-graph]] §50에 1줄.
+- **남은 `[미확인]`:** three r188 태그 · MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · MolmoWeb2 우리 과제 성공률. 설치 0(G1).

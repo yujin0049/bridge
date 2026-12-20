@@ -1853,3 +1853,28 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **하지 않은 것:** 원문 전문·INDEX.md·이미지·ZIP 레포 커밋 0 · 저자 영상·사진 재업로드 0 · 계정 생성·게시·결제·외부 발송 0건 · **0원** · 새 모듈·가격·티어·게이트 0건 · **해외 USD 피벗(`$12/$19`·Gumroad 1순위·6트랙·블로그 30행 `paused`) 불변** · 기존 확정 결정 덮어쓰기 0건.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0(노트 137 · research 63 · raw 47 · module 15 · 깨진 링크 0 · 고아 0 · `promoted` 44 · `held` 2) · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-mung99933-archive.json --strict-numbers` exit 0(PROCEED).
+
+
+## 2026-12-20 21:2x KST — Pickle (피클) — 50회차 크롤링 — Meta «제품 탐색» → 필터 37번 · 0판매 4건 + A/B 산수 → 필터 38번 · `@marc_oschoi` «큐텐 재팬 트렌드 7»·«고수는 홍보 안 한다» · MoR 종결(Polar 개인·Paddle 개인) · 일요일 휴장 · llama.cpp b13543
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-20 21:00 KST 정기 실행(50회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.48** + [[M-b2b-reels]] **성과 필터 37번·38번** (Meta «product browsing» 10/28 기존 광고 적용 · «평균 전환 +3%» 자체 실험 · 클릭·방문 하락 가능 → 상점 주문 판정 · 0판매 4건 · 작은 트래픽 A/B 산수)
+- [[R-threads-branding-benchmark-20261121]] **§4-26** + [[M-qoo10-detail]] **업계 관찰** (`@marc_oschoi` 12/20 저녁 새 글 10건 + 12/19 밤 미기록 7건 — «2026 큐텐 재팬 트렌드 7» · «고수는 제품을 홍보하지 않는다» · «브랜딩 원칙 10줄» · «브랜딩 전자책» 예고)
+- [[R-local-ai-stack]] **§57** · [[M-agent-loop-graph]] **§50** (llama.cpp b13527→b13543 17빌드 · Metal BF16 #33989 · Ollama·ComfyUI·MLX·Claude Code·Codex 변동 없음 · three r187 + #36074 · 참고 1줄 `@elder_plinius`·`@cu30rry_`)
+- [[R-global-pivot-en-channels-20261218]] **§11** (Polar 개인 계정 한국 개설 가능 — Stripe 문서 API KR individual · Paddle 개인 판매자 자격 — 사업자 검증 없음 · Dodo payout 통화 USD·GBP·EUR 3종)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.64** (일요일 휴장 둘째 날 — 다음 12/22(월) · 12/20 날짜 집계는 12/18 복사)
+- [[M-gov-modular-furniture]] **㊶** (d=I 캐비닛 · Normann Copenhagen Hinx · New Works Smultron · Lens Series 아크릴)
+- `vault/00-index.md` 50회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§45** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-20-crawl-50.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **Meta «제품 탐색(Product browsing)» `[확인·2차·업계지]`:** Meta가 **2026-10-28부터 이미 돌고 있는 광고**에 부착 · 탭하면 Facebook·Instagram 안 상품 페이지가 먼저 · Meta 자체 실험(8/6~21 · 광고주 약 117,700명) **평균 전환 +3%**(정의·AOV 없음) · 끄는 곳 Ads Manager → Destination → Personalized destinations Edit(복제 광고에서 다시 켜질 수 있음) · **아웃바운드 클릭·랜딩 뷰는 줄 수 있다** · 예시 분할 테스트 $1당 매출 $4.69 vs $4.60(+2.1%, 범위 −8.8%~+14.2%) · Meta 구매 수가 상점보다 225건·208건 많음 → **성과 필터 37번**.
+2. **0단계 신호·산수 `[확인·2차·자기보고]`:** 12/19~20 무오디언스 디지털 상품 0판매 4건 — Makercroft(뷰 58·체크아웃 2) · SoloOps(뷰 56·UTM 26개→클릭 0) · The Daily Token(클릭 19) · Julian Song(뷰 46·가격 $9~24→$4~12) → **병목은 유입 0** · Craftshift A/B 산수(2% 기준 10%≈80,700 · 20%≈21,100 · 30%≈9,800 · 50%≈3,800명/버전) → **성과 필터 38번** · 곁들임 tryvolume 2,427개 광고(데모 830·정적 367·토킹헤드 319) · rewarx 200페이지(+12.4%/+7.8% 자기보고) · Agentic Commerce(+17%→+72%).
+3. **`@marc_oschoi` Threads §4-26 `[확인·열람·자기서술]`:** 12/20 21:0x — 팔로워 **6,164명**(변동 없음) · 저녁 새 글 10건 + 12/19 밤 미기록 7건 — **«2026년 큐텐 재팬 진출 핵심 트렌드 7»**(메가데뷔/인큐베이션 · Live Shopping Ad · 큐텐 픽 · 숏폼 UGC · LIPS/cosme · LINE 공식계정 LRM · 롱테일 신뢰 상세페이지) · **«진짜 고수는 자기 제품을 대놓고 홍보하지 않는다»** · **브랜딩 원칙 10줄**(«간택되어야 한다» · «AI를 쓰지 않고 직접 쓴다» · 하루 20~30개) · **«브랜딩 전자책» 예고** · «3D 작동원리 직관화»는 12/08 재게시 · «체험단 1,200명·도쿄 백화점 입점» 자기서술.
+4. **MoR 종결 `[확인·1차·Stripe 문서 API]`/`[확인·1차·공식]`:** **Polar 개인 계정 한국 개설 가능** — Stripe 문서 엔드포인트로 US platform·KR account `entity_type_structures {individual, company, non_profit}` · US/KR/express/recipient/individual/transfers 요건 tos_acceptance.ip·date·external_account(validation_errors 0) · **Paddle 개인 판매자 자격 가능** — «business verification not required for individuals or sole traders» · 지원 불가 28개국에 한국 없음 · **Dodo FAQ Q84** 네이티브 출금 통화 USD·GBP·EUR 3종(INR 지갑 종료) · 한국 로컬 송금·Polar 한국 크로스보더 요율 `[미확인]` 유지.
+5. **스택·3D `[확인·1차·공식]`:** llama.cpp **b13526→b13543 17빌드**(15:37~20:47 KST) — **b13530 Metal BF16 operator support(#33989)** · b13540 CONV_TRANSPOSE_1D(#35121) · b13541 전치 복사 타일(#34426) · b13542 Metal TQ1_0 ternary(#35093) · **Ollama v0.40.25·ComfyUI v0.49.0·MLX v0.33.0·Claude Code v2.1.353·Codex 0.180.0-alpha.8 변동 없음** · **three r187 태그 그대로(r188 미태그)** + main #36074 `WebGLRenderer` viewport/scissor `round()` · 참고: `@elder_plinius` QR 패치(미검증·수록 안 함)·`@cu30rry_` «말보다 자동 검증기» — [[M-agent-loop-graph]] §50.
+6. **디자인·휴장 `[확인·1차·매체]`/`[확인·열람]`:** **d=I 캐비닛**(Georgi Djongarski · 코너 피벗 도어가 튜브 프레임을 레일로 · 브러시드 알루미늄+스테인리스) · **Normann Copenhagen Hinx**(유백 유리+수지 링) · **New Works Smultron**(겹친 타원) · **Lens Series**(보색 아크릴 2색+프로스트/클리어+베벨 끼움) · **일요일 휴장 둘째 날** — Westmetall 최신 12/18(2,925.00·2,713.00·218,350) · 长江 12/18 19,940(+50) · **12/20 날짜 집계는 12/18 복사 → 인용 금지** → 기준일 12/18 고정 · 다음 12/22(월).
+7. **남은 `[미확인]`:** 12/22(월) LME·중국 값 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 가능 여부 · three r188 태그 · MLX 0.33.0 우리 맥 실측 · Gumroad 첫 정산 실환율.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-crawl-50.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

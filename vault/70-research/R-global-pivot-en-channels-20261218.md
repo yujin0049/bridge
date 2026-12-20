@@ -253,3 +253,31 @@ created: 2026-12-18
 
 - **Polar 개인 계정 한국 개설**(Stripe 온보딩 화면) · **Polar 한국 크로스보더 전송 요율**(0~1.25% 중 값) · **Dodo 한국 로컬 송금 가능 여부** · **Paddle 개인 판매자 자격** · **Creem 한국 은행 환전 요율** · **Gumroad 출금 수수료 유무** · **각 채널의 우리 상품(디지털 DB) 카테고리 승인** · **실제 판매·정산 0건**. `[미확인]`
 - **금지:** «지원국 목록에 있으니 개설된다» · «Paddle은 $15 확정»(규칙 해석) · «Polar가 한국에서 제일 싸다»(출금·환전·심사 빼고).
+
+## §11 MoR 후속 — **«Polar 개인 계정 한국 개설 가능»·«Paddle 개인 판매자 자격» 종결** (Stripe 문서 API · Paddle 공식 도움말 직접 확인) · Dodo 통화 3종 재확인 (2026-12-20 21:0x · 50회차)
+
+### 11-1. Polar — 개인으로 한국에서 팔 수 있는가 → **Stripe Connect Express가 KR individual을 지원** `[확인·1차·Stripe 문서 API]` / `[확인·1차·공식]`
+
+- Polar 공식 문서 **Supported countries FAQ**: *«Can I sell as an individual? Yes, if Stripe Connect Express supports individuals in your country. To check, open Stripe's required verification information and set: Platform Country United States (US) · Dashboard Type express · Service Agreement recipient · Capability transfers · Account Country your country»* `[확인·1차·공식]`.
+- 그 방법 그대로 **Stripe 문서 엔드포인트**를 호출(2026-12-20):
+  - `_endpoint/get-requirement-selections-for-platform-country?platformCountry=US` → **`KR`**: `account_types [express, custom]` · `dashboard_types [express, none]` · `capabilities [transfers, kakao_pay_payments, kr_card_payments, naver_pay_payments, payco_payments, samsung_pay_payments]` · `tos_types [recipient]` · **`entity_type_structures {individual, company, non_profit}`** `[확인·1차·Stripe 문서 API]`.
+  - `_endpoint/get-requirements-for-setups` (US / KR / express / recipient / **individual** / transfers) → 요건 **`tos_acceptance.ip` · `tos_acceptance.date` · `external_account`** 셋, `validation_errors: {}` `[확인·1차·Stripe 문서 API]`.
+- → **49회차 `[미확인]` «Polar 개인 계정 한국 개설» 닫음** — 조건(Stripe Connect Express의 KR individual 지원)이 공개 문서상 충족. **실제 가입·온보딩·KYC·심사는 0건** · Polar 한국 크로스보더 요율(0~1.25% 중 값)은 여전히 문서에 없음(`[미확인]` · 3자 정리 «0.25%(EU)~1% 그 외» `[확인·2차]`).
+- **바뀌지 않은 것:** 신규 조직 **7일 정산 보류**(2026-05-12 이후) · 출금 24시간 1회 · 4~7영업일 · 수수료 0.25%+$0.25 + 크로스보더 0~1.25% + $2(30일 미출금) · KRW 최소 $40 `[확인·1차·공식]`.
+
+### 11-2. Paddle — 개인/개인사업자 판매자 자격 → **가능: 사업자 검증 없이 신원 확인만** `[확인·1차·공식]`
+
+- Paddle Help **Account Verification**: *«Account verification has three phases: 1. Domain review 2. Business verification (not required for individuals or sole traders) 3. Identity verification»* · **Identity Verification**: *«If you are an individual or sole trader, you will be the person required to do the identity verification check»* — 정부 발급 신분증+주소 증빙을 Sumsub로(경우에 따라 라이브니스) `[확인·1차·공식]`.
+- **지원국**: Paddle Help **Which countries are supported by Paddle?** — 지원 불가 **28개국·지역** 목록에 **대한민국 없음**(북한은 있음) → 한국 개인·개인사업자 신청 가능 `[확인·1차·공식]`.
+- **도메인 리뷰 요건** `[확인·2차·요약]`(Paddle 도움말 재인용): 상품 설명·가격(페이지)·핵심 기능/납품물·이용약관·환불정책·개인정보처리방침이 메뉴에 보이고 · 약관에 법적 이름 · HTTPS 실사이트.
+- → **49회차 `[미확인]` «Paddle 개인 판매자 자격» 닫음.** 한국 은행의 SWIFT $15 해당 여부는 규칙 해석 그대로 `[해석]`.
+
+### 11-3. Dodo — natively payout currencies는 USD·GBP·EUR 3종 `[확인·1차·공식]`
+
+- Dodo FAQ **Q84**(2026-12-17): *«Dodo Payments natively supports three payout currencies: USD, GBP, and EUR»* · INR은 거래 통화로만 남고 네이티브 출금 지갑 종료 · 다른 통화는 Adaptive Currency(고객 표시) · **은행 계좌가 다른 통화로 입금되면 은행이 자체 환율로 환전** · *«Payout routes and currencies vary by country — contact support»*.
+- → **한국 로컬 송금 가능 여부는 여전히 `[미확인]`**(대시보드·support 확인 — 49회차 그대로).
+
+### 11-4. 남은 `[미확인]` (갱신)
+
+- **Polar 한국 크로스보더 요율**(0~1.25% 중 값) · **Dodo 한국 로컬 송금 가능 여부** · **Creem 한국 은행 환전 요율** · **Gumroad 출금 수수료 유무** · **각 채널의 우리 상품(디지털 DB) 카테고리 승인** · **실제 가입·판매·정산 0건**.
+- **금지:** «문서상 가능하니 가입하면 통과» · «Paddle은 $15 확정» · «Polar가 한국에서 제일 싸다».

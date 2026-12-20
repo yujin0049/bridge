@@ -1833,3 +1833,23 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 7. **하지 않은 것:** 새 모듈·가격·티어·게이트 0건 · 해외 USD 피벗(`$12/$19`·Gumroad 1순위·정보 시간차 6트랙·블로그 30행 `paused`) 덮어쓰기 0건 · 앱 개발·계정·ManyChat 연동·게시·댓글·DM·결제·외부 발송 0건 · **0원**.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-stella-case.json --strict-numbers` exit 0(PROCEED).
+
+
+## 2026-12-20 20:5x KST — Pickle (피클) — @mung99933(야옹야옹) X 아티클 13편 아카이브 bridge 반영 — «쇼츠공장·일본어 번역·AI 페르소나·딸깍(공장)» (원문 전문은 PUBLIC 레포 미커밋 · 로컬 백업만)
+
+**유진 님 지시:** `@mung99933` 계정 폐쇄 공지(2026-12-20 16:58 KST · 당일 23:59 KST 마감) → **17:04 KST** `"헐중요한거 전부다운"` → 로컬 백업 17:10 완료(아티클 13/13 · 누락 0건) → **20:38 KST** `"오케이, 그거 브릿지로 넘겨, 빨리."` → 메인 에이전트 핸드오프(`handoffs/🌉-mung99933-아티클-13편-bridge-반영`)로 `bridge` 반영.
+
+**한 것 (같은 세션 · 같은 커밋)**
+- **신규 노트 2개** — `vault/70-research/R-mung99933-articles-archive-20261220.md`(편별 요약·트랙 연결·냉정) · `vault/05-raw/2026-12-20-mung99933-articles-archive.md`(`promoted` · `promoted` 43→44 · 메타·목록·요약만)
+- **모듈 보강 1곳** — `vault/10-modules/M-b2b-reels.md` 「@mung99933 아티클 13편 — «쇼츠공장 · 일본어 번역 · AI 페르소나 · 딸깍(공장)»」
+- **연결** — `vault/00-index.md` 새 절 + 조사 1행 + 수집함 상태 · `vault/05-raw/00-raw-inbox.md` 상태·§6 표 1행·§7 1줄 · `BUSINESS_MASTER.md`(노트 137개 · 점검 132개 · 조사 노트 63개 · §3.3 카운트·부록 C) · `STATE.md` · `HANDOFF.md`
+- **회차 기록** — `data/agent_loop/runs/2026-12-20-mung99933-archive.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **저장 원칙 — 원문 전문은 레포에 없다** `[확인·자체]`: `yujin0049/bridge`가 **PUBLIC**(gh 확인 · `AGENTS.md` 규칙 7도 공개 전환 명시 · `CLAUDE.md`의 «(private)» 표기는 낡음)이라 제3자 저작물인 아티클 원문 `.md` 13편(약 166KB)·`INDEX.md`·이미지 197개(약 28MB)·ZIP(27,584,467 bytes ≈ 26.3 MiB · 228 엔트리)은 **커밋하지 않았다**. 로컬 백업은 `downloads/x-articles-mung99933-20261220/` 와 `downloads/mung99933_articles_20261220.zip`. 노트에는 **메타·목록·요약·출처 링크·로컬 백업 경로만** 기록. (ZIP의 비공개 Google Drive 업로드·`yujin06344@gmail.com` 발송은 별도 작업 진행 중 — 완료 전이므로 노트에 링크를 적지 않았다.)
+2. **13편(2026-08-31 ~ 2026-11-12 · 지표는 2026-12-20 17:07 KST 스냅샷)** `[확인·원문]`: ① 유튜브 기본 chapter 0(수익 4경로 · YPP·쇼핑파트너스 요건 · 국가별 RPM) · ② 기초 0.5 속설 11가지 반박 · ③ 영상제작 기본기(무음처리 순서·TTS 1.2~1.4·시각자료·문장 끝 화면전환) · ④ 유튜브 커뮤니티 탭 «카드광고» 수익 파이프라인 · ⑤ 일본에서 살아남기(VOICEVOX·현지 폰트·음독/훈독 히라가나 변환·vrew 10단계) · ⑥ 1천벽·1만벽의 진실(조회수 구간별 알고리즘·템플릿 7종) · ⑦ «나를 창조하는 브랜딩 feat.AI»(«제2의 나» 3주체·신뢰도↔자유도·«돈은 창조자가 받는다») · ⑧ 채널을 빠르게 키우는 방법(주제 프레임·일관성) · ⑨ 유튜브 «독창성» 정책 가이드라인(재업로드·랭킹쇼츠·시그마밈·템플릿 변형 저격 · TTS 허용) · ⑩ AI의 오류(«AI는 일꾼, 사람은 설계자» · «처음 자동화 구축을 위해서는 완벽한 영상을 내가 만들 수 있어야 한다») · ⑪ 쇼츠 음원 미세팁(우회 편법은 미채택) · ⑫ «딸깍»(AI 영상 자동화 «공장» — 제작·대본·검수 세션 분리 · 대본 결 획일화 · 사람 검수 기준을 프롬프트로 각인 · «한 번에 딸깍은 없다») · ⑬ 카메라를 이해하자(`camera-moves-lab` — 장비·이징·기법 조합).
+3. **우리 트랙 연결 `[설계]`:** ⑴ **AI 영상 자동화 공장**(⑫·⑩·③) — [[M-agent-loop-graph]] · `data/code_motion/` · [[M-b2b-reels]] 코드 모션과 같은 뼈대(«분업표·프롬프트·검수») ⑵ **쇼츠·채널 운영**(①·②·⑥·⑧·⑨) — `data/shorts_factory/` · [[R-meta-creative-supply-20261122]] 판정 태도와 같은 방향 ⑶ **AI 페르소나**(⑦) — [[R-ai-model-apparel-import-20261204]] · [[R-humanoit-3d-character-tiktok-20261217]] ⑷ **일본 타겟**(⑤) — 같은 저자의 [[R-content-sourcing-jp-20261207]] 와 짝 ⑸ **카메라**(⑬) — [[R-lowcost-ai-video-pipeline-20261216]] ⑹ **커뮤니티 카드광고**(④) — 우리 모듈·트랙에 없음 → **후보 기록만, 모듈 신설 없음**.
+4. **냉정 `[미확인]`:** 저자 수치(«평균 48시간 400~1000만», «25년 12월 1~12일 21,473달러», «폭삭망해도 85만 저점», «월 50~100만 원» 전망 등)는 **자기보고·자기 채널 스크린샷(독립 감사 없음)** `[확인·당사자 주장]` · RPM·단가·수수료율은 저자 경험치 · 유튜브 정책·VOICEVOX 약관 2026-12-20 기준 재확인 0건 · 계정 폐쇄 뒤 원문 접근 불가 가능성 · ⑪의 «쓰지 않는 계정» 카카오톡 링크 사운드 우회·해외영상 짜집기·랭킹쇼츠·영화짜집기는 **미채택(우리 금지선)**.
+5. **하지 않은 것:** 원문 전문·INDEX.md·이미지·ZIP 레포 커밋 0 · 저자 영상·사진 재업로드 0 · 계정 생성·게시·결제·외부 발송 0건 · **0원** · 새 모듈·가격·티어·게이트 0건 · **해외 USD 피벗(`$12/$19`·Gumroad 1순위·6트랙·블로그 30행 `paused`) 불변** · 기존 확정 결정 덮어쓰기 0건.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0(노트 137 · research 63 · raw 47 · module 15 · 깨진 링크 0 · 고아 0 · `promoted` 44 · `held` 2) · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-mung99933-archive.json --strict-numbers` exit 0(PROCEED).

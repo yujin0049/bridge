@@ -1,0 +1,102 @@
+{
+  "run": "2026-12-20-mung99933-archive",
+  "loop": "bridge-evolution",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "vault/70-research/R-mung99933-articles-archive-20261220.md 신설 — @mung99933(야옹야옹) X 아티클 13편 전수 백업(계정 폐쇄 공지 2026-12-20 16:58 KST · 로컬 백업 17:05~17:10 KST · 13/13) 요약·색인: 13편 목록·작성일·원문 링크·지표 스냅샷·편별 핵심 요약·유진 님 트랙 연결점(AI 영상 자동화 공장 ⑫·⑩·③ · 쇼츠·채널 ①·②·⑥·⑧·⑨ · AI 페르소나 ⑦ · 커뮤니티 카드광고 ④ 후보만 · 일본 타겟 ⑤ · 카메라 ⑬) · 냉정(저자 자기보고·미채택 편법·정책 재확인 0건) · 원문 전문·INDEX.md·이미지 197개·ZIP은 PUBLIC 레포 미커밋(로컬 백업 경로만)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/05-raw/2026-12-20-mung99933-articles-archive.md 신설(status promoted · promoted_to R-mung99933-articles-archive-20261220) — 유진 님 지시 원문(«헐중요한거 전부다운» → «그거 브릿지로 넘겨») · 백업 실물(로컬 경로·해시·건수) · 13편 목록 표 · 판정 메모"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/10-modules/M-b2b-reels.md 「@mung99933 아티클 13편 — 쇼츠공장·일본어 번역·AI 페르소나·딸깍(공장)」 절 추가(새 모듈·가격·티어·게이트 0건)"
+    },
+    {
+      "type": "file_write",
+      "detail": "vault/00-index.md 새 절 + 조사 1행 + 수집함 상태(promoted 44) · vault/05-raw/00-raw-inbox.md 상태·§6 표 1행·§7 1줄"
+    },
+    {
+      "type": "file_write",
+      "detail": "BUSINESS_MASTER.md(최신 추가·노트 137개·점검 132개·조사 노트 63개·§3.3 카운트·부록 C) · STATE.md · HANDOFF.md 갱신"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-mung99933-archive.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-mung99933-articles-archive-20261220.md",
+      "sha256": "3bd0e708029e5f4c4a34202820489f6c80b13e85f48ee313a0deeba97682cc75"
+    },
+    {
+      "path": "vault/05-raw/2026-12-20-mung99933-articles-archive.md",
+      "sha256": "a6b774407d51f7bd351fc75156b0dd7285cc278dd6117ebf77cc3a2e2965ae4d"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "2151c8befe00b2784cc02a80a0e5ef78b29cd8ea29d16f7ac8c72f24af685400"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "0f3b4bdff89dc560a237da762fa9de6a70ffdc1fecafad69294c5526a3ada9c4"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "986e685fd6892405f51c5173b71f11c355c4f83b8a64889b48b0254f30e5ea12"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "85679fd2163b342b6066e003fbe48b5fbb74ddb8dfd113dc934ecd5071a0e63e"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "b9049a3b3564c3bb307c797d0c8ff834d98d1f8f907f2b2132fb7e5c5455676a"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "065b315f66e2a345ef00de91cb787c88764677cc1a70934c7cc6526382a67717"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-mung99933-articles-archive-20261220.md",
+    "vault/05-raw/2026-12-20-mung99933-articles-archive.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-mung99933-articles-archive-20261220.md",
+    "vault/05-raw/2026-12-20-mung99933-articles-archive.md"
+  ],
+  "scope_notes": "V3·V5는 이번 신규 문서 2개(R·raw)만 쟀다(M-b2b-reels는 기존부터 태그 없는 표·행이 다수 · 00-index·BUSINESS_MASTER·STATE·HANDOFF는 기존부터 태그 없는 행이 다수). 원문 전문 .md 13편(약 166KB)·INDEX.md·이미지 197개(약 28MB)·ZIP(약 26.3 MiB)은 제3자 저작물·대용량이고 yujin0049/bridge가 PUBLIC이므로 레포에 커밋하지 않았다(로컬 downloads/x-articles-mung99933-20261220/ · downloads/mung99933_articles_20261220.zip 만). 새 모듈·가격·티어·게이트 0건 · 해외 USD 피벗($12/$19·Gumroad 1순위·정보 시간차 6트랙·블로그 30행 paused) 덮어쓰기 0건 · 저자 영상·사진 재업로드 0건 · 계정 생성·게시·결제·외부 발송 0건 · 0원. 저자 수치는 자기보고(독립 감사 없음)로 태그하고 우리 수치로 인용하지 않았다. ZIP의 비공개 Google Drive 업로드·yujin06344@gmail.com 발송은 별도 작업 진행 중(미완료)이라 노트에 링크를 적지 않았다.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

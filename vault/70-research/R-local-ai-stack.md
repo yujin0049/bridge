@@ -1433,3 +1433,43 @@ created: 2026-11-21
 
 - ⑴ **«rc·알파·최신 빌드»는 기록만 · 설치 0**(G1) ⑵ **Apple Silicon 쪽 변경(Metal #34822 · mlxrunner #20649·#20590)이 이번엔 세 건** — 장비 실측 전에는 «빨라졌다» 문장 금지 ⑶ **MCP 위치 변경(#35112)** 같은 UI 변화는 **사용법 문서의 경로를 낡게 만든다** → 사용법 문서 갱신은 정식 뒤 1회.
 - **금지:** rc·알파 설치 · «새 빌드니까 좋아졌다» · 벤치 인용.
+
+## §56 llama.cpp 19빌드 · Ollama v0.40.25 정식 · MolmoWeb2 벤치 · ComfyUI 0.49.0 확인 · three r188 태그 전 (2026-12-20 09:0x · 49회차)
+
+> 근거: GitHub Releases API(claude-code·codex·mlx·llama.cpp·ollama·ComfyUI·three.js · 2026-12-20 09:0x KST 확인) · GitHub API(repos·commits) `[확인·1차·공식]`. 설치 0(G1).
+
+### 56-1. llama.cpp b13507 → b13526 = 19빌드 (12/19 12:23Z~22:41Z) `[확인·1차·공식]`
+
+- **b13516** — flash attention이 disabled로 판정될 때 **KV 캐시를 다시 만든다**(성능·레이아웃 버그 · #26460). **Apple 포함 전 백엔드 해당**.
+- **b13522** — Vulkan **fused MoE expert kernels**(gate+up · down+sum · #33745) · 저자 벤치 RTX 5090 llama-bench tg128 -fa 1 **8개 MoE 모델 기하평균 +5.6%**(Qwen3.5-35B-A3B NVFP4 +10.1% 등) `[확인·1차·저자 벤치·미검증]` — **우리 맥과 무관(Vulkan)**.
+- **b13521** Vulkan command buffer 재사용(#34011) · **b13523** Vulkan BF16 MUL_MAT(#34878) · **b13520** Vulkan device lost 시 abort 대신 그래프 실패(#27183) · **b13513** Vulkan AMD RDNA scalar flash_attn(#34153) · **b13512** Vulkan Q2_K(#34335) · **b13511** Vulkan small im2col(#34171) · **b13510** cm2 정렬 검사(#34424) · **b13508** Vulkan narrow-N tile(#34507).
+- **b13518** NemoChonk recurrent rollback(#35206) · **b13519** inkling2 SWA 복사 제거(#35177) · **b13515** server **router `/v1/models`가 할당된 `n_ctx`를 `context_length`로 보고**(#34276) · **b13525** GGML exact GELU의 `1 + erf` 상쇄 수정(#35117) · **b13514** muse-glimmer BF16 누적(#35195) · **b13509** muse-glimmer 비디오 프레임 샘플링(#35170) · **b13517** server `u8path()` 제거(#35218) · **b13526** CUDA indexed-bias Q 헤드 그룹(#33995).
+- **우리 쪽:** Apple(CPU/Metal)에 닿는 것은 **#26460 KV 캐시 재생성 · #35206 · #35117 · #34276 · #35195·#35170** 정도 — **실측 0 · «빨라졌다» 문장 금지** `[설계]`.
+
+### 56-2. Ollama **v0.40.25 정식**(12/19 09:09Z = 18:09 KST) `[확인·1차·공식]`
+
+- 48회차 rc0의 변경이 그대로 정식: **mlxrunner NemoChonk(Mistral 5) quantized trunk import(#20649)** · **단일 검증 뒤 다음 블록 드래프트(#20590)** · headless Linux 로그인 때 브라우저 안 열기(#20662) · 제어 토큰 철자를 텍스트로 토큰화(#20661) · llama.cpp b13494 범프(#20676) · muse-glimmer-1.5(#20680).
+- **48회차 «정식은 0.40.24» 닫음.** 설치 금지(G1) 유지 · 사용법 문서 갱신은 정식 1회.
+
+### 56-3. MolmoWeb2 벤치 숫자(2차) `[확인·2차·업계지]`
+
+- completeaitraining 12/19 — **Online-Mind2Web 과제 성공률: 2B 45.1% · 4B 60.3% · 9B 66.8% · 27B 75.3%** · 라이선스 Apache 2.0 · 크기 2.0~23GB · **256K 컨텍스트** · **Ollama 0.40.24 이상 + Python 3.10+ + Chrome + Ai2 확장** · allowed-sites 파일 밖은 못 간다. `[확인·2차·업계지]`
+- **남의 벤치** — 우리 장비 실측 0 · «화면으로 쇼핑 자동» 금지 · 브라우저 자동 조작은 H1 밖.
+
+### 56-4. Claude Code · Codex · MLX · ComfyUI · three.js `[확인·1차·공식]`
+
+- **Claude Code 2.1.353**(12/18 20:34Z) · **Codex 정식 0.179.0 · 알파 0.180.0-alpha.8**(12/18 22:17Z) · **MLX v0.33.0**(12/18 07:28Z) — 변동 없음.
+- **ComfyUI v0.49.0**(12/15 01:20Z) — **48회차 «재조회 안 함» 닫음**(0.49.0 그대로).
+- **three.js r187** 최신 태그 그대로 · **r188 미태그** · main은 12/19 09:00Z 이후 3커밋(#36036 `webgpu_demo_hall` 예제 · #36069 RGFormat velocity · #36068 예제 정리) · **Migration Guide 위키에 «187 → 188» 절**(12/18 편집) → r188 준비 단계.
+
+### 56-5. 로컬 우선 «개인 에이전트» 저장소 둘 `[확인·1차·API]`
+
+- **`netease-youdao/LobsterAI`** — MIT · ★6,798 · TypeScript · 12/18 푸시 · *"Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord"*.
+- **`HKUDS/nanobot`** — MIT · ★50,876 · Python · 12/19 푸시 · *"Your lightweight open-source personal agent"*.
+- 2차 보도(12/19)는 LobsterAI 권한 프리셋 **read-only / workspace-write / full access** + 단계별 승인·모바일 승인·로컬 SQLite를 적는다 `[확인·2차]`.
+- **우리 적용 `[설계]`:** «권한 3단 + 단계별 승인 + 메신저로 지시»는 우리 [[M-agent-loop-graph]]의 H1·H4·승인 게이트와 같은 문법 — **설치 0 · 코드 실행 0** · «로컬 에이전트»를 제품으로 팔지 않는다.
+
+### 56-6. 남은 `[미확인]`
+
+- three **r188 태그** · **MLX 0.33.0 int8 NAX 우리 24GB 맥 성능**(실측 0) · **`bob`·`rattle` 우리 맥 실행**(x86-64 Linux만 · 설치 0) · **Ollama 0.40.25 Apple Silicon 실측** · **MolmoWeb2 우리 과제 성공률**. `[미확인]`
+- **금지:** rc·알파·nightly 설치(G1) · 저자 벤치(+5.6%·75.3%) 인용 · «정식이면 안전». `[설계]`

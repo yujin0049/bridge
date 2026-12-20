@@ -1785,3 +1785,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** Polar 개인 계정 한국 개설 · Polar 한국 크로스보더 요율 · Dodo 한국 출금 경로 · Paddle 한국 $15 SWIFT 해당 여부 · Creem 환전 요율 · Gumroad 출금 수수료 유무 · three r188 태그 · 12/22(월) LME·중국 값.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0(노트 133 · research 61 · raw 45 · module 15 · 깨진 링크 0 · 고아 0 · `promoted` 42 · `held` 2) · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-19-crawl-48.json` exit 0(PROCEED · V3·V5 not_checked).
+
+
+## 2026-12-20 09:4x KST — Pickle (피클) — 49회차 크롤링 — Meta Cyber 5 공식 수치·«11/12 기기 내 측정» → 필터 36번 · `@marc_oschoi` «전문성 콘텐츠 5칸» · 일요일 휴장 · llama.cpp b13526 · Ollama v0.40.25 정식 · 디자인 5건 · MoR 후속
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-20 09:00 KST 정기 실행(49회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 42 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.47** + [[M-b2b-reels]] **성과 필터 36번** (Meta Cyber 5 공식 수치 ↔ PPC Land 해부 · Meta Pixel «Measure conversions on customer devices» 2026-11-12 기본 켜짐)
+- [[R-threads-branding-benchmark-20261121]] **§4-25** (`@marc_oschoi` Threads 새 글 4건 — «전문성을 내포한 콘텐츠 5가지» · 약기법 치환표는 재게시)
+- [[R-local-ai-stack]] **§56** · [[R-3d-configurator-architecture-20261123]] **§4.36** · [[M-agent-loop-graph]] **§49** (llama.cpp b13508→b13526 19빌드 · Ollama v0.40.25 정식 · MolmoWeb2 벤치 · ComfyUI 0.49.0 확인 · three r188 미태그 · Coala Code · LobsterAI·nanobot)
+- [[R-global-pivot-en-channels-20261218]] **§10** (Polar 지원국 South Korea · 7일 정산 보류 · Dodo Republic of Korea #127 · Paddle «통화 불일치 → SWIFT $15» 규칙(한국은 해석))
+- [[R-aluminum-acrylic-actual-20261123]] **§4.63** (일요일 휴장 — LME·중국 새 고시 없음 · 다음 12/22(월) · 견적서 기준일 12/18 고정)
+- [[M-gov-modular-furniture]] **㊵** + 「조달·공차」 1줄 (LYFA NOOTE/120 €189 · Iittala Unda €750 · Ultramar Rite of Passage €2,800 · Flo wall light · Beosound Haven · Glas Italia Bisel)
+- `vault/00-index.md` 49회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§44** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-20-crawl-49.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **Meta Cyber 5 `[확인·1차·공식]`/`[확인·2차·업계지]`:** Meta for Business 12/16 — Cyber 5(11/26~30, 전 세계 구매 최적화 광고, 10/1~28 대비 일별 중간값 평균) **중간값 CPA −13%**(사이버 먼데이 −19%) · **구매 전환율 +49% ↔ CPM +36%** · retail +86% · CPG +84% · fashion +63% · *reported purchases per impression* · 절대값·광고주 수·ROAS·AOV 없음 · 작년 동기 비교 아님. PPC Land 12/18 — 중간값은 곱해지지 않는다(1.36÷1.49 ≈ −9% ↔ −13%) · **Meta Pixel «Measure conversions on customer devices» 가 2026-11-12부터 기본 켜짐**(옵트아웃 안 하면) → 광고 화면 전환 수가 상점 변화 없이 오를 수 있다. → **성과 필터 36번**.
+2. **`@marc_oschoi` Threads 새 글 4건 `[확인·열람·자기서술]`:** 12/20 00:00~02:00 KST · 팔로워 **6,164명**(6,140 → +24) · **«전문성을 내포한 콘텐츠 5가지»**(① 바로 써먹을 공식 ② 처음 봐도 믿을 권위 ③ 직접 디렉팅한 매출 성과+인사이트 ④ 기존 고객사 소식 ⑤ 마인드+브랜딩 관점) · **«서비스 사주세요»식 입장사 안 먹힘** · «직역 → 장기 구매전환율 저조» · **약기법 치환표는 12/14 글 재게시** → 새 사실 아님.
+3. **스택·3D `[확인·1차·공식]`:** llama.cpp **b13508→b13526 19빌드**(flash attention 꺼질 때 **KV 캐시 재생성 #26460** · Vulkan fused MoE #33745 · server router `context_length` #34276 · exact GELU #35117) · **Ollama v0.40.25 정식**(12/19 18:09 KST) · **MolmoWeb2** Online-Mind2Web 2B 45.1%·4B 60.3%·9B 66.8%·27B 75.3%(2차) · **ComfyUI v0.49.0 확인** · Claude Code 2.1.353·Codex 0.179.0/0.180.0-alpha.8·MLX 0.33.0 변동 없음 · **three r187 그대로(r188 미태그)** + Migration Guide 187→188 절 · **Neural4D Coala Code(12/18)** · 컨피규레이터 시세 $4,000~$30,000(2차) · **LobsterAI(MIT ★6,798)·nanobot(MIT ★50,876)** — 설치 0.
+4. **디자인 `[확인·1차·제조사]`:** **LYFA `NOOTE / 120 Portable` €189**(알루미늄+아크릴 · W12×H34.9 · 0.7kg · LED 2W · 8/14/30h) · **Iittala `Unda` €750**(안쪽에 물결 무늬 · 6W 370lm · 스페어 유리 €300) · **Ultramar `Rite of Passage` €2,800**(알루미늄 기둥 2 + 판 9 · 한정 25) · Dezeen 2026 인기 10선(Flo wall light · Beosound Haven) · Glas Italia `Bisel`.
+5. **MoR 후속·휴장 `[확인·1차·공식]`/`[확인·열람]`:** **Polar** 지원국에 **South Korea** · 신규 조직 **7일 정산 보류** · 출금 24시간 1회 · 4~7영업일 · 수수료 0.25%+$0.25 + 크로스보더 0~1.25% + $2(30일) · **Dodo Republic of Korea #127** · 이체 3종(SWIFT USD·현지 통화·Payoneer) · **Paddle «통화 불일치 → SWIFT $15» 규칙**(한국은 `[해석]`). **일요일 휴장** — Westmetall 최신 12/18(2,925.00 · 2,713.00 · 218,350) · 长江 12/20 当日价 공란 · 12/18 19,940(+50) → **견적서 기준일 12/18 고정 · 다음 12/22(월)**.
+6. **남은 `[미확인]`:** 12/22(월) LME·중국 값 · Polar 개인 계정 한국 개설·한국 크로스보더 요율 · Dodo 한국 로컬 송금 가능 여부 · Paddle 개인 판매자 자격 · Creem 환전 요율 · Gumroad 출금 수수료 유무 · three r188 태그 · MLX 0.33.0 우리 맥 실측.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-crawl-49.json` exit 0(PROCEED · V3·V5 not_checked).

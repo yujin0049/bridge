@@ -1525,3 +1525,20 @@ Klaviyo **같은 사이트 매출**(작년 동일 브랜드 비교 · **11/1~26 
 - **읽는 법 `[확인·2차·자기보고]`:** ⑴ 테스트 기간·대조군·신뢰구간·표본 구성이 글에 없다 → **방향만** 인용 ⑵ «설명을 지우면 오른다»를 **규칙으로 쓰지 않는다**(카테고리·가격대·리뷰 유무에 따라 다름) ⑶ 31·33·34번의 «구매 버튼 주변 망설임 제거»와 같은 축 — **자리 싸움**이다.
 - **우리 적용 `[설계]`:** `/en/` 랜딩·Gumroad 상품 페이지에 **«내용이 많을 수 있다»**는 가설 하나 추가 — **첫 화면 위에 버튼·가격·무엇인지 3줄**만 두고 긴 설명·FAQ는 접기/아래로. **바꿀 때는 변경일 표기**(34번 «수명 3주»). **지금 우리 페이지는 설명 자체가 거의 없고 주문 0건이라 실측 0** — «지우면 +8.5%» 인용 금지.
 - **가져오지 않을 것 `[설계]`:** +8.5%·+7.6%·+6.4%·2,300건을 **우리 기대치**로 · «설명 삭제»를 **첫 처방**으로 · A$33k/month·7-figure를 **케이스 검증**으로.
+
+## §4.47 «CPM이 36% 올랐어도 CPA는 내렸다» — Meta Cyber 5 공식 수치와 «기기 내 측정»으로 바뀐 전환 수 (2026-12-20 09:0x · 49회차)
+
+- **원문** `[확인·1차·공식]`: Meta for Business 「Capture the next wave of holiday demand with Cyber 5 insights」(**2026-12-16** · Coniah Adebayo, Global Audience) — *Cyber 5 (Nov 26–30, 2026) vs October 1–28, 2026 baseline · global purchase-optimized ads · period averages of daily median advertiser rates*:
+  - **median advertiser cost per purchase −13%** (Cyber Monday **−19%**) · **median advertiser purchase conversion rate +49%** ↔ **median advertiser CPM +36%** — 발행처 정의는 *«reported purchases per impression»*(클릭 기준 아님). `[확인·1차·공식]`
+  - 광고주 그룹별 전환율: **retail +86% · CPG +84% · fashion +63%** — *«advertiser groups, not Adobe product categories, and they can overlap»*. `[확인·1차·공식]`
+  - 절대값 없음 · 광고주 수 없음 · ROAS 없음 · AOV 없음 · 2025년 같은 5일 비교 아님(10월 평월 대비).
+  - Meta 조언: *"If impressions cost more but cost per purchase stays on target, don't cut on CPM alone"* · 배송 마감이 지나면 **예산보다 제안을 먼저 바꾼다** · 한 시장·한 상품·목표(CPA·ROAS)·리뷰 날짜를 정한다.
+  - 같은 글의 Adobe 인용: Cyber 5 **$48.6B**(+9.9% YoY) · Cyber Monday **AI 챗·브라우저 유입 +91% YoY**(Adobe · 링크 클릭 기준 · 구매 아님) · 전자 $4.2B · 의류 $2.9B · 가구 $1.9B = 57.7%. `[확인·1차·공식]`
+- **반론·해부** `[확인·2차·업계지]`: PPC Land **2026-12-18** 「Meta says Cyber 5 purchases cost advertisers 13% less than in October」 —
+  - **중간값은 곱해지지 않는다:** 1.36 ÷ 1.49 = 0.913 → **약 −9%**(PPC Land 계산) ↔ Meta 표기 **−13%** — 각 중간값이 **다른 광고주**일 수 있어서. «셋을 한 광고주처럼 읽지 않는다». `[확인·2차·업계지]`
+  - *"reported purchases per impression"* 은 클릭률과 전환율이 **접혀 있어** CPM만 오른 것과 구분이 안 된다.
+  - 비교 기간이 **10/1~28 평월** · 광고주 수·최소 지출·국가 분포·절대값 0.
+- **그 사이에 바뀐 측정** `[확인·2차·업계지·원문 인용]`: PPC Land **2026-10-27** — Meta Pixel 설정 **«Measure conversions on customer devices»** 가 **2026-11-12** 부터, 이벤트를 이미 보내는 데이터셋에서 **옵트아웃하지 않으면 기본 켜짐**. 고객 기기 쪽에서도 전환을 재는 두 번째 경로 → 광고 관리 화면의 전환 수가 **상점의 변화 없이** 올라갈 수 있다. 옵트인 절차 없음 · 필요 시 데이터셋별 끄기.
+  - ⚠️ 적용 조건(EU·UK 제외, 로그인 필수 등)은 **2차(MetricMaven) 주장**이고 Meta 패널 문구에는 없다 → **인용 금지** `[미확인]`.
+- **우리 적용 `[설계]`:** ⑴ **성과 필터 36번** — CPM·전환율·CPA·ROAS를 **한 줄에** 놓고, CPM만 보고 끊지 않는다(싸졌다는 이유로 좋다고도 하지 않는다) ⑵ **플랫폼 보고 전환 ≠ 실제 주문** — Shopify·입금과 대조하는 칸을 리포트에 둔다 ⑶ **2026-11-12 전후 전환 수를 같은 척도로 비교하지 않는다**(우리 계정 실측 0) ⑷ 할인 주간의 «CPA 하락»은 AOV·ROAS 없이 성과로 쓰지 않는다.
+- **가져오지 않을 것 `[설계]`:** Meta의 −13%·+49%·+36%·+86%를 **우리 계정 기대치**로 · PPC Land의 −9%를 **정답**으로 · «기기 내 측정으로 부풀렸다»를 **사실로** · Adobe $48.6B·+91%를 우리 시장 값으로.

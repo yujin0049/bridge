@@ -1,0 +1,133 @@
+{
+  "run": "2026-12-20-crawl-49",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.47 + M-b2b-reels 성과 필터 36번 — Meta for Business 12/16 「Cyber 5 insights」: Cyber 5(11/26~30, 전 세계 구매 최적화 광고, 10/1~28 대비 일별 중간값 평균) 중간값 구매당 비용 −13%(사이버 먼데이 −19%) · 구매 전환율 +49% ↔ CPM +36% · 광고주 그룹 retail +86% · CPG +84% · fashion +63% · reported purchases per impression · 절대값·광고주 수·ROAS·AOV 없음 · PPC Land 12/18 해부(중간값 곱해지지 않음 1.36÷1.49 ≈ −9% ↔ −13% · 평월 대비) · Meta Pixel «Measure conversions on customer devices» 2026-11-12부터 기본 켜짐(옵트아웃 안 하면) → 광고 화면 전환이 상점 변화 없이 오를 수 있음 → «CPM이 올랐다고 끊지 않는다 · 플랫폼 전환 ≠ 실제 주문 · 11/12 전후 비교 금지»"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-25 — @marc_oschoi Threads 프로필 직접 열람(12/20 09:0x): 팔로워 6,164명(48회차 6,140 → +24) · 새 글 4건(7~9시간 전 · DhIxYxtEjRw·DhIlID0kl3H·DhIlKFwksrv·DhIhGP1ksvb) — «전문성을 내포한 콘텐츠 5가지»(공식·권위·매출 성과+인사이트·기존 고객사 소식·마인드+브랜딩) · «우리 서비스 사주세요»식 입장사는 안 먹힌다 · «직역 → 장기 구매전환율 저조» · 약기법 치환표(美白·シミ消し)는 12/14 글 재게시 → 새 사실 아님 · 목욕탕 일상 1건 반영 없음"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai-stack §56 + R-3d §4.36 + M-agent-loop-graph §49 — llama.cpp b13508→b13526 19빌드(KV 캐시 재생성 #26460 · Vulkan fused MoE #33745 저자 벤치 +5.6% 미검증 · server router context_length #34276 · exact GELU #35117) · Ollama v0.40.25 정식(12/19 18:09 KST · 48회차 «정식은 0.40.24» 닫음) · MolmoWeb2 Online-Mind2Web 2B 45.1%·4B 60.3%·9B 66.8%·27B 75.3%(2차) · ComfyUI v0.49.0 확인(48회차 미확인 닫음) · Claude Code 2.1.353·Codex 0.179.0/0.180.0-alpha.8·MLX 0.33.0 변동 없음 · three r187 그대로(r188 미태그) + main 3커밋 + Migration Guide 187→188 절 · Neural4D Coala Code(12/18) · 컨피규레이터 시세 $4,000~$30,000(2차) · LobsterAI(MIT ★6,798)·nanobot(MIT ★50,876) → 설치 0(G1)"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §10 — MoR 공식 문서 후속: Polar supported countries에 South Korea(Asia and Pacific) · 신규 조직 7일 정산 보류(2026-05-12 이후) · 출금 24시간 1회 · 4~7영업일 · 수수료 0.25%+$0.25 + 크로스보더 0~1.25% + $2(30일) · $30 구매 스웨덴 25% VAT 요금 예 · Dodo Accepted countries Republic of Korea #127 · 이체 3종(SWIFT USD·현지 통화 무료·Payoneer) · Paddle «지급 통화 ≠ 은행 국가 통화 → SWIFT $15» 규칙(한국은 해석 · 개인 자격 미확인) · ComfyUI 0.49.0 확인 · Gumroad 1순위·Individual·KRW·$12/$19 불변"
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.63 — 일요일 휴장: Westmetall LME 최신 행 18 December(현물 2,925.00 · 3M 2,713.00 · 재고 218,350) — 12/19·12/20 행 없음 · 长江 주간표 12/20 当日价 공란(12/18 19,940 +50) → 다음 값 12/22(월) 02:00 KST(LME)·11:40 KST(중국) · 견적서 원료 기준일 12/18 고정 · 보합·추세 표기 금지"
+    },
+    {
+      "type": "file_write",
+      "detail": "M-gov-modular-furniture ㊵ + 조달·공차 1줄 — LYFA NOOTE / 120 Portable €189(알루미늄+아크릴 · W12×H34.9 · 0.7kg · LED 2W · 8/14/30h · USB-C) · Iittala Unda €750(안쪽 물결 무늬 · 6W 370lm 3000K · 스페어 유리 €300 · 9/25 출시) · Ultramar Rite of Passage €2,800(알루미늄 기둥 2 + 판 9 · 한정 25) · Dezeen 2026 인기 10선(Flo wall light · Beosound Haven) · Glas Italia Bisel(5겹 유리 베벨) · 코드리스 LED는 전원·디밍·인증 3칸"
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 49회차 절 + 수집함 기준일(49회차 · promoted 42 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일·§7 1줄 · tasks/inbox/TASK-20261122-001 §44 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·49회차·부록 C)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-crawl-49.json",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "bf25d8e7ed622184e8022e5e85f5be9919432c06ac8ce4cd8b6e1a9d2cb40380"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "74409a50556b19de45011db790a36d2bf533edb6b11d3f5b78743c02b23980f1"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "7eb7085e0ae54ba46825b1a7ec2c5cb732be9451ab8b6a9d4d9f1eda1a37a564"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "b7053fa87361195ab645300bef121b3cea3c9312c94ede1d3c79166544fec361"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "96c8b63202e4293911c23fd74e13f6cfb14d87b8be6f2b6487828cd01d65d887"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "844787bb78fa3253b54504f5912a9751ad51f11b6c7a568e25044fd65af51db4"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "1848eeff3b44f861cd9883eb42ba9ed448a1053efac1c954328345808be7649f"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "1cd17cf8e54181c59532536e4a71a8a997183b5937be56bcd093c282c5619518"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "761dc42c5a13b6081fbb0d1b7d6b808f705e2c679230484aa717ea207070b19a"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "f42f907a3317babc228e6af37cb2a34c075bbb41a8d78b480e380533802bfc06"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "7e52b2499efba0c0136008a7011ff02cb65b4b6f608f0ed0bd1ed9e043a4d088"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "46a9e9f78240d3fdd7b9c4a4966fb1a053ea6e91928a22fde48f400fbe314b34"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "f640768d63389fdd4a55c55aa607da074101b43cf01f30556284e5df592b6994"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "3ede4978ad5f8ab6cf3f1e54eabfb6a562d43d37933546bb4725120605eb7444"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "53cef2950f1a0e99e3c3897bc59d546f27b62427618ee60faa21209d0d78e9a1"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "49회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — git diff 추가 줄에서 수치+단위가 있는 줄 46개 중 태그 없는 줄 6개는 BUSINESS_MASTER·HANDOFF·00-index·05-raw·00-raw-inbox의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 42 · held 2»)뿐이고, 리서치·모듈·태스크에 새로 쓴 수치 줄은 소제목 불렛까지 포함해 [확인·1차/2차/계산/설계/미확인/열람/자기서술] 태그를 붙였다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~48회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/20은 일요일로 LME·중국 고시가 없어 [확인·열람]으로 표기했고 12/22(월)로 이월했다(추정 없음).",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

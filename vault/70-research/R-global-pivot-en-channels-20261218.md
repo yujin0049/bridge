@@ -217,3 +217,39 @@ created: 2026-12-18
 
 - **Polar 개인 계정 한국 개설**(Stripe 온보딩 화면 확인 전) · **Polar의 한국 크로스보더 전송 요율**(0~1.25% 중 값) · **Dodo의 한국 출금 경로**(로컬 계좌 송금 가능한지 · SWIFT $25인지) · **Paddle의 개인 판매자 자격 · 한국 $15 SWIFT 해당 여부** · **Creem의 한국 은행 환전 요율** · **Gumroad 출금 수수료 유무** · **각 채널의 우리 상품(디지털 DB) 카테고리 승인 여부**. `[미확인]`
 - **모든 표는 문서 값**이다 — **실제 판매·정산·온보딩 0건** `[확인·0건]`.
+
+## §10 12/20 — MoR 공식 문서 후속: Polar 지원국에 «South Korea» · 정산 7일 보류 · Dodo «Republic of Korea» #127 · Paddle «통화 불일치 → SWIFT $15» 규칙
+
+> 48회차 §9 `[미확인]`의 후속 확인. 확인일 **2026-12-20** · 전부 **공식 문서 열람** `[확인·1차·공식]`. **Gumroad 1순위 · `Individual` · KRW · `$12/$19` 불변** · 계정·결제 0.
+
+### 10-1. Polar — 지원국 목록에 **South Korea** 가 있다 · 신규 조직은 «7일 보류» `[확인·1차·공식]`
+
+- **Supported countries**(polar.sh/docs/merchant-of-record/supported-countries): Stripe Connect Express로 지급하는 국가 목록의 Asia and Pacific에 **South Korea** 포함. *"Stripe Payments doesn't need to be available in your country… You only need Stripe Connect Express to receive payouts"* · **개인(individual) 판매 가능 여부**는 *"if Stripe Connect Express supports individuals in your country"* — 확인 도구(Platform Country US · Dashboard Type express · Service Agreement recipient · Capability transfers · Account Country your country)에서 **한국 개인 지원 여부는 화면 열람 필요** → **개설 `[미확인]` 유지**.
+- **계좌 조건**(accounts): 은행 계좌는 **사업체 국가와 같은 국가·현지 통화**여야 한다(*Stripe requirement · Polar can't override*) → 한국은 **KRW 계좌**.
+- **Settlement delay**(payouts): **새 거래는 7일 보류** 후 available balance로 잡힌다 — **2026-05-12 이후 생성 조직이 기본**. Pending에 다음 release 날짜 표시.
+- **출금:** 수동 · **24시간에 1회** · support email 검증 필요 · 최소 잔액(통화별 표에서 **KRW = $40**) · Polar가 Stripe로 즉시 전송 → **은행 도착 보통 4~7영업일**. `[확인·1차·공식]`
+- **출금 수수료:** **0.25% + $0.25** + **크로스보더 0~1.25%**(계좌 국가별 · 예: 유로 국가·영국 0.25%) + **$2**(직전 30일 출금이 없을 때) — **한국 크로스보더 값은 공식 문서에 없다 → `[미확인]` 유지**.
+- **요금 계산 예**: 상품 $30 · 스웨덴 25% VAT $7.50 → 고객 결제 $37.50 · Starter 5%+50¢ = **$2.38** + 해외 카드 1.5% **$0.56** = **$2.94** — **수수료는 세금 포함 결제액 기준**. `[확인·1차·공식]`
+
+### 10-2. Dodo — «Republic of Korea» #127 · 출금은 «현지 송금 / USD SWIFT / Payoneer» 3갈래 `[확인·1차·공식]`
+
+- **Accepted countries and territories**(2026-08-27 개정): **Republic of Korea #127** — *"Payouts are supported only in the countries and regions listed above"*. 자격은 **정부 발급 신분증 국가**로 결정(회사 등록지·세무 거주지 아님).
+- **출금 계좌**(payout-structure 2026-12-16): *"The account's country does not have to match your ID's country"*(본인 명의).
+- **이체 방식 3종:** **International SWIFT wire** = USD · 건별 수수료 차감 · **Local bank transfer** = 현지 통화 · **수수료 없음(국내 이체)** · **Payoneer** = 계좌 통화 · 현지 라우팅 있으면 무료.
+  - 단 *"Some bank countries offer only a USD SWIFT account. When no local transfer option covers your bank's country… USD as the only currency and SWIFT as the only transfer method"* → **한국이 로컬 송금 대상인지 문서에 없다 → `[미확인]` 유지**(대시보드·support 확인) · 중개·수취 은행 수수료는 별도.
+- **48회차 정리 유지:** 거래 4%+$0.40(+미국 외 1.5%) · 최소 $100($50까지) · $1,000 미만 출금 $5 · USD SWIFT $25 · 한국 간편결제(Kakao Pay·Naver Pay·PAYCO·한국 카드 KRW). `[확인·1차·공식]`
+
+### 10-3. Paddle — «지급 통화 ≠ 은행 국가 통화 → SWIFT $15» 규칙 `[확인·1차·공식]` · 한국은 `[해석]`
+
+- **Is there a fee taken for payouts?**(paddle.com/help/manage/get-paid): 지급 통화 = 은행 국가 현지 통화면 **현지 네트워크로 무료**(USD→미국 ACH · EUR→SEPA · GBP→영국 · CAD→캐나다 · AUD→호주). **다르면 국제 SWIFT → $/€/£15**, 청구서 전 차감. 잔액 통화와 다른 통화로 받으면 **최대 1.5% 전환 마진**. `[확인·1차·공식]`
+- Paddle 지급 통화 13종(48회차: AUD·GBP·CAD·CNY·CZK·DKK·EUR·HUF·PLN·ZAR·SEK·CHF·USD)에 **KRW 없음** → **한국 은행은 «통화 불일치 → SWIFT $15» 규칙에 해당한다고 해석**(Paddle이 한국을 명시한 문구는 없음) `[해석]` · **개인 판매자 자격은 여전히 `[미확인]`**.
+- Paddle 도움말 *"for certain countries a $15 SWIFT fee may be applicable"* 도 병기.
+
+### 10-4. ComfyUI 「재조회 안 함」 닫음 `[확인·1차·공식]`
+
+- **ComfyUI v0.49.0**(12/15 01:20Z) — 변동 없음 → 48회차 `[미확인]` 닫음.
+
+### 10-5. 남은 `[미확인]` (갱신)
+
+- **Polar 개인 계정 한국 개설**(Stripe 온보딩 화면) · **Polar 한국 크로스보더 전송 요율**(0~1.25% 중 값) · **Dodo 한국 로컬 송금 가능 여부** · **Paddle 개인 판매자 자격** · **Creem 한국 은행 환전 요율** · **Gumroad 출금 수수료 유무** · **각 채널의 우리 상품(디지털 DB) 카테고리 승인** · **실제 판매·정산 0건**. `[미확인]`
+- **금지:** «지원국 목록에 있으니 개설된다» · «Paddle은 $15 확정»(규칙 해석) · «Polar가 한국에서 제일 싸다»(출금·환전·심사 빼고).

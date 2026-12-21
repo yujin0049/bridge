@@ -1,0 +1,129 @@
+{
+  "run": "2026-12-21-crawl-51",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.49 + M-b2b-reels 성과 필터 39번 — Meta Muse 전환 격차: thekeyword 12/17(Adweek 인용) · Art of Tea 11월 Muse 유기 전환 약 2,500건 ↔ ChatGPT 267건 · 9월 ChatGPT 약 3,000건 · 유료 IG 광고 1건 → Muse 전환 약 1,000건 · Shopify agentic orders 탭 12월 15건 · 광고주 3곳 «Ads Manager에서 Muse 귀속 불가» · Profound «측정치는 바닥(floor)» · Profound 연구(11/23 · 2,221명 · 83,580 교환): 상업 의도 28% vs 17% · 구매 전 질문 «어디서·어떻게 사나» 36% vs 18%. Muse «Interests»(12/18 발표 · Axios 12/19 · TNW·the-decoder 12/20): 관심·쇼핑 취향 요약을 FB·IG 공유 · 새 사용자 기본 켜짐 · 광고 사용 3/31 이전에는 안 함 · Ads Manager 변경 없음. 곁들임: Power Ads 12월 61건(12/18 이후 — Muse 인도 출시 12/20 · 영국 CMA WhatsApp 경쟁 AI 에이전트 유지 명령 12/20 · IAS Threads 피드 측정 12/20 · 플로리다 Muse 소환장 12/18 · 펜실베이니아 AI 기만광고 표시법 12/21 발효 · Sam's Club Connect 12/17) · ppc.land 12/20 Jounce Media Chrome CrUX 광고 부하 연구(40,000 도메인 · 80백분위 이상 판매 −15% · 90백분위+ «약 −50%» ↔ 차트 −27% 불일치) · Aliteq AI 상품컷(사진 1장 → 12장 $1.67 · 5/12 제품과 다름)."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-27 — @marc_oschoi Threads 프로필 직접 열람(12/21 09:0x KST): 팔로워 6,158명(50회차 6,164 → −6) · 12/21 00:15~00:18 KST 새 글 3건 — DhLM_Zdki1j(7~8월 대표가 1월/2월 중/3월 3건 재의뢰 · 카테고리 강의·출판·창업 · 대형 출판사 · 금요일 명함 전달) · DhLNQ3vkjDC(연매출 400억대 브랜드 상세페이지 리뉴얼 → 3주 뒤 리뷰 1,000개 이상 증가 → 위탁판매 전환 → 다른 브랜드로 또 문의) · DhLNS18Eoof(12/13 Dg5EMOgkhWS 인용 재게시) — 전부 자기서술."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai-stack §58 + R-3d §4.37 + M-agent-loop §51 — llama.cpp b13544→b13559 15빌드(b13553 없음 · 12/20 21:10 KST~12/21 07:18 KST · OpenCL Adreno·CUDA·Hexagon·모델 · Metal 없음 · GPT-NeoX GELU_ERF #33441 · Quark #34041) · Ollama v0.40.25·ComfyUI v0.49.0·MLX v0.33.0·Claude Code v2.1.353 변동 없음 · Codex 정식 0.179.0 · 알파 0.180.0-alpha.12 · three r187 최신 태그 그대로 + 12/20 main 12커밋 — #36077 GTAOPass·SAOPass·SSAOPass 제거(«사라지는 애드온» 칸 추가) · M-agent-loop §51 Muse Interests와 에이전트 대화 경계."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §12 — MoR 빠진 4건 [미확인] 유지: Polar 크로스보더 «0~1.25% · 유로·영국 0.25% 예시»에 한국 값 없음 · Dodo «payout routes vary by country — contact support» · Creem 환전 비율 미공개 · Stripe Connect pricing «starting at 0.25%»만. 후보 순위·$12/$19·Gumroad 1순위 불변."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.65 + M-gov ㊷ — 12/21 09:0x KST: Westmetall 최신 18. December 2026(현물 2,925.00 · 3M 2,713.00 · 재고 218,350 · 12/19·20 행 없음) · lvdingjiage 星期一 20261221 当日铝价 공란(롤링만 · 12/18 19,940 +50) · SMM 更新日期 12/18 · CCMN «最后更新 12/21»은 12/18 복사 → 인용 금지 → 오늘 11:40 KST 长江 · 12/22 02:00 KST LME 대기. 참고: Commodity Merchant 12/20(재고 7일 +8,925 · 스프레드 218→212) · Bloodstone 12/18(개입 3회 · 연초 509,250 → 12/11 209,425 t · EU 러시아산 전환기 12/31 종료) · 태국 스크랩 50% 수출세 인정(12/15 · 가제트 전 발효 아님). 디자인: Bubbly(전구 5개 자기 커넥터·진동 스위치 · ABS 진공주조+PE 사출 · 중국 제조/홍콩 조립 · CE·UKCA 2025 · 첫 배치 100개) · 2026 L A M P(LIMINAL 오팔 아크릴+호두+황동 15° 등) · Junone(3D프린팅 나일론+유리 · 한정 10)."
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 51회차 절 + 수집함 기준일(51회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §46 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·51회차·부록 C)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-21-crawl-51.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "03be6a1280146a6167f55c1676a5dfb927aa5cc4462563b4ed6319c315c22b67"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "53bcb18587400763f59c81820287f6e1e2bbba6d4fe14c01ec03c0821961d1a9"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "939e3aded8c5af66efeeaedc1a38ef95e31bc73f6d2f7853dca91e08235f7114"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "77112d9ace23f88fe893198cd1b93f851322c7c947bbc3582021c6a1cc14698e"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "cc4a861acdbb639e2f85ca5f100990f993682f2543c7e04643335f061090a24f"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "79264268bcaaedf55d94f6b84ac0eec3be1f105bde902bb140ce41ffe6a05b05"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "e977b4fc890b62324e8f1099627c435ff3e4c43a6ec4f0f94f63491bcee4f985"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "981914f4bf6c0aebdff60187ce55d2f324ca7c25ee3ae299615307a66b3b820f"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "4ad9c464a95adeea5f5a4393372fd8e1191a1f5f53130515a218378c8f3cb9ac"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "11e779ac258f176a900578df9f73bf851aa7b76e39b1cd8ceb7dcb8f8b19b4e1"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "29383002ce96dc47602d73b8470a4e64900afaea87407585d863fb1f5e05f111"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "ee1c5ec899b8e9118943b2701700ec6cc551a659abffd22fb82fee5358f6c229"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "0e73c1094fad1ee37f2d73e478605dff045d9f9832615edcd6d5c663c09d2976"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "8a5e3d2263a9c06dde544265fbdebdaa372ab22fb33b365b5418b964185c7a7d"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "8957aba51579a7aab62b8083306f1a4ea5bcb06512a7f8a9f7e787295c2fee55"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "51회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — git diff 추가 줄의 수치 줄은 리서치·모듈·태스크에 새로 쓴 불렛에 [확인·1차/2차/자기보고/미확인/열람/자기서술/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 44 · held 2»)은 49~50회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~50회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/21(월) 09:0x KST에는 12/21 중국 고시(11:40 KST)와 12/21 LME 정산(12/22 02:00 KST)이 아직 없어 [확인·열람]으로 표기하고 값을 포장하지 않았다(추정 없음).",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

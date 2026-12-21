@@ -1488,3 +1488,19 @@ created: 2026-11-21
 - **three.js — r187 최신 태그 그대로(r188 미태그)** · main에 **12/20 09:51Z 1커밋**: `70e9e3f6` «WebGLRenderer: Add missing viewport/scissor `round()`»(#36074) → 납품본 r187 핀 유지.
 - **참고(오늘 저녁 공개 기술 동향 — 사실만) `[미확인]`:** `@elder_plinius`가 Mistral NemoChonk-Flash-422B-A24B-Preview의 단일 레이어 거절 해제(abliteration) 패치를 **2,817바이트 QR 이미지**로 공개(본인 발표 10ms·JBB-20 0%→90%·원복 시 0.0) — **소스 없음·독립 재현 없음·신원 모르는 바이너리 QR 스캔 경계**. **우회 방법·패치·QR 수록 안 함.** `@cu30rry_` 논점(«프롬프트 스킬보다 아키텍처와 자동 검증기»)은 [[M-agent-loop-graph]] §50에 1줄.
 - **남은 `[미확인]`:** three r188 태그 · MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · MolmoWeb2 우리 과제 성공률. 설치 0(G1).
+
+## §58 12/21 09:0x — llama.cpp b13544→b13559 15빌드(OpenCL·CUDA 중심, Metal 없음) · Codex 알파 0.180.0-alpha.12 · three r187 그대로 + #36077 «GTAOPass·SAOPass·SSAOPass 제거» (2026-12-21 09:0x · 51회차)
+
+### 58-1. llama.cpp `[확인·1차·공식]`
+
+- **b13543 → b13559 = 15빌드**(b13544~b13559 중 **b13553 없음** · 12/20 12:10Z~22:18Z = 21:10 KST~12/21 07:18 KST) — `gh api releases` 태그·커밋 확인.
+- **Apple(Metal) 커밋 없음** — 이 배치는 **OpenCL(Adreno)·CUDA·Hexagon·모델** 중심: b13545 OpenCL FA int8 attention score(#35277) · b13546 OpenCL FA on-chip global mem(#34784) · b13547 CUDA `rms_norm_f32` `__launch_bounds__`(#34667) · b13548·b13551·b13550 CUDA MMQ iq2_xs·iq2_s q8_0 재양자화·MMVQ 정리(#35243·#35307·#35142) · **b13549 GPT-NeoX 기본 GELU_ERF + hidden activation 메타데이터 저장/로드(#33441)** · b13552 Hexagon ggml 툴체인 매니페스트(#34965) · b13554·b13555·b13556·b13557·b13558 OpenCL(ressidual 융합 #30184 · Adreno 850 컴파일러 판정 #30555 · 32-bit transpose #35298 · gated delta net·mamba2 #30183 · head 512 int8 #35324) · **b13559 `Quark`(QuarkForCausalLM) 추가(#34041)**.
+- **우리 쪽 `[설계]`:** Mac에 닿는 변화 없음 — **실측 0 · «빨라졌다» 금지** `[미확인]`.
+
+### 58-2. 변동 없음 · Codex 알파 · three.js `[확인·1차·공식]`
+
+- **Ollama v0.40.25**(12/19) · **ComfyUI v0.49.0**(12/15) · **MLX v0.33.0**(12/18) · **Claude Code v2.1.353** — 각 릴리스 API·npm 최신 그대로.
+- **Codex**: 정식 **0.179.0** 그대로 · **알파 0.180.0-alpha.12**(12/20 22:40Z) — 50회차 alpha.8 → alpha.12.
+- **three.js**: 최신 태그 **r187**(10/30) 그대로 · r188 미태그 · 12/20 #36074 이후 main **12커밋** — **#36077 Addons: Remove `GTAOPass`, `SAOPass`, `SSAOPass`**(12:16Z) · #36082 MarchingCubes 리라이트 · #34478 GaussianBlurNode 바일리니어 결합 · #36078 CubeMapNode 캐시 · #36084 WebGPURenderer 생성기 리팩터 · #36086 배경 블러 정리 · #36087 WebGL 백엔드 프레임버퍼 해제 · #36085 fflate 0.8.4 · #36088~#36090 의존성 · `050286de` JSDoc.
+- **우리 적용 `[설계]`:** «사라지는 애드온» 칸에 **`GTAOPass`·`SAOPass`·`SSAOPass` 추가** → [[R-3d-configurator-architecture-20261123]] §4.37 · **납품본 핀 three r187 + R3F 9 유지** · 설치는 0(G1).
+- **남은 `[미확인]`:** three r188 태그 · MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · MolmoWeb2 우리 과제 성공률.

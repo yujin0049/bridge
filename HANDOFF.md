@@ -1878,3 +1878,28 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 7. **남은 `[미확인]`:** 12/22(월) LME·중국 값 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 가능 여부 · three r188 태그 · MLX 0.33.0 우리 맥 실측 · Gumroad 첫 정산 실환율.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-20-crawl-50.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+## 2026-12-21 09:4x KST — Pickle (피클) — 51회차 크롤링 — Meta Muse 전환은 대시보드 밖 → 필터 39번 · Muse «Interests» 12/18 · `@marc_oschoi` 자정 3건 · 월요일 09:0x 12/21 고시 전 · llama.cpp 15빌드 · three r188 애드온 3종 추가 제거 · 디자인 3건
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-21 09:00 KST 정기 실행(51회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.49** + [[M-b2b-reels]] **성과 필터 39번** (thekeyword 12/17 — Art of Tea 11월 Muse 유기 전환 약 2,500건 ↔ ChatGPT 267건 · 유료 IG 광고 1건 → Muse 전환 약 1,000건 · 광고주 3곳 «Ads Manager에서 Muse 귀속 불가» · Profound «floor» · 상업 의도 28% vs 17% · Muse Interests 12/18 · 곁들임 ppc.land Jounce·Aliteq·Power Ads 12/18 이후)
+- [[R-threads-branding-benchmark-20261121]] **§4-27** (`@marc_oschoi` 12/21 00:15~00:18 KST 새 글 3건 — 팔로워 6,158(−6) · «400억대 브랜드 리뉴얼 3주 뒤 리뷰 1,000개↑» · «1~3월 3건 재의뢰(강의·출판·창업)» · 12/13 인용 재게시 1건)
+- [[R-local-ai-stack]] **§58** · [[R-3d-configurator-architecture-20261123]] **§4.37** · [[M-agent-loop-graph]] **§51** (llama.cpp b13544→b13559 15빌드 · OpenCL·CUDA · Metal 없음 · GPT-NeoX GELU_ERF #33441 · Quark #34041 · Codex 알파 0.180.0-alpha.12 · three r187 + #36077 GTAOPass·SAOPass·SSAOPass 제거 · Muse Interests와 에이전트 대화 경계)
+- [[R-global-pivot-en-channels-20261218]] **§12** (MoR 빠진 4건 `[미확인]` 유지 — Polar 크로스보더 한국 값 없음 · Dodo «contact support» · Creem 환전 비율 미공개)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.65** (12/21 09:0x KST — 12/21 중국 고시 전 공란 · Westmetall 최신 12/18 그대로 · CCMN «12/21»은 12/18 복사 · 12/21 11:40 KST 长江 · 12/22 02:00 KST LME 대기 · 참고 Commodity Merchant·Bloodstone·태국 스크랩 50%)
+- [[M-gov-modular-furniture]] **㊷** (Bubbly 자기 커넥터 전구 5개 · 2026 L A M P — LIMINAL 오팔 아크릴+호두+황동 · Junone 3D프린팅 나일론+유리)
+- `vault/00-index.md` 51회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§46** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-21-crawl-51.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **Meta Muse 전환 격차 `[확인·2차·업계지]`:** thekeyword(12/17 · Adweek 인용) — Art of Tea 11월 **Muse 유기 전환 약 2,500건**(ChatGPT 267건 · 9월 ChatGPT 약 3,000건) · **유료 IG 광고 1건 → Muse 전환 약 1,000건** · Shopify agentic orders 탭 12월 **15건** · 광고주 3곳 «Ads Manager에 Muse 전환 측정 없음» · Profound «측정된 에이전트 전환은 바닥(floor)» · Profound 연구(11/23 · 2,221명 · 83,580 교환): 상업 의도 28% vs 17% · 구매 전 질문 중 «어디서·어떻게 사나» 36% vs 18% → **성과 필터 39번**.
+2. **Meta Muse «Interests» `[확인·2차·업계지]`:** 12/18 늦게 발표(Axios 12/19 · TNW·the-decoder 12/20) — Muse 대화에서 만든 관심·쇼핑 취향 요약을 FB·IG에 공유 · 새 사용자(다른 프로필 보유) 기본 켜짐 · 기존 사용자 옵트인 · 끄기 전 대화도 반영 · 광고 사용은 **3/31 이전에는 안 함** · 오늘 Ads Manager 변경 없음. 곁들임: Power Ads 12월 61건(12/18 이후 — Muse 인도 출시 12/20 · 영국 CMA WhatsApp 경쟁 AI 에이전트 유지 명령 12/20 · IAS Threads 피드 측정 12/20 · 플로리다 Muse 소환장 12/18 · 펜실베이니아 AI 기만광고 표시법 12/21 발효) · ppc.land 12/20 Jounce Media Chrome CrUX 광고 부하(40,000 도메인 · 80백분위 이상 판매 −15% · 90백분위+ «약 −50%» ↔ 차트 −27%) · Aliteq AI 상품컷(1장 → 12장 $1.67 · 5/12 제품과 다름).
+3. **`@marc_oschoi` Threads §4-27 `[확인·열람·자기서술]`:** 12/21 09:0x KST — 팔로워 **6,158명**(50회차 6,164 → −6) · **12/21 00:15~00:18 KST 새 글 3건** — `DhLM_Zdki1j`(7~8월 대표가 1~3월 **3건** 재의뢰 · **강의·출판·창업** · 대형 출판사 · 금요일 명함) · `DhLNQ3vkjDC`(**연매출 400억대 브랜드** 리뉴얼 → **3주 뒤 리뷰 1,000개 이상 증가** → 위탁판매 전환 → 다른 브랜드로 또 문의) · `DhLNS18Eoof`(12/13 `Dg5EMOgkhWS` 인용 재게시) — 전부 자기서술.
+4. **스택·3D `[확인·1차·공식]`:** llama.cpp **b13544→b13559 15빌드**(b13553 없음 · 12/20 21:10 KST~12/21 07:18 KST · OpenCL Adreno·CUDA·Hexagon·모델 · **Metal 없음** · GPT-NeoX GELU_ERF #33441 · Quark #34041) · **Ollama v0.40.25 · ComfyUI v0.49.0 · MLX v0.33.0 · Claude Code v2.1.353 변동 없음** · Codex 정식 0.179.0 · 알파 **0.180.0-alpha.12** · **three r187 최신 태그 그대로** + 12/20 main 12커밋 — **#36077 GTAOPass·SAOPass·SSAOPass 제거** → [[R-3d-configurator-architecture-20261123]] §4.37 «사라지는 애드온» 칸 추가.
+5. **MoR `[확인·1차·공식]`:** Polar 크로스보더 «0~1.25% · 유로·영국 0.25% 예시»에 **한국 값 없음** · Dodo «payout routes vary by country — contact support» · Creem 환전 비율 미공개 → **빠진 4건 `[미확인]` 유지** · 후보 순위·`$12/$19`·Gumroad 1순위 불변.
+6. **원자재·디자인 `[확인·열람]`/`[확인·2차·매체]`:** **12/21 09:0x KST — 중국 고시 전** — Westmetall 최신 **18. December 2026**(현물 2,925.00 · 3M 2,713.00 · 재고 218,350 · 12/19·20 행 없음) · lvdingjiage **星期一 20261221 当日铝价 공란** · SMM 更新日期 12/18 · **CCMN «最后更新 12/21»은 12/18 복사 → 인용 금지** → **오늘 11:40 KST 长江 · 12/22 02:00 KST LME** 대기. 참고: Commodity Merchant 12/20(재고 7일 +8,925 · 스프레드 218→212) · Bloodstone 12/18(개입 3회 · 연초 509,250 → 12/11 209,425 t · EU 러시아산 전환기 12/31 종료) · 태국 스크랩 50% 수출세 인정(12/15). 디자인: **Bubbly**(전구 5개 자기 커넥터·진동 스위치 · ABS 진공주조+PE 사출 · 중국 제조/홍콩 조립 · CE·UKCA 2025 · 첫 배치 100개) · **2026 L A M P**(LIMINAL 오팔 아크릴+호두+황동 15° 등) · **Junone**(3D프린팅 나일론+유리 · 한정 10).
+7. **남은 `[미확인]`:** 12/21 11:40 KST 中国 현물·加工費 · 12/22 02:00 KST LME 정산 · three r188 태그 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · MLX 0.33.0 우리 맥 실측.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-21-crawl-51.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

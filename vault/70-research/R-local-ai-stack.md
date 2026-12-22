@@ -1504,3 +1504,22 @@ created: 2026-11-21
 - **three.js**: 최신 태그 **r187**(10/30) 그대로 · r188 미태그 · 12/20 #36074 이후 main **12커밋** — **#36077 Addons: Remove `GTAOPass`, `SAOPass`, `SSAOPass`**(12:16Z) · #36082 MarchingCubes 리라이트 · #34478 GaussianBlurNode 바일리니어 결합 · #36078 CubeMapNode 캐시 · #36084 WebGPURenderer 생성기 리팩터 · #36086 배경 블러 정리 · #36087 WebGL 백엔드 프레임버퍼 해제 · #36085 fflate 0.8.4 · #36088~#36090 의존성 · `050286de` JSDoc.
 - **우리 적용 `[설계]`:** «사라지는 애드온» 칸에 **`GTAOPass`·`SAOPass`·`SSAOPass` 추가** → [[R-3d-configurator-architecture-20261123]] §4.37 · **납품본 핀 three r187 + R3F 9 유지** · 설치는 0(G1).
 - **남은 `[미확인]`:** three r188 태그 · MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · MolmoWeb2 우리 과제 성공률.
+
+
+## §59 12/21~22 — llama.cpp b13560→b13584 18빌드(Apple은 moe-cache 이중 계산 수정 #34961뿐) · Claude Code v2.1.354 «Opus 5.6·Sonnet 5.6 기본» · Codex 알파 0.180.0-alpha.19 · Ollama·ComfyUI·MLX 변동 없음 (2026-12-22 09:0x · 52회차)
+
+### 59-1. llama.cpp `[확인·1차·공식]`
+
+- **b13559 → b13584 = 18빌드**(b13560·61·62·63·65·66·68·69·71·72·74·76·78·79·80·81·83·84 — **b13564·67·70·73·75·77·82 없음** · 2026-12-21 06:18Z~21:23Z = **12/21 15:18 KST~12/22 06:23 KST**) — `gh api releases` 태그·target_commitish 확인.
+- **OpenCL(Adreno) 중심:** b13560 Q5 noshuffle GEMM 출력 offset(#35278) · b13561 MUL_MAT_ID IQ experts + int8 dot prefill GEMM iq4_xs(#34622) · b13562 decode GEMV workgroup를 resident slot에 분산(#35326).
+- **MoE·서버·모델:** b13563 **MoE Cache Warmup**(#35301) · b13565 CUDA 아주 작은 K용 mul_mat(#35314) · b13566 CUDA 구형 드라이버 내부 연산 크래시 수정(#35378) · b13568 ggml `graph_optimize` meta backend 전달(#35367) · b13569 CUDA nvcc GCC AMX 빌드 수정(#34991) · b13571 서버 router 요청 eviction 보호·자식 정리 분리(#35268) · b13572 vocab AFMOE·SUPERBPE·TINY_AYA·LAGUNA pre-tokenization(#35303) · b13574 DeepSeek LLM 숫자 개별 분할(#35304) · b13576 sparse attention 레이어 K/V를 mapped file에(`--kv-offload-dir` #34174) · b13578 중복 DFlash2 copies 제거(#35371) · b13579 Vulkan BF16 matmul CI 회귀 수정(#35244) · b13580 chat muse glimmer/spark parser token-aware(#35283) · b13581 `/v1/audio/transcriptions` 언어 설정 Qwen3-ASR(#34309) · **b13583 moe-cache Apple speculative pages 이중 계산 수정(#34961)** · b13584 분할 host weight copy 이름 지정(#34482).
+- **Apple(Metal) 커널 변화 없음** — Apple과 닿는 것은 **b13583 moe-cache 이중 계산 수정** 하나 → **우리 맥 실측 0 · «빨라졌다» 금지** `[미확인]`.
+- **마지막 빌드 뒤 main 커밋(12/21 23:45Z~23:56Z):** `8fc9d4a` WebGPU 모든 호환 어댑터를 별도 디바이스로(#34298) · `a6e8ceb` 사용자 config는 `~/.config/llama`, 자체 파일은 `~/.llama`(#35229) · `f685afc` OpenCL quick start 문서(#35445) · `12e4ac3` chat parser를 `common_chat_dialect`로 리팩터 + reasoning effort caps(#35332) · `71cc0a4` standalone chat_template.jinja(#35457) — **빌드 전**.
+
+### 59-2. Claude Code v2.1.354 · Codex · 나머지 `[확인·1차·공식]`
+
+- **Claude Code v2.1.354**(12/21 19:35Z = 12/22 04:35 KST) — ⑴ **Claude Opus 5.6(`claude-opus-5-6`)** 추가: 대부분 플랜·제공자의 **기본 Opus** · **1M 콘텍스트** · **$4/$20 per Mtok** ⑵ **Claude Sonnet 5.6(`claude-sonnet-5-6`)** 추가: 기본 Sonnet · **1M** · **$2/$10 per Mtok** ⑶ 저장된 5.5 선택은 5.6으로 이동(Enterprise는 관리자 허용 후 · 설정의 모델 ID는 유지 · 되돌리려면 `/model claude-opus-5-5`) ⑷ **effort가 5.6에서 medium부터 시작** — 5.5에서 저장한 effort·auto-compact 창은 넘어오지 않음(`/effort`·`/autocompact`로 재설정) ⑸ 기본 Opus가 데이터 보존을 요구하는 모델로 바뀜(조직이 ZDR 확인 아니면) ⑹ `sandbox.filesystem.ask`(허용 전까지 못 여는 경로) ⑺ 커넥터 파일 전송·`~/.claude/projects`의 `connector-downloads` 저장 ⑻ **auto memory `MEMORY.md`가 200줄/25KB 초과 시 경고** ⑼ 2.1.353 회귀 수정(`claude -p --json-schema`가 콘텐츠 필터에 멈춰도 성공 보고 · npm 업데이트 실패 등).
+- **Codex:** 정식 **0.179.0** 그대로 · 알파 **0.180.0-alpha.12 → alpha.19**(12/21 20:57Z) — alpha.13·14·15·16·18·19(alpha.17 없음).
+- **Ollama v0.40.25**(12/19) · **ComfyUI v0.49.0**(12/15) · **MLX v0.33.0**(12/18) — 변동 없음.
+- **우리 적용 `[설계]`:** 52회차 시점 PC 클로드의 기본 모델이 5.6으로 바뀔 수 있음 — 모델 표기·effort(medium 초기화) 확인 · `MEMORY.md` 200줄/25KB 경고는 우리 `CLAUDE.md`·메모 운영에 참고. **설치·업데이트 0(G1 — 유진 님 영역).**
+- **남은 `[미확인]`:** MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · llama.cpp b13583 Apple 실측 · MolmoWeb2 우리 과제 성공률.

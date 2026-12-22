@@ -1,0 +1,129 @@
+{
+  "run": "2026-12-22-crawl-52",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.50 + M-b2b-reels 성과 필터 40번 — Microsoft Clarity 12/17 「Now Detects Meta's Muse Agent」: 2026-11-27~12-03 · 약 109,000개 사이트 · 1,000만+ Muse 세션 · 같은 사이트 인간 세션 대비 가용성 확인 +225% · 예약 +78% · 견적 요청 +72% · 체크아웃 −29% · 구매 −85% · «muse.ai 서명 세션만 · 사람 인수 가능 · 절대값 없음 · 독립 감사 없음» · 체크아웃당 구매 ≈ 인간의 1/5 [확인·계산] · ppc.land 12/18 해부(Clarity 10월 연구와 방향 반대 · 불핵프라이데이 Muse 구매 감지 0.20%). Amazon×Instinct(ppc.land 12/21) — Alexa for Shopping 추천을 Shopping MCP로 연결(미국 · Amazon 계정 없이 추천 · 구매는 Amazon 앱·웹 · 수수료·광고 미공개). Muse «Interests» 2차(heise·PCWorld 12/21) — 새 사실 없음 · «유럽·국제 방침에 관심 프로필 미기재» · «옵트아웃해도 가격·한도·기능 같을지 보장 못 함»."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-28 — @marc_oschoi Threads 프로필 직접 열람(12/22 09:0x KST): 팔로워 6,201명(51회차 6,158 → +43) · 새 글 3건 — DhNXBsZkpHR(12/21 20:22 · 아누아·코스알엑스·메디큐브·정샘물 «2월 도쿄 큐텐 MEGA POP UP 62개 브랜드·25,000명» · 한 달 5개팀만) · DhNydX8ko4F(12/22 00:21 · «무신사 뷰티 성수 오픈 닷새 65% 외국인» · 성동구 외국인 1~10월 513만 명(+57.3%) · «성수 팝업 → 일본 큐텐») · DhNyfbakkNt(12/22 00:22 · «월 5곳 한정») · 동일 문구 2건(12/21 13:12 · DhMl3B2Eqj4·DhMl4_7kvck)은 12/19와 같은 글 — 전부 자기서술."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai-stack §59 + R-3d §4.38·§4.39 + M-agent-loop §52 — llama.cpp b13560→b13584 18빌드(b13564·67·70·73·75·77·82 없음 · 12/21 15:18 KST~12/22 06:23 KST · OpenCL Adreno·MoE Cache Warmup·CUDA·서버·vocab 중심 · Apple은 b13583 moe-cache 이중 계산 수정 #34961뿐 · Metal 커널 없음) · Claude Code v2.1.354(12/22 04:35 KST · Opus 5.6·Sonnet 5.6 기본 · 1M · $4/$20·$2/$10 · effort medium 기본 · MEMORY.md 200줄/25KB 경고) · Codex 알파 0.180.0-alpha.19 · Ollama v0.40.25·ComfyUI v0.49.0·MLX v0.33.0 변동 없음 · three r188 정식 태그(12/21 13:44 KST) + Migration 187→188(삭제 애드온·iblIrradiance 제거·멀티바운스 AO·LightProbe deprecated) · 컨피규레이터 4건(Cozey Studio·Stringer·자연어→파라메트릭·iONE360) · Harness²·auto-harness·Kelvin 1차 검증(수치는 전부 자기보고)."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §13 — MoR 빠진 4건 [미확인] 유지: Polar 크로스보더 «0~1.25% · 유로·영국 0.25%»에 한국 값 없음 · Dodo Payouts Process(12/16 갱신) «Payout routes and currencies vary by country — contact support» · Creem 환전 비율 미공개 · Gumroad «PayPal 2%»만 2차·은행 출금 미기재. 후보 순위·$12/$19·Gumroad 1순위 불변."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.66 + M-gov ㊸ — 12/21 LME 확정: 현물 2,895.00(−30.00) · 3M 2,702.00(−11.00) · 재고 218,700(+350) → 백워데이션 193.00(−19.00) · 长江 19,840(−100) · SMM A00 19,840(−100) · SMM 佛山 A00 19,500(−170) · ADC12 21,300(−100) · A356 20,350(−100) · 加工費 佛山 620(+30)·无锡 530(−20)·南昌 630(+30) = 2상승 1하락 · Mysteel «虚高报价难有转化 铝棒市场交投平平» · 12/22 09:0x 长江 공란(고시 전). 디자인: Dreamy Lớp(아크릴+inox+오팔 유리) · String Museum Pedestal(알루미늄 15×15×30 cm) · Molo Urchin Softlight · GOURDO(균사체+수세미) · Re-flat pack sofa(니티놀)."
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 52회차 절 + 수집함 기준일(52회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §47 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·52회차·부록 C)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-22-crawl-52.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "c4db12940591b4996007e2aae131d935cb082cc9fd7f0b8275b1def7ffbc6b1c"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "ad963a5bc2446381ad0480be9fb1aea33cf96f99d5c504121272959828862a9f"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "d9c08c1469668f6fa4d0aab4fe57100d0b8e4911d8c4b9876b16b2781425dc18"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "6c9a6153d87758eb5ca05f7579339b66970456ed5c4d565709722952c7ad05fe"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "8a17e054fc369b8c38ccd5c3c563fd5b5e74c47fdd8b6819070feab38526056b"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "7e864cf0ecc62a56f0984e99829fa6640e2e966c2e47e826c0cef9e5c089cfef"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "47070680d825fdb9dbcb2d920fe9a040c1624f42634202ea8fde4d7f99b2fa1d"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "3d6c7ad48fdb1a9f2d74a6ec557d135d8850cfa7b0450361f113dad240dcbe32"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "92f9f900667ecb40b1707ba94e7642e82c29d521e28a5a8dee5c92006754aa5e"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "96fa10e33b3f030b4291ce4042707749d775145489726b10e901a4afc9a36fb3"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "d5d6946f66c4bc23d393311df1f5366697bcf9e3cf22eb613c90fdf1ab493750"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "d5eb269d650f7acc017d692c2ee35d80458c4abfae9753eedce181c5da1edfee"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "a421bd3c1241e84ad80f9512c23019ab1951410c15f96083e1c7c4bb9cd3f439"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "3c44dca16f019d9d490153a64c3d88dd102fd4496d167b8e85ce46e0261a2bf9"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "51453230b477ffdb917e2cf997f53fb9ed81d02c318471b8c409b86a052420ab"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "52회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — git diff 추가 줄의 수치 줄은 리서치·모듈·태스크에 새로 쓴 불렛에 [확인·1차/2차/자기보고/미확인/열람/자기서술/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 44 · held 2»)은 49~51회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~51회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/21 LME 정산과 12/21 중국 현물·加工費는 공식 표에서 확인했고, 12/22 09:0x KST 长江는 고시 전 공란(추정 없음)이다. three r188은 태그 확인(납품본 핀 r187 유지). MoR 빠진 4건은 [미확인] 유지.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

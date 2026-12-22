@@ -947,3 +947,29 @@ created: 2026-11-23
 - **12/20 #36074 이후 main 12커밋 `[확인·1차·저장소]`:** **#36077 Addons: Remove `GTAOPass`, `SAOPass`, `SSAOPass`**(12:16Z) · #36082 MarchingCubes 리라이트 · #34478 GaussianBlurNode 바이리니어 결합 · #36078 CubeMapNode 캐시 · #36084 WebGPURenderer 생성기 리팩터 · #36086 배경 블러 정리 · #36087 WebGL 백엔드 프레임버퍼 해제 · #36085 fflate 0.8.4 · #36088~#36090 의존성 · `050286de` JSDoc.
 - **우리 적용 `[설계]`:** 47·48회차 «사라지는 애드온» 칸에 **`GTAOPass`·`SAOPass`·`SSAOPass`** 추가(기존 `Refractor`·`Water2`·`TAARenderPass`·`ProgressiveLightMap`·`TriangleBlurShader`·`SSRPass`·`SubsurfaceScatteringShader`) — r188 승격 grep 목록에 합침 · 우리 뷰어가 쓰지 않는 것인지 grep 1회로 확인(후보 기록만).
 - **가져오지 않을 것:** «제거됐으니 가볍다» · r188 지금 승격.
+
+
+## §4.38 12/21 — three.js r188 정식 태그(12/21 13:44 KST) · Migration Guide 187→188 확정 · r188 뒤 main 7커밋 (2026-12-22 09:0x · 52회차)
+
+- **태그 `[확인·1차·저장소]`:** **r188이 2026-12-21 04:44:54Z(= 13:44 KST)에 정식 릴리스** — r187(10/30) 이후 약 7주 만 · r188 미태그 이력은 51회차까지 · r188 이후 main 7커밋: #36103 TAA `useMotionDepthTest` · #36105 rollup 업데이트 · #36104 FX 정리 · #36099 `webgpu_demo_hall` 태양 변화 속도 · #36101 MaterialNode 노드 타입 수정 · #36075 WebGPURenderer compile `options` · #36102 Bindings storage buffer.
+- **Migration Guide 187→188 — 우리 뷰어에 닿는 것** `[확인·1차·저장소]`:
+  1. `Float16BufferAttribute`가 **`Float16Array` 의존**(#35507).
+  2. **`iblIrradiance` 제거**(#35570) — 환경 irradiance가 `irradiance`에 합쳐짐 · `RE_IndirectSpecular()`의 `irradiance` 인자 없음 → **거친 재질의 환경맵 반사가 약간 달라질 수 있다**.
+  3. **`AmbientLight`·`HemisphereLight`가 `MeshStandardMaterial`·`MeshPhysicalMaterial`에 specular 반사도 더한다**(#35580) — 환경맵 없이 금속이 검게 안 보임 · 환경맵+필 라이트면 필의 반사까지 더해져 `intensity`를 낮춰야 할 수 있음.
+  4. **멀티바운스 AO**(#35586) — 밝은·금속 표면의 AO가 눈에 띄게 약해짐 → `GTAONode` `scale`·`SSAONode` `intensity`를 올리거나 `aoMap` 재베이킹 · **`aoMapIntensity`를 1 위로 올리지 말 것**.
+  5. **`LightProbe` deprecated — 조명에 기여 안 함**(#35615) · `LightProbeGenerator`(빈 LightProbe)·`LightProbeHelper`(아무것도 안 그림)도 → `Scene.environment` 또는 `LightProbeGrid`(WebGL은 `LightProbeGridWebGL` · `1x1x1`이 옛 LightProbe와 같지만 경계 안만 비춤).
+  6. `builtinGIContext()` 제거 → `builtinIndirectDiffuseContext()`(#35768) · `SSRNode`는 `builtinIndirectSpecularContext()`로 다른 통합(#35767).
+  7. **삭제 애드온(가이드 확정):** `SSRPass`·`SSRShader`·`ReflectorForSSRPass`(#36044) · `SubsurfaceScatteringShader`(#36046) · `Refractor`·`WaterRefractionShader`·`Water2`(#36047) · `ACESFilmicToneMappingShader`·`BasicShader`·`BlendShader`·`DOFMipMapShader`·`ExposureShader`·`FreiChenShader`·`NormalMapShader`·`UnpackDepthRGBAShader`·`SavePass`(#36048) · `TAARenderPass`→`SSAARenderPass`(#36049) · **`GammaCorrectionShader`→`OutputPass`·`renderer.setEffects()`(#36055)** · `ProgressiveLightMap`→`ProgressiveLightMapGPU`(#36061) · **`GTAOPass`·`SAOPass`·`SSAOPass`·`GTAOShader`·`SAOShader`·`SSAOShader`·`DepthLimitedBlurShader`·`PoissonDenoiseShader`→`GTAONode`·`SSAONode`(#36077)**.
+  8. `GaussianSplat` `antialiased`·`filterSize` 옵션(학습 설정과 맞춰야) · `Object3D.DEFAULT_MATRIX_*` deprecated → `matrixAutoUpdate`·`matrixWorldAutoUpdate`(#35938) · `USDLoader` OpenUSD roughness 기본값(#35739).
+- **188→189 절도 등록:** WebGPURenderer 사전 컴파일 메서드의 `onProgress`가 `options`로 이동.
+- **우리 적용 `[설계]`:** 51회차 «사라지는 애드온» 칸이 가이드에서 **확정**(#36055 `GammaCorrectionShader` 추가) · **납품본 핀 three r187 + R3F 9 유지**(r188은 라이팅·AO·삭제가 한꺼번에 — 기존 룩 검증 없이 올리지 않는다) · r188 승격 시 ⑴ `iblIrradiance`·`LightProbe`·삭제 애드온 grep ⑵ AO·금속 룩 재검 ⑶ R3F 호환 확인 순.
+- **가져오지 않을 것** `[설계]`: «r188 나왔으니 지금 올린다» · AO 보정치를 우리 뷰어 값으로 · 환경맵 룩 변화를 «버그»로.
+
+## §4.39 12/15~21 — 3D 컨피규레이터 레퍼런스 4건: Cozey Studio · Stringer(절차적 Three r187 · GLB 0 KB) · 자연어→파라메트릭 옷장 · iONE360 (2026-12-22 09:0x · 52회차)
+
+- **Cozey Studio `[확인·1차·공식]`**(Cozey · 12/15): 모듈 소파 D2C 브랜드의 자체 3D 컨피규레이터 — «Add first module» → `+` 버튼으로 한 좌석씩 추가 · **지금 위치에 추가 가능한 모듈만 동적으로 보여줌**(불가능한 배치 차단) · 전체 옵션(seat type·sizing·fabric)과 특정 좌석 옵션(headrest·cushion) 분리 · **치수 토글(in/cm)** · **공유 링크에 편집/보기 권한 구분** · 장바구니 추가. 보관함(Themis) 파일럿 → 좌석 전체로 확장.
+- **Stringer `[확인·1차·템플릿]`**(vstd.si · 12/19 · **가상 데모 데이터**): **프레임워크 없는 절차적 Three.js r187 선반 컨피규레이터 · 외부 GLB 0 KB · InstancedMesh 배칭** — W 120~300 cm · H 75~225 cm · Bay Rhythm(Symmetric·Asymmetric·Acoustic Open) · PBR 마감 4종(Smoked European Ash · **Brushed Anodized Aluminum** · Honed Mineral Stone · Kiln Sienna Lacquer) · 24 mm 수직재·20 mm 선반·알루미늄 후면 X-brace · **mm bay span · 평면 포장 parcel 무게 · 동적 SKU 코드 · 실시간 EUR 가격** · WCAG 2.5.7 «Spec Table» · 카메라 프리셋 3 · 390 px «Launch 3D» 버튼. **회사·주소·사진·가격 전부 가상 → 가격·실적 근거 아님.**
+- **자연어 → 파라메트릭 3D `[확인·1차·커뮤니티]`**(three.js forum · 12/17 · Madz_R): **로컬 Qwen LLM**이 파라메트릭 모델링 엔진을 조작해 옷장·캐비닛 생성 · 규칙(너무 넓은 서랍 등)은 앱이 차단 · 형상·마감은 실시간 편집 · 저자의 이전 BOM+절단 목록 내보내기와 결합 가능 · **느림·미최적화 자인 · 3D 내보내기 미시연**.
+- **iONE360 `[확인·2차·보도자료]`**(designtijdschrift 12/21 · DesignPRWire): 가구 산업용 비주얼 제품 컨피규레이터 — 복잡한 사업 규칙·가격 → 수백만 변형 · 2D·3D 시각화 → 단계별 판매 · **JavaScript 패키지로 브라우저 실행** · 최신 스마트폰에서 앱 없는 VR·AR. **업체 보도자료 — 도입 사례·성능 미검증.**
+- **우리 적용 `[설계]`:** ⑴ Cozey의 **«다음에 놓을 수 있는 것만 보여주기»** → 우리 «단계형 선택»(F10~F13 불변)의 UI 사례 ⑵ Stringer의 **«GLB 0 KB 절차적 + InstancedMesh + 실시간 SKU·무게·가격»** → 1200 모듈 데스크 라인을 1호 SKU로 납품할 때 «모델 0개로 시작» 선택지의 근거(가상 템플릿) ⑶ 공유 링크 권한 구분·치수 토글·Spec Table(접근성) → 뷰어 v1.1 체크 후보 ⑷ 자연어→파라메트릭은 **후보 기록만(설치 0)**.
+- **가져오지 않을 것** `[설계]`: Stringer 가격·SKU를 시장값으로 · iONE360 보도자료 성능을 사실로 · 자연어 옷장을 «완성»으로 · Cozey 치수를 우리 SKU 치수로.

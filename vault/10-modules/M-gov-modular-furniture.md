@@ -1270,3 +1270,12 @@ ReVault **1.2가 '인쇄판 뷰'와 '전면 새 모바일 버전'을 같이 낸 
 - **Junone — Alan Aronica**(designtijdschrift 12/20) `[확인·2차·매체]`: **3D프린팅 나일론+유리 · 3D프린팅 스틸+브론즈** · 속 빈 껍데기로 재료 절감 · 교체·디밍 5W LED · **한정 10개**.
 - **우리에게 `[설계]`:** ⑴ **«부품 하나가 따로 떨어져 나와 다른 표면에 붙는다»(Bubbly)** — 모듈 조명의 새 문법(자기 커넥터+전구별 진동 스위치) · «부품 수 적은 접합» 축의 4번째 예 ⑵ **«오팔 아크릴 디퓨저 + 호두 + 황동»(LIMINAL)** — 색·재질 조합 후보로만(유리·아크릴 미채택 라인 유지) ⑶ **중국 제조·홍콩 조립·첫 배치 100개·CE/UKCA(2025)** — «1차 배치 규모»의 실제 사례 ⑷ 3D프린팅 나일론+유리·스틸+브론즈는 소량 한정 10개의 값 — 가격 결정 아님.
 - **가져오지 않을 것:** 이 3건을 **우리 SKU·가격 결정**으로 · 수상작을 **양산 가능성**으로 · Bubbly 6년 개발을 **우리 일정**으로.
+
+
+## ㊸ 12/19~21 디자인 레퍼런스 — Dreamy Lớp(아크릴+inox+오팔 유리) · String Museum Pedestal(알루미늄 15 cm 받침대) · Molo Urchin Softlight · GOURDO(균사체+수세미) · Re-flat pack sofa(니티놀) + 12/21 원자재 확정 (2026-12-22 09:0x · 52회차)
+
+- **designboom readers mark 2026 수상(12/21)** `[확인·2차·매체]`: 12/1~14 투표 · 9개 후보 중 3명 — ⑴ **Dreamy Lớp**(Thomas Bình-Minh Vincent · 베트남 브랜드 BằNG): **겹겹의 아크릴·inox·오팔 유리** 안에 떠 있는 듯한 구체 · 빛에 따라 옮겨 가는 무지갯빛·그림자 ⑵ **GOURDO**(Justin A. Wan): **균사체(mycelium)+수세미(luffa)** 복합 바이오 소재 조명 — 수세미 외피는 빛 확산·안쪽은 구조 ⑶ **Re-flat pack sofa**(Jisu Yoon · 서울): 폼 대신 **니티놀(형상 기억 합금)** 손직조 자리가 프레임+쿠션 겸용 · 평평하게 접혔다가 한 동작으로 펴짐.
+- **Elle Korea 12/19 리빙 신제품** `[확인·2차·매체]`: **String Furniture `Museum Pedestal`**(TAF Studio) — **알루미늄 바디 15×15×30 cm** · 얇은 상판·바닥판을 수직 판 하나로 잇고 만나는 부분 곡선 처리 · 미세 질감 코팅 · 오렌지 컬러. **Fritz Hansen × Technics** 한정 세트 — 턴테이블 SL-40CBTFH + Christian Dell `Kaiser Idell 6631-T`(1936) 짙은 버건디 무광 통일. **Minotti `Orion`**(Giampiero Tagliaferri · 직사각·정사각·사다리꼴 모듈 소파) · **Poliform `Attimo`**(Jean-Marie Massaud · 검게 마감한 느릅나무 프레임).
+- **Dezeen Showroom 12/21** `[확인·2차·매체]`: **Molo `Urchin Softlight`**(성형 가능한 반투명 갓 · 바닥 직립 · 방오 정전기 표면) · `Sloped Softwall`·`Softwall`·`Softblock`(종이·섬유 아코디언 파티션 · 자석 단면 결합 · Pantone 지정) · `Naga bench`(Atelier Oï for Paola Lenti — 물푸레나무 프레임에 천 감기) · Framery Six · Botany(Gensler for Narbutas).
+- **우리에게 `[설계]`:** ⑴ «아크릴+inox+오팔 유리»(Dreamy Lớp) — 유리·아크릴 미채택 라인 유지, 색·재질 조합 후보로만 ⑵ **«알루미늄 15 cm 받침대»(String Museum Pedestal)** — 판이 만나는 곳을 곡선으로 처리한 «한 판» 접합 — 소품·진열대 SKU 후보로 기록만 ⑶ «폼 0·다리 0»(Re-flat pack) — «부품 수 적은 접합» 축의 다섯 번째 예 ⑷ Molo 파티션·Urchin은 종이·섬유라 우리 라인 밖(참고) ⑸ **12/21 원자재 확정** — LME 현물 2,895.00(−30.00) · 3M 2,702.00(−11.00) · 재고 218,700(+350) · 长江/SMM 19,840(−100) · 佛山 A00 19,500(−170) · 佛山 Φ120 加工費 620(+30) → [[R-aluminum-acrylic-actual-20261123]] §4.66.
+- **가져오지 않을 것 `[설계]`:** 수상작을 우리 SKU·가격으로 · «균사체»·«니티놀»을 양산 대안으로 · 15 cm 받침대를 견적 항목으로 · 加工費 +30을 «수요 회복»으로.

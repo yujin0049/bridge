@@ -1903,3 +1903,30 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 7. **남은 `[미확인]`:** 12/21 11:40 KST 中国 현물·加工費 · 12/22 02:00 KST LME 정산 · three r188 태그 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · MLX 0.33.0 우리 맥 실측.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-21-crawl-51.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2026-12-22 09:4x KST — Pickle (피클) — 52회차 크롤링 — Clarity «Muse 세션 구매 −85% · 가용성 확인 +225%» → 필터 40번 · three r188 정식 태그 · LME·중국 12/21 확정 · Claude Code 2.1.354(Opus 5.6) · Harness²·Kelvin 1차 검증
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-22 09:00 KST 정기 실행(52회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.50** + [[M-b2b-reels]] **성과 필터 40번** (Microsoft Clarity 12/17 — 11/27~12/3 · 약 109,000 사이트 · 1,000만+ Muse 세션 · 가용성 확인 +225% · 예약 +78% · 견적 요청 +72% · 체크아웃 −29% · 구매 −85% · «muse.ai 서명 세션만 · 사람 인수 가능 · 절대값 없음» · ppc.land 12/18 해부 · Amazon×Instinct Shopping MCP 12/21 · Muse Interests 2차 heise·PCWorld 12/21)
+- [[R-threads-branding-benchmark-20261121]] **§4-28** (`@marc_oschoi` 12/22 09:0x — 팔로워 6,201(+43) · 새 글 3건 — «2월 도쿄 큐텐 MEGA POP UP 62개 브랜드·25,000명» · «무신사 뷰티 성수 오픈 닷새 65% 외국인» · «성수 팝업 → 일본 큐텐» · «월 5곳 한정» · 12/21 13:12 동일 문구 2건은 12/19와 같은 글)
+- [[R-local-ai-stack]] **§59** · [[R-3d-configurator-architecture-20261123]] **§4.38·§4.39** · [[M-agent-loop-graph]] **§52** (llama.cpp b13560→b13584 18빌드 · Apple은 b13583 moe-cache 이중 계산 수정 #34961뿐 · Claude Code v2.1.354 Opus 5.6·Sonnet 5.6 기본 · Codex 알파 0.180.0-alpha.19 · Ollama·ComfyUI·MLX 변동 없음 · three **r188 정식(12/21 13:44 KST)** + Migration 187→188 · 컨피규레이터 4건 Cozey Studio·Stringer·자연어→파라메트릭·iONE360 · Harness²·auto-harness·Kelvin 1차 검증)
+- [[R-global-pivot-en-channels-20261218]] **§13** (MoR 빠진 4건 `[미확인]` 유지 — Polar 한국 크로스보더 값 없음 · Dodo «contact support»(12/16 갱신) · Creem 환전 비율 미공개 · Gumroad PayPal 2%만 2차·은행 미기재)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.66** (**12/21 LME 확정** — 현물 2,895.00(−30.00) · 3M 2,702.00(−11.00) · 재고 218,700(+350) → 백워데이션 193.00(−19.00) · 长江 19,840(−100) · SMM A00 19,840(−100) · 佛山 A00 19,500(−170) · ADC12 21,300(−100) · A356 20,350(−100) · 加工費 佛山 620(+30)·无锡 530(−20)·南昌 630(+30) = 2상승 1하락 · Mysteel «虚高报价难有转化» · 12/22 09:0x 长江 공란)
+- [[M-gov-modular-furniture]] **㊸** (Dreamy Lớp 아크릴+inox+오팔 유리 · String Museum Pedestal 알루미늄 15×15×30 cm · Molo Urchin Softlight · GOURDO 균사체+수세미 · Re-flat pack sofa 니티놀)
+- `vault/00-index.md` 52회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§47** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-22-crawl-52.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **Clarity «Muse 세션» `[확인·1차·공식]`:** 2026-11-27~12-03 · 약 109,000 사이트 · 1,000만+ Muse 세션 · 인간 대비 세션당 **가용성 확인 +225% · 예약 +78% · 견적 요청 +72% · 체크아웃 −29% · 구매 −85%** · «muse.ai 서명 세션만 · 사람 인수 가능 · 절대값 없음 · 독립 감사 없음» · 체크아웃당 구매 ≈ 인간의 1/5 → **성과 필터 40번** · ppc.land 12/18(Clarity 10월 연구와 방향 반대 · 불핵프라이데이 Muse 구매 감지 0.20%) · **Amazon×Instinct**(12/21 · Shopping MCP · 미국 · Amazon 계정 없이 추천) · Muse Interests 2차(heise·PCWorld 12/21).
+2. **`@marc_oschoi` §4-28 `[확인·열람·자기서술]`:** 12/22 09:0x — 팔로워 **6,201명**(+43) · 새 글 3건 — `DhNXBsZkpHR`(12/21 20:22) · `DhNydX8ko4F`(12/22 00:21) · `DhNyfbakkNt`(12/22 00:22) — «성수 팝업 → 일본 큐텐» · «무신사 뷰티 성수 오픈 닷새 65% 외국인» · «월 5곳 한정» · 12/21 13:12 동일 문구 2건은 12/19와 같은 글.
+3. **스택·3D `[확인·1차·공식]`:** llama.cpp **b13560→b13584 18빌드**(Apple은 b13583 moe-cache 이중 계산 수정 #34961뿐 · Metal 커널 없음) · **Claude Code v2.1.354 — Opus 5.6·Sonnet 5.6 기본(1M · $4/$20 · $2/$10 · effort medium 기본)** · Codex 알파 **0.180.0-alpha.19** · Ollama·ComfyUI·MLX 변동 없음 · **three r188 정식(12/21 13:44 KST)** + Migration 187→188(삭제 애드온 · `iblIrradiance` 제거 · 멀티바운스 AO · LightProbe deprecated) → **납품본 핀 r187 + R3F 9 유지** · 컨피규레이터 4건(Cozey Studio · Stringer · 자연어→파라메트릭 · iONE360).
+4. **원자재 `[확인·1차·시세]`/`[확인·2차·SMM]`:** **12/21 LME 확정** — 현물 2,895.00(−30.00) · 3M 2,702.00(−11.00) · 재고 218,700(+350) → 백워데이션 193.00(−19.00) · 长江 19,840(−100) · SMM A00 19,840(−100) · **SMM 佛山 A00 19,500(−170)** · ADC12 21,300(−100) · A356 20,350(−100) · **加工費 佛山 620(+30)·无锡 530(−20)·南昌 630(+30)** · Mysteel «虚高报价难有转化 铝棒市场交投平平» · 12/22 09:0x 长江 공란 → **견적서 기준일 12/21 확정**.
+5. **MoR `[확인·1차·공식]`:** 빠진 4건 `[미확인]` 유지 — Polar 한국 크로스보더 값 없음 · Dodo «contact support» · Creem 환전 비율 미공개 · Gumroad «PayPal 2%»만 2차·은행 출금 미기재 · 후보 순위·`$12/$19`·Gumroad 1순위 불변.
+6. **에이전트 도구 `[확인·1차·저장소]`:** Harness²(Apache-2.0 · ★31,760 · 8 컴포넌트 · OpenCode/Codex · network unrestricted · Codex sandbox off) · auto-harness(MIT · ★574) · Kelvin(GPL-3.0 · ★784 · MCP · 686 도구) — 수치는 전부 자기보고 · **설치 0**.
+7. **남은 `[미확인]`:** 12/22 11:40 KST 中国 현물·加工費 · 12/22 LME(12/23 02:00 KST) · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-22-crawl-52.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

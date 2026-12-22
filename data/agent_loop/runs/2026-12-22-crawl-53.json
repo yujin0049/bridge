@@ -1,0 +1,129 @@
+{
+  "run": "2026-12-22-crawl-53",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.51 + M-b2b-reels 성과 필터 41번 — PYMNTS 12/22(«AI는 어디서 사나 48% vs 무엇을 40%» · AI 보조 구매 10건 중 6건 Amazon · 블랙프라이데이 에이전트 결제 완료 허용 13% · 95%가 최소 1개 우려 · 후불결제 44% vs 8%) · thepaypers 12/22(Muse 영국 11/24 → EU 2주 뒤 · 딜로이트 «정보 찾기 5.3/7 vs 구매 맡길 의향 2.3/7 · 결제 맡김 8% · 가격 비교 48%» · 가트너 2026 «AI checkout vs agentic buying <1% · 5~10년») · YouTube 광고 안 UCP 체크아웃(Google 12/10 · Google Pay · Demand Gen·Performance Max · Shopify 기본 켜짐 · GA4·커스텀 픽셀 미발화·S2S만) · Muse Video 2/Image 2 → Advantage+ creative·Ads Creative Studio(12/16 · 날짜 없음 · $0.08/초·$0.01/장) · Convertibles 12/16 웰니스 5테스트(드로어 +3.5% RPV · 구매 박스 4개 −1.0~−1.8% · 기본 꺼진 유료 토글 +23.7% CR)."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-29 — @marc_oschoi Threads 프로필 직접 열람(12/22 21:0x KST): 팔로워 6,205명(52회차 6,201 → +4) · 새 글 6건 — DhPb8QzEp6Q(~16:05 · 연말 기획안 반값 50% · 12/31 · 월 5곳) · DhPmQZWkmtW(~18:05 · 1월 5팀 · 상세페이지는 물건이 아니다) · DhPzY2wEifu(~20:05 · 1달 5개팀 · 2일 전 DhIVFpxkkUP 인용) · DhPzBJnkqGI(~20:05 · 도쿄/서울 백화점 입점 · 체험단 1,200명) · DhP9DlEkrWu(~20:35 · 구매전환 그딴거 · 기획→촬영/AI비주얼→디자인) · DhP8hmxkokH(~20:30 · 멍 개선 화장품 20억/18억 · 월 20~30건 문의 80~90%) — 전부 자기서술."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai-stack §60 + R-3d §4.40 + M-agent-loop §53 — llama.cpp b13584→b13604 14빌드(b13585·87·92·96·13600·13601 없음 · 12/22 09:05~20:45 KST · OpenCL Adreno·CUDA·Vulkan · Apple은 b13598 MetalKit 프레임워크 제거 #34287뿐 · Metal 커널 없음) · Claude Code v2.1.355(12/22 14:44 KST · «Bug fixes and reliability improvements» 한 줄) · Codex 알파 0.180.0-alpha.19→alpha.25 · Ollama v0.40.25·ComfyUI v0.49.0·MLX v0.33.0 변동 없음 · three r188 + #35716 · 컨피규레이터 5건(FORMA · ÅPEN · Modular Shelf · Joint Sketch · INTR) + Simplio3D STEP."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §14 — 공식 문서 변동 없음 → 빠진 4건 [미확인] 유지: Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 한국 은행 환전 요율 · Gumroad 은행 출금 수수료. 2차 Hokai 12/22 «100건 혼합 판매 → USD 계좌 실수령 Creem $1,855 > Paddle $1,840 > Dodo $1,833 > Polar Pro $1,832 > Polar Starter $1,815» · Gumroad 한국 «$100 vs KRW 40,000 중 큰 쪽 · 수요일» 재확인. 후보 순위·$12/$19·Gumroad 1순위 불변."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.67 + M-gov ㊹ — 12/22 확정: 长江 19,740(−100) · SMM A00 19,730(−110) · SMM 佛山 A00 19,480(−20) · ADC12 21,200(−100) · A356 20,250(−100) · 南海有色 19,810(−10) · 加工費 Φ120 佛山 630(+10)·无锡 500(−30)·南昌 600(−30) = 1상승 2하락 · 기준 정합 0元 · LME 12/22 미게시(12/23 02:00 KST). 디자인: AAU Anastas Walking Light(알루미늄 판·봉 포터블) · ANOUR PARS Portable(브러시드 알루미늄+오닉스) · Wallpaper* Muuto×Spacon(압출 알루미늄)."
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 53회차 절 + 수집함 기준일(53회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §48 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·53회차·부록 C)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-22-crawl-53.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "9993d1ace0cac53c1b903504edf86c0f824c0ace6582bbf8d7a11c61499dab51"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "3920e441c55322b38e514fed3c14989743438dadbd3e5124d182d90a626584f7"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "d292b3694916a0ab00aeaf6e51eaf9e19b595eb8dba3efc9fb3e6fc0a290fedd"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "a1754096abde59e6798e48afde53278b9741d2fb2b2c5d2d959f341ca228069d"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "e8d60262a19d09eb77f05876744bd4b5c20aaf260908d1ad54e638a53065cdd5"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "f5d6a54b211d73cc9dcbc86afc0e47a263ec10c1416c45396dcbf5d879c1acc5"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "d4440f1e747ec5ee6416a738532175b98f8f968031bd752107ac3ed29b51238a"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "b26f0a596ce7e6a87117a7477ed623b8b6278f12ccefe915dd23b68fe1c47147"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "9b76f14091362585a09198f16716d8302c4b80fcd512ca8f9427759f64ec7ecd"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "8e771cad95143db141edfea22ad376f2e9211a290e276204ea805f8422d29e1e"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "f6a13efa39b09d9505850eb9afcb3194f8be198219f898de0f050e7c0631a497"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "5dc52ed74a48d56729a0340d4c6e6480474a8908ac09fc8bb98bfe356b9a03be"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "9b22d2c58325ac02ec4843f24522008b59615f52b6ce6ee685cf2b3fdb8ed65e"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "6a1ec52dfe1378eb2f528729243b2bd083496d8fe5939b4ac1ba02ac12fef76c"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "99fab55c6468fcb055579edab95cf273e13ee7a4ff3d9d5ed6b2a82464173e47"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "53회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — git diff 추가 줄의 수치 줄은 리서치·모듈·태스크에 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 44 · held 2»)은 49~52회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~52회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/22 중국 현물·加工費는 11:40 KST 고시 후 공식 표에서 확인했고, 12/22 LME 정산·재고는 12/23 02:00 KST 이후로 미게시(추정 없음). MoR 빠진 4건은 [미확인] 유지.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

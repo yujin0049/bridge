@@ -806,3 +806,13 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Kelvin (`hridaya423/kelvin`) `[확인·1차·저장소]`:** GPL-3.0-or-later · ★784 · 생성 2026-12-03 · KiCad 10.0.8을 Rust로 파일별 포팅(약 938,000줄) · wgpu 캔버스 · 0.2.1 beta · **MCP 2025-06-18 over stdio** · 기본 도구 `open`·`search`·`do`·`render`(`--full-tools` 686개) · `kelvin mcp --attach`로 열린 보드 제어 · macOS Apple silicon·Windows x64·Linux x86_64 · Claude Code 설정 `/Applications/Kelvin.app/Contents/MacOS/kelvin ax setup --install claude-code`. **저자 자기보고 벤치:** Jetson AGX Thor baseboard DRC 1.39 s vs KiCad 10.0.8 29.00 s · 106개 CLI job 중간값 KiCad 시간의 10.7%·피크 메모리 19% · Claude Sonnet 5.5 8개 과제 토큰 56.3% 절감 · Gerber 0.91 s vs 11.6 s(i9-13900K Windows · 12/17 · KiCad 먼저 실행으로 캐시 영향 가능) · **경고: β버전 «복사본으로 열라» · 관리자 1명 · KiCad 프로젝트 비제휴**.
 - **우리 적용 `[설계]`:** ⑴ Harness² «8 editable components»는 우리 에이전트 루프 구성요소 표(프롬프트·가드레일·기억·도구·서브에이전트·스킬·스크립트·플러그인)와 대조할 참조표 — **설치 0(G1)** ⑵ Harness²의 «네트워크 제한 없음·Codex sandbox 끔»은 우리 H1·게이트와 정반대 → 그대로 쓰지 않는다 ⑶ Kelvin의 «MCP·도구 승인·리뷰 모드·변경 리뷰»는 우리 게이트 문법 참고(설치 0) ⑷ 모든 벤치 수치는 저자 자기보고 → 우리 성능 문구에 쓰지 않는다.
 - **남은 `[미확인]`:** Harness²·auto-harness·Kelvin 우리 맥 실행 0 · Kelvin 벤치 독립 재현 0 · Harness² «공식성»(비공식).
+
+
+
+## §53 «버그 수정만 남은 2.1.355» — Claude Code v2.1.355 · Codex 알파 0.180.0-alpha.25 · llama.cpp b13584→b13604 14빌드 (2026-12-22 21:0x · 53회차)
+
+- **Claude Code v2.1.355**(12/22 05:44Z = 14:44 KST) — 체인지로그 한 줄 **«Bug fixes and reliability improvements»** · 새 기능 없음 · 2.1.354의 Opus 5.6·Sonnet 5.6 기본·effort medium·`MEMORY.md` 200줄/25KB 경고 그대로 · npm `latest` 2.1.355 / `stable` 2.1.352.
+- **Codex** — 정식 **0.179.0** 그대로 · 알파 **0.180.0-alpha.19 → alpha.25**(12/22 01:27Z~10:32Z · 알파 6개 · 릴리스 노트 없음).
+- **llama.cpp b13584 → b13604 = 14빌드**(12/22 09:05~20:45 KST · b13585·87·92·96·13600·13601 없음): 앞 3빌드는 52회차에 기록한 main 커밋의 빌드화(`common_chat_dialect` #35332 · `~/.config/llama` #35229 · WebGPU 어댑터 분리 #34298) · 나머지는 OpenCL Adreno(FA 캐시·MoE dp4a·`view_src`·dequant-to-f16) · CUDA ssm_conv_state · Vulkan Xe FA·multi_add · models minimax-01 나눗셈 방지 · **Apple(Metal)은 b13598 «MetalKit 프레임워크 제거»(#34287)뿐 — 커널 변화 없음** · 빌드 뒤 main 8커밋(12/22 09:26Z~11:00Z, `--moe-cache-fit` DFlash draft 계측 #35189 포함).
+- **변동 없음** — Ollama v0.40.25 · ComfyUI v0.49.0 · MLX v0.33.0 · three.js 최신 태그 r188(+ #35716) · Harness²·auto-harness·Kelvin 새 릴리스 없음.
+- **우리 적용 `[설계]`:** 이번 회차엔 에이전트 하네스·런타임에 **우리 설정을 바꿀 새 기능 없음** — 2.1.355는 버그 수정만, Apple 쪽은 프레임워크 정리 1건 → **설치·업데이트 0(G1)** · **남은 `[미확인]`:** 우리 맥 실측 0 · MolmoWeb2 성공률.

@@ -1523,3 +1523,25 @@ created: 2026-11-21
 - **Ollama v0.40.25**(12/19) · **ComfyUI v0.49.0**(12/15) · **MLX v0.33.0**(12/18) — 변동 없음.
 - **우리 적용 `[설계]`:** 52회차 시점 PC 클로드의 기본 모델이 5.6으로 바뀔 수 있음 — 모델 표기·effort(medium 초기화) 확인 · `MEMORY.md` 200줄/25KB 경고는 우리 `CLAUDE.md`·메모 운영에 참고. **설치·업데이트 0(G1 — 유진 님 영역).**
 - **남은 `[미확인]`:** MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · llama.cpp b13583 Apple 실측 · MolmoWeb2 우리 과제 성공률.
+
+
+
+## §60 12/22 저녁 — llama.cpp b13584→b13604 14빌드(OpenCL Adreno·MetalKit 제거) · Claude Code v2.1.355 «버그 수정만» · Codex 알파 0.180.0-alpha.25 · Ollama·ComfyUI·MLX 변동 없음 · three r188 뒤 #35716 (2026-12-22 21:0x · 53회차)
+
+### 60-1. llama.cpp `[확인·1차·공식]`
+
+- **b13584 → b13604 = 14빌드**(b13586·88·89·90·91·93·94·95·97·98·99·13602·13603·13604 — **b13585·87·92·96·13600·13601 없음** · 2026-12-22 00:05Z~11:45Z = **12/22 09:05~20:45 KST**) — GitHub releases 태그·target_commitish 확인.
+- **앞선 3빌드는 52회차 «빌드 뒤 main»이 빌드로 나온 것:** b13586 chat parser를 `common_chat_dialect`로 리팩터+reasoning effort caps(#35332) · b13588 user config `~/.config/llama`, 자체 파일 `~/.llama`(#35229) · b13589 WebGPU 모든 호환 어댑터를 별도 디바이스로(#34298).
+- **OpenCL(Adreno) 중심:** b13590 contiguous f32 leaky relu(#34465) · b13591 FA 프로그램 디스크 캐시 + work-group 거부 기록(#31484) · b13593 MoE q4_1/q5_0/q5_1/q5_k dp4a 호스트측(#33640) · b13594 Q4_0·Q8_0 `view_src` 따라가기(#35439) · b13595 Q4_0·Q8_0 view를 MUL_MAT에서 dequant-to-f16(#35441).
+- **CUDA·Vulkan·모델:** b13597 CUDA ssm_conv_state 토큰 타일링(#34386) · b13599 Vulkan Xe(Alchemist) flash attention prefill(#34423) · b13602 CPU 레이어의 fused op probe에서 ACCEL 디바이스 수용(#35519) · b13603 minimax-01 `full_attention_interval=0` 거부(#35489) · b13604 Vulkan multi_add fusion without RTE fp16(#34494).
+- **Apple(Metal):** **b13598 ggml-metal에서 MetalKit 프레임워크 제거(#34287)**뿐 — «백엔드에서 MetalKit을 쓰지 않아서» · **Metal 커널 변화 없음** → 우리 맥 실측 0 · «빨라졌다» 금지 `[미확인]`.
+- **b13604 뒤 main 커밋(12/22 09:26Z~11:00Z):** #35471 OpenCL Adreno 커널 라이브러리 위치 · #35463 OpenCL sparse FA `n_kv_max` hint(qwen4exp) · #30185 OpenCL Adreno A6x 커널별 프로그램 · #35469 CUDA IM2COL 비연속 src0 · #35486 ggml meta compute view 회전 · #35492 nemotron-h `ssm group_count=0` 거부 · #35189 `--moe-cache-fit` DFlash draft 컨텍스트 계측 · #34787 CUDA gated delta net decode BF16.
+
+### 60-2. Claude Code v2.1.355 · Codex · 나머지 `[확인·1차·공식]`
+
+- **Claude Code v2.1.355**(12/22 05:44Z = **14:44 KST**) — 체인지로그 **«Bug fixes and reliability improvements» 한 줄뿐** · 2.1.354의 Opus 5.6·Sonnet 5.6 기본은 그대로(npm `latest` 2.1.355 · `stable` 태그 2.1.352).
+- **Codex:** 정식 **0.179.0** 그대로 · 알파 **0.180.0-alpha.19 → alpha.25**(12/22 01:27Z~10:32Z · alpha.20~25 · 릴리스 노트 없음).
+- **Ollama v0.40.25**(12/19) · **ComfyUI v0.49.0**(12/15) · **MLX v0.33.0**(12/18) — 변동 없음.
+- **three.js:** 최신 태그 **r188** 그대로 · r188 뒤 main **8커밋**(52회차 7커밋 + **#35716 Examples: Add TRAA motion depth test example**(12/22 10:27Z = 19:27 KST)) — 188→189 가이드에 새 항목 없음.
+- **우리 적용 `[설계]`:** 53회차엔 PC 클로드/로컬 런타임에 **새 기능 없음** — 2.1.355는 버그 수정만, llama.cpp는 OpenCL·Vulkan 중심, Apple은 프레임워크 정리 1건 → **설치·업데이트 0(G1)** · **테스트할 것 없음**.
+- **남은 `[미확인]`:** MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · llama.cpp b13583·b13598 Apple 실측 · MolmoWeb2 우리 과제 성공률.

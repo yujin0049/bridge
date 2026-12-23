@@ -1704,3 +1704,49 @@ Klaviyo **같은 사이트 매출**(작년 동일 브랜드 비교 · **11/1~26 
 - **Shopify Shell** — «draft 검토 후 라이브 + harness»는 우리 H3 게이트와 같은 구조 · 우리는 Shopify 스토어 없음 → **지금은 참고만**.
 - **Adobe Personal Agent Optimization · Google Automated Short Titles** — «에이전트가 찾는 것(질문·가격·재고)을 HTML 텍스트로»(성과 필터 40·41과 같은 축) · «+5.5%»는 Google 주장이므로 우리 기대치로 쓰지 않는다.
 - **가져오지 않을 것**: «Intentional Discovery»를 우리 광고 상품으로 · «+5.5%»·«$403.5bn»·«+23.9%»를 우리 수치로 · Shell을 우리 도구로 · Razorpay 5,000 브랜드를 우리 시장으로.
+
+
+## §4.53 12/23 저녁 — Meta Muse «10M 설치 · 상위 사이트 1/3 차단»(Benzinga) · Nikkei «AI 구매 수수료» 계획 · Shopify Help «Selling on Meta» 공식 · Poppy 프로토콜(Shopify 전 매장 자동 게시 · .well-known/poppy.json) · Adweek «2026 7 moves» (2026-12-23 21:0x · 55회차)
+
+### 4.53-1. Meta Muse — 설치 10M·일 사용 25%·상위 사이트 1/3 차단 `[확인·2차·매체]`
+
+- **Benzinga 12/22**(Gav Blaxberg · opinion 「Meta's AI Shopper Meets Locked Stores」): Muse **9/8 미국 출시** · 무료 + 유료 **$20·$100/월** · Zuckerberg 10/21 실적 발표 — **미·캐 1,000만 명 이상이 약 6주(한 달 반) 만에 설치, 그중 약 25%가 매일 사용**, 쇼핑이 가장 흔한 용도.
+- **Sensor Tower**(Benzinga 인용): 전 세계 다운로드 약 **4,300만** · **12/14 주간 일 평균 사용자 +21%** · «덜 잡았던» 12월 초 보고서를 철회했다는 주의.
+- 리텐션: **Morgan Stanley 12/7 노트** · **Citi D7 추정 약 41%** — 원자료 직접 열람 아님 · **Morgan Stanley 시나리오**: 월 100M 사용자 → **2028년 약 $1.3B**.
+- **Jefferies 10월 테스트**(미국 주요 쇼핑·여행 사이트 수백 곳): **약 1/3 차단 · 1/3 제한 · 1/3 허용**.
+- **Amazon 9/20 Muse 차단** — «에이전트가 스스로를 밝히지 않고 로그인 정보를 저장하는 듯 보였다» 주장 · Meta «Muse는 비밀번호·결제수단을 볼 수 없다» · **Fortune 11/25** 협상 보도 · **Benzinga 12/21 기준 합의 없음** · **United 11/11 계약 변경** — 여객이 승인해도 AI 에이전트 티켓 구매 금지 · Amazon은 **Instinct**에만 문을 조금 열었다(52회차 기록).
+- **우리 읽기:** «Muse 사용자가 산다»보다 먼저 **«우리 사이트가 에이전트에게 열려 있는가»** — 차단·제한·허용 3분면.
+
+### 4.53-2. Nikkei — Meta «AI 에이전트 구매에 판매자 수수료» 계획 `[확인·2차·통신 인용]`
+
+- **Nikkei**(GMT EIGHT 12/23 단신 인용 · 원문 직접 열람 아님): Meta CAIO **Alexander Wang** — **유료 엔터프라이즈 서비스** 출시 + **AI 에이전트를 통해 완료된 구매에 판매자 수수료(commission)** 부과 계획 · **«Muse 안에는 광고를 넣지 않는다» · 관련 계획 현재 없음**.
+- **우리 읽기:** 광고비 중심이던 수익이 **거래 수수료**로 갈 수 있다는 신호 — 채널 비용표에 «에이전트 수수료(계획·미확정)» 줄 후보로만.
+
+### 4.53-3. Shopify Help Center «Selling on Meta» — 에이전트 체크아웃 공식 문서 `[확인·1차·공식]`
+
+- **Shopify Help Center**(12/23 열람 · 「Selling on Meta」): **Meta 채널**에서 고객이 **Shopify-powered agentic checkout**으로 Meta 표면(**Muse** 포함 시) 안에서 이탈 없이 구매 완료.
+- **적격 스토어는 기본 켜짐(activated by default)** · 끄면 AI 에이전트가 **UCP·WebMCP** 같은 도구로 체크아웃을 완료하지 못함(노출은 가능).
+- **요건:** ⑴ Muse가 제공되는 국가의 고객에게 판매 ⑵ Shopify Catalog 적격 상품 ⑶ **Facebook and Instagram by Meta** sales channel + Product feed의 product syncing 활성 ⑷ **Shopify Agentic Storefronts Supplemental ToS** 동의 ⑸ **ToS·개인정보처리방침·반품·환불 정책** 기재.
+- **제약:** **커스텀 픽셀·상품 번들 미지원** · **Shopify Functions**(배송·할인·카트/체크아웃 검증) 지원 · 자동 할인·할인 코드 지원 · **상품 설명 첫 6,000자 안에 법정 고지(legal disclosures)** · Muse에서는 **Shop Pay**가 지갑/결제 옵션으로 표시될 수 있음 · **별도 수수료 없음**(표준 결제 처리 수수료만).
+- **우리 읽기:** ⑴ «기본 켜짐»이 표준 — 주문 원장에 «Meta 에이전트 체크아웃» 칸 ⑵ 상품 설명 앞 6,000자에 반품·고지 ⑶ 번들·커스텀 픽셀은 에이전트 체크아웃 밖.
+
+### 4.53-4. Poppy 프로토콜 — «에이전트가 사이트와 연결되는 표준» `[확인·2차·업계지]`
+
+- **Marketing4eCommerce 12/23**(Rafael Sotelo): **Personal Agent Protocol «Poppy»** — **Sierra + Meta**가 Shopify·Stripe 등과 공동 개발 · **v1.0 11월 공개** · 사이트는 **`https://{domain}/.well-known/poppy.json`**에 상호작용 채널(API·MCP 서버·자사 에이전트·웹 브라우징)과 권한을 적는다.
+- 계정 접근은 **OAuth류**: 에이전트가 verifier(비밀)→challenge(암호화)→공식 로그인 화면에서 사용자가 직접 로그인→권한 확인(예: `orders:read` — `orders:write` 아님)→승인→코드 교환. 에이전트는 비밀번호를 보지 않는다.
+- **Shopify는 창립 파트너**로 **모든 온라인 스토어에 poppy.json을 자동 게시**(판매자 코드 0) · **UCP와 역할 분담**: Poppy = 연결·세션·계정 접근(동의), UCP = 카탈로그·카트·체크아웃(고객 검토·승인 포함).
+- **디자인 파트너:** Adyen · Cloudflare · Intuit · OpenAI · PayPal · Salesforce · Stripe · Mastercard · VISA. **Meta Muse는 방문하는 모든 사이트에서 Poppy를 먼저 자동 확인**.
+- 원문(personalagentprotocol.org) 직접 열람 아님 `[확인·2차·업계지]` · 사양 세부 `[미확인]`.
+
+### 4.53-5. Adweek 12/23 «7 Moves That Shaped Agentic Shopping in 2026» · Instacart in Muse `[확인·2차·업계지]`
+
+- **Adweek 12/23**(Mitchell Parton): **McKinsey 조사(6월 · 약 21,000명)** — 전 세계 소비자 **절반 이상(50%+)이 쇼핑에 AI를 쓴다** · **미국 사용자의 AI로 구매 완료 비율 전년 대비 +70%**.
+- **Instacart Checkout in Muse**(chasingnext 12/22): Muse 안에서 주문 검토 → 결제까지(인스타카트로 이동 없이).
+- 곁들임: Xceleratebrands 12/22 가이드(11/18~12/21 Meta 뉴스룸 — 캐나다·영국·EU·인도 커넥터, Shop Pay, 공유 쇼핑리스트 · 매 구매 승인 · 결제 파트너 월렛 1회용 카드)는 **정리글** — «Muse 구매가 Ads Manager에 보이는지 Meta는 말하지 않는다»는 지적은 성과 필터 39·42와 같은 축.
+
+### 4.53-6. 우리 적용 `[설계]`
+
+- **성과 필터 43번(→ [[M-b2b-reels]])** — **«에이전트 문의 3분면(허용·제한·차단)»**: Jefferies 10월 테스트(상위 사이트 약 1/3 차단·1/3 제한·1/3 허용) · Amazon·United의 차단. ⑴ 월 1회 우리 사이트·상품 페이지를 «에이전트로 접근 가능한가(robots·로그인 벽·JS-only·캡차)» 점검표로 ⑵ 판정은 주문 원장 ⑶ «차단된 사이트는 안 산다»가 아니라 «문이 없다» ⑷ 상품 설명 앞 6,000자에 가격·배송·반품 고지.
+- **수수료 이동(GMT EIGHT·Nikkei 인용, 미확정)** — 광고 → 거래 수수료 **계획** · 채널 비용표에 «에이전트 수수료(계획·미확정)» 줄만 추가.
+- **Poppy `.well-known/poppy.json`** · Shopify 자동 게시 — 우리 정적 사이트엔 아직 해당 없음 → **참고만** · «에이전트가 읽을 계약 파일»이라는 방향만 기록.
+- **가져오지 않을 것:** Muse 43M 다운로드·$1.3B 시나리오를 우리 시장으로 · McKinsey 50%·+70%를 우리 CVR로 · «Meta가 수수료를 매긴다»를 확정으로 · Poppy 사양 세부를 원문 확인 없이.

@@ -1301,3 +1301,12 @@ ReVault **1.2가 '인쇄판 뷰'와 '전면 새 모바일 버전'을 같이 낸 
   - **Mario Tsai Studio — Star System** 모듈러 조명 · Sabine Marcelis — IKEA 램프 업그레이드 · 6:AM Glassworks «Ultras Sconce»(한 조각 유리) · PT-200 360도 LED(데이지체인) · Ettore Sottsass «Valigia» 재출시.
 - **우리 `[설계]`:** «수압 프레스 알루미늄»은 우리 소재 가공 레퍼런스로 1줄 · 80년대 확장 램프는 «레트로 데스크 소품» 축 · **가격·판매 정보 없음(목록 글) → 시장값으로 쓰지 않는다**.
 - **가져오지 않을 것 `[설계]`:** 연말 목록을 «수상»으로 · 항목명을 «우리 SKU»로 · Core77 목록을 «시장 수요»로.
+
+
+## ㊻ 12/23 디자인·원자재 — Nao Tamura «DUNNE»(재활용 알루미늄 압출·혀/홈 접합·용접) · Formarkivet «Cubio»(raw aluminum) · 12/23 中国 확정(佛山 A00 19,360 · 加工費 650) (2026-12-23 21:0x · 55회차)
+
+- **Nao Tamura — DUNNE 컬렉션 `[확인·2차·매체]`**(ArchDaily 12/18 · designboom 12/23 피드 · GANDIABLASCO/GAN/Diabla · Maison&Objet 2026): **재활용 알루미늄**을 **압출·혀/홈 접합·용접**으로 성형한 아웃도어.
+- **Formarkivet — Cubio `[확인·2차·목록]`**(Core77 12/18 「Our Favorite Minimalist Furniture Designs Spotted in 2026」): **«raw aluminum coffee table»** — 굵은 원형 알루미늄 다리·상판(가격 없음).
+- **12/23 中国 확정** — 长江 19,490(−250) · SMM A00 19,490(−240) · **SMM 佛山 A00 19,360(−120)** · ADC12 21,000(−200) · A356 20,000(−250) · **加工費 Φ120 佛山 650(+20) · 无锡 500(0) · 南昌 550(−50)** · 정합 0元 · LME 12/23 미게시 → [[R-aluminum-acrylic-actual-20261123]] §4.69.
+- **우리에게 `[설계]`:** ⑴ «압출 + 혀/홈 + 용접»(DUNNE) — «부품 수 적은 접합» 축의 일곱 번째 예 ⑵ **«raw aluminum»(Cubio)** — 연마하지 않은 알루미늄 표면의 «러프» 레퍼런스(우리 又新又旧·미니멀 러프 축) ⑶ 佛山 +20은 «수요 회복» 아님.
+- **가져오지 않을 것 `[설계]`:** 목록·전시작을 우리 SKU·가격으로 · 감산을 «추세»로 · 12/23 미게시 LME를 «보합»으로.

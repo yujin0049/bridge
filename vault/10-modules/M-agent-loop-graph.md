@@ -825,3 +825,13 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Meta Marketing Science 12/22** — «자동화된 시스템은 준 목표(proxy)를 향해 — proxy를 목표로 주면 proxy만 최적화» → 우리도 «에이전트가 만든 결과»를 프록시가 아니라 **주문 원장·파일 실물**로 판정(성과 필터와 같은 축).
 - **런타임:** Claude Code v2.1.356 «버그 수정만» · Codex 알파 0.180.0-alpha.26~29 → 0.181.0-alpha.1~3 · llama.cpp b13604→b13638 12빌드(Apple Metal 커널 0) · three r188 + 5커밋 → **설치·업데이트 0(G1)** · 우리 맥 실측 0.
 - **남은 `[미확인]`:** MLX 0.33.0·Ollama 0.40.25 Apple Silicon 실측 · MolmoWeb2 우리 과제 성공률 · Harness²·Kelvin 우리 맥 실행 0.
+
+
+## §55 «에이전트가 사이트와 연결되는 표준» — Poppy(.well-known/poppy.json · Shopify 전 매장 자동 게시) · Meta «AI 구매 수수료» 계획(Nikkei) · Codex 0.180.0 «자동 승인 리뷰 기본» · llama.cpp Metal 정렬 수정 1건 (2026-12-23 21:0x · 55회차)
+
+- **Poppy = Personal Agent Protocol** `[확인·2차·업계지]`(Marketing4eCommerce 12/23 · Rafael Sotelo): **Sierra + Meta**, Shopify·Stripe 공동 · **v1.0 11월** · 사이트가 **`/.well-known/poppy.json`**에 채널(API·MCP 서버·자사 에이전트·웹 브라우징)과 권한을 공개 · 계정 접근은 OAuth류(verifier→challenge→공식 로그인 화면에서 사용자가 직접 로그인→권한 목록(orders:read vs orders:write)→승인→코드 교환) · 에이전트는 비밀번호를 보지 않는다 · **Shopify가 모든 온라인 스토어에 poppy.json 자동 게시** · UCP와 역할 분담(Poppy = 연결·세션·계정 접근, UCP = 카탈로그·카트·체크아웃) · 디자인 파트너 Adyen·Cloudflare·Intuit·OpenAI·PayPal·Salesforce·Stripe·Mastercard·VISA · **Muse가 방문 사이트의 Poppy를 먼저 자동 확인**.
+- **우리 H3 게이트와 같은 방향** `[설계]`: «권한을 쪼개고(orders:read만), 사람이 승인한다» — 우리 에이전트 루프도 도구별 권한을 쓰기·읽기로 나눈 기록을 남긴다 · 우리 정적 사이트에는 해당 없음 → **참고만**.
+- **Nikkei(GMT EIGHT 12/23 인용)**: Meta CAIO Alexander Wang — **유료 엔터프라이즈 서비스 + AI 에이전트 구매에 판매자 수수료 계획** · Muse 안 광고 없음(계획 없음) `[확인·2차·통신 인용]`. → «에이전트 수수료»는 채널 비용 **미확정** 칸.
+- **Codex 정식 0.180.0** `[확인·1차·공식]`(12/23 10:47 KST): 적격 workspace-write 세션 **자동 승인 리뷰 기본** · **장기 MCP 작업 완료까지 추적·라이브 진행** · `--effort`·`--verbosity`·`--reasoning-summary` · 턴 중 세션 재개. **우리 운영:** «자동 승인»은 우리 H3(사람 승인)과 다르므로 **그대로 채택하지 않는다** — 참고만.
+- **llama.cpp b13649 Metal 정렬 수정 #35659** · Claude Code v2.1.357 «버그 수정만» · three r188 + 3커밋 → 설치·업데이트 0(G1).
+- **남은 `[미확인]`:** Poppy 원문 사양 · Meta 수수료 조건·시점 · Codex 자동 승인 리뷰의 실제 동작 · 우리 맥 실측 0.

@@ -1,0 +1,129 @@
+{
+  "run": "2026-12-23-crawl-55",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.53 + M-b2b-reels 성과 필터 43번 — Benzinga 12/22 Muse(10M 설치·일 사용 25%·Sensor Tower 43M·Jefferies 10월 주요 사이트 1/3 차단·1/3 제한·1/3 허용·Amazon 9/20 차단·United 11/11 AI 에이전트 티켓 구매 금지) · Nikkei 12/23 «Meta AI 에이전트 구매에 판매자 수수료» 계획(미확정) · Shopify Help «Selling on Meta»(agentic checkout 기본 켜짐·UCP·WebMCP·커스텀 픽셀·번들 미지원·설명 첫 6,000자 고지) · Poppy 프로토콜(.well-known/poppy.json·Shopify 전 매장 자동 게시·Muse가 먼저 확인) · Adweek 12/23 McKinsey 50%+·미국 +70% · Instacart in Muse."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-31 — @marc_oschoi Threads 프로필 직접 열람(12/23 21:0x KST): 팔로워 6,207명(+2) · 새 글 11건(10 고유 + 1 중복): DhRxmWKEpIG(1월 자리 3자리) · DhR6mPUkksc(루니에르 홍보글) · DhSUVHDEpkT(큐텐 직역) · DhSUbr9EuND(큐텐 7단계) · DhSX3cwkofZ(월 2,000~3,000만 → 2027년 말 월 1억·하루 20~30개 글) · DhSW8ESEu_K · DhSZiKlko4l(«전환율이 떨어진다구요?») · DhSZO9hkjzU(중복) · DhSc607kl82(«전문성은 사라진 시대») · DhSf8mUkn1y · DhSeyLoEnLf(2월 런칭 예정 견적) — 전부 자기서술."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai §62 + R-3d §4.42 + M-agent-loop §55 — llama.cpp b13638→b13655 13빌드(b13649 Metal mul_mm 정렬 수정 #35659 1건 · 나머지 OpenCL·CUDA·Vulkan·OpenVINO · 빌드 뒤 main 7커밋) · Claude Code v2.1.357 «버그 수정만» · Codex 정식 0.180.0(자동 승인 리뷰 기본 · 장기 MCP 추적) + 알파 .4~.8 · Ollama v0.40.25·ComfyUI v0.49.0·MLX v0.33.0 변동 없음 · three r188 + #36121 #36124 #36128 · Chipshow 3D Lab v3.0(stateless ?studio_cfg= · MIT BigInt) · OmniTechs 3D 꽃병 · Tenjam 18제품(카탈로그=데이터) · Retail Times 12/23."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §16 — MoR 후속: Dodo Pricing 4%+40¢·미국 외 +1.5%·구독 +0.5% 열람 · Creem 3.9%+$0.40·출금 $7/€7 또는 1% · Polar 크로스보더 0~1.25%(한국 값 없음)·Payout 0.25%+$0.25 · Gumroad 은행 출금 수수료 미기재 → 빠진 4건 [미확인] 유지 · 후보 순위·$12/$19·Gumroad 1순위 불변."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.69 + M-gov ㊻ — 12/23 中国 확정: 长江 19,490(−250) · SMM A00 19,490(−240) · SMM 佛山 A00 19,360(−120) · ADC12 21,000(−200) · A356 20,000(−250) · 加工費 Φ120 佛山 650(+20)·无锡 500(0)·南昌 550(−50) = 1상승 1보합 1하락 · 정합 0元 · 沪铝主力 AL2702 18,765(−2.29%) · 长江升贴水 170(−95) · LME 12/23 미게시(Westmetall 최신 22. December · 12/24 02:00 KST) · 디자인 Nao Tamura DUNNE(재활용 알루미늄 압출·혀/홈·용접) · Formarkivet Cubio(raw aluminum)."
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 55회차 절 + 수집함 기준일(55회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §50 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·55회차·부록 C)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-23-crawl-55.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "4231bfdc8701e72e99e673b2f2bd1df10b53e9e8712e7b2cf9e393d525d0bb7e"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "5e0322cc8536c592d9bcb28253b4ba1157ee1ea49d602cac96f4d43482afd6ba"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "9eae1fab6da1d7cdb012808c97432a2b65440136ccc2069f025454efcba026bb"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "bf55b67d9df09efcfb4f2a74fb2e7a7f5db17ffd4c1177b0671e310628b2ba22"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "ecc61fe4b8ed54469df98c55ecd6e7f7f55e9da720324a242553219d21dcf35c"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "29319eb8b9c6c82e4fe9451c4a87088fa6d46be5979a154d3b18b866917c3d50"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "a48ff6b932eb4e1159679e8733005023ec9a25c9697e1b6023c0b183c6d11fa9"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "678bb5cb9bb174a5d510c6680bdc4f958458dea4801712f5f3ce10bb081978ae"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "ff73f35e9762d6eda48cefab40a5a16ddb8b71a3969f0e8112e846cc81530225"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "6101659f1137683694eaa1e036094f29f63f95fa2d849264cc48c868406929df"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "0122e0b2788821d6a89354b6a33ddee9ecd37638324190c8a372f4f3497c22a4"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "cfbfb5e68383f8f4780ef6e40d559035d9d08e5a1f235c4dc65e7db6aa590d87"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "d7e8a31b10590f5686a79b316eaff84fa0aa3115a53d8b219314fa038a9cc541"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "37714d3e8f21e9670c8b8eb87d0a116f34c70c60dee33d88e006d46ef1f0e3e2"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "629bc1489781fee932e23e806d8e86f6d22251b564a6564fe98fc4f57b44709a"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "55회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 44 · held 2»)은 49~54회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~54회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/23 中国 현물·加工費는 11:40 KST 고시 후 확인(长江 19,490 · 佛山 A00 19,360 · 加工費 650/500/550). 12/23 LME 정산·재고는 Westmetall 최신 22. December 행이라 미게시 → [미확인]. MoR 빠진 4건은 [미확인] 유지.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

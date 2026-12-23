@@ -1564,3 +1564,22 @@ created: 2026-11-21
 - **three.js:** 최신 태그 **r188** 그대로 · r188 뒤 main **5커밋** — #36112 InstancedMesh raycast morph data(12/22 15:36Z = 12/23 00:36 KST) · #36114 XRManager `getFoveation` JSDoc(16:43Z) · #36113 XRManager XR layer 생성 뒤 foveation 적용(16:48Z) · #36115 XRManager WebGPU XR 세션 framebuffer scale factor(17:04Z) · #36109 GaussianBlurNode blur 패스 간 render pipeline 재사용(22:44Z = 12/23 07:44 KST).
 - **우리 적용 `[설계]`:** 2.1.356·Codex 알파 모두 «버그 수정·노트 없음» → **설치·업데이트 0(G1)** · **테스트할 것 없음** · three r188 승격 보류 유지(납품본 핀 r187 + R3F 9).
 - **남은 `[미확인]`:** MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · llama.cpp b13583·b13598·b13636 Apple 실측 · MolmoWeb2 우리 과제 성공률.
+
+
+## §62 12/23 낮~저녁 — llama.cpp b13638→b13655 13빌드(Metal 정렬 수정 1건) · Claude Code v2.1.357 «버그 수정만» · Codex 정식 0.180.0(+알파 .4~.8) · three r188 뒤 3커밋 · Ollama·ComfyUI·MLX 변동 없음 (2026-12-23 21:0x · 55회차)
+
+### 62-1. llama.cpp `[확인·1차·공식]`
+
+- **b13638 → b13655 = 13빌드**(b13639·40·41·42·43·44·45·46·47·48·49·54·55 — b13650~53 없음 · **2026-12-23 12:35~20:38 KST**) — GitHub releases.
+- **내용:** b13639 CUDA(HIP) UE4M3·F8_E4M3→fp32 소프트웨어 디코드 최적화(#33149 · 저자 RX 7800 XT 11~22% 주장) · b13640 OpenCL COL2IM_1D(#35542) · b13641 OpenCL flash-attention 프로그램 디스크 캐시 잔여분(#35535) · b13642 OpenCL CPY f32→q8_0/q4_0 KV 캐시 시프트 + 32-bit row index(#35030) · b13643 **server: 범위 밖 id_slot 거부**(#34510·#34531) · b13644 Vulkan Qualcomm 더 자주 submit(GPU 타임아웃 회피 · #35596) · b13645 Vulkan Adreno one-warp mul_mat_id(coop matrix · #35601) · b13646 OpenVINO CI·멀티모달·MoE·recurrent(#35655) · b13647 CUDA 16-byte 정렬 아닌 batch 포인터 시 cublasGemmBatchedEx 회피(#35567) · b13648 CUDA 정렬 아닌 OUT_PROD 시 cublasSgemmBatched 회피(#35572) · **b13649 Metal: mul_mm 정렬 안 된 행렬 로드 수정(#35659 — MUL_MAT·MUL_MAT_ID · 정렬 안 되면 element-wise 경로)** · b13654 imatrix guard(#35666) · b13655 Jinja `str.isalnum()`(#35654).
+- **Apple(Metal) 변화 = 1건(b13649 · 버그 수정)** — 성능 커널 아님 → 우리 맥 실측 0 · «빨라졌다» 금지 `[미확인]`.
+- **빌드 뒤 main:** 12/23 12:05Z(=21:05 KST)까지 — `0b144e8` webgpu CI·종료 전 device destroy(#35135) · `d7d2761` jinja isalnum · `5fa6acc` skills: test-backend-ops skill(#35251) · `d483d45` convert 중복 텐서 이름 거부(#35571) · `6876fbd` UI quantizer 배지 유지(#35665) · `a8c760a` convert 원격 모델 tokenizer.jsonl 다운로드(#35645) · `fb681a3` UI reasoning·마이크 컨트롤(#35675).
+
+### 62-2. Claude Code v2.1.357 · Codex 0.180.0 정식 · three.js `[확인·1차·공식]`
+
+- **Claude Code v2.1.357**(12/23 03:04Z = **12:04 KST** · CHANGELOG 커밋 `ba980a07`) — **«Bug fixes and reliability improvements» 한 줄뿐**.
+- **Codex 정식 rust-v0.180.0**(12/23 01:47Z = **10:47 KST**) — **신규:** `codex exec`·`codex review`의 `--effort` · 로컬 `--verbosity`·`--reasoning-summary` · service tier·approval reviewer·web search·memory reads를 로컬 exec에서 제어 · **적격 workspace-write 세션은 자동 승인 리뷰(automatic approval review)가 기본** · **장기 실행 MCP 작업 완료까지 추적** + TUI·exec 라이브 진행 · 턴 실행 중 새 세션·스레드 이름/ID 재개·설정 열기 · 분할 뷰 채팅에서 파일 링크 열기. **Bug fixes:** `/export` partial history 누락 · Cloud 스레드 재연결 시 확인 메시지 재전송 방지 등. **알파 .4~.8**(12/23 12:08→20:08 KST).
+- **three.js:** 최신 태그 **r188** 그대로 · r188 뒤 main 3커밋 추가 — #36121 NodeBuilder `getDataFromNode()` 중복 조회 회피(13:57 KST) · #36124 BloomNode blur 패스 render pipeline 재사용(19:12 KST) · #36128 Dev: build config Rollup 5 code editor API(19:35 KST). 188→189 가이드 변동 없음.
+- **Ollama v0.40.25**(12/19) · **ComfyUI v0.49.0**(12/15) · **MLX v0.33.0**(12/18) — 변동 없음.
+- **우리 적용 `[설계]`:** Codex 0.180.0의 «자동 승인 리뷰 기본»·«장기 MCP 작업 추적»은 우리 H3 게이트(사람 승인)와 같은 방향 — **설치·업데이트 0(G1)** · 우리 맥 실측 0.
+- **남은 `[미확인]`:** MLX 0.33.0·Ollama 0.40.25 Apple Silicon 실측 · llama.cpp b13649 Metal 실측 · MolmoWeb2 우리 과제 성공률 · Harness²·Kelvin 우리 맥 실행 0.

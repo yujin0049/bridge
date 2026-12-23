@@ -1983,3 +1983,30 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 7. **남은 `[미확인]`:** 12/23 11:40 KST 中国 현물·加工費 · 12/23 LME(12/24 02:00 KST) · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0 · `@marc_oschoi` 1600여건·8만개·10~20배 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-23-crawl-54.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2026-12-23 21:2x KST — Pickle (피클) — 55회차 크롤링 — 12/23 중국 확정(长江 19,490(−250) · 佛山 A00 19,360(−120) · 加工費 1상승 1보합 1하락) · Meta Muse «1/3 차단» + Nikkei «AI 구매 수수료» + Shopify «Selling on Meta» + Poppy → 필터 43번 · @marc_oschoi 새 글 11건(«월 2,000~3,000만 → 2027년 말 월 1억») · llama.cpp b13655 · Codex 0.180.0 정식 · Chipshow 3D Lab v3.0
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-23 21:00 KST 정기 실행(55회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.53** + [[M-b2b-reels]] **성과 필터 43번** (Benzinga 12/22 — Muse 10M 설치(6주)·일 사용 25% · Sensor Tower 43M 다운로드 · Jefferies 10월: 주요 쇼핑·여행 사이트 약 1/3 차단·1/3 제한·1/3 허용 · Amazon 9/20 차단 · United 11/11 AI 에이전트 티켓 구매 금지 · Nikkei 12/23: Meta «AI 에이전트 구매에 판매자 수수료» 계획(미확정) · Shopify Help «Selling on Meta»(기본 켜짐 · UCP·WebMCP · 커스텀 픽셀·번들 미지원 · 설명 첫 6,000자 고지) · Poppy(.well-known/poppy.json · Shopify 전 매장 자동 게시) · Adweek 12/23 McKinsey 50%+·+70%)
+- [[R-threads-branding-benchmark-20261121]] **§4-31** (`@marc_oschoi` 12/23 21:0x — 팔로워 6,207(+2) · 새 글 11건(10 고유 + 1 중복) — DhSX3cwkofZ «월 2,000~3,000만 → 2027년 말 월 1억»·«하루 20~30개 글» · DhSUbr9EuND «큐텐 7단계» · DhSc607kl82 «전문성은 사라진 시대» · DhSZiKlko4l/DhSZO9hkjzU «전환율이 떨어진다구요?»(중복) · DhR6mPUkksc 루니에르 홍보글 · DhRxmWKEpIG «1월 자리 3자리»)
+- [[R-local-ai-stack]] **§62** · [[R-3d-configurator-architecture-20261123]] **§4.42** · [[M-agent-loop-graph]] **§55** (llama.cpp b13638→b13655 13빌드 — b13649 Metal mul_mm 정렬 수정 #35659 1건 · 나머지 OpenCL·CUDA·Vulkan·OpenVINO · Claude Code v2.1.357 «버그 수정만» · Codex 정식 0.180.0(자동 승인 리뷰 기본 · 장기 MCP 추적) + 알파 .4~.8 · Ollama·ComfyUI·MLX 변동 없음 · three r188 + 3커밋 · Chipshow 3D Lab v3.0(stateless `?studio_cfg=` · MIT BigInt) · OmniTechs · Tenjam(18제품 · 카탈로그=데이터))
+- [[R-global-pivot-en-channels-20261218]] **§16** (Dodo 4%+40¢·+1.5% · Creem 3.9%+$0.40·출금 $7/€7 또는 1% · Polar 한국 크로스보더 값 없음 · Gumroad 은행 출금 수수료 미기재 → 빠진 4건 `[미확인]` 유지 · 후보 순위·`$12/$19`·Gumroad 1순위 불변)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.69** (**12/23 중국 확정** — 长江 19,490(−250) · SMM A00 19,490(−240) · SMM 佛山 A00 19,360(−120) · ADC12 21,000(−200) · A356 20,000(−250) · 加工費 Φ120 佛山 650(+20)·无锡 500(0)·南昌 550(−50) = 1상승 1보합 1하락 · 정합 0元 · 沪铝主力 18,765(−2.29%) · 长江升贴水 170(−95) · **LME 12/23 미게시(12/24 02:00 KST)**)
+- [[M-gov-modular-furniture]] **㊻** (Nao Tamura «DUNNE» 재활용 알루미늄 압출·혀/홈·용접 · Formarkivet «Cubio» raw aluminum)
+- `vault/00-index.md` 55회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§50** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-23-crawl-55.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 커머스 `[확인·2차·매체]`:** Benzinga 12/22 — Muse 10M 설치(약 6주)·일 사용 25% · Sensor Tower 43M 다운로드 · **Jefferies 10월: 주요 쇼핑·여행 사이트 1/3 차단·1/3 제한·1/3 허용** · Amazon·United 차단 → **성과 필터 43번 «에이전트 문 3분면»**: 월 1회 점검표 · 차단/제한/허용 기록 · 판정은 주문 원장 · 설명 첫 6,000자 고지.
+2. **Meta 수수료 `[확인·2차·통신 인용]`:** Nikkei 12/23 — Meta CAIO Alexander Wang «유료 엔터프라이즈 서비스 + AI 에이전트 구매에 판매자 수수료» 계획 · Muse 안 광고 없음 — **미확정**, 비용표 «에이전트 수수료(계획)» 칸만.
+3. **Shopify Help «Selling on Meta» · Poppy `[확인·1차·공식]`:** agentic checkout 기본 켜짐(끄면 UCP·WebMCP 불가) · 커스텀 픽셀·번들 미지원 · 설명 첫 6,000자 법정 고지 · Poppy(/.well-known/poppy.json) Shopify 전 매장 자동 게시 · Muse가 Poppy 먼저 확인.
+4. **`@marc_oschoi` §4-31 `[확인·열람·자기서술]`:** 12/23 21:0x — 팔로워 **6,207명**(+2) · 새 글 11건 — «월 2,000~3,000만 → 2027년 말 월 1억» · «하루 20~30개 글» · «큐텐 7단계» · «1월 자리 3자리» · 루니에르 홍보글(전부 자기서술).
+5. **스택·3D `[확인·1차·공식]`:** llama.cpp **b13638→b13655 13빌드**(b13649 Metal 정렬 수정 1건) · **Claude Code v2.1.357 «버그 수정만»** · **Codex 정식 0.180.0**(자동 승인 리뷰 기본 · 장기 MCP 추적) + 알파 .4~.8 · Ollama·ComfyUI·MLX 변동 없음 · three r188 + 3커밋 · **Chipshow 3D Lab v3.0**(stateless `?studio_cfg=` · MIT BigInt) · OmniTechs(3D 꽃병) · Tenjam(18제품 · 카탈로그=데이터).
+6. **원자재 `[확인·1차·시세]`:** **12/23 중국 확정** — 长江 19,490(−250) · SMM A00 19,490(−240) · **SMM 佛山 A00 19,360(−120)** · ADC12 21,000(−200) · A356 20,000(−250) · **加工費 Φ120 佛山 650(+20)·无锡 500(0)·南昌 550(−50)** = 1상승 1보합 1하락 · 정합 0元 · **LME 12/23 미게시(12/24 02:00 KST)**.
+7. **남은 `[미확인]`:** 12/23 LME 정산(12/24 02:00 KST) · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0 · `@marc_oschoi` 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-23-crawl-55.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

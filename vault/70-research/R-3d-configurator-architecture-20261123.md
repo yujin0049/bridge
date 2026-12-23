@@ -996,3 +996,14 @@ created: 2026-11-23
 - **Plyform Studio** `[확인·2차·디렉터리]` — 12/22 FirstIndexed 등재(도메인 12/21 등록) · «제조사용 3D 가구 컨피규레이터» — 딜러용 견적·공장 전달 · 룸 플래너 · CAD · ERP·CRM 연동(사이트 자체 설명) · 실사용·가격 `[미확인]`.
 - **우리 `[설계]`:** Image3D는 **카드·그리드의 프리뷰와 로딩 플레이스홀더** 자리 — 컨피규레이터 본체(GL) 전에 가벼운 회전 이미지. **37 KB 뷰어**는 우리 초기 로드 예산에 맞지만, 해상도·용량 미공개 → 실측 전 «가볍다» 단정 금지 · 스플랫 TourForge는 «개념 참고»만(우리는 절차적 Three.js).
 - **가져오지 않을 것:** Image3D를 «컨피규레이터 대체»로 · TourForge 가격·성능을 우리 기준으로 · 등재 디렉터리의 자사 설명을 검증된 성과로.
+
+
+## §4.42 12/23 — Chipshow «3D LED Engineering Lab v3.0»(stateless ?studio_cfg= 견적 핸드오프 · MIT BigInt 포트 계산) · OmniTechs 3D 꽃병 컨피규레이터 · Tenjam 18제품 컨피규레이터(카탈로그=데이터) + Retail Times 12/23 「3D 시각화」 (2026-12-23 21:0x · 55회차)
+
+- **Chipshow — 3D LED Engineering Lab v3.0 `[확인·1차·공식 보도자료]`**(12/13 · Shenzhen Chip Optech · chipshow.com/3d-lab/): **60fps Three.js 4개 하드웨어 쇼케이스**(C-MAX-A COB · C-Shine-Plus · C-Slim 960 Outdoor · C-Fit-Easy×C-Trans) · **3D Wall Configurator** · **MIT 라이선스 exact-integer BigInt 포트 계산기**(Gigabit 659,722 px/port · 5G 2,951,200 px/port) · **stateless `?studio_cfg=` 견적 핸드오프**(벽 폭·높이·피치·캐비닛 ID·전압 전달, 개인정보 미전송) · «Copy Bid Spec & Link» 클립보드 복사 · 15개 지역 허브 · **로그인·플러그인 없음**.
+- **OmniTechs — 3D 꽃병 컨피규레이터 `[확인·1차·디렉터리]`**(threejsresources showcase · Added 13 Dec 2026 · Groningen 3D 프린트 공방 · «Built with AI: Yes»): 높이 + 베이스/림 직경 3치수 → 직선·둥근·모래시계 프로필 3종 · 브라우저에서 회전·확대 · 주문 전 입구 확인.
+- **Tenjam Product Configurator `[확인·1차·포트폴리오]`**(Alex Dubranov · 2026 · 진행 중): **하나의 컨피규레이터에 18개 제품** · 제품마다 데이터(모델 경로·썸네일·마감·depth 규칙)로 카탈로그를 읽는다 · **열 때만 로드**(초기 로드 최소) · **WebGPU + WebGL 폴백** · STL·**IGS → glTF** 변환 후 **면 방향 반전 수동 재계산** · 제품별 웨이트·라이저·컵홀더·depth 가이드를 비교 UI로.
+- **Retail Times 12/23 「Beyond product photography」 `[확인·2차·매체]`**: 3D 시각화가 온라인 리테일의 다음 축 — 가구·전자·홈액세서리에서 회전·확대·AR · **모델이 실물과 다르면 오해** → 게시 전 검수 · 수치 없음.
+- **three.js main:** r188 + #36121 · #36124 · #36128 (→ [[R-local-ai-stack]] §62).
+- **우리 적용 `[설계]`:** ⑴ **Chipshow의 stateless `?studio_cfg=` 견적 핸드오프**(개인정보 없이 사양만 전달) → 우리 뷰어 «견적·상담» 링크 후보 ⑵ **카탈로그=데이터 + 열 때만 로드**(Tenjam) → 모듈 카탈로그 구조 대조 ⑶ **IGS/STL 면 방향 정리**는 우리 GLB 파이프라인 검수 체크리스트에 1줄 ⑷ BigInt 정수 계산은 «치수·금액 반올림» 참고(설치 0).
+- **가져오지 않을 것 `[설계]`:** 보도자료의 «60fps»·포트 수치를 우리 성능·스펙으로 · 컨셉 포트폴리오를 «검증된 성과»로 · Retail Times의 일반론을 시장 수치로.

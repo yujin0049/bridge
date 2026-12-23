@@ -1956,3 +1956,30 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 7. **남은 `[미확인]`:** 12/22 LME 정산(12/23 02:00 KST) · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0 · `@marc_oschoi` 20억/18억·1,200명·월 20~30건 문의 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-22-crawl-53.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2026-12-23 09:5x KST — Pickle (피클) — 54회차 크롤링 — 12/22 LME 확정(현물 2,780.00(−115.00) → 백워데이션 84.50 · 재고 218,325(−375)) · Google «Intentional Discovery» → 성과 필터 42번 · Shopify Shell · @marc_oschoi «현지 세팅 13만»(수정됨) · llama.cpp b13638 · Claude Code v2.1.356 · Needle Image3D
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-23 09:00 KST 정기 실행(54회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.52** + [[M-b2b-reels]] **성과 필터 42번** (WSJ 12/22 «Intentional Discovery» — AI 답변 안 대화형 Sponsored + Gemini 설명 · 클릭 없이 나중에 산 사람 광고 귀속 지표 테스트 · Shopify Shell(12/21 · draft 검토 후 라이브) · Adobe Personal Agent Optimization · Google Merchant Center Automated Short Titles(+5.5% 주장) · Meta Marketing Science «Impact Flywheel»(12/22) · Meta Ads Manager «Duplicate and swap media»·«Facebook Reel Overlay» 개명 · WARC 12/21 · Razorpay Agentic Commerce Engine(12/21 · 5,000+ 브랜드))
+- [[R-threads-branding-benchmark-20261121]] **§4-30** (`@marc_oschoi` 12/23 09:0x — 팔로워 6,205명 그대로 · 새 글 6건 — DhQWXOaI5HY · DhQXN3uEv9W · DhQYakYEuIj «긴급 공지» 수정됨 **현지 일본 세팅 ₩130,000**(12/19 ₩150,000 → −₩20,000) · DhQYnHzkqBd «연말 특별 행사» 12/31 · DhQOKT7kjO5(12/13 인용) · DhQOjYzkn0n «상세페이지 프로젝트 1600여건»)
+- [[R-local-ai-stack]] **§61** · [[R-3d-configurator-architecture-20261123]] **§4.41** · [[M-agent-loop-graph]] **§54** (llama.cpp b13604→b13638 12빌드 — Vulkan FP8 KV FA · CUDA MMVQ 묶음 · Llama Chat `ui.json` · Apple Metal 커널 0 · Claude Code v2.1.356 «버그 수정만» · Codex 0.180.0-alpha.26~29 → 0.181.0-alpha.1~3 · Ollama·ComfyUI·MLX 변동 없음 · three r188 + 5커밋 · Needle Image3D(회전 WebP · 뷰어 37 KB) · TourForge Studio «제품 컨피규레이터» · Plyform Studio)
+- [[R-global-pivot-en-channels-20261218]] **§15** (Polar·Dodo 문서 값 그대로 · 공식 문서 변동 없음 → 빠진 4건 `[미확인]` 유지 · 후보 순위·`$12/$19`·Gumroad 1순위 불변)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.68** (**12/22 LME 확정** — 현물 2,780.00(−115.00 · −3.97%) · 3M 2,695.50(−6.50 · −0.24%) · 재고 218,325(−375) · **백워데이션 84.50(−108.50)** — 2영업일 연속 축소(212.00 → 193.00 → 84.50) · 9/30 대비 −23,050 · 취소 창고 9,550 t(+975) · **12/23 09:0x 中国 고시 전(공란)** — 12/22 확정 기준 유지)
+- [[M-gov-modular-furniture]] **㊺** (Core77 «Standout Lighting Designs Spotted in 2026» 12/22 — 수압 프레스 알루미늄 조명 Omri Polishuk · Hay Host Portable · Claire Lavabre Posto · Oliver Michl 1980s expanding Architect's Lamp · Mario Tsai Star System 모듈러 조명 등)
+- `vault/00-index.md` 54회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§49** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-23-crawl-54.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 검색 광고 `[확인·2차·업계지]`:** WSJ 12/22 — Google «Intentional Discovery» 실험 · «클릭 없이 나중에 산 사람»을 광고에 귀속하는 지표 테스트 → **성과 필터 42번**: CTR 급감 ≠ 소재 실패 · 판정은 주문 원장 · «광고 노출 후 N일 내 구매(클릭 없음)» 별도 칸 · AI 검색은 플랫폼 리포트에서 blended.
+2. **Shopify Shell `[확인·1차·공식]`:** 12/21 — Shopify Labs 첫 릴리스 · AI agent 팀이 맞춤 소프트웨어 · **draft 검토 후 라이브** · 모든 플랜 · Mac+web · 서비스·멤버십·디지털·강좌로 인프라 확장 — 우리 H3 게이트와 같은 패턴, 참고만.
+3. **`@marc_oschoi` §4-30 `[확인·열람·자기서술]`:** 12/23 09:0x — 팔로워 **6,205명 그대로** · 새 글 6건 — **현지 일본 맞춤형 번역/디자인세팅 ₩150,000 → ₩130,000(수정됨 · −₩20,000)** · «상세페이지 프로젝트 1600여건» · «연말 특별 행사 12/31» · «일관된 목소리».
+4. **스택·3D `[확인·1차·공식]`:** llama.cpp **b13604→b13638 12빌드**(Vulkan FP8 KV FA · CUDA MMVQ 묶음 · Llama Chat ui.json · Apple Metal 커널 0) · **Claude Code v2.1.356 «버그 수정만»** · Codex 0.180.0-alpha.29 → 0.181.0-alpha.3 · Ollama·ComfyUI·MLX 변동 없음 · three r188 + 5커밋 · Needle Image3D · TourForge Studio.
+5. **원자재 `[확인·1차·시세]`:** **LME 12/22 확정** — 현물 2,780.00(−115.00) · 3M 2,695.50(−6.50) · 재고 218,325(−375) · **백워데이션 84.50(−108.50)** · **12/23 09:0x 中国 고시 전(공란)** — 12/22 확정 기준(长江 19,740 · 佛山 A00 19,480 · 加工費 佛山 630) 유지.
+6. **MoR `[확인·1차·공식 인용]`:** Polar·Dodo 문서 값 그대로 → 빠진 4건 `[미확인]` 유지 · 후보 순위·Gumroad 1순위·`$12/$19` 불변.
+7. **남은 `[미확인]`:** 12/23 11:40 KST 中国 현물·加工費 · 12/23 LME(12/24 02:00 KST) · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0 · `@marc_oschoi` 1600여건·8만개·10~20배 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-23-crawl-54.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

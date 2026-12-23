@@ -312,3 +312,15 @@ created: 2026-12-18
 - **Gumroad 한국 정산 2차 재확인 `[확인·2차·정리사]`:** Lexidium 12/21 · dev.to 12/20 — 「**$100 USD와 KRW 40,000 중 큰 쪽**」(12/20 환율에선 $100이 실효 문턱) · **한국 계좌 출금일 수요일** · 직전 금요일(UTC)까지의 판매 · 7일 보류 · **도착 2~7영업일** · **환율은 Gumroad가 처리하고 Payouts 대시보드에 사용 환율이 보임** · **은행 출금 수수료는 여전히 미기재 → `[미확인]` 유지**.
 - **바뀐 것 없음 `[설계]`:** 후보 순위(제안: Creem → Polar → Paddle → Dodo) · **Gumroad 1순위** · `$12/$19` · 가입·판매·정산 0건.
 - **금지 `[설계]`:** Hokai의 «혼합 판매 100건»을 우리 실수령으로 · «Creem 1위»를 확정으로 · «Polar 7일 보류»를 한국 계정에 자동 적용으로 · 침묵을 0%로.
+
+
+## §15 MoR 후속 — 공식 문서 변동 없음(빠진 4건 `[미확인]` 유지) · Polar·Dodo 문서 값 재확인 · 새 값 0 (2026-12-23 09:0x · 54회차)
+
+- **공식 문서 재확인(검색 캐시 열람)** `[확인·1차·공식 인용]`:
+  - **Polar** 「Balance and payouts」 — Payout fee **0.25% + $0.25** · **Cross-border transfer fee 0~1.25%**(유로 국가·영국 0.25% 예시뿐) · Active payout account fee $2(30일 미출금) · 최소 잔액 KRW **$40** · 출금 24시간 1회 · 4~7영업일. **한국 크로스보더 값 없음**.
+  - **Polar** 「Supported countries」 — Asia and Pacific에 **South Korea** 그대로 · 개인은 Stripe Connect Express가 지원하는 국가에서 가능.
+  - **Dodo** 「Payouts Process」·FAQ Q84·Q100 — «**Payout routes and currencies vary by country — contact support**» · 네이티브 지갑 USD·GBP·EUR · USD SWIFT 수수료는 가격 페이지 · $1,000 미만 출금 $5. **한국 로컬 송금 가능 여부 없음**.
+  - **Creem** 환전 비율 · **Gumroad** 은행 출금 수수료 — 변동 없음·미기재.
+- **2차 정리에서도 새 값 없음** — founderpayouts 12/12 「Stripe alternatives for South Korea」(Polar·Dodo·Creem listed · checked 12/12) · 12/20 Polar 페이지 동일 값 · itadigital-lab 12/14(개인 블로그 추정) · dev.to 12/20 Gumroad($100 · KRW 40,000 · 수요일 · 7일 보류).
+- **결론:** **빠진 4건 `[미확인]` 유지** — Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 한국 은행 환전 요율 · Gumroad 은행 출금 수수료. **후보 순위·`$12/$19`·Gumroad 1순위 불변**.
+- **금지 `[설계]`:** «문서에 없음»을 0%로 · $40 하한을 «받는다»는 보장으로 · 2차 정리의 «listed»를 «승인»으로.

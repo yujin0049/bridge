@@ -1545,3 +1545,22 @@ created: 2026-11-21
 - **three.js:** 최신 태그 **r188** 그대로 · r188 뒤 main **8커밋**(52회차 7커밋 + **#35716 Examples: Add TRAA motion depth test example**(12/22 10:27Z = 19:27 KST)) — 188→189 가이드에 새 항목 없음.
 - **우리 적용 `[설계]`:** 53회차엔 PC 클로드/로컬 런타임에 **새 기능 없음** — 2.1.355는 버그 수정만, llama.cpp는 OpenCL·Vulkan 중심, Apple은 프레임워크 정리 1건 → **설치·업데이트 0(G1)** · **테스트할 것 없음**.
 - **남은 `[미확인]`:** MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · llama.cpp b13583·b13598 Apple 실측 · MolmoWeb2 우리 과제 성공률.
+
+
+## §61 12/23 새벽 — llama.cpp b13604→b13638 12빌드(Vulkan FP8 KV FA·CUDA MMVQ 묶음·Llama Chat ui.json) · Claude Code v2.1.356 «버그 수정만» · Codex 0.180.0-alpha.29 → 0.181.0-alpha.3 · Ollama·ComfyUI·MLX 변동 없음 · three r188 뒤 5커밋 (2026-12-23 09:0x · 54회차)
+
+### 61-1. llama.cpp `[확인·1차·공식]`
+
+- **b13604 → b13638 = 12빌드**(b13605·13608·13611·13614·13623·13627·13628·13630·13633·13636·13637·13638 — 그 사이 b13606·07·09·10·12·13·15~22·24~26·29·31·32·34·35 없음 · **2026-12-23 00:58~06:04 KST**) — GitHub releases.
+- **내용:** b13605 CUDA dp4a MMQ에 mma 데이터 레이아웃(#35431 · HIP CDNA/GCN 정리 포함) · b13608 fit DFlash draft 컨텍스트 계측 + `--moe-cache-fit` draft ubatch 유지(#35189) · b13611 CUDA IM2COL 비연속 src0(#35469) · b13614 OpenCL Adreno 커널 라이브러리 우선 탐색(#35471) · b13623 Vulkan Linux Intel B70 FA 최적화(#35083) · b13627 HIP 작은 행 배치 staged 업로드(#35322) · b13628 Vulkan non-coopmat2 `MUL_MAT_VEC_ID` 밀도 게이트(#27332 · DeepSeek V4 Flash 보조) · b13630 **UI: Llama Chat 설정 `~/.config/llama/ui.json`**(#34711 · loopback 또는 API key에서만 쓰기 · API key·MCP 서버는 저장 안 함) · b13633 CUDA 같은 src1 MMVQ 묶음(#34307) · **b13636 Vulkan FP8 KV Flash Attention + 네이티브 fp8 행렬 가속(#35377)** · b13637 Vulkan 매우 작은 K mul_mat 경로(#35102) · b13638 inkling depth mix OUT_PROD(#35255).
+- **Apple(Metal) 변화 없음** — 12빌드 중 Metal 커널 PR 0 → 우리 맥 실측 0 · «빨라졌다» 금지 `[미확인]`.
+- **빌드 뒤 main 1커밋** — `5c9cd37` CUDA: HIP용 software UE4M3·F8_E4M3→fp32 디코드 최적화(#33149 · 12/22 22:36Z = 12/23 07:36 KST).
+
+### 61-2. Claude Code v2.1.356 · Codex · 나머지 `[확인·1차·공식]`
+
+- **Claude Code v2.1.356**(12/22 18:39Z = **12/23 03:39 KST**) — 체인지로그 **«Bug fixes and reliability improvements» 한 줄뿐** · npm `latest` 2.1.356 · `stable` 2.1.352 (변동 없음).
+- **Codex:** 정식 **0.179.0** 그대로 · 알파 **0.180.0-alpha.26 → .29**(12/22 13:27Z~19:18Z) → **0.181.0-alpha.1 → .3**(12/22 20:43Z ~ 12/23 00:04Z · .3은 09:04 KST에 올라옴) · 별도 **0.180.0-alpha.5.1**(12/22 21:21Z) · 릴리스 노트 없음.
+- **Ollama v0.40.25**(12/19) · **ComfyUI v0.49.0**(12/15) · **MLX v0.33.0**(12/18) — 변동 없음.
+- **three.js:** 최신 태그 **r188** 그대로 · r188 뒤 main **5커밋** — #36112 InstancedMesh raycast morph data(12/22 15:36Z = 12/23 00:36 KST) · #36114 XRManager `getFoveation` JSDoc(16:43Z) · #36113 XRManager XR layer 생성 뒤 foveation 적용(16:48Z) · #36115 XRManager WebGPU XR 세션 framebuffer scale factor(17:04Z) · #36109 GaussianBlurNode blur 패스 간 render pipeline 재사용(22:44Z = 12/23 07:44 KST).
+- **우리 적용 `[설계]`:** 2.1.356·Codex 알파 모두 «버그 수정·노트 없음» → **설치·업데이트 0(G1)** · **테스트할 것 없음** · three r188 승격 보류 유지(납품본 핀 r187 + R3F 9).
+- **남은 `[미확인]`:** MLX 0.33.0 우리 맥 실측 · Ollama 0.40.25 Apple Silicon 실측 · llama.cpp b13583·b13598·b13636 Apple 실측 · MolmoWeb2 우리 과제 성공률.

@@ -816,3 +816,12 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **llama.cpp b13584 → b13604 = 14빌드**(12/22 09:05~20:45 KST · b13585·87·92·96·13600·13601 없음): 앞 3빌드는 52회차에 기록한 main 커밋의 빌드화(`common_chat_dialect` #35332 · `~/.config/llama` #35229 · WebGPU 어댑터 분리 #34298) · 나머지는 OpenCL Adreno(FA 캐시·MoE dp4a·`view_src`·dequant-to-f16) · CUDA ssm_conv_state · Vulkan Xe FA·multi_add · models minimax-01 나눗셈 방지 · **Apple(Metal)은 b13598 «MetalKit 프레임워크 제거»(#34287)뿐 — 커널 변화 없음** · 빌드 뒤 main 8커밋(12/22 09:26Z~11:00Z, `--moe-cache-fit` DFlash draft 계측 #35189 포함).
 - **변동 없음** — Ollama v0.40.25 · ComfyUI v0.49.0 · MLX v0.33.0 · three.js 최신 태그 r188(+ #35716) · Harness²·auto-harness·Kelvin 새 릴리스 없음.
 - **우리 적용 `[설계]`:** 이번 회차엔 에이전트 하네스·런타임에 **우리 설정을 바꿀 새 기능 없음** — 2.1.355는 버그 수정만, Apple 쪽은 프레임워크 정리 1건 → **설치·업데이트 0(G1)** · **남은 `[미확인]`:** 우리 맥 실측 0 · MolmoWeb2 성공률.
+
+
+## §54 «에이전트가 맞는 소프트웨어를 만든다» — Shopify Shell(12/21 · draft 검토 후 라이브) · Claude Code v2.1.356 · Codex 0.181.0-alpha.3 · llama.cpp b13638 (2026-12-23 09:0x · 54회차)
+
+- **Shopify Shell** `[확인·1차·공식]`(12/21 · Shopify Labs 첫 릴리스 · 모든 플랜 포함 · Mac+web): AI agent 팀이 새 페이지·앱·자동화를 만들고 **정기 실행** — **harness**(라이브 데이터·검증된 빌딩 블록·**안전하고 보이는 변경 경로**) · **기본값: 변경은 draft에 쌓여 검토 후 라이브** · 스토어 데이터는 Shopify admin과 동기화 · «물리적 제품 밖(서비스·멤버십·디지털·강좌)으로 Shopify 인프라 확장».
+- **우리 H3 게이트와 같은 패턴** — «에이전트가 만들고 → 사람이 검토 → 라이브». Shopify 스토어 없음 → **지금은 참고만** `[설계]`.
+- **Meta Marketing Science 12/22** — «자동화된 시스템은 준 목표(proxy)를 향해 — proxy를 목표로 주면 proxy만 최적화» → 우리도 «에이전트가 만든 결과»를 프록시가 아니라 **주문 원장·파일 실물**로 판정(성과 필터와 같은 축).
+- **런타임:** Claude Code v2.1.356 «버그 수정만» · Codex 알파 0.180.0-alpha.26~29 → 0.181.0-alpha.1~3 · llama.cpp b13604→b13638 12빌드(Apple Metal 커널 0) · three r188 + 5커밋 → **설치·업데이트 0(G1)** · 우리 맥 실측 0.
+- **남은 `[미확인]`:** MLX 0.33.0·Ollama 0.40.25 Apple Silicon 실측 · MolmoWeb2 우리 과제 성공률 · Harness²·Kelvin 우리 맥 실행 0.

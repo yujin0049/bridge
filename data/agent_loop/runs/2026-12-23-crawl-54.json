@@ -1,0 +1,129 @@
+{
+  "run": "2026-12-23-crawl-54",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.52 + M-b2b-reels 성과 필터 42번 — WSJ 12/22 «Intentional Discovery»(AI 답변 안 대화형 Sponsored + Gemini 설명 · 클릭 없이 나중에 산 사람을 광고에 귀속하는 지표 테스트 · 광고주 직접 구매 불가·blended) · Shopify Shell(12/21 공식 · Shopify Labs 첫 릴리스 · draft 검토 후 라이브 · 모든 플랜 · Mac+web) · Adobe Personal Agent Optimization(12/16) · Google Merchant Center Automated Short Titles(+5.5% 주장) · Meta Marketing Science «Impact Flywheel»(12/22) · Ads Manager «Duplicate and swap media»·«Facebook Reel Overlay» 개명 · WARC 12/21 · Razorpay Agentic Commerce Engine(12/21 · 5,000+ 브랜드)."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-30 — @marc_oschoi Threads 프로필 직접 열람(12/23 09:0x KST): 팔로워 6,205명 그대로(53회차 6,205) · 새 글 6건 — DhQWXOaI5HY(00:14) · DhQXN3uEv9W(00:21) · DhQYakYEuIj(00:32 · 수정됨 · «긴급 공지» · 현지 일본 맞춤형 번역/디자인세팅 ₩130,000 — 12/19 ₩150,000에서 −₩20,000) · DhQYnHzkqBd(00:34 · «연말 특별 행사» 12/31) · DhQOKT7kjO5(12/22 23:02 · 12/13 인용) · DhQOjYzkn0n(12/22 23:06 · «상세페이지 프로젝트 1600여건») — 전부 자기서술."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai-stack §61 + R-3d §4.41 + M-agent-loop §54 — llama.cpp b13604→b13638 12빌드(12/23 00:58~06:04 KST · Vulkan FP8 KV FA #35377 · CUDA MMVQ 묶음 #34307 · Llama Chat ~/.config/llama/ui.json #34711 · Apple Metal 커널 0) · Claude Code v2.1.356(12/23 03:39 KST · «Bug fixes and reliability improvements» 한 줄) · Codex 0.180.0-alpha.26~29 → 0.181.0-alpha.1~3 · Ollama v0.40.25·ComfyUI v0.49.0·MLX v0.33.0 변동 없음 · three r188 + 5커밋(#36112 #36114 #36113 #36115 #36109) · Needle Image3D(회전 WebP · 뷰어 37 KB) · TourForge Studio · Plyform Studio."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §15 — Polar·Dodo 문서 값 그대로(변동 없음): Polar Payout fee 0.25%+$0.25 · Cross-border 0~1.25%(한국 값 없음) · KRW 최소 $40 · Dodo «Payout routes and currencies vary by country — contact support» · Creem 환전·Gumroad 은행 출금 수수료 미기재 → 빠진 4건 [미확인] 유지 · 후보 순위·$12/$19·Gumroad 1순위 불변."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.68 + M-gov ㊺ — 12/22 LME 확정: 현물 2,780.00(−115.00 · −3.97%) · 3M 2,695.50(−6.50 · −0.24%) · 재고 218,325(−375) · 백워데이션 84.50(−108.50) — 2영업일 연속 축소(212.00 → 193.00 → 84.50) · 9/30 대비 −23,050 · 취소 창고 9,550 t(+975) · 12/23 09:0x 中国 고시 전(공란) — 12/22 확정 기준(长江 19,740 · 佛山 A00 19,480 · 加工費 佛山 630) 유지 · 디자인 Core77 «Standout Lighting Designs Spotted in 2026»(12/22 · 수압 프레스 알루미늄 Omri Polishuk · Hay Host Portable · 80년대 expanding Architect's Lamp · Posto · Star System)."
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 54회차 절 + 수집함 기준일(54회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §49 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·54회차·부록 C)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-23-crawl-54.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "8c48a01ebd808b214f83a9bcfec6632c5fb9445dbfd8e0935fb871658dde9ae3"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "2cb51d84237364612e337025cff3b6abfe8831c65e8e84aeb55a81cd324e0159"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "82e7d45534a2dde8ee20b641f563aa6f9fba721fe33e44b74f6e8c893f358adb"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "cc945ed2aaa6d695a450605abfdb2f751db47ecf4fca032c0eeb63623cd1f978"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "db02505f2cd53eeb931294bc2a587bc64e1cc2c29996431da4f49ceff822a028"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "69d939d69134394850fdec1487b945d2a04ecbac9c001c1a0c72ec36adbcbad7"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "235efcf7aa1ad021e9532a07d413cb3027f47c86e48070f08552b76215174793"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "9156c93ac77ef814a9ba70379b198eabf4c828bf1da586538f38b917c91082af"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "fecca9b3533e14d666048fee18961e10cb3162e24bd3561d899408f42a743683"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "e869e71a5eaae2838bee00aa82ab7c1b53af4f12917995912be1b6e64a78b1fb"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "00b62da94d8bcea532fec981e22807f7ca593259ddf7ebb129008ba182574431"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "8b5e0bf4f0b518f933b87219a9a282490c1cdb0df48a16b0fc526c63bf505a39"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "1e10562292d6a07d0c980ce4da26542032c6d883ca66bc8d8c19363aeb675de2"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "50d8e16c101f21cd89e8bb363775e73d1c7aebed1563bef3177b6d23f9cad0cd"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "9bddea1165923dee304461a9a0d07d3d427d72ceacf7752664f735ab984aca2e"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "54회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — git diff 추가 줄의 수치 줄은 리서치·모듈·태스크에 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 44 · held 2»)은 49~53회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~53회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/22 LME 정산·재고는 Westmetall 22. December 2026 행으로 확인했고, 12/23 中国 현물·加工費는 11:40 KST 고시 전이라 공란(12/22 확정 기준 유지). MoR 빠진 4건은 [미확인] 유지.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

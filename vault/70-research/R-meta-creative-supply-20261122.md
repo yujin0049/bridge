@@ -1648,3 +1648,59 @@ Klaviyo **같은 사이트 매출**(작년 동일 브랜드 비교 · **11/1~26 
 - **«AI는 어디서 사나를 바꾼다»** — 우리 상품 페이지의 **가격·배송·결제 수단**을 텍스트로 명시(성과 필터 40번과 같은 축) · «에이전트 결제 13%»·«딜로이트 8%» → 지금은 **AI 보조 승인 단계**에 맞춘다(완전 자율 구매 전제 금지).
 - **Muse Video 2/Image 2** — 광고 도구 반영 날짜 없음 → **지금은 설정 점검만**. «30초·동기 오디오» 수치는 예고 기준이며 우리 소재 기준으로 쓰지 않는다.
 - **가져오지 않을 것** `[설계]`: 13%·8%·1%를 우리 CVR로 · «AI가 아마존을 대체한다» · 웰니스 테스트 수치를 우리 화장품·가구에 · UCP 체크아웃을 우리 채널로(한국·우리 상품 해당 없음).
+
+
+## §4.52 12/22~23 — Google AI 검색 광고 «Intentional Discovery»(WSJ) · Shopify Shell «에이전트가 맞춤 소프트웨어를 만든다» · Adobe «Personal Agent Optimization» · Meta Marketing Science «Impact Flywheel» (2026-12-23 09:0x · 54회차)
+
+### 4.52-1. Google AI 검색 광고 — WSJ «Intentional Discovery» 실험 `[확인·2차·통신 인용]`
+
+- **Search Engine Roundtable 12/22**(Barry Schwartz · WSJ 인용): Google이 AI Overviews·AI Mode 광고의 클릭률을 높이려 **답변 안 광고 배치·텍스트 형식·제품 캐러셀**을 실험 중. 내부 명칭 **«Intentional Discovery»** — 브랜드·제품이 정해지지 않은 **«일반적 조언»을 찾는 사람**에게 도달하는 새 광고 상품.
+- 형식: **AI 답변 안의 대화형 Sponsored 섹션** + **Gemini가 «왜 이 광고주의 제품이 이 질문에 맞는지» 설명** + 후속 질문 제안.
+- **광고주는 AI Overviews·AI Mode에 직접 광고를 살 수 없다** · Google은 그 성과에 대한 구체 데이터를 주지 않고 **전체 검색 광고 성과를 섞어(blended)** 보여준다.
+- **«클릭하지 않고 광고를 본 사람이 나중에 산 것»을 그 광고에 귀속(credit)하는 지표 테스트** · AI 검색 결과와 표준 검색의 광고 성과 비교 테스트도 계획.
+- Schindler «experiments promising» — AI 대상 광고를 더 많은 사용자·쿼리로 확대 중 · «광고 중 얼마를 Google 목소리로, 얼마를 광고주 목소리로»도 실험(WSJ).
+- 53회차 곁들임 1줄(«WSJ 12/21 보도»)의 상세 — 중복 아님 · WSJ 원문 직접 열람은 아님(SE Roundtable 인용).
+
+### 4.52-2. Shopify «Shell» — 에이전트가 맞춤 소프트웨어를 만든다 (12/21 공식) `[확인·1차·공식]`
+
+- Shopify 12/21 공식 「Meet Shell」 — **Shopify Labs**(실험적 초기 제품 인큐베이터) 첫 릴리스 · **이미 Shopify 판매자에게 제공** · Mac+web(shell.app) · **모든 Shopify 플랜 포함** · «Expect fast updates and sharp edges».
+- «AI agent 팀이 어떤 비즈니스든 맞춤 소프트웨어를 만든다» — 새 아이디어 또는 기존 스토어에서 시작 → 새 페이지 · 앱 · 자동화 · 정기 실행.
+- **harness** = 라이브 데이터 · 검증된 빌딩 블록 · **안전하고 보이는 변경 경로**를 연결. **기본값: 변경은 draft에 쌓여 검토 후 라이브** · 스토어 데이터는 Shopify admin과 동기화.
+- «Shopify 핵심 인프라를 **물리적 제품 판매자 밖**으로 확장하는 첫걸음» — services · memberships · digital products · courses.
+- PYMNTS 12/22 — «많은 Shopify 판매자가 이미 스토어를 AI 에이전트에 연결하지만, 자체 도구·에이전트 스택을 유지하는 데 시간이 든다»는 문제의식.
+
+### 4.52-3. Practical Ecommerce 12/22 「New Ecommerce Tools」 — AI 에이전트용 도구 `[확인·2차·업계지]`
+
+- **OpenAI 「ChatGPT for Marketing」** — 마케팅 팀의 기존 도구를 ChatGPT에 연결하는 플러그인 · 고객 리서치·브랜드 가이드라인·과거 프로모션으로 캠페인 계획·제작·측정 · 파트너 플러그인 **Shopify·Canva·HubSpot·Mailchimp** · 플랜·지역별 제공 다름.
+- **Adobe CX Enterprise** 3종(12/16 보도자료) — **Personal Agent Optimization**(에이전트 트래픽 양 · 에이전트가 찾는 것 · 브랜드 발견 경로) · **Experience Manager Sites Optimizer**(에이전트가 사이트에서 겪는 마찰 지점 + 수정 제안) · **Commerce Business Agent**(에이전트에게 어떤 제품·가격을 보여줄지 판매자가 선택).
+- **Google Merchant Center 「Automated Short Titles」 테스트** — YouTube·Discover 같은 시각 배치용 짧은 상품명 생성. Search·PLA 제목은 안 바뀜. Google «클릭 평균 **+5.5%**» 주장(자사 주장 · 검증 없음). 매장이 켜고 끌 수 있음.
+- **BigCommerce(Commerce) 「Companion」·「Smart Edits」** — 판매 추이·상위 제품·체크아웃 이탈 질문 답변 + 승인 시 제품·카테고리·주문 상태 수정 · 대량 편집.
+- **MobiLoud MCP** — 스토어 앱을 Claude·ChatGPT·Grok에 연결해 평문 지시 → 승인 후 제출.
+
+### 4.52-4. Meta Marketing Science 12/22 «From Output to Outcome» — Impact Flywheel `[확인·1차·공식]`
+
+- Meta Business 12/22 — Marketing Science 백서 시리즈 Chapter One.
+- **Impact Flywheel 3단계**(순서 아님 · 병렬): **Level 1 «Answer faster»**(반복·검증 가능한 작업 자동화 — lift-study readouts 등 · **«time saved ≠ value created»**) · **Level 2 «Answer more richly»**(기존 산출물을 더 깊게 — 카테고리 리포트 → 브랜드별 결과·권고) · **Level 3 «Ask anew»**(없던 인사이트 — 크로스채널 캘리브레이션).
+- **4요소**: ⑴ contextual data foundation ⑵ **incrementality & business outcomes** — «자동화된 시스템은 준 목표를 한결같이 추구한다 — 대리 지표(proxy)를 목표로 주면 그 proxy만 최적화» ⑶ accuracy·orchestration layer(human+LLM judges) ⑷ «what next»(Ch2~6 예고).
+- **우리 적용:** «proxy 최적화» 경고는 우리 성과 필터(«플랫폼 전환 ≠ 실제 주문» · «클릭 ≠ 매출»)와 같은 축 · «time saved ≠ value created» → 자동화로 아낀 시간을 «성과»로 보고하지 않는다.
+
+### 4.52-5. Meta Ads Manager 12/22 변경 2건 · WARC 12/21 `[확인·2차·업계지]`
+
+- **«Duplicate and swap media»** — 일부 계정 Ads Manager의 ad 액션 메뉴(Quick duplicate와 Copy 사이)에 등장. Meta 미문서화 → 테스트로 보임(PPC Times 12/18 · LinkedIn). «어떤 설정이 복사되는지 모름» — URL 파라미터·추적·Advantage+ creative enhancements·카탈로그 설정 확인 전 대량 사용 금지.
+- **«Ads on Facebook Reels» → «Facebook Reel Overlay»** 개명 — 유기 FB Reels 위에 배너가 얹히는 placement(전체 화면 Reels 배치와 구분) · Jon Loomer «가장 싼 재고 — reach·impression 캠페인 결과를 부풀릴 수 있다» · 포스트 루프 광고 종료.
+- **WARC 12/21** — 2026 소셜 광고 지출 **+23.9% → $403.5bn** · Instagram 성장률 2026 32.7% → 2028 15.7% 전망.
+- **WhatsApp Business 요금 1/1** — 인도·인도네시아 USD 인하 · INR·IDR 카드 인상 · 콜롬비아 인상.
+
+### 4.52-6. 곁들임 `[확인·2차·업계지]`
+
+- **Razorpay 「Agentic Commerce Engine」**(12/21 · CNBC TV18 12/21) — **5,000+ 브랜드**를 ChatGPT·Claude·Grokbot에 연결 · 카탈로그·가격·재고·체크아웃·결제를 어시스턴트에 공급 · 한 세션에서 여러 브랜드 구매 + **UPI 1회 결제**(인도 · Amazon×Instinct와 같은 «에이전트 결제» 흐름).
+- **Google Cloud 블로그 삭제** — «AI 답변 엔진이 요약하니 클릭이 훨씬 적다» 게시 → 삭제 · 대변인 TechCrunch «framed too broadly» «editorial lapse»(Digital Influence 12/22).
+- **Search Engine Land · Loop Digital 12/22** — **Smart Bidding Exploration이 2027-01-18부터 Shopping 캠페인까지**(포트폴리오 입찰 전략 설정 적용 · 예: target ROAS 200% + tolerance 10% → 유효 180%) · Google Ads AI Max 워크플로 4개 · AI Mode 광고에 웹사이트 주소 표시 테스트.
+- ecomguru 12/22 — Shopify Tax 자동 신고 12/31 종료(2027-01-01부터 US 매장 직접 신고 · 우리 무관).
+
+### 4.52-7. 우리 적용 `[설계]`
+
+- **성과 필터 42번(→ [[M-b2b-reels]])** — «클릭 없이 나중에 산다»: Google이 AI 광고를 보고 **클릭 없이** 나중에 산 사람을 광고에 귀속하는 지표를 테스트 중(WSJ 12/22). ⑴ CTR·클릭 급감 ≠ 소재 실패 ⑵ 최종 판정은 **주문 원장** ⑶ «광고 노출 후 N일 내 구매(클릭 없음)» 칸을 따로 ⑷ **Intentional Discovery는 광고주가 직접 못 사고 Google 성과는 blended** → 플랫폼 리포트 안 «AI 검색» 분리 불가를 전제로.
+- **Shopify Shell** — «draft 검토 후 라이브 + harness»는 우리 H3 게이트와 같은 구조 · 우리는 Shopify 스토어 없음 → **지금은 참고만**.
+- **Adobe Personal Agent Optimization · Google Automated Short Titles** — «에이전트가 찾는 것(질문·가격·재고)을 HTML 텍스트로»(성과 필터 40·41과 같은 축) · «+5.5%»는 Google 주장이므로 우리 기대치로 쓰지 않는다.
+- **가져오지 않을 것**: «Intentional Discovery»를 우리 광고 상품으로 · «+5.5%»·«$403.5bn»·«+23.9%»를 우리 수치로 · Shell을 우리 도구로 · Razorpay 5,000 브랜드를 우리 시장으로.

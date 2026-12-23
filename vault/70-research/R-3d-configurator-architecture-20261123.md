@@ -987,3 +987,12 @@ created: 2026-11-23
 - **three.js main #35716** — r188 뒤 8번째 커밋(TRAA motion depth test 예제). 188→189 가이드 변동 없음.
 - **우리 적용 `[설계]`:** ⑴ **FORMA의 «폭 1,500 mm 미만 서랍 금지»** → 우리 뷰어의 «불가 사유 문장» 규칙 사례(§4.28·§4.38의 «다음에 놓을 수 있는 모듈만»과 같은 축 · F10~F13 불변) ⑵ **공유 링크 복원 + 사양서 PDF**(FORMA·Modular Shelf) → 뷰어 v1.1 체크 후보 ⑶ **INTR의 «스토어가 단일 진실 원천 + IntersectionObserver 지연 초기화 + TypeScript 호환 규칙»** → 우리 정적 3D 쇼룸에 그대로 대조할 참조 ⑷ **Joint Sketch(한국 · AI+3D 공간)**는 경쟁·참고 관찰만 — 우리는 가구 모듈 컨피규레이터, 겹치지 않는다 ⑸ Simplio3D STEP 어셈블리는 **상용 SaaS 참고**(설치 0 · G1).
 - **가져오지 않을 것 `[설계]`:** 개념 포트폴리오의 가격·치수를 시장값으로 · Joint Sketch «1,000명»(구독 누적)을 유료 고객으로 · INTR을 «검증된 성과»로 · STEP 업로드를 우리 파이프라인으로.
+
+
+## §4.41 12/22 — Needle «Image3D»(돌려보는 3D 모델을 WebP 한 장으로 · 뷰어 37 KB) · TourForge Studio «제품 컨피규레이터»(스플랫) · Plyform Studio(12/22 론칭) (2026-12-23 09:0x · 54회차)
+
+- **Needle Image3D** `[확인·2차·업계지]`(renderu 12/22 · Alex Rowan): three.js 기반 웹 3D 엔진 **Needle**이 Needle Cloud에 **Image3D** 추가 — 3D 모델을 **상호작용 WebP 한 장**으로. JS 없으면 일반 이미지로 보이고, **뷰어(약 37 KB 압축)**를 포함하면 회전(hover·터치). 카메라 각도·조명 변경, 스튜디오 조명·자동 회전 마크업 설정. Needle Cloud: 모델 편집 → Versions → Run workflow → Create Image3D · 업로드 시 체크 · WebP 다운로드 · 뷰어는 **npm 공개**. **미공개:** 해상도 · 각도 수 · 파일 무게 · 애니메이션·복잡 머티리얼 처리 · CMS 재압축. «프리뷰·로딩 플레이스홀더이지 풀 뷰어 대체 아님».
+- **TourForge Studio** `[확인·2차·업계지]`(radiancefields 12/22 · Michael Rubloff): Jamie Cardoso 업데이트(Fix 162 → 웹앱 Fix 166) — 2D 영상 인트로 → Gaussian splat 자동 전환 · **제품 컨피규레이터**(그래픽·카메라·버튼·애니메이션 커스터마이즈) · adaptive LOD · lossless geometry compression · 모바일 그래픽·메모리 개선. 기존 프로젝트는 재추출 필요. $99 Desktop 라이선스(로컬 제작 · 자체 HTML/ZIP) · 호스팅 URL은 구독 별도.
+- **Plyform Studio** `[확인·2차·디렉터리]` — 12/22 FirstIndexed 등재(도메인 12/21 등록) · «제조사용 3D 가구 컨피규레이터» — 딜러용 견적·공장 전달 · 룸 플래너 · CAD · ERP·CRM 연동(사이트 자체 설명) · 실사용·가격 `[미확인]`.
+- **우리 `[설계]`:** Image3D는 **카드·그리드의 프리뷰와 로딩 플레이스홀더** 자리 — 컨피규레이터 본체(GL) 전에 가벼운 회전 이미지. **37 KB 뷰어**는 우리 초기 로드 예산에 맞지만, 해상도·용량 미공개 → 실측 전 «가볍다» 단정 금지 · 스플랫 TourForge는 «개념 참고»만(우리는 절차적 Three.js).
+- **가져오지 않을 것:** Image3D를 «컨피규레이터 대체»로 · TourForge 가격·성능을 우리 기준으로 · 등재 디렉터리의 자사 설명을 검증된 성과로.

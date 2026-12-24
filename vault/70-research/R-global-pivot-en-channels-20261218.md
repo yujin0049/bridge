@@ -345,3 +345,15 @@ created: 2026-12-18
 - **Gumroad `[확인·1차·공식]`** (Getting paid · Dec 2026): **한국 KRW · min 40,000** · 출금 요일 **수요일** · 7일 보류 · 2~7영업일 · **은행 출금 수수료 기재 없음**(PayPal만 2%) → **`[미확인]` 유지** · 월 $20,000 넘으면 직접 판매 5% + $0.50(카드 수수료 별도).
 - **결론:** 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 · 개인계정 가능(Polar·Paddle) **불변**.
 - **금지 `[설계]`:** 개인 글 «최대 1%»를 Polar 한국 공식 요율로 · «문서에 없음»을 0%로 · 2차 정리 «listed»를 «승인»으로.
+
+
+## §18 MoR 후속 — 12/24 저녁 공식 문서 재확인: 값 변동 없음(빠진 4건 `[미확인]` 유지) · 2차 집계 «Dodo 가격 페이지 12/24 재확인» · Polar «KRW ↔ Stripe USD wire» 불일치 2차 지적 (2026-12-24 21:1x · 57회차)
+
+- **Polar `[확인·1차·공식]`**(features/finance/payouts · 12/24 열람): **Payout 0.25% + $0.25** · **크로스보더 이체 0~1.25% «계좌 국가에 따라» · 예시 유로 국가·영국 0.25% · 한국 값 없음** · 30일 미출금 $2 · KRW 최소 $40(USD $10 · EUR $13 · GBP/CHF $15) · 7일 정산 보류(2026-05-12 이후 조직) · 수동 출금 · 4~7영업일 · 출금 24시간 1회 → **변동 없음 · 한국 크로스보더 요율 `[미확인]` 유지**.
+  - 2차 블로그(itadigital-lab 12/14) `[확인·2차·개인 글]`: Polar 지원국 목록에 한국 · Stripe Connect Express는 «recipient» 계약만 가능(카드 결제 capability 없음) · **Polar는 «KRW» 현지 통화 은행 계좌 요구 ↔ Stripe «Global Payouts»는 한국을 «KR · 현지 통화 없음 · USD · Wire · private preview»로 표기** — «두 문서가 다른 rail을 말한다»는 지적 · **공식 값으로 쓰지 않는다**.
+- **Dodo `[확인·1차·공식]`**(Payouts Process · 영어 12/23 갱신 · 한국어 12/24 갱신): «Payout routes and currencies vary by country — contact support» 그대로 · Local bank transfer = 현지 통화 · 수수료 없음 / SWIFT USD = 건별 수수료 / Payoneer = 일반 계좌 · Settlement currencies(USD·EUR·GBP 지갑)는 지원팀 요청 시 · «계좌 국가가 ID 국가와 달라도 된다(본인 명의면)» → **한국 로컬 송금 가능 여부 문구 없음 → `[미확인]` 유지**.
+- **Creem `[확인·1차·공식]`**(payouts docs): 3.9% + $0.40 · 출금 **$7/€7 또는 1% 중 큰 쪽** · USDC(Polygon) 2% · 최소 $50 · 1·15일 · «환전은 은행 파트너가 자동 적용 · 소액 수수료 — 통제 밖» 비율 없음 → **한국 환전 요율 `[미확인]` 유지**.
+- **Gumroad `[확인·1차·공식]`**(Getting paid): 한국 **KRW · min 40,000** · PayPal 2%(제한 국가만) · 은행 출금 수수료 기재 없음 · 2~7영업일 · $100 최소 → **`[미확인]` 유지**.
+- **2차 집계 saaspaymentfees(12/24 갱신 · Dodo 가격 페이지 12/24 재확인)** `[확인·2차·집계]`: «Creem 출금 7 USD 또는 1% · 환전료 Not stated» · «Gumroad 은행 출금 Not stated · PayPal 2%» — 새 공식 값 0.
+- **결론:** 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 · 개인계정 가능(Polar·Paddle) **불변**.
+- **금지 `[설계]`:** 2차 블로그의 «Stripe USD wire»를 Polar 한국 출금 경로로 · «문서에 없음»을 0%로.

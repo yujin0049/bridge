@@ -1319,3 +1319,16 @@ ReVault **1.2가 '인쇄판 뷰'와 '전면 새 모바일 버전'을 같이 낸 
 - **디자인:** **Woojin Park «(PU-T-B) Offset Radius 01»**(알루미늄 곡선 2 + 폴리우레탄 튜브 · 600×705×810 mm · COLLECTIBLE NY 2026) · **Foro3D 알루미늄 3건**(6061-T6 CNC GEO · 재활용 캔 Aperire · 단일 판 접기 Alu) · **Hannah Fastrich «Conic 01»**(손 용접 강철 + 반투명 세라믹).
 - **우리에게 `[설계]`:** ⑴ «노출 프레임 + 유연 튜브 착석면»(Offset Radius 01) — 모듈 가구의 «접합을 줄이는» 다른 결 ⑵ **단일 판 접기(Alu)** — 부품 수 축의 참고 ⑶ **6061-T6 CNC** — 알루미늄 가공 사양 대조 ⑷ 12/23 값이 12/15와 같다는 건 우연·«바닥» 아님.
 - **가져오지 않을 것 `[설계]`:** 전시작·목록을 우리 SKU·가격으로 · «연간 −11%»를 조달 전망으로 · 12/24 공란을 «보합»으로.
+
+
+## ㊽ 12/24 — 12/24 중국 확정(长江 19,080(−410) · 佛山 A00 19,040(−320) · Φ120 加工費 3곳 상승: 佛山 660·无锡 600·南昌 700) · LME 12/24 미게시(12/25 02:00 KST · 12/25·28 휴장) · 디자인 Shaha Raphael · Muuto Cast Table · Wexler Gallery Boo 샹들리에 (2026-12-24 21:1x · 57회차)
+
+- **12/24 중국 확정** `[확인·1차·시세]`: 长江 19,080(−410) · SMM A00 19,080(−410) · **SMM 佛山 A00 19,040(−320)** · ADC12 20,700(−300) · A356 19,600(−400) · **加工費 Φ120 佛山 660(+10) · 无锡 600(+100) · 南昌 700(+150)** · 정합 0元 · 沪铝主力 18,545(−510 · −2.68%) · 长江升贴水 115~155(−35) · 交易库存 42.9万吨 · 铝棒库存 8.85万吨(年内 최저) → [[R-aluminum-acrylic-actual-20261123]] §4.71.
+- **LME 12/24 미게시**(Westmetall·LME Official 최신 = 23 Dec · 12/25 02:00 KST 이후) · 12/25·28 성탄 휴장 → 다음 정산 12/29(화).
+- **디자인:**
+  - **Shaha Raphael**(Wallpaper* 12/24 · 2027 주목 신진 · 베이루트): **주조 알루미늄 lamp «Surface Tension»** · **«Articulation» desk — 화산석 조각 ↔ 주조 알루미늄 두 버전** · 구불구불한 알루미늄 진열 캐비닛 «Cabinet of Curiosities» · 22개 흑색 현무암 조각 «Do You Remember 0.9 Million Years Ago?» · Jimmy Choo용 plinth.
+  - **Muuto «Cast Table»**(John Tree · Maison Korea 12/24): 전통 셰이커 테이블의 목재 다리를 **재활용 알루미늄**으로 재해석 · **HAY «Pao Portable Lamp»**(후카사와 나오토 · 그린·블루 추가) · Fritz Hansen Monolit Chair(합판 베이스·낮은 팔걸이 옵션).
+  - **Wexler Gallery @ Design Miami**(12/1~6 · luchyachtguide 12/23): Francesco Maria Messina **«Sipario Cabinet»** — 금속 판 문이 무대 커튼처럼 옆으로 · **Henry Baumann «Boo» 모바일 샹들리에** — 반투명 아크릴 레진 + 연마 금속 프레임 · Musubi(목공 접합 + mappa burl).
+  - **Metropolis BDNY 2026**(12/23): Expormim **Leku** — **융합 유리를 산화 알루미늄 베이스 위에** · Juniper Ground Control(놋쇠·알루미늄 벽 스위치) · Pern Baan × OTS Waii(라탄 + 정밀 스테인리스) · Dedon Tricot.
+- **우리에게 `[설계]`:** ⑴ **«같은 조형이 석재와 알루미늄 두 소재»(Articulation)** — 모듈 가구의 소재 대체 견적표 참고 ⑵ **«재활용 알루미늄으로 목재 다리를 대체»(Cast Table)** — 2020 프로파일 옷걸이+협탁의 «알루미늄 다리» 문구 ⑶ **«금속 판 문 + 프레임»(Sipario)** — 도어 축 참고 ⑷ **«반투명 아크릴 + 금속»(Boo)** — OPALINE·조명 라인의 소재 축.
+- **가져오지 않을 것 `[설계]`:** 전시작·수상 목록을 우리 SKU로 · «SMM 예측 구간»을 조달 전망으로 · 12/24 미게시 LME를 «보합»으로.

@@ -2054,3 +2054,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 커뮤니티 수치는 자기신고·단일 사례(표본 통계 아님) · 한국 시장 가격·해지율 조사 0건 · 업계 가격 페이지는 견적 예시 · 虎嗅·deepdata 통계 원 보고서 대조 0건.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-retainer-b2b.json --strict-numbers` exit 0(PROCEED).
+
+---
+
+## 2026-12-24 21:4x KST — Pickle (피클) — 57회차 크롤링 — 12/24 중국 확정(长江 19,080(−410) · 佛山 A00 19,040(−320) · 加工費 3곳 상승 660/600/700) · KakaoPay×Muse(12/22) · Shopify Spend Permissions(12/15) · «A/B 승률 16%의 착시» → 필터 45번 · Ollama 0.40.26-rc1 에이전트 런타임
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-24 21:00 KST 정기 실행(57회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.55** + [[M-b2b-reels]] **성과 필터 45번** (KakaoPay×Muse — 12/15 제휴·12/22 결제 · 한국 금융정보 제한 규정 · **Shopify Spend Permissions(12/15 · dots)** — 한도·주기·상점·카드 사전 승인 → 한도 안이면 매번 승인 없이 결제 · 즉시 차감·복구 없음·책임 고객 · **The Paypers 12/24** «에이전트 결제는 배송까지»(BLIK 71% · 락커 68% · Shopify agentic checkout은 shipping만 · ACP fulfillment 4종 · mandate 만료·한도) · **Muse Japan 7사 상세**(ITmedia 12/24) · Muse 브라질 12/3(24개 브랜드) · **TweakIndex «10번 중 9번 ±1.2% 미만 · 사례 중간값 16%» · Littledata Shopify CVR 1.4% · Datadrew «신규 광고 1/16만 28일 상위 10% · 7일차 10~25%→33% ↔ 3.6% · 랜딩 4.4% ↔ 7.8%» · Ecom Circle «20개 중 15개 같은 광고»**)
+- [[R-threads-branding-benchmark-20261121]] **§4-33** (`@marc_oschoi` 12/24 21:1x — 팔로워 **6,298**(+77) · 새 글 2건 — `DhUibSrkn_B` «브랜드가 브랜딩이 안 되는 결정적 이유» · `DhU_AXToyah` «어메… 이거 뭡니까»(조회 3.6천 · 좋아요 47) · **56회차 누락 1건** `DhS9KYfEunZ`(00:31 KST · «차별화 전략») · **«사이비 종교» 글 좋아요 38→249**)
+- [[R-local-ai-stack]] **§64** · [[R-3d-configurator-architecture-20261123]] **§4.44** · [[M-agent-loop-graph]] **§57** (llama.cpp b13678→b13683 5빌드 — Metal 0 · Claude Code v2.1.358 Windows `rm` 확인 1줄 · Codex 0.181.0-alpha.14~.15 · ComfyUI v0.50.0 + 3커밋 · **Ollama v0.40.26-rc1 «agent: add native agent runtime to Ollama #20443»** · MLX 변동 없음 · three r188 + 1커밋(#36141) · **컨피규레이터 Suvarnelle(660vh 스크롤) · Novelty Boy · Visage3D · Glorvia 3D 드레스 · Arden House 1.0 · «Threejs Website» Claude 스킬**)
+- [[R-global-pivot-en-channels-20261218]] **§18** (공식 문서 변동 없음 — Polar 출금 0.25%+$0.25 · 크로스보더 0~1.25% «국가별» · 한국 값 없음 · KRW 최소 $40 · Dodo «contact support» · Creem 7 USD/EUR 또는 1% · Gumroad KRW min 40,000 → **빠진 4건 `[미확인]` 유지** · 2차 블로그 «Polar KRW ↔ Stripe Global Payouts USD wire» 불일치 지적 · saaspaymentfees 12/24 갱신 · 후보 순위·`$12/$19`·Gumroad 1순위 불변)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.71** (**12/24 중국 확정** — 长江 **19,080(−410)** · SMM A00 19,080(−410) · **SMM 佛山 A00 19,040(−320)** · ADC12 20,700(−300) · A356 19,600(−400) · **加工費 Φ120 佛山 660(+10) · 无锡 600(+100) · 南昌 700(+150)** = 3곳 상승 · 정합 0元 · 沪铝主力 **18,545(−510 · −2.68%)** · 长江升贴水 115~155(−35) · 社库 42.9만 t · 铝棒库存 8.85만 t(연내 최저) · **LME 12/24 미게시**(12/25 02:00 KST · 12/25·28 휴장 → 12/29))
+- [[M-gov-modular-furniture]] **㊽** (Shaha Raphael — 주조 알루미늄 Surface Tension · Articulation 석재↔알루미늄 · Cabinet of Curiosities · Muuto Cast Table(재활용 알루미늄 다리) · Wexler Gallery Sipario Cabinet·Boo 샹들리에 · Metropolis BDNY Expormim Leku)
+- `vault/00-index.md` 57회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§52** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-24-crawl-57.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 커머스·CRO `[확인·1차·공식]`/`[확인·2차·매체]`:** KakaoPay×Muse(12/22) · **Shopify Spend Permissions(12/15)** — 한도 안이면 매번 승인 없이 결제(주·월·총액 · 건당 상한 · 지정 카드) · The Paypers «배송까지» · Muse Japan 7사 상세 · **성과 필터 45번**(«A/B 승률 16%는 발표된 승리담 · 신규 광고 1/16»).
+2. **스레드 §4-33 `[확인·열람·자기서술]`:** 12/24 21:1x — 팔로워 **6,298**(+77) · 새 글 2건 + 56회차 누락 1건 · **«사이비 종교» 글 좋아요 38→249**.
+3. **스택·3D `[확인·1차·공식]`:** llama.cpp b13678→b13683 5빌드(Metal 0) · Claude Code v2.1.358 · Codex alpha.14~.15 · ComfyUI v0.50.0 + 3커밋 · **Ollama v0.40.26-rc1 «native agent runtime»** · three r188 + 1커밋 · 컨피규레이터 Suvarnelle·Novelty Boy·Visage3D·Glorvia.
+4. **원자재 `[확인·1차·시세]`:** **12/24 중국 확정** — 长江 19,080(−410) · 佛山 A00 19,040(−320) · Φ120 佛山 660·无锡 600·南昌 700 · **LME 12/24 미게시**(12/25 02:00 KST · 12/25·28 성탄 휴장 → 다음 12/29).
+5. **남은 `[미확인]`:** 12/29(화) LME 정산 · 12/25 중국 고시 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26-rc1·MLX 0.33.0·llama.cpp b13683 우리 맥 실측 0 · `@marc_oschoi` 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-crawl-57.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

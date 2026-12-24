@@ -1598,3 +1598,16 @@ created: 2026-11-21
   - **약관 주의 `[확인·1차·공식]`:** Cognition Platform Terms(2026-11-16 갱신) **3.3.1** — «Cognition may use Customer Data for model training purposes and to improve and enhance the Services. If you subscribe to a paid Service Tier, you may opt out» → **무료 플랜엔 옵트아웃 없음**(유료 Pro/Max/Teams는 Settings > General > Data controls & privacy «Allow training» 끄기 · Enterprise는 서면 동의 전 학습 0) `[확인·2차·정리]`.
   - **우리 적용 `[설계]`:** ⑴ 우리 환경(유료 Devin·ChatGPT 유료 플랜 없음) → **수령 조건 미충족** `[확인·판단]` · ⑵ **무료 티어 코드·레포를 Devin에 넣지 않는다** — 3.3.1 «무료는 학습 허용·옵트아웃 없음» ⑶ 1/3 마감 기간 한정 «공짜»는 학습 허용 약관과 같이 온다 ⑷ 설치·수령 0(G1).
 - **남은 `[미확인]`:** MLX 0.33.0 · Ollama 0.40.25 · llama.cpp b13678(Metal #35077 포함) **우리 24GB 맥 실측 0** · Devin 제안의 정확한 적용 ChatGPT 플랜 범위(가격 페이지 «Free with ChatGPT Free» 행 ↔ docs «ChatGPT Free 미지원» 불일치) · ComfyUI 0.50.0 우리 맥 실행 0.
+
+
+## §64 12/24 저녁 — llama.cpp b13678→b13683 5빌드(Metal 0) · Claude Code v2.1.358(Windows auto mode만) · Codex 0.181.0-alpha.14~.15 · ComfyUI v0.50.0 + 3커밋 · Ollama v0.40.26-rc1 «네이티브 에이전트 런타임» · MLX 변동 없음 · three r188 + 1커밋 (2026-12-24 21:1x · 57회차)
+
+- **llama.cpp `[확인·1차·공식]`:** **b13678→b13683 = 5빌드**(b13679 10:57 · b13680 11:15 · b13681 11:35 · b13682 14:12 · b13683 14:27 KST · 12/24) — CUDA FA ncols2 미사용 인스턴스 제거(#35697) · hex-gdn widening multiply f16 출력 경로(#34902) · llama: gather DFlash target features on the target device(#35642) · OpenCL Adreno 830 q6_K tiled GEMM work-group 크기 수정(#31485) · OpenCL warm program cache 잔여 미스 수정(#35699). **Apple/Metal 0건.**
+  - b13683 뒤 main: `29bf7a1` models: GLM-5.4 text 지원(#35707) · `0e0a8c2` Vulkan Intel Xe2 int8 coopmat(#35560) · `b01ad28` ui: 도구 호출 뒤 reasoning 스킵 수정(#35777) · `5f85959` ggml: HGGC 백엔드(#34899) · `fe3744d` ui: Hugging Face MCP 정상 로그인(#35588).
+- **Claude Code `[확인·1차·공식]`:** **v2.1.358**(12/24 12:45 KST · gh release 12:55) — «Windows: auto mode가 Git Bash에서 대상이 안 적힌 `rm`(예: `cd out && rm -rf *`)을 묻거나 거부하는 대신 확인하도록 개선» **한 줄 · Windows 전용** · latest 2.1.358 · stable 2.1.352.
+- **Codex `[확인·1차·공식]`:** **0.181.0-alpha.14**(10:39 KST)·**alpha.15**(12:31 KST) — 릴리스 노트 «Release 0.181.0-alpha.N» 한 줄 · 정식 0.180.0 그대로.
+- **ComfyUI `[확인·1차·공식]`:** v0.50.0 그대로 + v0.50.0 뒤 **3커밋** — 프론트엔드 prerelease dist.zip 없으면 스킵(#17462) · **SDForcer 지원(CORE-824 · #18610)** · 파트너 노드 ByteDance **Seedance 2.6 Flash 480p** 추가(#18659).
+- **Ollama `[확인·1차·공식]`:** **v0.40.26-rc1**(12/24 13:43 KST · pre-release) — **«agent: add native agent runtime to Ollama(#20443)»** · `ollama run -x` 채팅 JSON 저장·불러오기(#20819) · `-x` 입력·렌더·텍스트 선택 개선(#20860) · split escape sequence·권한 색 통일(#20863) · parsers: Muse Glimmer tool calling 재작성(#20855) · undeclared tool 명시 호출 보존(#20728) · Responses API 스트리밍 텍스트·reasoning 항목별 버퍼링(#20733) · mlxrunner: host memory 압력에서 scoring scratch cache 테스트 분리(#20734) · CUDA 없이 시작 거부(#20777) · **macOS 설치본 앱 실행 경로 수정(#16640)**. 정식 0.40.25 유지.
+- **MLX v0.33.0** 변동 없음.
+- **three.js `[확인·1차·공식]`:** r188 최신 태그 그대로 · r188 뒤 **+1커밋** — `0fe7e6b` «Examples: Update gltf-progressive to 3.6.2(#36141)»(12/24 19:06 KST).
+- **남은 `[미확인]`:** Ollama 0.40.26-rc1 · llama.cpp b13683 · ComfyUI 0.50.0 · MLX 0.33.0 **우리 24GB 맥 실측 0** · three r188 승격 검토(납품본 핀 r187 유지).

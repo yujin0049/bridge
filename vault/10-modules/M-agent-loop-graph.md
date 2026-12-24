@@ -846,3 +846,12 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Cognition Devin «Devin for ChatGPT users» `[확인·1차·공식]`:** $200 Cloud 크레딧·30일·1/3 마감 · **약관 3.3.1: 무료 플랜은 Customer Data 모델 학습 허용·옵트아웃 없음** → **무료 티어 작업물을 넣지 않는다** · 유료도 기본 학습 허용·옵트아웃 필요 · 수령 0(우리 조건 미충족·G1) → [[R-local-ai-stack]] §63.
 - **우리 H3 게이트에 한 줄 `[설계]`:** ⑴ 에이전트가 바꿀 수 있는 것은 «읽기 / 제안(승인 후 실행) / 금액·수량 ±한도» 3칸으로 적는다 ⑵ **삭제·발송·평가·결제는 밖** ⑶ 승인 화면에 «무엇을·얼마를·어디로» 3요소 ⑷ **무료 티어 SaaS엔 코드·개인 문서를 넣지 않는다**(약관 3.3.1).
 - **남은 `[미확인]`:** Meta 수수료 조건·시점(10월 인터뷰 그대로) · Sentinel AI 실동작 · Muse Network 실제 유출 사고·감사 0 · Devin offer 적용 플랜 범위.
+
+
+## §57 12/24 저녁 — Ollama «네이티브 에이전트 런타임» v0.40.26-rc1 · Claude Code v2.1.358 Windows `rm` 확인 · «Threejs Website» Claude 스킬(12/24) · Shopify «지출 권한» = 한도 안이면 묻지 않는 승인 (2026-12-24 21:1x · 57회차)
+
+- **Ollama v0.40.26-rc1 `[확인·1차·공식]`**(12/24 13:43 KST): **«agent: add native agent runtime to Ollama(#20443)»** — 로컬 모델 실행기가 에이전트 런타임을 내장 · `ollama run -x` 채팅 JSON 저장·불러오기(#20819) · `-x` 입력·렌더·텍스트 선택·권한 색(#20860·#20863) · Muse Glimmer tool calling 재작성(#20855) · undeclared tool 명시 호출 보존(#20728) · Responses API 스트리밍 버퍼링(#20733).
+- **Claude Code v2.1.358 `[확인·1차·공식]`**(12/24 12:45 KST): Windows auto mode가 Git Bash의 `cd out && rm -rf *` 같은 «대상이 안 적힌 rm»을 묻거나 거부하는 대신 확인 — **권한 판단을 한 칸 좁힌 것** · Linux·macOS 변경 0.
+- **«Threejs Website (Grade A)» Claude 스킬**(12/24 추가 · skillsdirectory) `[확인·2차·디렉터리]`: three.js/R3F 뷰어·컨피규레이터·스크롤 씬·모델 갤러리용 스킬 — «스크롤 휠·모바일 깨짐·어두움» 처리 소개(내용 미열람). → [[R-3d-configurator-architecture-20261123]] §4.44.
+- **Shopify «Spend Permissions» `[확인·1차·공식]`**(12/15 · dots): 고객이 Shop 계정에서 **주·월·총액 한도 · 건당 상한 · 상점 · 결제 카드**를 미리 승인 → 에이전트가 **한도 안이면 매번 묻지 않고 결제** · 초과 시 승인 · **주문 즉시 차감 · 실패·환불이어도 복구 없음** · «한도 안 구매는 에이전트가 지시를 잘못 이해했어도 고객 책임» → **H3 게이트의 «승인 없는 자동 실행» 칸은 «금액 한도(주·월·총액) + 건당 상한 + 지정 카드»를 고정할 때만** · 한도를 넘으면 사람 승인.
+- **남은 `[미확인]`:** Ollama 에이전트 런타임 실동작 · 우리 맥 실측 0 · Threejs 스킬 내용.

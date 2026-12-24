@@ -1,0 +1,80 @@
+{
+  "run": "2026-12-24-retainer-b2b",
+  "loop": "research-apply",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-retainer-b2b-monthly-cn-us-20261224.md 신설 — 미국 Reddit(r/web_design 2020·149댓글 · r/webdev 2019 · r/agency 2023·2024·2026-08 · r/localseo 2026-12-19 · r/Entrepreneur 2022)·HN 2017·IndieHackers 2025-11-19 + 중국 V2EX·掘金·脉脉·虎嗅·腾讯新闻·腾讯云·GEO 가격표 — 공개 게시글·댓글 직접 열람 · 출처 41개 URL · 판정 10개 · [미확인] 분리."
+    },
+    {
+      "type": "file_write",
+      "detail": "O-retainer-b2b-playbook-20261224.md 신설 — 공개 랜딩·3쪽 맛보기 구조만 참고한 오리지널 1:1 매핑 13항 · 후보 5업종 · 30초 시연→60초 계약 · 8거절 8답 · 케어 체크 15항목(+AI 8항목) · 해지 방어 5 · R 라인 후보 [제안] · 계약 추가안 [제안]."
+    },
+    {
+      "type": "file_write",
+      "detail": "O-pricing-2026Q4.md R 라인 후보 [제안] 추가(기존 행 무변경) · O-contract-clauses.md 리테이너 절 추가안 [제안] · M-b2b-reels.md 「월세형 리테이너」 절 · 00-index.md 새 절+가격·계약·조사 목록 행 · tasks/inbox/TASK-20261224-001.md · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(부록 C)."
+    },
+    {
+      "type": "research_read",
+      "detail": "공개 웹 열람만: Reddit·HN·IndieHackers·V2EX·掘金·脉脉·虎嗅·腾讯新闻·腾讯云·GEO 가격 페이지. 유료 비공개 ZIP·151쪽 본문 열람·복제 0건. 결제·계정·외부 발송·설치 0건."
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-retainer-b2b.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-retainer-b2b-monthly-cn-us-20261224.md",
+      "sha256": "27e0f4ec5403a2e570406aa0e185507cda46b37147e21b233d52b957f5068e06"
+    },
+    {
+      "path": "vault/20-offers/O-retainer-b2b-playbook-20261224.md",
+      "sha256": "495e68bae2be52e461301264c21fd33f439671efdc70e560d90002a24a3f3a06"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261224-001.md",
+      "sha256": "8da6f96a1a19207613cbb4dac31efa8fc12634a9b690478ff3ab84f118ed5b0e"
+    }
+  ],
+  "numbers_paths": [
+    "vault/70-research/R-retainer-b2b-monthly-cn-us-20261224.md",
+    "vault/20-offers/O-retainer-b2b-playbook-20261224.md",
+    "tasks/inbox/TASK-20261224-001.md"
+  ],
+  "phrase_paths": [
+    "vault/70-research/R-retainer-b2b-monthly-cn-us-20261224.md",
+    "vault/20-offers/O-retainer-b2b-playbook-20261224.md",
+    "tasks/inbox/TASK-20261224-001.md"
+  ],
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  },
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  }
+}

@@ -2034,3 +2034,23 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 12/24 11:40 KST 中国 현물·加工費 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0 · Devin offer 적용 플랜 범위 · `@marc_oschoi` 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-crawl-56.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-24 11:5x KST — Pickle (피클) — 월세형 B2B 리테이너 모델 복원·bridge 적용 — 미국·중국 공개 커뮤니티 조사 → 오리지널 매핑 → `bridge` 반영
+
+**계기:** 유진 님이 2026-12-24 `https://blacklabel-seat32.pages.dev/` 와 3쪽 맛보기 PDF(`sample-preview.pdf`)를 확인 → 메인 에이전트 핸드오프. **공개 랜딩·맛보기 목차의 구조만 참고** — 유료 ZIP·151쪽 본문 **열람·복제 0건** `[확인·자체]` · **0원** · 외부 발송·계정·결제 0건 · 기존 확정 단가·티어·게이트 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-retainer-b2b-monthly-cn-us-20261224]] 신설 — 미국 Reddit(r/web_design 2020·149댓글 · r/webdev 2019 · r/agency 2023·2024·2026-08 · r/localseo 2026-12-19 · r/Entrepreneur 2022) · HN 2017 · IndieHackers 2025-11-19 · 중국 V2EX·掘金·脉脉·虎嗅·腾讯新闻·腾讯云·GEO 가격표 — 출처 41개 URL.
+- [[O-retainer-b2b-playbook-20261224]] 신설 — 공개 구조 → 오리지널 1:1 매핑 13항 · 5개 후보 업종 · 30초 시연→60초 계약 · 8거절 8답 · 케어 체크 15항목(+AI 8항목) · 해지 방어 5 · R 라인 후보 `[제안]` · 계약 추가안 `[제안]` · 0원 실행 순서.
+- [[O-pricing-2026Q4]] **R 라인 후보 `[제안]`** 추가(기존 행 무변경) · [[O-contract-clauses]] **리테이너 절 추가안 `[제안]`** · [[M-b2b-reels]] 「월세형 리테이너」 절 · [[00-index]] 새 절 + 가격·계약·조사 목록 행 · `tasks/inbox/TASK-20261224-001` · `data/agent_loop/runs/2026-12-24-retainer-b2b.json`.
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **미국 `[확인·커뮤니티 진술]`:** 케어 플랜 $50 호스팅만 / $175~$625/월(상위 2티어만 선택) · €300/년 · $225/월 · «유지보수는 손님 응대 지옥»(93표) ↔ «고객은 책임을 산다» · 42고객 3개월 계약 후 이탈 — «답장 지연»이 선행지표 · AI 전화 응대 $55→$255/월 · «일요일 새벽 약국 장애» · **2026 스팸 업데이트: 도시명만 바꾼 50사이트 직격** → 실제 시공가·실사 사진만 생존.
+2. **중국 `[확인·커뮤니티 진술]`/`[벤치마크]`:** 미니프로그램 초년 1,980元 → 익년 990元/년 · 무료 유지보수 1년에 요구 40건 중 32건 새 요구 · 연 10~15%/30%·월 3,000~5,000元 · 미갱신 약 30%·어느 달 60%(단일 글) · 100개 점포 월 7,500元 AI → 월급 3,000元 직원 대체로 중단 · GEO 월 1,980~3,980元 · AI 智能体 3~8万元+연 0.5~2万元 · 도입 62%→3개월 가동 38%(2차 인용) · 虎嗅 70万元 FDE 사례.
+3. **오리지널 매핑 `[설계]`:** 정체 비공개 → 열린 진단 카드 · 32석 계단식 가격 → 미채택(기존 첫 3곳 파일럿 규칙) · 17항목 → 케어 15항목+AI 8 · 4/10탭 작업실 → 3작업대 · 해지 방어 5 · 10대 업종 → 5후보(항공정비·모듈가구·강남 라운지·큐텐·경남 B2B).
+4. **결정 대기:** `TASK-20261224-001` 후보 업종 1곳(첫 접촉은 H1 승인 뒤).
+5. **남은 `[미확인]`:** 커뮤니티 수치는 자기신고·단일 사례(표본 통계 아님) · 한국 시장 가격·해지율 조사 0건 · 업계 가격 페이지는 견적 예시 · 虎嗅·deepdata 통계 원 보고서 대조 0건.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-retainer-b2b.json --strict-numbers` exit 0(PROCEED).

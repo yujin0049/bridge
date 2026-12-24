@@ -2010,3 +2010,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 7. **남은 `[미확인]`:** 12/23 LME 정산(12/24 02:00 KST) · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0 · `@marc_oschoi` 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-23-crawl-55.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-24 09:4x KST — Pickle (피클) — 56회차 크롤링 — 12/23 LME 확정(현물 2,770.00(−10.00) · 3M 2,669.00(−26.50) · 백워데이션 101.00 · 재고 223,925(+5,600)) · Poppy 원문 v1.0 · Nikkei 원문 10/24 정정 · Mercari×Muse «행동별 한도» → 필터 44번 · Devin for ChatGPT users(약관 3.3.1)
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-24 09:00 KST 정기 실행(56회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.54** + [[M-b2b-reels]] **성과 필터 44번** (Poppy 원문 — Version 1.0 · Apache-2.0 · GitHub · `/.well-known/poppy.json` · 표준 OAuth · 1세션 서명 헤더 · 5단계 접근 스펙트럼 · UCP 체크아웃 · 디자인 파트너 명단은 원문에 없음 · **Nikkei 원문 = 10/24 02:06 JST(일본 출시 10/23)** — 55회차 «12/23 Nikkei»는 GMT EIGHT 12/24 재유통 **정정** · 12/23 Facebook Japan 커넥터 7사(TimeTree·HIS·NEWT·STORES·アソビュー!·一休.com·freee) + **Sentinel AI** · Muse Network 가드 · Consumentenbond «지금 Muse는 쓰지 말라» · 인도 CCI 505쪽 고발장 · TIKR «cost to serve에 한도» · **Mercari×Muse(12/22) — 검색 로그인 없음 · 출품 승인 필수 · 편집 4필드 · 가격 ±20% 상한 · 삭제·메시지·평가 제외 · 결제는 앱·웹** · **MARK 싱가포르 연구 — AI 답변 71% ↔ Instinct 27/100 · 가격 표시 48% ↔ 90%** · DeepLumen×Visa · Zalando +4% · Ecrypt 76% · Cashfree×Littl · Ubuy SearchMate · JD→Dreame)
+- [[R-threads-branding-benchmark-20261121]] **§4-32** (`@marc_oschoi` 12/24 09:1x — 팔로워 **6,221**(+14) · 새 글 7건(6 고유 + 1 중복) — DhTAHnTEmar «3D 작동원리 직관화» A/B · DhTACVkkg3g «상세페이지 기획 구조 5가지» · DhS-rbWEhsr «브랜딩은 사이비 종교처럼»(좋아요 38) · DhS_O4LEhKS · DhSt6PiEnDR=DhSuYmmkuF0 중복(전자책·뉴스레터 예고) · DhK_EkfkrzA(3일 전))
+- [[R-local-ai-stack]] **§63** · [[R-3d-configurator-architecture-20261123]] **§4.43** · [[M-agent-loop-graph]] **§56** (llama.cpp b13655→b13678 18빌드 — Metal #35077 bf16 FA 가드 1건 · Claude Code v2.1.357 그대로 · Codex 0.181.0-alpha.9~.13 · **ComfyUI v0.50.0** · Ollama·MLX 변동 없음 · three r188 + 8커밋(#36129 revert 포함) · **Cognition «Devin for ChatGPT users»** — $200 Cloud 크레딧·30일·1/3 마감 · ChatGPT Go/Plus/Pro/Business + GitHub 연결 · **약관 3.3.1 무료 플랜 Customer Data 학습 허용·옵트아웃 없음** · **컨피규레이터 Egemeo 모듈 소파 3D+벽 확인+AR · Sumisura 화이트라벨 · Bentley 3D Retail Configurator(12/16) · MODULO 알루미늄 압출 파라메트릭(GitHub · MIT · 실시간 BOM·절단 리스트 · 단일 파일 오프라인)**)
+- [[R-global-pivot-en-channels-20261218]] **§17** (Polar Fees 문서 열람 — Starter 5%+50¢ · Pro 3.8%+40¢ · 크로스보더 0~1.25% «국가별» · 한국 값 없음 · Indie Hackers 개인 글 «한국은 최대 1%» 2차 기록만 · Dodo Payouts Process(12/23 갱신) «contact support» · Creem «소액 수수료» · Gumroad KRW min 40,000·수요일 → **빠진 4건 `[미확인]` 유지** · 후보 순위·`$12/$19`·Gumroad 1순위 불변)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.70** (**12/23 LME 확정** — 현물 2,770.00(−10.00) · 3M 2,669.00(−26.50) · 재고 223,925(+5,600) · 백워데이션 101.00(+16.50 · 3M의 3.78%) · 12/15와 같은 값 · 9/30 대비 −17,450 · Reuters 장중 $2,634.50(2025-09-24 이후 최저) · Trieste 5,975 t · LME 12/25·28 휴장 · **12/24 09:1x 중국 고시 전(공란)** — 12/23 확정 유지(佛山 A00 19,360 · Φ120 650) · 12/24 01:00 야간 沪铝 −2.10% 참고만)
+- [[M-gov-modular-furniture]] **㊼** (Woojin Park «(PU-T-B) Offset Radius 01» — 알루미늄 곡선 2 + 폴리우레탄 튜브 · 600×705×810 mm · COLLECTIBLE NY 2026 · Foro3D 알루미늄 3건 — 6061-T6 CNC GEO · 재활용 캔 Aperire · 단일 판 접기 Alu · Hannah Fastrich «Conic 01» — 용접 강철 + 반투명 세라믹)
+- `vault/00-index.md` 56회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§51** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-24-crawl-56.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 커머스 `[확인·1차·공식]`/`[확인·2차·매체]`:** Poppy 원문 사양(v1.0 · Apache-2.0) · Nikkei 원문 = 10/24(JST) — «12/23 수수료 보도»는 재순환 정정 · Muse Japan 커넥터 7종 + Sentinel AI · Muse Network 가드 · Consumentenbond «쓰지 말라» · **Mercari×Muse(12/22) «행동별 한도» → 성과 필터 44번** · MARK «AI 답변 ≠ 에이전트 선택».
+2. **스레드 §4-32 `[확인·열람·자기서술]`:** 12/24 09:1x — 팔로워 **6,221**(+14) · 새 글 7건 — «3D 작동원리 직관화» A/B(스펙 텍스트 ↔ 3D 투시·모션) · «상세페이지 기획 구조 5가지» · «브랜딩은 사이비 종교처럼»(좋아요 38) · 전자책·뉴스레터 예고.
+3. **스택·3D `[확인·1차·공식]`:** llama.cpp b13655→b13678 18빌드(Metal #35077 가드 1건) · Claude Code v2.1.357 그대로 · Codex 0.181.0-alpha.9~.13 · ComfyUI v0.50.0 · three r188 + 8커밋 · **Cognition «Devin for ChatGPT users»($200 · 30일 · 1/3 마감 · 약관 3.3.1 무료 플랜 학습 허용·옵트아웃 없음 → 무료 티어에 코드 넣지 않는다)** · 컨피규레이터 Egemeo·Sumisura·Bentley·MODULO.
+4. **원자재 `[확인·1차·시세]`:** **12/23 LME 확정** — 현물 2,770.00(−10.00) · 3M 2,669.00(−26.50) · 재고 223,925(+5,600) · 백워데이션 101.00(+16.50) · 12/15와 같은 값 · **12/24 09:1x 중국 고시 전(공란)** → 12/23 확정 유지(佛山 A00 19,360 · Φ120 650).
+5. **남은 `[미확인]`:** 12/24 11:40 KST 中国 현물·加工費 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · MLX 0.33.0 우리 맥 실측 · Harness²·Kelvin 우리 맥 실행 0 · Devin offer 적용 플랜 범위 · `@marc_oschoi` 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-crawl-56.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

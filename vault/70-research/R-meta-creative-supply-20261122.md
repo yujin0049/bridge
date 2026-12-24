@@ -1750,3 +1750,59 @@ Klaviyo **같은 사이트 매출**(작년 동일 브랜드 비교 · **11/1~26 
 - **수수료 이동(GMT EIGHT·Nikkei 인용, 미확정)** — 광고 → 거래 수수료 **계획** · 채널 비용표에 «에이전트 수수료(계획·미확정)» 줄만 추가.
 - **Poppy `.well-known/poppy.json`** · Shopify 자동 게시 — 우리 정적 사이트엔 아직 해당 없음 → **참고만** · «에이전트가 읽을 계약 파일»이라는 방향만 기록.
 - **가져오지 않을 것:** Muse 43M 다운로드·$1.3B 시나리오를 우리 시장으로 · McKinsey 50%·+70%를 우리 CVR로 · «Meta가 수수료를 매긴다»를 확정으로 · Poppy 사양 세부를 원문 확인 없이.
+
+
+## §4.54 12/24 — Poppy 원문 사양(v1.0 · Apache-2.0) · Nikkei 원문은 10/24(JST) — 12/23 «수수료» 보도는 재순환 · 12/23 Muse Japan 커넥터 7종 + Sentinel AI · Muse Network 가드 · Consumentenbond «쓰지 말라» · Mercari×Muse 판매·관리 개방(가격 ±20% 상한) · MARK «AI 답변 ≠ 에이전트 선택» (2026-12-24 09:1x · 56회차)
+
+### 4.54-1. Poppy 원문 사양 `[확인·1차·공식]` (personalagentprotocol.org · 12/24 열람)
+
+- **이름 Personal Agent Protocol(«Poppy»)** · **Version 1.0 published** · **Apache License 2.0** · GitHub `personal-agent-protocol/personal-agent-protocol` · «design partners와 다음 단계 작업 중» · 예시 회사(Manzanita Supply·Atlas)는 가상.
+- 문제 설정: 지금은 «전부 아니면 전무» — 회사가 에이전트를 막거나, 에이전트가 사람으로 로그인해 뭐든 한다. 그 사이의 선택지를 만든다.
+- **접근 스펙트럼 5단계:** ① Blocked(에이전트 0) ② Search rooms(모든 에이전트) ③ See reservations(사용자 로그인 후) ④ Book a room(**사용자 승인**) ⑤ Full access(사용자로 행동) `[확인·1차·공식]`.
+- **구성:** **Discovery** — `/.well-known/poppy.json`(protocol_version · organization · auth.scopes · agent.protocols endpoint · extensions) + 표준 OAuth 메타데이터(`/.well-known/oauth-protected-resource` · `oauth-authorization-server`) · **Standard sign-in** — 회사 페이지에서 OAuth, 아직 없으면 extension으로 이메일·비밀번호 로그인 대행 · **One session across interfaces** — API 호출·대화·웹 브라우징이 한 세션 · 매 요청에 **짧은 수명 키로 서명한 헤더**(세션명 + 회사마다 다른 사용자 ID) · 로그인하면 access token으로 scopes 안 지속 접근(만료·철회 가능) · **인터페이스** — OpenAPI·MCP·웹 페이지 + 선택적 회사 에이전트 · **Web page access** — 회사가 주는 1회용 코드를 에이전트가 인증 → 회사가 자기 쿠키 설정 · 브라우징은 별도 scope, «브라우징 금지» 요청 가능 · **Conversations** — 텍스트 + 구조화 데이터 · 양쪽이 사람/AI인지 밝힘 · **Extensions** — 정확한 조건의 사전 승인 · 메시지 안 링크·고지 · **UCP를 통한 체크아웃** · 예시 scopes `orders:read` · `orders:write` · `extensions.operations v3`.
+- **원문에 없는 것(보도와 구분):** 디자인 파트너 명단(Adyen·Cloudflare·Intuit·OpenAI·PayPal·Salesforce·Stripe·Mastercard·VISA는 2차 보도) · «Muse가 먼저 확인» · «Shopify 전 매장 자동 게시»는 사양 문서가 아니라 보도 인용 → `[확인·2차]`로만.
+
+### 4.54-2. Nikkei 원문 — 10/24(JST) 인터뷰 · 12/23~24 보도는 재순환 `[확인·1차·매체]`
+
+- Nikkei Asia «As Muse personal AI agent debuts in Japan, Meta exec says it won't have ads» · **2026-10-24 02:06 JST**(일본 출시 10/23) · Kazuyuki Okudaira · Ryotaro Yamada 인터뷰.
+- 내용: Alexander Wang — Muse 무료·**광고 없음(계획 없음)** · **유료 엔터프라이즈 서비스 계획**(가격·시점 미공개) · **AI 에이전트 구매에 판매자 수수료** 계획(요율·대상 가맹점·시점 미공개).
+- → **55회차 «Nikkei 12/23»은 GMT EIGHT 12/24 플래시가 10/24 기사를 재유통한 것** — 날짜를 **10/24(JST)**로 정정 `[확인·정정]`. (새 사실 아님.)
+
+### 4.54-3. 12/23 Muse — 일본 커넥터 7종 · Sentinel AI · Muse Network 가드 `[확인·2차·매체]`
+
+- **Facebook Japan 12/23 설명회**(ITmedia AI+ · Impress Watch 12/23): 커넥터 신규 7사 — **TimeTree · HIS · NEWT · STORES · アソビュー! · 一休.com · freee** (출시 시 Money Forward ME · Mercari · Ticket Pia) · 일본 App Store 무료 앱 순위 «론칭 이후 하루 빼고 1위»(Meta 주장) · 사용 목적 상위 3 = 크리에이티비티·쇼핑·개인 생산성 · **B2B 파트너 확대 방침**.
+- **Sentinel AI** — 사용자 Muse마다 1개 배치되는 독립 감시 에이전트 · 가져오는 정보·실행 작업·외부로 보내는 정보를 규칙과 대조.
+- **Muse Network**(12/21~22 발표 · 매체별 날짜 차이) — 신뢰하는 사람의 Muse와 내 Muse 연결: 일정 조정·여행 계획·픽업 분담 · 연결 페이지에서 대화 열람 · Network 탭 또는 초대 · **상대가 수락해야 시작**. Gear Live 12/23: 초대는 **Facebook 친구 또는 맞팔 Instagram 팔로워** · **18세 이상** · 기본 무료 · WhatsApp에도 예정(날짜 없음) · Spaces(미니앱)도 그룹용으로 확장(비공개/공개).
+- **가드(작성)** `[확인·2차·업계지]`: 네트워크 대화마다 별도 에이전트 — 상대 메시지가 내 Muse 본체 context로 안 감 · 그 대화 에이전트는 **보낼 수 없고 제안만** · 별도 모델이 공유 규칙과 대조 — 인용할 규칙이 없으면 사용자 승인 대기 · 기기 간 암호화 채널, 중앙 릴레이 없음 · 대화 컨테이너는 저장 자격증명 접근 경로 없음 · Meta 백엔드는 연결 기록 보관·철회 가능하나 «메시지 못 읽음»(회사 주장) · 어떤 기계가 언제 얼마나 통신했는지는 보임.
+
+### 4.54-4. 반대·규제·비용 `[확인·2차·매체]`
+
+- **Consumentenbond(네덜란드 소비자협회)** 12/23 — 며칠 테스트 후 «지금 형태의 Muse는 쓰지 말라»(7개 문제): **Muse 미사용자의 민감정보**(남이 공유한 메일·첨부) 처리 · 자동 답장이 AI임을 항상 밝히지 않음 · **프롬프트 인젝션** · 승인 요청이 «무엇을 하려는지» 충분히 설명하지 않음 · 잘못된 예약 변경 같은 금전 피해 시 책임 거의 면책 · 지나치게 친근한 태도 · 상품 추천 기준 투명성 부족. Muse는 12/7 WhatsApp 출시.
+- **인도 CCI** — Together We Fight Society가 **505쪽 고발장**(지난주 제출 · Reuters 최초보도): WhatsApp에서 제3자 AI 에이전트 복구 없으면 Muse도 금지 요구 · 인도 WhatsApp 사용자 500M+ · Muse 인도 출시는 «제3자 AI 에이전트 Business API 차단 이틀 뒤» · CCI 접수 확인. 영국 CMA 이번 달 유지 명령 · EU 집행위 6월 명령 · 브라질 규제 당국 지난주 절차 개시.
+- **TIKR 12/23** — 20VC 연말 회고(12/22) «Meta는 **cost to serve에 그대로 한도 제한(rate limited)** — 비용 내려가면 확 풀 것» · Muse는 사실상 미국·캐나다만 · 경영진 «1년 안에 Muse 컴퓨트 비용 효율 10배+» 목표 `[확인·2차·매체]`(3Q 실적: 미·캐 10M 설치·일 25% — 기존 기록 유지).
+- Social Samosa 12/23 — Interests: 다른 프로필 있는 새 사용자 기본 켜짐 · **3/31 전 광고 사용 없음** · «대부분 지역» 제공.
+
+### 4.54-5. Mercari × Muse — «파는 쪽»까지 열었다 `[확인·1차·공식]` (Mercari 12/22 프레스릴리스)
+
+- 12/22부터 Meta Muse에서 Mercari 상품 **검색 + 출품·출품 관리** · 검색·열람은 로그인 없이 · 출품·관리는 Muse 커넥터 설정에서 Mercari 로그인·권한 부여.
+- 출품: 사진·정보 전달 → 초안 → **마지막에 사용자 승인 필수** · 관리: 출품 중 목록·중지·재개 · 편집 가능 **4필드(가격·상품명·설명·발송 소요일)** · **가격 변경은 현재가 ±20% 이내**(의도치 않은 가격 변경·판매 방지) · 사진·배송 방법 편집은 앱에서 · **삭제·코멘트·거래 메시지·평가 제외** · **구매·결제 불가**(Mercari 앱·웹으로).
+- 배경: «상품명·JAN에 붙지 않는 일품이 많다» · (6월 ChatGPT 발표 기준) 약 **80%**가 카탈로그와 연결 불가 `[확인·2차·정리글 인용]` · Mercari MCP(2026-01) 뒤 ChatGPT(6월) → Muse(12월).
+- 정리(Agentic Commerce Daily 12/24): Amazon은 Instinct에 «추천만»(12/21) · Mercari는 C2C에서 **에이전트를 공급(출품) 입구로** · 수수료·매출 배분은 양사 공시 없음 `[미확인]`.
+
+### 4.54-6. 12/23~24 AI 커머스 실전 데이터 `[확인·2차·업계지/연구]`
+
+- **MARK(싱가포르) 연구**(ecommercenews.com.au) — OpenAI·Google·Anthropic 3개 모델 + 쇼핑 에이전트 2개에 **10일간 매일** «2인 소파 어디서 사나»: Castlery가 3개 모델 답변의 **71%**에 등장 ↔ **Instinct 답변 100개 중 27번 · 1위 1번** · Instinct가 Castlery를 추천할 때 **가격 표시 48%** ↔ FortyTwo·HipVan·IKEA·Courts 약 **90%** · 기간 한정 세일 마지막 날 Harvey Norman 4/10 1위 → 다음 날 0/10(일반 모델 순위는 거의 안 변함) → **«AI 답변 등장 ≠ 에이전트 선택» · 기계가 읽는 가격·프로모션이 순위를 가른다**.
+- **DeepLumen × Visa Intelligent Commerce**(PR Newswire · 12/23) — 홍콩 몽콕 WUXIAN TEA · **12/10~12** 매장 실고객 파일럿: WhatsApp Seller Agent와 대화 → 음료 커스터마이즈·주문 → 적격 Visa 카드 결제 → 매장 픽업 · CardInfoLink·Evonet 처리 · 수백 명 규모, **건수·금액 미공개**.
+- **Digiday 패션** — Zalando 어시스턴트: 사이즈 있는 상품 우선 랭킹 A/B **장바구니 추가 +4%** · 2026 방문자 2,200만 · 2027년 Westwing 파일럿에서 «고객 대신 구매» 예정.
+- **Ecrypt 설문**(12월 · 미국 기업 500+) — 에이전트 구매가 커지면 **76%**가 컨트롤 더 강한 결제사로 바꿀 수 있다 · **78%**는 모든/고액 거래에 확인된 고객 신원·에이전트 권한 요구 · 현행 승인으로 충분 3% · 권한 검증을 신뢰하는 곳: 결제사 42% · 게이트웨이 17% · **AI 어시스턴트 제공자 5%** · ($100 제품 대신 $250 제품 구매 시) 차액 150달러 부담: 에이전트 제공자 39% · 고객 31% · 판매자 17% · «의사 표시이지 관측 행동 아님».
+- **Cashfree Wallet × Littl**(인도) — 청구서 대화 결제 · 사용자가 월 한도·횟수·권한 기간 설정(Cashfree 측 보관)·OTP 확인 · 전기·FASTag(하이패스) 주도 · 청구서 결제 이용자 약 절반이 정기 설정 · **100+ 에이전트 빌더가 Cashfree MCP 연결**.
+- **Ubuy SearchMate** — 크로스보더 3억+ 상품 · 설명으로 검색·배송 추적·결제/반품/배송 문의를 한 채팅에 · 무료.
+- **JD.com → Dreame**(12/22) — 약 20억 위안(약 $298M, China Daily 인용) 자본 투입 · 직원 1만+ · 매출 80% 해외 · 120+ 국가.
+- (재순환 주의) GMT EIGHT 12/24 «WSJ Muse» 기사는 **11/1~2 WSJ**(Park Yun-sun 정리) 재유통 — 새 사실 아님.
+
+### 4.54-7. 우리 적용 `[설계]`
+
+- **성과 필터 44번(→ [[M-b2b-reels]]) — «에이전트에 맡기는 권한은 행동별로, 변경은 한도로 자른다»**: Mercari×Muse가 공개한 경계 — 검색·열람(로그인 없음) → 출품(승인 필수) → 편집 4필드·**가격 ±20%** → 삭제·메시지·평가 제외 → 결제 밖. ⑴ 우리 3D 뷰어·견적 폼의 «에이전트에 허용» 칸은 **읽기·검색 / 견적·문의(승인 후) / 결제(밖)** 3칸만 ⑵ «가격·옵션 자동 변경은 ±20% 상한» 같은 한도를 우리 견적서에도 ⑶ 상품 페이지 가격·재고·배송·옵션을 기계가 읽는 텍스트로(필터 40·43 연장).
+- **MARK 결과** — «AI 답변에 나오는 것»과 «에이전트가 고르는 것»은 다른 문제 · 가격·프로모션을 구조화 데이터로(가격 표시 48% ↔ 90%).
+- **«수수료»·«Poppy»** — 조건·시점은 여전히 미확정(10월 인터뷰 그대로) → 채널 비용표 «미확정» 칸 · Poppy 도입 의무 없음(참고만 — 정적 사이트 `/.well-known/poppy.json` 1장은 나중 얘기).
+- **가져오지 않을 것:** Consumentenbond·MARK·Ecrypt 결과를 우리 CVR·수요로 · Mercari 사례를 우리 판매로 · «Meta가 수수료를 매긴다»를 확정으로 · GMT EIGHT 12/24 «Nikkei» 날짜를 12/23으로.

@@ -1,0 +1,129 @@
+{
+  "run": "2026-12-24-crawl-56",
+  "loop": "crawl",
+  "node": "verify",
+  "nodes_done": [
+    "ingest",
+    "classify",
+    "build",
+    "verify"
+  ],
+  "actions": [
+    {
+      "type": "file_write",
+      "detail": "R-meta §4.54 + M-b2b-reels 성과 필터 44번 — Poppy 원문 사양(personalagentprotocol.org · Version 1.0 · Apache-2.0 · GitHub · /.well-known/poppy.json · 표준 OAuth · 1세션 서명 헤더 · 5단계 접근 스펙트럼 · UCP 체크아웃 · 디자인 파트너 명단은 원문에 없음) · Nikkei 원문 = 10/24 02:06 JST(일본 출시 10/23 · Alexander Wang — 유료 엔터프라이즈 + AI 에이전트 구매 판매자 수수료 계획 · Muse 광고 없음) → 55회차 «12/23 Nikkei»는 GMT EIGHT 12/24 재유통 정정 · 12/23 Facebook Japan 커넥터 7사(TimeTree·HIS·NEWT·STORES·アソビュー!·一休.com·freee) + Sentinel AI · Muse Network 가드 · Consumentenbond «지금 Muse는 쓰지 말라» · 인도 CCI 505쪽 고발장 · TIKR «cost to serve에 한도» · Mercari×Muse(12/22 — 검색 로그인 없음 · 출품 승인 필수 · 편집 4필드 · 가격 ±20% 상한 · 삭제·메시지·평가 제외 · 결제는 앱·웹) · MARK 싱가포르 연구(Castlery 3개 모델 71% ↔ Instinct 27/100·1위 1번 · 가격 표시 48% ↔ 약 90%) · DeepLumen×Visa · Zalando +4% · Ecrypt 76% · Cashfree×Littl · Ubuy SearchMate · JD→Dreame."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-threads §4-32 — @marc_oschoi Threads 프로필 직접 열람(12/24 09:1x KST): 팔로워 6,221명(+14) · 새 글 7건(6 고유 + 1 중복): DhTAHnTEmar(«3D 작동원리 직관화» A/B) · DhTACVkkg3g(«상세페이지 기획 구조 5가지») · DhS-rbWEhsr(«브랜딩은 사이비 종교처럼» · 좋아요 38) · DhS_O4LEhKS · DhSt6PiEnDR=DhSuYmmkuF0(중복 · 전자책·뉴스레터 예고) · DhK_EkfkrzA(3일 전) — 전부 자기서술."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-local-ai §63 + R-3d §4.43 + M-agent-loop §56 — llama.cpp b13655→b13678 18빌드(b13657~59·70·74 없음 · Metal #35077 bf16 FA 가드 1건) · Claude Code v2.1.357 그대로 · Codex 0.181.0-alpha.9~.13 · ComfyUI v0.50.0(Qwen DFlash M8/M16 · Muse-Glimmer-1.5-30B · Muse Video 2/Image 2 파트너 노드) · Ollama v0.40.25·MLX v0.33.0 변동 없음 · three r188 + 8커밋(#36129 revert 포함) · Cognition «Devin for ChatGPT users»($200 Cloud 크레딧 · 30일 · 1/3 마감 · ChatGPT Go/Plus/Pro/Business + GitHub 연결 · 약관 3.3.1 무료 플랜 Customer Data 학습 허용·옵트아웃 없음) · 컨피규레이터 Egemeo 모듈 소파 3D+벽 확인+AR · Sumisura 화이트라벨 · Bentley 3D Retail Configurator · MODULO 알루미늄 압출 파라메트릭(GitHub · MIT · 실시간 BOM·절단 리스트 · 단일 파일 오프라인)."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-global-pivot §17 — MoR 후속: Polar Fees 문서 열람(Starter 5%+50¢ · Pro 3.8%+40¢ · 크로스보더 0~1.25% «국가별» · 한국 값 없음) · Indie Hackers 개인 글 «한국은 최대 1%» 2차 기록만 · Dodo Payouts Process(12/23 갱신) «contact support» · Creem «소액 수수료» · Gumroad KRW min 40,000·수요일 → 빠진 4건 [미확인] 유지 · 후보 순위·$12/$19·Gumroad 1순위 불변."
+    },
+    {
+      "type": "file_write",
+      "detail": "R-aluminum §4.70 + M-gov ㊼ — 12/23 LME 확정: 현물 2,770.00(−10.00) · 3M 2,669.00(−26.50) · 재고 223,925(+5,600) · 백워데이션 101.00(+16.50 · 3M의 3.78%) · 12/15와 같은 값 · 9/30 대비 −17,450 · Reuters 장중 $2,634.50(2025-09-24 이후 최저) · Trieste 5,975 t · LME 12/25·28 휴장 · 12/24 09:1x 중국 고시 전(공란) → 12/23 확정 유지(佛山 A00 19,360 · Φ120 650) · 12/24 01:00 야간 沪铝 −2.10% 참고만 · 디자인 Woojin Park Offset Radius 01(알루미늄 곡선 2 + 폴리우레탄 튜브 · 600×705×810 mm) · Foro3D 알루미늄 3건 · Hannah Fastrich Conic 01."
+    },
+    {
+      "type": "file_write",
+      "detail": "00-index 56회차 절 + 수집함 기준일(56회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §51 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·56회차·부록 C)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "python3 scripts/vault_index.py --strict",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/golden_check.py",
+      "exit": 0
+    },
+    {
+      "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-crawl-56.json --strict-numbers",
+      "exit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+      "sha256": "f2b55fa6b44e7b7edf3eb291f24d7d17ef824a60db2adaf6724bacf89962e8b5"
+    },
+    {
+      "path": "vault/10-modules/M-b2b-reels.md",
+      "sha256": "6c6116b148826ec345a2e37b9a8157c7ed8dd33008bed1d91b395ad0d73e7c9a"
+    },
+    {
+      "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+      "sha256": "8d6e41d5eb90b99680d6cc85ce76cb1110175263769e0c954a6c7178c22425db"
+    },
+    {
+      "path": "vault/70-research/R-local-ai-stack.md",
+      "sha256": "434cbe16737d35a17e8662478c1658848f245d21efc2522b0d7ad12c249750f6"
+    },
+    {
+      "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+      "sha256": "59b6977fe98e59f70250ba5563a74a68069bc652aa61c2f120367bc11740e636"
+    },
+    {
+      "path": "vault/10-modules/M-agent-loop-graph.md",
+      "sha256": "9f301e86599588006c12161147a27de925fb575971ef50cc973fa13fb043e720"
+    },
+    {
+      "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+      "sha256": "633ae0bbed6b18e6077e17b6ad28537f116a8eed10e361ab422da4ba2cb34a8a"
+    },
+    {
+      "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+      "sha256": "4258c333c3ca7e46dab353d0d5f9cdaefd95a70bb8b5858d7fef6002160b13df"
+    },
+    {
+      "path": "vault/10-modules/M-gov-modular-furniture.md",
+      "sha256": "08b86bd5242eee777eab3c0fc5a48419316aca7658efcd7e3298dc6a4302ead4"
+    },
+    {
+      "path": "vault/00-index.md",
+      "sha256": "41e3e674a7fa360a99a579e41e7b7cfa1f0d81fd27f439e92c883b2a58ea2c39"
+    },
+    {
+      "path": "vault/05-raw/00-raw-inbox.md",
+      "sha256": "ad5c4a838e7e7649f16e4bd3257ec1895ec1c7409bbee9b6d40b98ccd31b20f7"
+    },
+    {
+      "path": "tasks/inbox/TASK-20261122-001.md",
+      "sha256": "2d60a1f37060ce6cdfad2d8db3146534c107dc3fe11894782dfe908000437b40"
+    },
+    {
+      "path": "STATE.md",
+      "sha256": "384f3b1dd8ba5ace4d8517394c17e9f67b2ca607063d990dba939128379c8925"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "ca42d246000e78628a404e0bc77cf72a9e7cf3aed071f8899a527be694285529"
+    },
+    {
+      "path": "BUSINESS_MASTER.md",
+      "sha256": "30299915acccadf19d623a09f19d181974a17aadb71122a81e4cf02143f25f33"
+    }
+  ],
+  "numbers_paths": [],
+  "phrase_paths": [],
+  "scope_notes": "56회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄(회차 카운트·«판정 0건»·«promoted 44 · held 2»)은 49~55회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~55회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/24 中国 현물·加工費는 11:40 KST 고시 전(공란) → 12/23 확정 기준 유지. 12/23 LME 정산·재고는 Westmetall 23. December 행으로 확인. MoR 빠진 4건은 [미확인] 유지.",
+  "verifier": {
+    "blocks_consecutive": 0,
+    "block_ids": []
+  },
+  "gates": {
+    "f1_gyeopup": "confirmed"
+  },
+  "budget": {
+    "krw_used": 0,
+    "krw_limit": 0,
+    "api_calls": 0,
+    "api_limit": 0
+  }
+}

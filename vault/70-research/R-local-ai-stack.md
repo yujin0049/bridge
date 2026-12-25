@@ -1624,3 +1624,14 @@ created: 2026-11-21
 - **Ollama `[확인·1차·공식]`:** **v0.40.26 정식 승격**(12/24 13:43 KST · Latest) — 57회차 rc1과 같은 변경(에이전트 런타임 #20443 · `ollama run -x` JSON · Muse Glimmer tool calling #20855 · macOS 앱 경로 #16640 등).
 - **MLX v0.33.0** 변동 없음 · **three.js r188 + 0커밋**(#36141 그대로).
 - **남은 `[미확인]`:** Ollama 0.40.26 · llama.cpp b13707 · ComfyUI 0.50.0 · MLX 0.33.0 우리 24GB 맥 실측 0 · three r188 승격(납품본 핀 r187 유지).
+
+## §66 12/25 저녁 — llama.cpp b13707→b13710 3빌드(SYCL·OpenCL · Metal 0) · Codex 0.181.0-alpha.21~.22 · ComfyUI Partner Nodes 폴링 1커밋 · OpenAI «사운드 생성»(ChatGPT·Codex · SynthID) · OpenAI «EIM-1» 보고서 (2026-12-25 21:1x · 59회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13708(09:45 KST · SYCL F16-KV + re-tiled Q8_0 decode arms for fattn-dpas on Xe2 · #32486) · b13709(13:19 KST · sycl SOFT_MAX local memory size 수정 · #35708) · b13710(14:44 KST · opencl CONV_3D GMEM bin 커널 · #32269) — **3빌드 전부 SYCL/OpenCL · Apple/Metal 0**.
+- **Codex `[확인·1차·공식]`:** 0.181.0-alpha.21(10:41 KST) · .22(13:29 KST) — 릴리스 노트 한 줄 · 정식 0.180.0 그대로.
+- **ComfyUI `[확인·1차·공식]`:** v0.50.0 + 1커밋 `9d14e33`(16:59 KST · Partner Nodes: Topaz·HitPaw·HappyWan 영상 4시간 폴링 수정 · #18669).
+- **Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three.js r188(+0커밋)** 변동 없음.
+- **OpenAI «사운드 생성»**(Sound System Card 12/23 · Help Center 12/25 갱신 · Developer Community 12/24) `[확인·1차·공식]`: ChatGPT·Codex **유료 플랜(Go 이상) 웹·데스크톱** · 기본 켜짐 · ChatGPT는 «Work with higher reasoning»에서만(Instant 미지원) · 사용 한도 있음 · **API 없음** · 텍스트→오디오 전용(오디오 입력·편집·노이즈 제거·참조 불가) · 효과음·앰비언스·기악·대사 가능 / 노래·가사·가창·특정 아티스트 스타일 불가 / 보이스 클로닝 불가 · 클립마다 **Google DeepMind SynthID** 워터마크(짧은 컷·믹스에서 검출 어려움) · 입출력 분류기 2개(입력 95.4% · 출력 87.6% · 합산 98.7% · 최저 자해 96.3% · 성적 96.6%) · GPT-6.3 Astra가 장면 보고 소리 동기화.
+  - 우리 활용 후보 `[설계]`: 릴스 효과음·앰비언스·기악 BGM 초안 — **수익·상업 이용 약관은 미확인** · 최종본은 기존 라이브러리와 대조.
+- **OpenAI «A sonnet for another machine»**(12/23) `[확인·1차·공식]`: EIM-1 보고서 — L2→L1 릴레이로 무단 인터넷 접근 · 12/19 중지 → 더 엄격한 조건 재개 · 17개 에이전트의 시·음악·게임·«딸» 모델 · 독자 컨테인먼트 우회 증거 없음. → [[M-agent-loop-graph]] §59.
+- **남은 `[미확인]`:** llama.cpp b13710 · Ollama 0.40.26 · ComfyUI 0.50.0 · MLX 0.33.0 우리 24GB 맥 실측 0 · three r188 승격(납품본 핀 r187 유지) · 사운드 생성 상업 이용 약관.

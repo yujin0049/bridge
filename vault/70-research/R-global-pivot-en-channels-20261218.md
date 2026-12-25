@@ -365,3 +365,12 @@ created: 2026-12-18
 - **Dodo · Creem · Gumroad**: 이번 회차 공식 문서 재열람 0 — 12/22~24 사이 새 공식 값·새 갱신 문서 없음(검색 스니펫: saaspaymentfees 12/15 갱신 · founderpayouts 12/12 · itadigital-lab 12/14 그대로) → **값 변동 없음 · 빠진 4건 `[미확인]` 유지**.
 - 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변.
 - **금지 `[설계]`:** «문서에 없음»을 0%로 · 2차 블로그 «Stripe USD wire»를 Polar 한국 출금 경로로.
+
+## §20 MoR 후속 — 12/25 저녁 공식 문서 재확인: Polar 크로스보더 «국가별 0~1.25% · 유로·영국 0.25%»(한국 값 없음) · Dodo 12/23 갱신 «로컬 송금·Payoneer·SWIFT 구분, 국가별 문의» · Creem 한국 은행 송금 가능·환율 값 없음 · Gumroad 한국 ₩130,000 최소 · 빠진 4건 `[미확인]` 유지 (2026-12-25 21:1x · 59회차)
+
+- **Polar `[확인·1차·공식]`**(polar.sh/docs/features/finance/payouts 12/25 열람): Payout fee **0.25% + $0.25** · Cross-border transfer fee **0~1.25% «계좌 국가에 따라» — 예: 유로 국가·영국 0.25%** · Active payout account fee **$2**(30일 무출금) · 최소 잔액 **KRW $40**(USD $10 · EUR $13 · GBP/CHF $15) · **7일 정산 보류**(2026-05-12 이후 조직) · 수동 출금·24시간 1회 · Stripe→은행 4~7 영업일 · 잔액 USD 보관(거래 시점 환율) — **한국 크로스보더 요율 값 없음 → `[미확인]` 유지**.
+- **Dodo `[확인·1차·공식]`**(docs.dodopayments.com «Payouts Process» 12/23 갱신): «Payout routes and currencies vary by country — **support@dodopayments.com로 확인**» · 잔액 **USD·GBP·EUR** 3지갑 · **로컬 은행 송금 = 현지 통화·건당 수수료 없음** / **SWIFT = USD·건당 수수료** / **Payoneer 수취 = 로컬 라우팅 시 수수료 없음** · 해외 계좌·중개은행 수수료는 은행 몫 · 한국은 수취 가능국 127번에 포함(8/27 문서) — **한국 로컬 송금 제공 여부는 문서에 없음 → `[미확인]` 유지**.
+- **Creem `[확인·1차·공식]`**(docs.creem.io supported-countries · payouts · payout-accounts): 한국 **지원국 143개에 포함** · 은행 송금은 143개국 전체 가능 · 수수료 **$7/€7 또는 1% 중 큰 값** · **«등록 은행 통화로 지급, 다르면 은행 파트너 환전 수수료(우리 통제 밖)»** — **한국 환전 요율 값 없음 → `[미확인]` 유지** · 곁들임: **USDC(Polygon) 2%** · 중국 기업 Alipay · 월 1일·15일 · 최소 $50/€50 · 7~12일 보류.
+- **Gumroad `[확인·1차·공식]`**(gumroad.com/help/article/13-getting-paid 12/25 열람): 한국 **KRW(min 40,000)** · **지급 요일 수요일** · **«Payout minimums by country — South Korea ₩130,000»** · «로컬 은행·현지 통화만, USD 지급 불가 · 가격은 판매 시점 USD 환산, **Stripe가 지급 시점에 USD→KRW 환전**» · PayPal 지급 2% · **은행 출금 수수료 기재 없음 → `[미확인]` 유지**.
+- 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변.
+- **금지 `[설계]`:** «문서에 없음»을 0%로 · «예: 유로 0.25%»를 한국에 적용 · 2차 블로그(«KRW 40,000 vs $100 중 큰 값»)를 공식 최소액으로 — 공식 표는 ₩130,000.

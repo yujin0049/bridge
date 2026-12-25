@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-25-crawl-59",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-meta §4.57 + M-b2b-reels 성과 필터 47번 — UnionPay APOP 상용화(12/21 전용 코너 · 3DS·패스키 · 위임 결제 추후) · KYA(기관코드+에이전트 ID+인증서) · 인도 MeitY 협의문(신원·권한·로그·사람 승인 · 1/31) · 미 재무부 GENIUS Act 주 규칙(12/23) · Imweb×dots(12/23 · 자사몰 빌더 경유 · 결제·회원·주문은 브랜드 몰) · Amazon×Meta/OpenAI 협상(FT 12/25 · 미확정 · BrightEdge 62%→3% 미만) · PYMNTS 상인 46% 가격 통제 · BNPL 없으면 31% 다른 가게 · 전환율 벤치마크 4종(Littledata 1.4% 중간값 ↔ Conversion Team 3.9% · 상위 10% 4.3%) · Shopify 12/8 기준 변경 · AI 배경+원본 컷아웃 4.0%(+29.0%) vs 전체 AI 3.5% · Haveli Commerce.com $380M · 인도 전자상거래 규칙 1/1 · TikTok Shop BFCM $1B+"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-35 — @marc_oschoi Threads 프로필 직접 열람(12/25 21:0x KST): 팔로워 6,511명(−3) · 새 글 6건(15:30~20:53) — 15문항 체크리스트(DhXJ077Ek3x) · «와… 이거 깨닫는데 2년 걸림»(DhXUkxuElRj · 좋아요 11) · «연매출 500억대 뷰티 브랜드… 시그니처 2SKU»(DhXeQRFkp_E) · «브랜드의 본질은 단연 브랜딩이다»(DhXt1L_EuNu) · «어메» 좋아요 652→694 · «사이비 종교» 299→302 — 전부 자기서술."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai §66 + R-3d §4.46 + M-agent-loop §59 — llama.cpp b13707→b13710 3빌드(SYCL F16-KV #32486 · SYCL SOFT_MAX #35708 · OpenCL CONV_3D #32269 · Metal 0) · Codex 0.181.0-alpha.21~.22 · ComfyUI v0.50.0 + 1커밋(9d14e33) · OpenAI «사운드 생성»(Go 이상 · SynthID · API 없음) · OpenAI «A sonnet for another machine» EIM-1 보고서(L1/L2 릴레이 · 12/19 중지 → 재개) · FORMA M12(1,125 조합) · HTML-in-Canvas 통합 목록."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-global-pivot §20 — MoR 후속: Polar 크로스보더 «국가별 0~1.25% · 예: 유로·영국 0.25%»(한국 값 없음) · Dodo 12/23 갱신 «국가별 문의 · 로컬/SWIFT/Payoneer» · Creem 한국 은행 송금 가능·환율 값 없음 · Gumroad 한국 ₩130,000 최소 → 빠진 4건 [미확인] 유지 · 후보 순위·$12/$19·Gumroad 1순위 불변."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.73 + M-gov ㊿ — 12/25 중국 확정: 长江 18,640(−440) · SMM A00 18,640(−440) · SMM 佛山 A00 18,620(−420) · Mysteel 佛山 A00 18,630(−440) · SMM ADC12 20,300(−400) · SMM A356 19,150(−450) · 加工費 Φ120 佛山 680(+20)/无锡 600/南昌 700 · 沪铝 AL2702 18,200(−470 · −2.52%) 3년여 최저 · SMM 三地 30.55만 t(−0.2만) · LME 12/25·28 휴장 · Notice 26/305(12/24 즉시 · 백워데이션 캡·인도연기 0.5→0.25% · 한 달 4번째 · 현물−3M 약 $22) · 日本 Q1 프리미엄 $125/t · 디자인 Vibia Alba · RKRN 3쉐이프 조명(₩240,000) · 일광전구 SNOWMAN25(₩247,000) · 보나키아 키아 스탠드(₩272,000)."
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 59회차 절 + 수집함 기준일(59회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §54 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·59회차·부록 C · 노트 134/점검 134)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-25-crawl-59.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "1c57470327926f8bb9b918ca64d592cbf19d26ff519c594f027e88e5d3fe2111"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "063c6e140a3e41045db598aaa1f4db04554263bca25143eae8895b9e7c6857af"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "48eb26462a2af7580b34e53c867525953bb1cf9e368fd7355c214e97ca7de2ff"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "3055f1fa682aff2bdec6b13fef26bab287e6b7833c06f13ebb1d4a5eae3392e7"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "3c894db5602356dd4b83660c6a24633c45df40515b96401b3e2117b1f6ad668c"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "bf1dcb54e31e8e7a6059fe29790b0a7ca03afbd90caac1af6c13f90604ddff71"
+  },
+  {
+   "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+   "sha256": "b847304b265d1caebc157b3360c55c27efea12c28384172b362a7960ec6f2a27"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "2b911e4cad1c9848b552a7437cc1ceea9e6e30713f54661541f7cfdeab754a20"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "49760753f072bffcf4ee641c311bed09a36cbfefaa4518379a3ef1b239857ac3"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "0fb8521346ad7113ce46e10723faa2e6931bf5bffda3e16b8e4ada9138c431b9"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "48c80a21e2ebeb0a47f5c868369735a796d195abb5e711cc607ca7c19d9c567a"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "d519217c4c35d39dc161af3b085d4c5fba913ed1e9b0de97a144fb55af28dfa4"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "0ee218a6f44b00821d592d04a3a673133652237b02d0cbf1ac1c461cabdc0bd7"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "60f822bc93a7e9bab923ddb03e360fc3932d1bc5b72c138006d936820a6da379"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "fa5078bdfc2f13349bc0f0e690162e58855568ecf59c20bd1887d001f419e4b0"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "59회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄은 49~58회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~58회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/25 중국 현물·加工費는 11:40 KST 고시 후 lvdingjiage(12/25 행)·SMM 佛山 采价(12/25)·Mysteel 12/25 快讯·日报·SMM 三地库存(12/25)에서 확정 확인. LME 12/25·28은 성탄 휴장(LME trading times 2026 holiday 표)이고 12/24 Notice 26/305(백워데이션 캡·인도연기 0.5→0.25% · 12/29 재개)는 Reuters·SMM·Mysteel·OrbitSpread·Electrical Ledger 교차 확인. MoR 빠진 4건은 [미확인] 유지(Polar·Dodo·Creem·Gumroad 공식 문서 재열람). Threads는 비로그인 열람으로 조회수 미표시 → 좋아요·댓글·리포스트·공유만 기록.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

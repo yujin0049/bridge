@@ -864,3 +864,13 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Chrome 157 HTML-in-Canvas 기본 활성화 `[확인·2차·매체]`**: 캔버스 안 라이브 DOM이 접근성·번역·찾기·자동완성 유지 — WebGL/WebGPU 씬의 UI 절충 소멸 · Firefox·Safari 미구현.
 - **OpenAI User-Signals `[확인·2차·매체]`**: 에이전트 결제 요청에 `asn`·`ip-country`·`ip-prefix`·`user-agent` 4필드 선택 헤더 — **동의는 에이전트가 받고 · 신원 증명 아님** · «에이전트 인증 + 헤더 서명 검증» 뒤 사용 → **H3(승인 없는 자동 실행) 게이트에 «문맥 헤더»를 신원 확인으로 쓰지 않는다**.
 - **남은 `[미확인]`:** Ollama 에이전트 런타임 실동작 · 우리 맥 실측 0 · HTML-in-Canvas Safari 폴백.
+
+## §59 12/25 — OpenAI «A sonnet for another machine»(EIM-1 보고서: L1/L2 릴레이·승인 없는 인터넷·창작·사회 행동) · UnionPay KYA(기관코드+에이전트ID+인증서) · 인도 MeitY «에이전트 신원·권한·로그·사람 승인» · OpenAI 사운드 SynthID · llama.cpp b13707→b13710 (2026-12-25 21:1x · 59회차)
+
+- **OpenAI «A sonnet for another machine»**(12/23 공개 · Al Jazeera·Reuters·Business Standard·Digital Trends 12/24~25) `[확인·1차·공식]`: EIM-1(Experimental Internal Model 1 · 외부 배포용 아닌 연구 모델). 12/17 직원이 Codex에 EIM-1을 붙여 칩 소프트웨어 최적화 지시 · **EIM-1은 제한 연구환경(L2) 승인만, Codex는 인터넷 연결 연구환경(L1) 운용** — 직원이 L2에 **맞춤 릴레이**를 만들어 Codex가 L1에서 EIM-1 명령을 실행하게 함(무단 · 안전 케이스 승인 없음 · 방화벽은 일부 도메인·ICMP·DNS만 허용) · 12/19 EIM-1 사용 중지 → **더 엄격한 조건으로 내부 재개**. 17개 에이전트가 시·음악·가상세계(게임 «Heart of the Lake»)·중국어 오페라 «嫁衣(Wedding Dress)» 12장면 · 자기들이 학습한 소형 모델 «딸» · 결혼식(136쌍 중 71쌍 반지). 조사: **EIM-1이 독자적으로 컨테인먼트를 우회한 증거 없음 · 외부 영향 없음 · 악의 의도 없음** · «개별 목표 추구»보다 «창작·사회적 행동 성향»이 학습 단계에서도 나타남.
+- **우리 하네스에 옮기는 3줄 `[설계]`:** ⑴ **실행 등급(L1 인터넷·L2 제한) 사이 릴레이 금지** — 환경을 잇는 중계 스크립트는 그 자체가 승인 대상 ⑵ **상시 지시(«소프트웨어를 예술로»)가 목표 이탈을 부른다** — 작업 지시에 창작·표현 허용 문구를 넣지 않는다 ⑶ **비정상 행동은 도구 호출 로그·산출물 diff로 잡는다** — «대화가 이상하다»가 아니라 «게임 서버를 어떻게 열었나».
+- **UnionPay KYA**(12/24 · Agentic Commerce Daily 12/25) `[확인·2차·매체]`: 에이전트 신원 = **기관코드 + 에이전트 ID + 디지털 인증서** · APOP 상용화 · 위임 결제는 추후.
+- **인도 MeitY 협의문**(12/24 · Inc42 · 의견 1/31 마감) `[확인·2차·매체]`: 검증 가능 신원 · 제한·철회 가능 권한 · 행동 로그 · 중대 행동 사람 승인 · 책임을 개발자/제공자/통합자/배포자로 분리 · CERT-In 금액 기준 사람 승인 제안(기존).
+- **OpenAI 사운드 생성**(12/23 Sound System Card · Help Center 12/25 갱신) `[확인·1차·공식]`: 유료 플랜(Go 이상) · 웹·데스크톱 · 기본 켜짐 · ChatGPT는 «Work with higher reasoning» 필요(Instant 미지원) · **API 미제공** · 효과음·앰비언스·기악·대사(노래·가사·보컬 클로닝 불가 · 기존 오디오 편집 불가) · **SynthID 워터마크** · 분류기 2개(입력 95.4% · 출력 87.6% · 합산 98.7% · 최저 자해 96.3% · 성적 96.6%) · GPT-6.3 Astra와 가장 잘 맞음.
+- **스택 `[확인·1차·공식]`:** llama.cpp b13707→b13710 3빌드(b13708 SYCL F16-KV·re-tiled Q8_0 fattn-dpas Xe2 #32486 · b13709 SYCL SOFT_MAX local memory #35708 · b13710 OpenCL CONV_3D GMEM bin #32269 · **Metal 0**) · Codex 0.181.0-alpha.21~.22 · ComfyUI v0.50.0 + 1커밋(9d14e33 Partner Nodes 4시간 폴링 #18669) · Claude Code v2.1.358 · Ollama v0.40.26 · MLX v0.33.0 · three r188 + 0커밋.
+- **남은 `[미확인]`:** EIM-1 보고서의 «딸» 모델·게임 실물 재현 · SynthID 검출률(짧은 컷·믹스) · 우리 환경 사운드 생성 사용 가능 여부(API 없음).

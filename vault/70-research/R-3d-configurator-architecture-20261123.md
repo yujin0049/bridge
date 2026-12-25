@@ -1044,3 +1044,10 @@ created: 2026-11-23
 - **(참고) Tawfik Khalifa 12/24 Substack** «Most brands tried a 3D website once…» — Bentley 디지털 트윈 + Chrome 157 연결(Bentley는 §4.43 기존).
 - **우리 적용 `[설계]`:** ⑴ 3D 뷰어 UI는 HTML-in-Canvas가 기본이 되는 흐름 — 지금은 오버레이 유지 + 폴백(Chrome 최신만) ⑵ 견적 결과에 «전개도·절단 리스트(DXF/CSV)·PDF 견적»을 붙일 자리 ⑶ 액세스 코드 만료·재발급 방식은 우리 견적 공유 링크에 참고.
 - **가져오지 않을 것 `[설계]`:** 포트폴리오 1 like·2 views를 사례로 · «HTML-in-Canvas»를 Safari까지 되는 것으로.
+
+## §4.46 12/25 저녁 — 컨피규레이터 «FORMA M12»(매크로 패드 · 한 모델로 1,125 조합 · PNG 저장·공유 링크 · 12/24) · HTML-in-Canvas 통합 목록(PlayCanvas·Babylon.js·PixiJS · Three.js 실험적) (2026-12-25 21:1x · 59회차)
+
+- **FORMA M12**(Freelancehunt 포트폴리오 · Dmytro Demnichenko · 12/24 등록) `[확인·1차·포트폴리오]`: 매크로 패드 3D 컨피규레이터 — **하나의 절차적 3D 모델로 1,125 조합**(케이스·키캡·다이얼) · 카메라 뷰 5개 · 터치 컨트롤 · **PNG 저장·설정 링크 공유** · 영어/우크라이나어 · three.js. — 우리 키보드·데스크 소품 라인의 «한 모델 다수 조합» 참고.
+- **HTML-in-Canvas 통합**(webgpu.com 12/17 · Chrome 출시 글) `[확인·2차·매체]`: PlayCanvas·Babylon.js·PixiJS 통합 + **Three.js 실험적 지원** — 지금은 오버레이 유지 + 폴백. (58회차 Chrome 157 기본 ON과 같은 줄)
+- **우리 적용 `[설계]`:** 컨피규레이터 견적·공유 링크는 «설정 → PNG + 링크» 세트를 기본으로 · 조합 수를 카피에 숫자로 적는다(«1,125 조합»).
+- **가져오지 않을 것 `[설계]`:** 포트폴리오 1건을 시장 사례로 · HTML-in-Canvas를 Safari까지 되는 것으로.

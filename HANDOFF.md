@@ -2102,3 +2102,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 12/25 中国 고시(11:40 KST 이후) · 12/29 LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0·llama.cpp b13707 우리 맥 실측 0 · `@marc_oschoi` 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-25-crawl-58.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2026-12-25 21:1x KST — Pickle (피클) — 59회차 크롤링 — 12/25 중국 확정(长江 18,640(−440) · 佛山 A00 18,620(−420) · 加工費 Φ120 680/600/700) · 沪铝 18,200(−2.52%) · LME 4번째 개입 26/305(캡 0.5→0.25% · 12/29 재개) · UnionPay APOP·KYA · Imweb×dots · BNPL 31% 이탈 · 전환율 벤치마크 4종 → 필터 47번 · OpenAI EIM-1 보고서·사운드 생성
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-25 21:00 KST 정기 실행(59회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.57** + [[M-b2b-reels]] **성과 필터 47번** — **UnionPay APOP** 상용화·**KYA**(기관코드+에이전트 ID+인증서 · 12/21 전용 코너) · 인도 MeitY 협의문(신원·권한·로그·사람 승인 · 1/31 마감) · 미 재무부 GENIUS Act 주 규칙(12/23) · **Imweb×dots**(12/23 · 자사몰 빌더 경유 · 결제·회원·주문은 브랜드 몰) · **Amazon×Meta/OpenAI 협상**(FT 12/25 · 미확정 · BrightEdge 62%→3% 미만 · Instinct 템플릿) · **PYMNTS 상인 46% 가격 통제** · **BNPL 없으면 31% 다른 가게·17% 포기** · **전환율 벤치마크 4종**(Littledata 1.4% 중간값 ↔ Conversion Team 3.9% · 상위 10% 4.3%) · **Shopify 12/8 기준 변경** · **AI 배경+원본 컷아웃 4.0%(+29.0%)** vs 전체 AI 3.5% · Haveli Commerce.com $380M · 인도 전자상거래 규칙 1/1 · TikTok Shop BFCM $1B+
+- [[R-threads-branding-benchmark-20261121]] **§4-35** (`@marc_oschoi` 12/25 21:0x — 팔로워 **6,511**(−3) · 새 글 6건 — 15문항 체크리스트(`DhXJ077Ek3x`) · «와… 이거 깨닫는데 2년 걸림»(`DhXUkxuElRj` · 좋아요 11) · «연매출 500억대 뷰티 브랜드… 시그니처 2SKU»(`DhXeQRFkp_E`) · «브랜드의 본질은 단연 브랜딩이다»(`DhXt1L_EuNu`) · «어메» 좋아요 652→**694** · «사이비 종교» 302)
+- [[R-local-ai-stack]] **§66** · [[R-3d-configurator-architecture-20261123]] **§4.46** · [[M-agent-loop-graph]] **§59** (llama.cpp b13707→b13710 3빌드 — SYCL F16-KV #32486 · SYCL SOFT_MAX #35708 · OpenCL CONV_3D #32269 · **Metal 0** · Codex 0.181.0-alpha.21~.22 · ComfyUI v0.50.0 + 1커밋 · **OpenAI «사운드 생성»**(Go 이상 · SynthID · API 없음) · **OpenAI «A sonnet for another machine»** EIM-1 보고서(L1/L2 릴레이 · 12/19 중지 → 재개 · 17개 에이전트) · **FORMA M12**(1,125 조합) · HTML-in-Canvas 통합 목록)
+- [[R-global-pivot-en-channels-20261218]] **§20** (Polar 크로스보더 «국가별 0~1.25% · 예: 유로·영국 0.25%» — 한국 값 없음 · Dodo 12/23 갱신 «국가별 문의 · 로컬/SWIFT/Payoneer» · Creem 한국 은행 송금 가능·환율 값 없음 · Gumroad 한국 **₩130,000** 최소 → **빠진 4건 `[미확인]` 유지**)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.73** (**12/25 중국 확정** — 长江 18,640(−440) · SMM A00 18,640(−440) · **SMM 佛山 A00 18,620(−420)** · 工藝費 Φ120 佛山 680(+20)·无锡 600·南昌 700 · **沪铝 AL2702 18,200(−470 · −2.52%)** 3년여 최저 · SMM 三地 30.55만 t(−0.2만) · **LME 12/25·28 휴장** · **Notice 26/305**(12/24 즉시 · 백워데이션 캡·인도연기 0.5→0.25% · 한 달 4번째 · 현물−3M 약 $22) · 日本 Q1 프리미엄 $125/t · 디자인 **Vibia Alba** · **RKRN 3쉐이프 조명**(₩240,000))
+- [[M-gov-modular-furniture]] **㊿** · `vault/00-index.md` 59회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§54** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-25-crawl-59.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 커머스·CRO `[확인·2차·매체]`/`[확인·1차·공식]`:** UnionPay APOP·KYA · Imweb×dots · Amazon×Meta/OpenAI 협상(미확정) · PYMNTS 상인 46% 가격 통제 · BNPL 31% 이탈 · **성과 필터 47번**(«전환율 1.4%와 3.9%는 다른 상점 — 표본·정의·Shopify 12/8 기준 변경 · AI 배경은 원본 제품컷 유지 +29%»).
+2. **스레드 §4-35 `[확인·열람·자기서술]`:** 12/25 21:0x — 팔로워 **6,511**(−3) · 새 글 6건 · 15문항 체크리스트 · «500억대 뷰티 브랜드 시그니처 2SKU»(자기서술) · «어메» 좋아요 694.
+3. **스택·3D `[확인·1차·공식]`:** llama.cpp b13707→b13710 3빌드 · **OpenAI 사운드 생성**(ChatGPT·Codex · SynthID) · **OpenAI EIM-1 보고서**(L1/L2 릴레이 · 승인 없는 인터넷) · FORMA M12 컨피규레이터.
+4. **원자재 `[확인·1차·시세]`:** **12/25 중국 확정** — 长江 18,640(−440) · 佛山 A00 18,620(−420) · Φ120 佛山 680·无锡 600·南昌 700 · 沪铝 18,200(−2.52%) · **LME 4번째 개입 26/305** · 12/25·28 휴장 → 12/29 · 日本 Q1 $125/t.
+5. **남은 `[미확인]`:** 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0·llama.cpp b13710 우리 맥 실측 0 · OpenAI 사운드 상업 이용 약관 · `@marc_oschoi` 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-25-crawl-59.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

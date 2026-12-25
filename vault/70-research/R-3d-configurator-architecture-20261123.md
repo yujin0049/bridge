@@ -1031,3 +1031,16 @@ created: 2026-11-23
 - **3D Pen Configurator + Stripe Store**(freelancehunt · Paweł Plenikowski · 12/6 등록 · 12/23 목록) `[확인·1차·포트폴리오]`: Blender 5 + Three.js · GLB 857 KB · 60 FPS · 라이브 Stripe 결제.
 - **우리 적용 `[설계]`:** ⑴ **Suvarnelle의 «고정 캔버스 + 660vh 스크롤 챕터»** — 우리 3D 뷰어·쇼룸의 스크롤 시나리오 참고 ⑵ **Novelty Boy의 «수치 입력 → 3D 즉시 반영»** — 우리 견적 계산기(길이·수량→BOM)와 같은 결 ⑶ **Visage3D의 «마감·텍스트별 추가 요금 + 주문 전 재검증»** — 우리 견적 폼의 가격 재확인 흐름 ⑷ **Glorvia의 «조합 1쌍 = GLB 1개(2~3 MB)»** — 모듈 가구 조합의 자산 분할 방식 ⑸ «Claude 스킬»은 내용 미열람 → 도입 0.
 - **가져오지 않을 것 `[설계]`:** 가상 브랜드·데모를 시장 사례로 · Codecanyon 상품 페이지 기능을 «검증된 것»으로 · 0 likes 포트폴리오를 «성공 사례»로.
+
+
+## §4.45 12/25 새벽 — Chrome 157 «HTML-in-Canvas» 기본 ON(InfoQ 12/22) · 접는 판금 3D 컨피규레이터 «Unfold→DXF·STEP·PDF»(three.js 포럼 12/24) · Roomlens AR 카탈로그 리디자인(12/24) (2026-12-25 09:0x · 58회차)
+
+- **Chrome 157 «HTML-in-Canvas» 기본 활성화** `[확인·2차·매체]`/`[확인·1차·공식 문서]` — InfoQ·iMasters 12/22(Chrome for Developers 10/26 문서) · 약 2년 실험·오리진 트라이얼 뒤 **Chrome·Chrome Android 157 기본 ON**(Edge 157 포함 · Firefox·Safari 미구현 · WHATWG Stage 3).
+  - `<canvas content="drawable">` + `drawable` 요소 → 2D `drawElementImage()` · WebGL `texElementSubImage2D()` · WebGPU `drawElementImageToTexture()` · 3D에선 `updateElementGeometry()`로 히트 테스트·접근성 기하 동기.
+  - **캔버스 안 라이브 DOM이 텍스트 선택·찾기·번역·자동완성·확장·DevTools·접근성 트리에 그대로 남는다** — 그동안 WebGL/WebGPU 라벨·버튼을 텍스처로 굽거나 HTML 오버레이를 얹던 절충이 사라진다.
+  - 우리 3D 뷰어·컨피규레이터: 옵션 UI·가격표·라벨을 캔버스 안에 두면서도 접근성·번역(일본어·중국어) 유지 가능 → **단 Firefox·Safari 미구현이라 폴백 필요**.
+- **3D 컨피규레이터 «Unfold → DXF·STEP·PDF»** (three.js 포럼 For Hire · Luca · Bras Droit IA · 12/24) `[확인·1차·제작자]`: 판금 박스 데모 — «Unfold» 슬라이더를 끌면 평면 전개도 + 모든 각도의 실제 굽힘 길이 · 가격·시트 배치·치수 도면 실시간 갱신 · 작업장 패키지 = **레이저용 DXF · 접힌 STEP · PDF 견적서** · 무작위 200개 박스를 CAD로 재구성해 부피·외형 치수 일치 검증 · 가격은 가상 · SOLIDWORKS·CATIA 7년 경력. — 우리 알루미늄 압출 모듈 가구의 «절단 리스트·BOM»(MODULO §4.43)과 같은 결의 «작업장이 바로 쓰는 파일» 축.
+- **Roomlens 리디자인** (Contra · Muhammad Hashir Javed · 12/24) `[확인·1차·포트폴리오]`: 매장 카탈로그를 폰 브라우저 AR로 — Three.js로 모든 제품 절차 모델링 · 스크롤 카드 덱 · 소유자용/고객용 앱 · **만료되는 액세스 코드**(원탭 갱신, 이전 코드 즉시 무효) · 1 like · 2 views.
+- **(참고) Tawfik Khalifa 12/24 Substack** «Most brands tried a 3D website once…» — Bentley 디지털 트윈 + Chrome 157 연결(Bentley는 §4.43 기존).
+- **우리 적용 `[설계]`:** ⑴ 3D 뷰어 UI는 HTML-in-Canvas가 기본이 되는 흐름 — 지금은 오버레이 유지 + 폴백(Chrome 최신만) ⑵ 견적 결과에 «전개도·절단 리스트(DXF/CSV)·PDF 견적»을 붙일 자리 ⑶ 액세스 코드 만료·재발급 방식은 우리 견적 공유 링크에 참고.
+- **가져오지 않을 것 `[설계]`:** 포트폴리오 1 like·2 views를 사례로 · «HTML-in-Canvas»를 Safari까지 되는 것으로.

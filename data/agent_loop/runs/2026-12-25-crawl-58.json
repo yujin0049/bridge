@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-25-crawl-58",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-meta §4.56 + M-b2b-reels 성과 필터 46번 — OpenAI «User-Signals»(asn·ip-country·ip-prefix·user-agent 4필드 선택 헤더 · IETF 개인 드래프트 draft-panero-httpbis-user-signals-00 · 동의는 에이전트 · 신원 증명 아님 · 에이전트 인증+헤더 서명 검증 뒤 사용) · Prava «Commerce API»(12/23 · UCP+직접 연결 15,000+ 가맹점 · 검색→옵션→견적(15분 유지)→패스키 승인→Visa/Mastercard 1회·금액 한정 토큰 · 10~20초 · Browser Harness) · OneBank AI 카드(SmartBank 일본 · ¥100,000 · 12/8~12/21 수백 건 · 일용품 17.5% · 식품·배달 12.8% · 막히는 5곳) · State of Agentic Commerce 12월호(147개 매장 중 UCP 프로필 11 · 체크아웃 10 · 모두 Google Pay · 4곳 Shop Pay · 7곳 PayPal 미기재 · 미국 44.8% vs 독일 19%) · Convertibles «체크아웃 안내 1줄»(25일 · 671~716주문/버전 · +10.4% CR · +13.2% RPV · 할부 비중 7.2%↔8.1% · 첫 구매 +17%) · Muse Interests 영국 모순 · 브라질 Muse Nubank."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-34 — @marc_oschoi Threads 프로필 직접 열람(12/25 09:0x KST): 팔로워 6,514명(+216) · 새 글 DhWNp2Qo5nk(«이제 글 쓰기 무섭네요» · 조회 252) · DhU_AXToyah «어메… 이거 뭡니까» 조회 3.6천→6.2만 · 좋아요 47→652 · 댓글 14 · 리포스트 16→92 · 공유 95 · 사이비 종교 249→299 · 브랜딩 21→45 · 5가지 6→16 · 차별화 8→13 — 전부 자기서술."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai §65 + R-3d §4.45 + M-agent-loop §58 — llama.cpp b13683→b13707 21빌드(Hangul Jamo #35714 · GLM-5.4 #35707 · soft_max #26468 · MoE mmap prefetch #35518 · NEON i8mm FMA #33543 · Metal 0) · Ollama v0.40.26 정식 · Claude Code v2.1.358 그대로 · Codex 0.181.0-alpha.16~.20 · ComfyUI readme 신모델(Qwen Image 2.1 · Ideogram 4.6 · MOSS-Image · Ming-Image · SenseNova U1.5) · MLX v0.33.0 · three r188 + 0커밋 · Chrome 157 HTML-in-Canvas 기본 ON(InfoQ 12/22 · Firefox·Safari 미구현) · Unfold→DXF·STEP·PDF 컨피규레이터(three.js 포럼 12/24) · Roomlens 리디자인."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-global-pivot §19 — MoR 후속: Polar «Balance and payouts» 문서 재확인(값 변동 없음 · 한국 크로스보더 요율 없음) · Dodo·Creem·Gumroad 새 공식 값 0 → 빠진 4건 [미확인] 유지 · 후보 순위·$12/$19·Gumroad 1순위 불변."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.72 + M-gov ㊾ — LME 12/24 확정: Cash 2,656.00/2,657.00 · 3M 2,638.50/2,639.00 → 현물 −113.00 · 3M −30.00 · 백워데이션 18.00(−83.00) · 재고 223,825(−100) · 등록 215,175 · 취소 8,650 · Mysteel 중국 사회재고 40.0만 t(+0.6만) · 12/25 09:0x 中国 고시 전(12/24 확정 유지: 长江 19,080 · 佛山 A00 19,040 · 加工費 660/600/700) · LME 12/25·28 휴장 → 12/29 · 디자인 FOG 1200(페인트 알루미늄+아크릴 디퓨저) · India Mahdavi Polychromia."
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 58회차 절 + 수집함 기준일(58회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §53 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·58회차·부록 C · 노트 139/점검 134)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-25-crawl-58.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "fa496721fbfc40dc004784bd7f44c228ffe76935892a93623232c66063fdbd11"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "a8ccfcd8efd5819165af51017a0ce9a762f65cc73241ade051fc8f6f56d00952"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "e5948e16b240550cda57ab9545a9b9481e626b99e7cc9dfadfc7261f66274576"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "290e3a229441b9ea75df74ed45fe7bd7f9aeb4293b586f53e4fad5e7d0313024"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "5a015bcf4682eed6c23f663fff7421be08f342a4e266803dbf110fc5ebb92c55"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "502b56455460ec10adae6da271fcef8b0c0c6d8052098297a4488d98b3f9a1e7"
+  },
+  {
+   "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+   "sha256": "5b9500571b851ee54d0144597eb08071bb68208e70fc14abdba1dca6f8312cdf"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "59ef97495709c5f5faad503c06f625a34eb78ebf4f72e763a01021b58a293078"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "e041b6bf360d47703def7d693ee9606e3425ab06e7eb5b6dc58c60f1387953ee"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "a6f45496fbfe007d66c0dd3f532e3bef3408db8dd31825f3989b4d68bf329634"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "af3b1cc2341f2f780e6e38a3e667699261a83727e8b8c0a3f577ea01fbf8a197"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "2c91f1f91f9492cbe5bb64c2c630781eeef2ea2bec7bc80b778f1bd466882fe0"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "f506ab4f642c3752a46ddc41a1342a3cc0b3b2ebca535cb82179655de68326fa"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "e40539b81647b59f114695960ed875140cbdfcc53a2701c5b1f1648c970e2591"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "96eb2a1be24acc3a09a15a9decb8ac65ea23fd72f7d5643aff1f3c4a580537b9"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "58회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄은 49~57회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~57회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. LME 12/24는 LME Official Prices 페이지(캐시 우회 쿼리)에서 24 Dec 행 확인 — 현물 2,656.00/2,657.00 · 3M 2,638.50/2,639.00 · 재고 223,825(−100, 世铝网·同花顺). 12/25 中国 현물·加工費는 09:0x KST(베이징 08:0x) 시점 고시 전(ccmn·Mysteel 12/24 그대로) → 12/24 확정값 유지. MoR 빠진 4건은 [미확인] 유지(Polar 문서만 재열람, Dodo·Creem·Gumroad는 신규 공식 값 없음).",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

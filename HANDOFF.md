@@ -2078,3 +2078,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 12/29(화) LME 정산 · 12/25 중국 고시 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26-rc1·MLX 0.33.0·llama.cpp b13683 우리 맥 실측 0 · `@marc_oschoi` 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-24-crawl-57.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2026-12-25 09:4x KST — Pickle (피클) — 58회차 크롤링 — LME 12/24 확정(현물 2,656.00(−113.00) · 3M 2,638.50(−30.00) · 백워데이션 18.00 · 재고 223,825(−100)) · OpenAI User-Signals · Prava Commerce API(15,000+) · OneBank AI 카드 2주 · Convertibles «체크아웃 1줄 +10.4%» → 필터 46번 · Chrome 157 HTML-in-Canvas
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-25 09:00 KST 정기 실행(58회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.56** + [[M-b2b-reels]] **성과 필터 46번** — OpenAI «User-Signals»(asn·ip-country·ip-prefix·user-agent 4필드 · 동의는 에이전트 · 신원 증명 아님 · IETF 개인 드래프트) · **Prava Commerce API**(12/23 · 15,000+ 가맹점 · 패스키→1회·금액 한정 토큰 · 10~20초 · Browser Harness) · **OneBank AI 카드**(일본 · ¥100,000 · 2주 수백 건 · 일용품 17.5% · 식품 12.8% · 막히는 5곳) · **State of Agentic Commerce 12월호**(147개 매장 중 UCP 체크아웃 10곳 · 모두 Google Pay · 4곳 Shop Pay · 7곳 PayPal 미기재) · **Convertibles «체크아웃 안내 1줄»**(25일 · 671~716주문/버전 · +10.4% CR · +13.2% RPV · 할부 비중 7.2%↔8.1% · 첫 구매 +17%) · Muse Interests 영국 모순 · 브라질 Muse Nubank
+- [[R-threads-branding-benchmark-20261121]] **§4-34** (`@marc_oschoi` 12/25 09:0x — 팔로워 **6,514**(+216) · 새 글 `DhWNp2Qo5nk` «이제 글 쓰기 무섭네요» · **`DhU_AXToyah` «어메… 이거 뭡니까» 조회 3.6천→6.2만 · 좋아요 47→652 · 리포스트 16→92 · 공유 95** · «사이비 종교» 249→299)
+- [[R-local-ai-stack]] **§65** · [[R-3d-configurator-architecture-20261123]] **§4.45** · [[M-agent-loop-graph]] **§58** (llama.cpp b13683→b13707 21빌드 — Hangul Jamo #35714 · GLM-5.4 #35707 · NEON FMA #33543 · Metal 0 · **Ollama v0.40.26 정식** · Codex 0.181.0-alpha.16~.20 · ComfyUI readme 신모델 · Claude Code v2.1.358 그대로 · three r188 + 0커밋 · **Chrome 157 HTML-in-Canvas 기본 ON** · Unfold→DXF·STEP·PDF 컨피규레이터 · Roomlens)
+- [[R-global-pivot-en-channels-20261218]] **§19** (Polar «Balance and payouts» 재확인 — 값 변동 없음 · 한국 크로스보더 요율 없음 · Dodo·Creem·Gumroad 새 공식 값 0 → **빠진 4건 `[미확인]` 유지** · 후보 순위·`$12/$19`·Gumroad 1순위 불변)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.72** (**LME 12/24 확정** — Cash 2,656.00/2,657.00 · 3M 2,638.50/2,639.00 → 현물 −113.00 · 3M −30.00 · **백워데이션 18.00**(전일 101.00) · 재고 **223,825(−100)** · 등록 215,175 · 취소 8,650 · Mysteel 중국 사회재고 40.0만 t(+0.6만) · **12/25 09:0x 中国 고시 전**(12/24 확정 유지) · LME 12/25·28 휴장 → 12/29 · 디자인 **FOG 1200** · **India Mahdavi Polychromia**)
+- [[M-gov-modular-furniture]] **㊾** · `vault/00-index.md` 58회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§53** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-25-crawl-58.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 커머스 `[확인·1차·공식]`/`[확인·2차·매체]`:** OpenAI User-Signals(4필드 · 신원 증명 아님) · Prava Commerce API(15,000+ 가맹점) · OneBank AI 카드 2주 실사용(일용품·식품 30%) · State of Agentic Commerce(147개 중 체크아웃 10곳) · **성과 필터 46번**(«결제 직전 1줄(버튼 0)이 완료를 올린다 — 신규엔 분할 안내, 재방문엔 약속»).
+2. **스레드 §4-34 `[확인·열람·자기서술]`:** 12/25 09:0x — 팔로워 **6,514**(+216) · «어메» **조회 6.2만 · 좋아요 652** · «이제 글 쓰기 무섭네요».
+3. **스택·3D `[확인·1차·공식]`:** llama.cpp b13683→b13707 21빌드 · **Ollama v0.40.26 정식** · Chrome 157 HTML-in-Canvas 기본 ON · Unfold→DXF·STEP 컨피규레이터.
+4. **원자재 `[확인·1차·시세]`:** **LME 12/24 확정** — 현물 2,656.00 · 3M 2,638.50 · 백워데이션 18.00 · 재고 223,825(−100) · 12/25 中国 고시 전(12/24 확정 유지) · LME 12/25·28 휴장 → 12/29.
+5. **남은 `[미확인]`:** 12/25 中国 고시(11:40 KST 이후) · 12/29 LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0·llama.cpp b13707 우리 맥 실측 0 · `@marc_oschoi` 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-25-crawl-58.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

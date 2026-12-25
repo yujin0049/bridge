@@ -855,3 +855,12 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **«Threejs Website (Grade A)» Claude 스킬**(12/24 추가 · skillsdirectory) `[확인·2차·디렉터리]`: three.js/R3F 뷰어·컨피규레이터·스크롤 씬·모델 갤러리용 스킬 — «스크롤 휠·모바일 깨짐·어두움» 처리 소개(내용 미열람). → [[R-3d-configurator-architecture-20261123]] §4.44.
 - **Shopify «Spend Permissions» `[확인·1차·공식]`**(12/15 · dots): 고객이 Shop 계정에서 **주·월·총액 한도 · 건당 상한 · 상점 · 결제 카드**를 미리 승인 → 에이전트가 **한도 안이면 매번 묻지 않고 결제** · 초과 시 승인 · **주문 즉시 차감 · 실패·환불이어도 복구 없음** · «한도 안 구매는 에이전트가 지시를 잘못 이해했어도 고객 책임» → **H3 게이트의 «승인 없는 자동 실행» 칸은 «금액 한도(주·월·총액) + 건당 상한 + 지정 카드»를 고정할 때만** · 한도를 넘으면 사람 승인.
 - **남은 `[미확인]`:** Ollama 에이전트 런타임 실동작 · 우리 맥 실측 0 · Threejs 스킬 내용.
+
+
+## §58 12/25 새벽 — Ollama v0.40.26 정식 · llama.cpp b13683→b13707 21빌드(Hangul Jamo · GLM-5.4 · NEON FMA) · Codex 0.181.0-alpha.16~.20 · Chrome 157 HTML-in-Canvas 기본 ON · OpenAI «User-Signals» 4필드 (2026-12-25 09:0x · 58회차)
+
+- **Ollama v0.40.26 정식 `[확인·1차·공식]`**(12/24 13:43 KST): rc1 내용 그대로 — «agent: add native agent runtime to Ollama(#20443)» · `ollama run -x` 채팅 JSON(#20819) · Muse Glimmer tool calling 재작성(#20855) · Responses API 스트리밍 버퍼링(#20733) · macOS 설치 경로(#16640).
+- **llama.cpp b13683→b13707 21빌드 `[확인·1차·공식]`**: **Hangul Jamo 분리 수정(YOUTU · #35714)** · GLM-5.4 text(#35707) · soft_max 스윕 합치기(#26468) · MoE host-resident 시 mmap prefetch 생략(#35518) · q4_K_q8_K NEON i8mm FMA(#33543) · Apple/Metal GPU 0.
+- **Chrome 157 HTML-in-Canvas 기본 활성화 `[확인·2차·매체]`**: 캔버스 안 라이브 DOM이 접근성·번역·찾기·자동완성 유지 — WebGL/WebGPU 씬의 UI 절충 소멸 · Firefox·Safari 미구현.
+- **OpenAI User-Signals `[확인·2차·매체]`**: 에이전트 결제 요청에 `asn`·`ip-country`·`ip-prefix`·`user-agent` 4필드 선택 헤더 — **동의는 에이전트가 받고 · 신원 증명 아님** · «에이전트 인증 + 헤더 서명 검증» 뒤 사용 → **H3(승인 없는 자동 실행) 게이트에 «문맥 헤더»를 신원 확인으로 쓰지 않는다**.
+- **남은 `[미확인]`:** Ollama 에이전트 런타임 실동작 · 우리 맥 실측 0 · HTML-in-Canvas Safari 폴백.

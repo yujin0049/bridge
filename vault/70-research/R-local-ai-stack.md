@@ -1611,3 +1611,16 @@ created: 2026-11-21
 - **MLX v0.33.0** 변동 없음.
 - **three.js `[확인·1차·공식]`:** r188 최신 태그 그대로 · r188 뒤 **+1커밋** — `0fe7e6b` «Examples: Update gltf-progressive to 3.6.2(#36141)»(12/24 19:06 KST).
 - **남은 `[미확인]`:** Ollama 0.40.26-rc1 · llama.cpp b13683 · ComfyUI 0.50.0 · MLX 0.33.0 **우리 24GB 맥 실측 0** · three r188 승격 검토(납품본 핀 r187 유지).
+
+
+## §65 12/25 아침 — llama.cpp b13683→b13707 21빌드(Hangul Jamo 분리 수정 · GLM-5.4 · NEON i8mm FMA) · Claude Code v2.1.358 그대로 · Codex 0.181.0-alpha.16~.20 · ComfyUI readme 신모델(Qwen Image 2.1 · Ideogram 4.6 · MOSS-Image · Ming-Image · SenseNova U1.5) · Ollama v0.40.26 정식 · MLX·three 변동 없음 (2026-12-25 09:0x · 58회차)
+
+- **llama.cpp `[확인·1차·공식]`:** **b13683→b13707 = 21빌드**(b13685·87·88·89·91~99·700~707 · 12/24 21:27 KST ~ 12/25 08:19 KST · b13684·86·90 없음)
+  - 주요: **b13694 vocab: Hangul Jamo 분리 수정 for YOUTU(#35714)** — 한국어 프리토크나이저 테스트 확장 · **b13688 models: GLM-5.4 text 지원(#35707)** · **b13695 ggml: soft_max 스윕 합치기(#26468 · 무손실 속도)** · **b13698 llama: MoE experts host-resident일 때 시작 mmap prefetch 생략(#35518)** · b13699 server: embeddings pool span api(#34451) · b13691 chat: Muse 파서 union 타입 tool 인자 수정(#35590) · b13685 HGGC 백엔드(#34899) · b13687 Vulkan Intel Xe2 int8 coopmat(#35560) · b13689 plamo2 n_rot(#35789) · b13692 Vulkan AMD 26.12.1+ FA flip 재허용(#35074) · b13693 WebGPU device-to-device copy(#35549) · b13696 Vulkan Qualcomm Android large-head scalar attention 캡(#34727) · b13697 Vulkan DGX·RTX Spark device local memory(#35049) · b13700·701 mtmd pixtral stride · phonon 일본어·CJK·데바나가리·아랍어 문장 분할(#35525/#35380) · b13702 Haiku 빌드(#33168) · b13703 riscv RMM 반올림(#35399) · **b13704 ggml-cpu: q4_K_q8_K NEON i8mm 경로 FMA(#33543 — Apple Silicon CPU 경로)** · b13705·706 OpenCL(#35763/#32204) · b13707 server: /v1/systemone vllm-d3 비디오 읽기(#35240).
+  - **Apple/Metal GPU 0건**(NEON CPU 경로 1건) · b13707 뒤 main 추가 커밋 0(6db905f = b13707 내용).
+- **Claude Code `[확인·1차·공식]`:** v2.1.358 그대로(latest 2.1.358 · stable 2.1.352 · npm 12/24 04:00 UTC 갱신).
+- **Codex `[확인·1차·공식]`:** **0.181.0-alpha.16~.20**(12/24 14:46 UTC ~ 12/25 08:52 KST · 릴리스 노트 «Release 0.181.0-alpha.N» 한 줄) · 정식 0.180.0 그대로.
+- **ComfyUI `[확인·1차·공식]`:** v0.50.0 그대로 + 2커밋 — `934c2c6` perf(assets): include_total=false면 total count 생략(#18344) · `f9d2c10` **readme 신모델 목록(#18673)**: Qwen Image 2.1 · Ideogram 4.6 · MOSS-Image · Ming-Image · SenseNova U1.5 등 추가.
+- **Ollama `[확인·1차·공식]`:** **v0.40.26 정식 승격**(12/24 13:43 KST · Latest) — 57회차 rc1과 같은 변경(에이전트 런타임 #20443 · `ollama run -x` JSON · Muse Glimmer tool calling #20855 · macOS 앱 경로 #16640 등).
+- **MLX v0.33.0** 변동 없음 · **three.js r188 + 0커밋**(#36141 그대로).
+- **남은 `[미확인]`:** Ollama 0.40.26 · llama.cpp b13707 · ComfyUI 0.50.0 · MLX 0.33.0 우리 24GB 맥 실측 0 · three r188 승격(납품본 핀 r187 유지).

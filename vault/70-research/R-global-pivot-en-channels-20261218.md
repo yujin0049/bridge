@@ -357,3 +357,11 @@ created: 2026-12-18
 - **2차 집계 saaspaymentfees(12/24 갱신 · Dodo 가격 페이지 12/24 재확인)** `[확인·2차·집계]`: «Creem 출금 7 USD 또는 1% · 환전료 Not stated» · «Gumroad 은행 출금 Not stated · PayPal 2%» — 새 공식 값 0.
 - **결론:** 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 · 개인계정 가능(Polar·Paddle) **불변**.
 - **금지 `[설계]`:** 2차 블로그의 «Stripe USD wire»를 Polar 한국 출금 경로로 · «문서에 없음»을 0%로.
+
+
+## §19 MoR 후속 — 12/25 공식 문서 재확인: Polar «Balance and payouts» 문서 값 그대로(한국 크로스보더 요율 없음) · 빠진 4건 `[미확인]` 유지 (2026-12-25 09:0x · 58회차)
+
+- **Polar `[확인·1차·공식]`**(polar.sh/docs/features/finance/payouts 12/25 열람): Payout Fee · Cross-border Transfer Payout Fee «계좌 국가에 따라» · Active Payout Account Fee(30일 무출금) · 7일 정산 보류(2026-05-12 이후 조직) · 수동 출금 · 24시간 1회 — **수치 변동 없음 · 한국 크로스보더 요율 값 없음 → `[미확인]` 유지**.
+- **Dodo · Creem · Gumroad**: 이번 회차 공식 문서 재열람 0 — 12/22~24 사이 새 공식 값·새 갱신 문서 없음(검색 스니펫: saaspaymentfees 12/15 갱신 · founderpayouts 12/12 · itadigital-lab 12/14 그대로) → **값 변동 없음 · 빠진 4건 `[미확인]` 유지**.
+- 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변.
+- **금지 `[설계]`:** «문서에 없음»을 0%로 · 2차 블로그 «Stripe USD wire»를 Polar 한국 출금 경로로.

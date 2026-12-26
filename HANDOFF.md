@@ -2126,3 +2126,26 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0·llama.cpp b13710 우리 맥 실측 0 · OpenAI 사운드 상업 이용 약관 · `@marc_oschoi` 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-25-crawl-59.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-26 09:1x KST — Pickle (피클) — 60회차 크롤링 — 12/26(토) 휴장(12/25 확정 유지) · 주간 长江 A00 −6.52% · Forter Muse 51%/스크래퍼형 81% · Checkout.com×Twin · Nuvemshop R$50M · 국내 토큰 경제 → 필터 48번 · llama.cpp b13714 · MoR 4건 [미확인] 유지 · DONÓ·Numbra
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-26 09:00 KST 정기 실행(60회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.58** + [[M-b2b-reels]] **성과 필터 48번** — **Forter(12/24 갱신)** 7일(12/18~24) Muse 51%·Grok 19%·ChatGPT 19%·Instinct 6%·Claude Duet 3%·Google 1% · 90일 Muse 49%/46% · 평균 $233 · **스크래퍼형 81%** · 5.3배 · +229% · **Checkout.com×Twin**(12/22 · 1회 결제 자격증명 · 10월 이후 약 10배 · 환불·분쟁 책임 없음) · **Nuvemshop**(R$5,000만 · 8.1배 · 7,000+ 매장 · dots 96.3% · UCP) · **Adobe**(Personal Agent Optimisation · AEM Sites Optimiser · PAM) · **JD JoyAI** · **국내 토큰 경제**(7종 · KT 토큰팩토리 $0.16/$0.64 · 스토어링크 · LGU+×피클 MOU 12/22) · **Naver Bird**(12/24 구글 플레이 1위 · 앱 전용 쿠폰 불일치 · OpenAI·Google 제공 · ZDR) · BNPL 세부(The Den 12/25) · Oreum «115배» · Walmart 12/26 재유통 주의.
+- [[R-threads-branding-benchmark-20261121]] **§4-36** (`@marc_oschoi` 12/26 09:1x — 팔로워 **6,504**(−7) · 새 글 3건(`DhX_A4Kksk7` · `DhX-YMiklSB` · `DhX5hH_knIy`) · «와… 이거 깨닫는데 2년 걸림» 11→**19** · «어메» 694→**699** · «사이비 종교» 301 · «브랜드가 브랜딩이 안 되는 이유» 49)
+- [[R-local-ai-stack]] **§67** · [[R-3d-configurator-architecture-20261123]] **§4.47** · [[M-agent-loop-graph]] **§60** (llama.cpp b13710→b13714 4빌드 — gemma4 #31793 · OpenCL subgroups #35794 · Vulkan bf16 #35710 · OpenCL Qwen4 Adreno #35464 · **Metal 0** · ComfyUI v0.50.0 + **42fcf29 RAVU (#18674)** · Codex 0.181.0-alpha.22 최신 · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three r188 + 0커밋 · 새 컨피규레이터 0건 · Adobe 에이전트 PDP)
+- [[R-global-pivot-en-channels-20261218]] **§21** (값 변동 없음 · **Dodo KRW는 Adaptive Currency 결제 통화만(정산 USD/GBP/EUR · 전환 2~4%)** · Polar 한국 수취국 포함·KRW 계좌 필수(요율 값 없음) · Creem·Gumroad 그대로 → **빠진 4건 `[미확인]` 유지**)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.74** (**12/26(토) 휴장** — 12/25 확정 유지: 长江 18,640(−440) · 佛山 A00 18,620(−420) · 沪铝 18,200(−2.52%) · 加工費 Φ120 680/600/700 · LME 12/24 그대로(2,656.00 · 2,638.50 · 18.00 · 223,825) · **주간 12/21~25: 长江 주평균 19,358 · −1,300(−6.52%) · «升水退尽»** · 氧化铝 2,710/2,630 · ADC12 이론손실 187元/吨 · 佛山 精废价差 역전 240元 · 합금 재고 2.50万吨(7주 연속↑) · 재생알루미늄 53.4%(−0.6pp) · 氧化铝 주간 179.7万吨 · 几内亚 2027 광업예산 · UAE 75% · 바레인 80% · 인도네시아 30万吨 · SMM 알가공 60.9%(−0.4pp) · 디자인 **DONÓ Prisma Massiva**(€1,898) · **&Tradition Numbra TY3**(€298.80))
+- [[M-gov-modular-furniture]] **51** · `vault/00-index.md` 60회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§55** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-26-crawl-60.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 커머스 `[확인·1차·업계 데이터]`/`[확인·2차·매체]`:** Forter — 에이전트 주문 **81%가 스크래퍼형(스토어 페이지 경유)** · 평균 $233 · **성과 필터 48번**(«가격·재고·반품·옵션을 기계가 읽게 쓰고, 로그인·봇 차단·폼이 문을 막는지 먼저 본다»).
+2. **스레드 §4-36 `[확인·열람·자기서술]`:** 12/26 09:1x — 팔로워 **6,504**(−7) · 새 글 3건 · «와… 2년 걸림» 19 · «어메» 699.
+3. **스택·3D `[확인·1차·공식]`:** llama.cpp b13710→b13714 4빌드 · ComfyUI RAVU · Codex .22 최신 · 새 컨피규레이터 0건.
+4. **원자재 `[확인·1차·시세]`:** 12/26(토) 휴장 → 12/25 확정 유지 · **주간 −6.52%(주평균 19,358) · «저재고+고프리미엄» 구조 붕괴** · 다음 갱신 **12/28 중국 · 12/29 LME**.
+5. **남은 `[미확인]`:** 12/28(월) 중국 현물·加工費 · 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0·llama.cpp b13714 우리 맥 실측 0 · OpenAI 사운드 상업 이용 약관 · `@marc_oschoi` 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-26-crawl-60.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

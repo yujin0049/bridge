@@ -374,3 +374,12 @@ created: 2026-12-18
 - **Gumroad `[확인·1차·공식]`**(gumroad.com/help/article/13-getting-paid 12/25 열람): 한국 **KRW(min 40,000)** · **지급 요일 수요일** · **«Payout minimums by country — South Korea ₩130,000»** · «로컬 은행·현지 통화만, USD 지급 불가 · 가격은 판매 시점 USD 환산, **Stripe가 지급 시점에 USD→KRW 환전**» · PayPal 지급 2% · **은행 출금 수수료 기재 없음 → `[미확인]` 유지**.
 - 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변.
 - **금지 `[설계]`:** «문서에 없음»을 0%로 · «예: 유로 0.25%»를 한국에 적용 · 2차 블로그(«KRW 40,000 vs $100 중 큰 값»)를 공식 최소액으로 — 공식 표는 ₩130,000.
+
+## §21 MoR 후속 — 12/26 공식 문서 재확인: 값 변동 없음(빠진 4건 `[미확인]` 유지) · Dodo KRW는 «결제 통화(Adaptive Currency)만» — 정산은 USD/GBP/EUR · Polar 한국은 수취국 포함·KRW 계좌 필수 (2026-12-26 09:1x · 60회차)
+
+- **Polar `[확인·1차·공식]`**(polar.sh/docs … 12/26 재열람): 문서 값 그대로 — Payout 0.25%+$0.25 · 크로스보더 0~1.25% «계좌 국가별»(예: 유로·영국 0.25%) · Active payout account $2 · KRW 최소 $40 · 7일 보류 · **지원국 목록에 South Korea 포함** · **«Stripe Connect은 사업장과 같은 국가·현지 통화 계좌를 요구»** → 한국 법인은 **KRW 계좌**로만 받고 그 경우 크로스보더 이체가 걸림 — **한국 요율 값은 여전히 없음 → `[미확인]`**.
+- **Dodo `[확인·1차·공식]`**(docs.dodopayments.com «Payouts Process» · dodopayments.com/currency/krw · FAQ 12/26 열람): **«KRW는 Adaptive Currency로 결제 통화만 지원» — 고객이 KRW 결제(전환 수수료 2~4% · 기본 고객 부담 또는 판매자 흡수) · 정산은 설정한 기준 통화(USD/GBP/EUR) 그대로** → **KRW 지급(로컬 송금)은 문서에 없음 → `[미확인]` 유지** · 정산 통화는 USD·EUR·GBP 3지갑 «멀티커런시 지급을 켠 업체만·support 문의» · 로컬 송금=현지 통화·건당 수수료 없음 / SWIFT=USD·건당 / Payoneer=로컬 라우팅 시 없음 · **«수취 계좌 국가가 신분증 국가와 달라도 본인 명의면 된다»**(12/23 갱신) · 국가별 경로는 support 확인.
+- **Creem `[확인·1차·공식]`**(docs.creem.io supported-countries · payouts 12/26 재열람): 한국 지원국 143개 포함 · 은행 송금 $7/€7 또는 1% 중 큰 값 · **«등록 은행 통화로 지급, 다르면 은행 파트너 환전 수수료(통제 밖)» — 요율 값 없음 → `[미확인]`** · USDC Polygon 2% · 월 1일·15일 · 최소 $50/€50.
+- **Gumroad `[확인·1차·공식]`**(help article 13 12/26 재열람): 한국 KRW(min 40,000) · 수요일 · 최소 ₩130,000 · Stripe 지급 시점 환전 · PayPal 2% · **은행 출금 수수료 기재 없음 → `[미확인]`** · 2차(Lexidium 12/21) «실효 최소액 = $100과 ₩40,000 중 큰 값».
+- 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변.
+- **금지 `[설계]`:** Dodo «KRW 지원»을 «KRW 정산»으로 · «국가 달라도 된다»를 «한국 계좌 가능»으로 · Polar 예시 0.25%를 한국 값으로.

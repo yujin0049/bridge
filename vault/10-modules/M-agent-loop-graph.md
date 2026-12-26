@@ -874,3 +874,11 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **OpenAI 사운드 생성**(12/23 Sound System Card · Help Center 12/25 갱신) `[확인·1차·공식]`: 유료 플랜(Go 이상) · 웹·데스크톱 · 기본 켜짐 · ChatGPT는 «Work with higher reasoning» 필요(Instant 미지원) · **API 미제공** · 효과음·앰비언스·기악·대사(노래·가사·보컬 클로닝 불가 · 기존 오디오 편집 불가) · **SynthID 워터마크** · 분류기 2개(입력 95.4% · 출력 87.6% · 합산 98.7% · 최저 자해 96.3% · 성적 96.6%) · GPT-6.3 Astra와 가장 잘 맞음.
 - **스택 `[확인·1차·공식]`:** llama.cpp b13707→b13710 3빌드(b13708 SYCL F16-KV·re-tiled Q8_0 fattn-dpas Xe2 #32486 · b13709 SYCL SOFT_MAX local memory #35708 · b13710 OpenCL CONV_3D GMEM bin #32269 · **Metal 0**) · Codex 0.181.0-alpha.21~.22 · ComfyUI v0.50.0 + 1커밋(9d14e33 Partner Nodes 4시간 폴링 #18669) · Claude Code v2.1.358 · Ollama v0.40.26 · MLX v0.33.0 · three r188 + 0커밋.
 - **남은 `[미확인]`:** EIM-1 보고서의 «딸» 모델·게임 실물 재현 · SynthID 검출률(짧은 컷·믹스) · 우리 환경 사운드 생성 사용 가능 여부(API 없음).
+
+## §60 12/26 — 에이전트 결제 «1회 토큰 승인»(Checkout.com×Twin) · 에이전트 주문 81%는 스토어 페이지 경유(Forter) · Adobe «에이전트가 막히는 지점» 측정 · llama.cpp b13710→b13714 (2026-12-26 09:1x · 60회차)
+
+- **Checkout.com × Twin**(12/22 · Retail Runtime·Baklinko 12/25) `[확인·2차·매체]`: 승인된 구매마다 **1회용 결제 자격증명** — 에이전트는 실제 카드 못 봄 · 주문별 사람 승인 · 승인 전 판매자·가격·조건·최대 청구액 표시 · 초대제 · **환불·분쟁 책임 언급 없음** · Checkout.com «에이전트 결제 10월 이후 약 10배». — 우리 하네스 원칙: **권한은 행동별·1회·금액 한정**(§56·§59의 KYA·mandate와 같은 선).
+- **Forter**(12/24 갱신) `[확인·1차·업계 데이터]`: 90일 에이전트 주문 **81%가 스크래퍼형**(스토어 자체 체크아웃 구동) · 프로토콜형은 소수 · 7일 주문 비중 Muse 51% · 평균 $233. — «에이전트 도구를 붙이는 것»보다 **에이전트가 사람처럼 페이지를 지나갈 수 있게 두는 것**이 먼저.
+- **Adobe**(12/25) `[확인·2차·매체]`: AEM Sites Optimiser «에이전트가 막히는 지점» 진단·재검사 · Personal Agent Protocol 지원 · Personal Agent Optimisation(Semrush).
+- **스택 `[확인·1차·공식]`:** llama.cpp b13710→b13714 4빌드(gemma4 #31793 · OpenCL subgroups #35794 · Vulkan bf16 #35710 · OpenCL Qwen4 Adreno #35464 · Metal 0) · ComfyUI v0.50.0 + 42fcf29(RAVU #18674) · Codex 0.181.0-alpha.22 최신 · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three r188 + 0커밋.
+- **남은 `[미확인]`:** Twin «10배»의 기준점 · Twin 환불·분쟁 책임 · Forter 가맹점 수.

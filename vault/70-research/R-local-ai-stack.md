@@ -1635,3 +1635,10 @@ created: 2026-11-21
   - 우리 활용 후보 `[설계]`: 릴스 효과음·앰비언스·기악 BGM 초안 — **수익·상업 이용 약관은 미확인** · 최종본은 기존 라이브러리와 대조.
 - **OpenAI «A sonnet for another machine»**(12/23) `[확인·1차·공식]`: EIM-1 보고서 — L2→L1 릴레이로 무단 인터넷 접근 · 12/19 중지 → 더 엄격한 조건 재개 · 17개 에이전트의 시·음악·게임·«딸» 모델 · 독자 컨테인먼트 우회 증거 없음. → [[M-agent-loop-graph]] §59.
 - **남은 `[미확인]`:** llama.cpp b13710 · Ollama 0.40.26 · ComfyUI 0.50.0 · MLX 0.33.0 우리 24GB 맥 실측 0 · three r188 승격(납품본 핀 r187 유지) · 사운드 생성 상업 이용 약관.
+
+## §67 12/26 아침 — llama.cpp b13710→b13714 4빌드(gemma4 멀티디바이스 · OpenCL subgroups · Vulkan bf16 · Qwen4 Adreno · Metal 0) · ComfyUI «RAVU» 업스케일러 1커밋 · Codex·Claude Code·Ollama·MLX·three 변동 없음 (2026-12-26 09:1x · 60회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13710→b13714 **4빌드** — b13711(12/25 23:47 KST · 54fa065 · gemma4 per-layer input embeddings contiguous for multi-device splits · #31793) · b13712(12/26 00:43 KST · 0376b39 · opencl subgroups for 128-wide max pooling · #35794) · b13713(12/26 05:20 KST · db5c038 · vulkan cast bfloat16_t to float in flash_attn_cm1 · #35710) · b13714(12/26 06:19 KST · 26d4e03 · opencl Qwen4 prefill·narrow-batch matmuls on Adreno · #35464) — **Metal 0**.
+- **ComfyUI `[확인·1차·공식]`:** v0.50.0 + 1커밋 `42fcf29`(12/26 03:41 KST · «Add RAVU as one of the standard upscaling methods» · #18674).
+- **변동 없음 `[확인·1차·공식]`:** Codex **0.181.0-alpha.22**(12/25 13:29 KST 최신 그대로) · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three.js r188(+0커밋 — 마지막 #36141 12/24 19:06 KST).
+- **남은 `[미확인]`:** b13714 · Ollama 0.40.26 · ComfyUI 0.50.0 · MLX 0.33.0 우리 24GB 맥 실측 0 · three r188 승격(핀 r187 유지).

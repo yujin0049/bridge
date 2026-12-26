@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-26-crawl-60",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-meta §4.58 + M-b2b-reels 성과 필터 48번 — Forter 라이브(12/24 갱신 · 12/18~24 7일 Muse 51%·Grok 19%·ChatGPT 19%·Instinct 6%·Claude Duet 3%·Google 1% · 90일 Muse 49%/46% · 평균 $233 · 스크래퍼형 81% · 5.3배 · +229%) · Checkout.com×Twin(12/22 · 1회용 결제 자격증명 · 10월 이후 약 10배 · 초대제 · 환불·분쟁 책임 없음) · Nuvemshop(R$5,000만 · 8.1배 · 7,000+ 매장 · dots 96.3% · UCP) · Adobe(Personal Agent Optimisation · AEM Sites Optimiser · PAM · Commerce Business Agent) · JD JoyAI 베타 · 국내 토큰 경제(7종 · KT 토큰팩토리 $0.16/$0.64 · 스토어링크 · LGU+×피클 MOU 12/22) · Naver Bird(12/16 출시 · 12/24 구글 플레이 1위 · 앱 전용 쿠폰 불일치 · OpenAI·Google 제공 · ZDR) · 주간동아 6종 테스트(피클 DAU 50만7,707→150만4,543) · BNPL 세부(The Den 12/25) · Oreum 115배 · Walmart 12/26 재유통 주의"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-36 — @marc_oschoi Threads 프로필 직접 열람(12/26 09:1x KST): 팔로워 6,504명(−7) · 새 글 3건(DhX_A4Kksk7 «브랜딩은 독단적으로 사이비 종교와 비슷함» · DhX-YMiklSB «남들이 잘하지 않는 브랜딩 방향» · DhX5hH_knIy «후킹성·정보성 컨텐츠로 매출?») · «와… 이거 깨닫는데 2년 걸림» 좋아요 11→19 · «어메» 694→699 · «사이비 종교» 301 · «브랜드가 브랜딩이 안 되는 이유» 49 — 전부 자기서술, 조회수 비로그인 미표시."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai §67 + R-3d §4.47 + M-agent-loop §60 — llama.cpp b13710→b13714 4빌드(b13711 gemma4 멀티디바이스 #31793 · b13712 OpenCL subgroups #35794 · b13713 Vulkan bf16 #35710 · b13714 OpenCL Qwen4 Adreno #35464 · Metal 0) · ComfyUI v0.50.0 + 42fcf29 RAVU 업스케일러 #18674 · Codex 0.181.0-alpha.22 최신 · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three r188 + 0커밋 · 새 컨피규레이터 0건 · Adobe 에이전트 PDP."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-global-pivot §21 — MoR 공식 문서 12/26 재열람: 값 변동 없음 · Dodo KRW는 Adaptive Currency «결제 통화만»(고객 2~4% 전환 수수료 · 정산 USD/GBP/EUR) · Polar 한국 수취국 포함·KRW 계좌 필수(크로스보더 요율 값 없음) · Creem 한국 은행 송금·환율 값 없음 · Gumroad 한국 ₩130,000 최소 → 빠진 4건 [미확인] 유지."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.74 + M-gov 51 — 12/26(토) 휴장: 12/25 확정 유지(长江 18,640(−440) · 佛山 A00 18,620(−420) · 沪铝 18,200(−2.52%) · 加工費 Φ120 680/600/700 · LME 12/24 그대로 · LME 12/25·28 휴장 → 12/29) · 주간 12/21~25 长江 주평균 19,358 · −1,300(−6.52%) · «升水退尽» · 氧化铝 2,710/2,630 · ADC12 이론손실 187元/吨 · 佛山 精废价差 역전 240元 · 합금 재고 2.50万吨(7주 연속↑) · 재생알루미늄 가동률 53.4%(−0.6pp) · 氧化铝 주간 179.7万吨 · 几内亚 2027 광업예산 · UAE 75% · 바레인 80% · 인도네시아 30万吨 · SMM 알가공 60.9%(−0.4pp) · 디자인 DONÓ Prisma Massiva(€1,898) · &Tradition Numbra TY3(€298.80)."
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 60회차 절 + 수집함 기준일(60회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §55 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·60회차·부록 C · 노트 139/점검 134)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-26-crawl-60.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "9b1e030cdb3f05b1d65d2b42d614207376893a2f6425e99f0466e973270106f3"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "bb3588e8fba236c9d914b0d7a45e1ed581dd18cca2e46ba648849cc1ad52b694"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "0a75b8865a7e4c0bc3a5fb2ab73acc6e391e4e1d8c11265f22d5863ac8a6007b"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "19cf896c9bfbe5d087322ac08c20a333bf46b356f57727a34322d8f0642aab21"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "847e552e9ad77abfdf36f1af9c7855d18302edbe24a0578fd0716e85d022e1cf"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "555705637124c4d4b0611dd1b8a3d2f97f557037189ee6df9d94f6926828d754"
+  },
+  {
+   "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+   "sha256": "374d0d0986bf13e8b30733f1684e2369566844d9a0d1b214ecdfc83630dc3992"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "ca8036040aae9ddbf395db10c1cc108da2776294a365c7655f6416daa517f083"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "f9db6c4b978163d442a7ca7cb0093a9b403b12a31103bc8141fddfaa20cb055d"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "522c8910bfac12e72dd0943b140e2e13e8417c5ff51e3d26b5b2f5cc0c1244fa"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "6f42e0a1279d4e68f7b0055df0f9169a465c780b141a282f3da775dc56bbcb3c"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "9e56711d6e95d00ab6b876396e2332995642d23dc7e09a49b8ecdf82386a256f"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "d1df75a6cef261ab6a1ed92b55536987fd2ae9007d9e78f58f55b1b0f99595d2"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "88c7283f8671aab1ec2f41ffb31c8bffc2fc258a2973e41840d94e62597f5643"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "7fb8726cf06bfb9ee10fb4c3b741b1889e340647b9fd34fd24fbea5c3d02cb8f"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "60회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄은 49~59회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~59회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/26(토)은 중국 현물·상하이선물·LME 모두 휴장(LME는 12/25·28 휴장 → 12/29 재개)이라 12/25 확정치를 유지했고, worldmetalres의 12/26 표시값이 12/25과 동일함을 확인해 «신규 고시 아님»으로 기록했다. 주간 수치는 长江铝周报(ccmn 12/25)·ccmn 12/25 현물 기사·SMM 알가공 주간·SMM 12/25 재고 기사에서 확인. Forter는 ai.forter.com(12/24 갱신) 직접 열람. Checkout.com×Twin은 Retail Runtime·Baklinko 12/25 2차 보도. Nuvemshop은 The Insider BR 12/25. 국내는 동아일보 12/26·KOREA WAVE/AFPBB 12/26·원디비전 12/25·주간동아 12/26. MoR 빠진 4건은 [미확인] 유지(Polar·Dodo·Creem·Gumroad 공식 문서 12/26 재열람). Threads는 비로그인 열람으로 조회수 미표시 → 좋아요·댓글·리포스트·공유만 기록. 12/26 리서치 기준 원자재 시세 확인(시장 데이터) — 투자 권유 아님.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

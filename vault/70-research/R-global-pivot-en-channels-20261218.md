@@ -383,3 +383,10 @@ created: 2026-12-18
 - **Gumroad `[확인·1차·공식]`**(help article 13 12/26 재열람): 한국 KRW(min 40,000) · 수요일 · 최소 ₩130,000 · Stripe 지급 시점 환전 · PayPal 2% · **은행 출금 수수료 기재 없음 → `[미확인]`** · 2차(Lexidium 12/21) «실효 최소액 = $100과 ₩40,000 중 큰 값».
 - 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변.
 - **금지 `[설계]`:** Dodo «KRW 지원»을 «KRW 정산»으로 · «국가 달라도 된다»를 «한국 계좌 가능»으로 · Polar 예시 0.25%를 한국 값으로.
+
+## §22 MoR 후속 — 12/27 재확인: 공식 문서 값 변동 없음 · 2차 집계(founderpayouts 12/25 · pocketsflow 12/25 · Lexidium 12/21)도 값 동일 · 빠진 4건 `[미확인]` 유지 (2026-12-27 09:1x · 61회차)
+
+- **공식 문서 재열람:** Polar(«Balance and payouts» · «Fees») · Dodo(«Payouts Process» · KRW) · Creem(supported-countries · payouts) · Gumroad(«Getting paid») — **전회(12/26)와 같은 값, 신규 변경 없음**.
+- **2차 집계 `[확인·2차·정리사]`:** founderpayouts(12/25 확인 · 12/17 문서 기준) — Polar Starter 5%+50¢ · Pro 3.8%+40¢ · Growth 3.6%+35¢ · Scale 3.4%+30¢ · 미국 외 카드 +1.5% · dispute $15 · payout 0.25%+25¢ · **cross-border 0~1.25% «계좌 국가별»(유로·영국 0.25%)** · **$2 active payout account(30일 무출금)** · 최소 $10 · 7일 정산 보류(2026-05-12 이후 조직) · 4~7영업일 · **한국 카드·Kakao Pay·Naver Pay·Samsung Pay 결제 지원** · PayPal·암호화폐 없음. pocketsflow(12/25) — Creem 3.9%+$0.40 · Dodo 4%+$0.40(+미국 외 1.5% · 구독 0.5%) · Polar 5%+$0.50 · **Dodo 177개국(신분증 국가) · Polar 118개국(Stripe Connect Express · Wise·Payoneer·Revolut 대부분 불가) · Creem 143개국 + USDC 2%** · 최소 Polar $10 · Creem $50 · Dodo $100(요청 시 $50). Lexidium(12/21) — Gumroad 직접 판매 **10%+$0.50 + 카드 2.9%+$0.30 = 12.9%+$0.80** · Discover 30% · **월 $20,000 넘으면 직접 판매 5%+$0.50** · 한국 최소 «$100과 ₩40,000 중 큰 값» · 수요일 · 7일 보류 · 2~7영업일. dev.to(12/20) — 같은 내용.
+- **결론 불변:** **Polar 한국 크로스보더 요율 값 · Dodo 한국 로컬 송금 · Creem 한국 환전 요율 · Gumroad 은행 출금 수수료 — 4건 모두 공식 문서에 없음 → `[미확인]` 유지** · 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변 · **새 사실 0(재확인만)**.
+- **금지 `[설계]`:** 2차 정리사의 국가 목록·요율을 공식으로 · «한국 카드·Kakao Pay 지원»(결제 수단)을 «한국 판매자 정산»으로.

@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-27-crawl-61",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-meta §4.59 + M-b2b-reels 성과 필터 49번 — JD PC «Computer Use 음성결제»(12/25 · 동적 음성명령+활성 음성인식 · 매 건 사용자 확인 · 기존 JD 체크아웃 원클릭 · Safeguard · 수수료·건수·FAR/FRR 미공개) · ONAA 1차 보고서(11/15 기준 · 32,306곳 중 14,991곳 · 90% 체크아웃 · 49% 결제 직전 · 첫 시도 단독 결제 0 · 46/28/26% · 사전 위임 0/10,925 · 41% 사람 전용 단계 · 한국 4,537) · Meituan «小美»(12/21 · 500위안) · JCB×Google Cloud MOU(12/22 누락분 · 2027 회계연도) · groas 12/26(광고 1건 $30~50 · $40·클릭 50 UNJUDGED · 7일차 5% 플래그 · Creative limited <2x / fatigue ≥2x · 가시성 58→82→93% · 28일 평균 $63 ↔ 주간 $35→$128) · «Agent Purchase Intention Hijacking»(12/26 · Qwen3-4B·Gemma3-4B·Qwen3-8B 100% 탈취) · Zenodo 리뷰(12/26) · Remesh 57% «0원» · CNN Salesforce 20% · McKinsey 6월 재유통"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-37 — @marc_oschoi Threads 프로필 직접 열람(12/27 09:1x KST): 팔로워 6,503명(−1) · 새 글 19건 — 큐텐 봄 메가와리 «유라기(ゆらぎ) 피부·신생활»(DhZsQGUoypd·DhZsSFmI0_8) · «일본 시장은 큐텐 뿐?» note 온드미디어(DhaxvOBI3f6·Dhaxx9Zo_YV) · «브랜딩이 확실하게 되면 팔로워가 빠진다»(Dhap2QAEkSS · 좋아요 4 · 1주 400~500명) · «브랜딩 실행 15가지»(DhZjL55ozrj · 좋아요 6) · «사람들은 더이상 제품을 보지 않음» — 전부 자기서술, 조회수 비로그인 미표시."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai §68 + R-3d §4.48 + M-agent-loop §61 — llama.cpp b13714→b13725 8빌드(b13716-18 SYCL · b13721 SYCL ESIMD · b13722 granite · b13723 Vulkan GATED_DELTA_NET #35618 · b13724 SYCL DPAS #35447 · b13725 --moe-cache-fit #35961 · Metal 0) · MLX main Metal 5커밋(M5 NAX GEMM bk=64 #5202 · cholesky inv #5262 · tri_inv #5259 · argmax #5248 · int16 fix #5256) · ComfyUI 42fcf29 그대로 · Codex 0.181.0-alpha.23 · Ollama v0.40.26 · Claude Code v2.1.358 · three r188 + 2커밋(#36139 · #36137) · The Heirloom Portrait(Three.js · Web AR · 자기보고 +120%) · MERIDIAN v1.0.1(Next 16+R3F 9 · 절차적 · $39) · INTR 4계층 글."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-global-pivot §22 — MoR 공식 문서 12/27 재확인: 값 변동 없음 · 2차 집계(founderpayouts 12/25 · pocketsflow 12/25 · Lexidium 12/21)도 동일 · Polar 한국 크로스보더 요율 값 없음 · Dodo 한국 로컬 송금 없음 · Creem 한국 환전 요율 없음 · Gumroad 은행 출금 수수료 없음 → 빠진 4건 [미확인] 유지."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.75 + M-gov 52 — 12/27(일) 휴장: 12/25 확정 유지(长江 18,640(−440) · 佛山 A00 18,620(−420) · 沪铝 18,200(−2.52%) · 加工費 Φ120 680/600/700 · LME 12/24 그대로) · 12/28 중국 · 12/29 LME 재개 · 今日价格网 12/26 «+440» 자동집계 인용 금지 · 디자인 Ruka Studio TD-1(수직 알루미늄 턴테이블 · $1,799 · 2027-11) · AGO Mozzi(BYMARS · US$412 · 알루미늄+오팔) · Artemide Tolomeo Pinza 396,000원 · LS Gomma Ghost."
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 61회차 절 + 수집함 기준일(61회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §56 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·61회차·부록 C · 노트 139/점검 134)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-27-crawl-61.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "1ecccba62ad4d75bdf5254dc5270f85e825f4ee503ab96e019153519514a67a7"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "ad7d709f50754d1b2b73d00f8bc848abbc754e5d566e40bfd232c6d47bb71b08"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "8056e834c96e009c080eb02dcc8ac0396a9c57200a15d929419f6970dd6a5f7c"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "cd79e02be273bc071ac9dcf0d11b136ce8e8226e3fd94da24f745eb07b648868"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "2448ca586eb2d4b3bd4bfd595e29b6f98a13beae3dcc2cff41c1f8068da34809"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "53e4cd07da46be5d9aa819733805da30c5100f68ec1f9dc3b5311e6fa3e2d6c9"
+  },
+  {
+   "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+   "sha256": "f8448aafa01fad6322b37e336a9efd80e9fae4225a5a5ac5a89da30cd2d9e3a2"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "f98ff3f6171b398727d6ab70dce9ba36f1ff9fea65651fbfc69f2ba9681eb210"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "b222cd395281ad0fdebee0e250b370b5bc423a76db7fced825d78b94bcdd83e8"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "a7effcb55dc98c619e14d20c111c757224669816ba4f31c920bd0dcbf9b580b0"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "f6a0c184c0d8f048965dab77daa1f25273d509b2f85c897c19928c6b9d9f7fd9"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "e446dd70fb4677fe3cf5b29988e5d425248321ef9e1356ca62f01e81b8a3323d"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "7a1b1b321f0ec2d1d381d03f4d359e544c46202ed63ecb52c25a721355186b6c"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "66df4b8bec20c5bb708d4242ca2667c09f98317ee74e9cd8d37cac0b692c446e"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "ac39adbe5d9a1224c7cdca1bc791a89dd6977249230c0243a39d1928a4b171f2"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "61회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄은 49~60회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~60회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/27(일)은 중국 현물·상하이선물·LME 모두 휴장(중국은 12/28 월요일 재개 · LME는 12/25·28 Boxing Day 휴장 → 12/29 재개)이라 12/25 확정치를 유지했다. 今日价格网 12/26 페이지의 «+440» 표와 Mysteel 12/27 «18630» 셀은 12/25 값과 沪铝 18,200을 섞은 자동 집계로 판단해 «신규 고시 아님»으로 기록했다. JD 음성결제는 IT之家 12/25 21:20 CST · 新华财经 12/25 · SinoPrism·Huxiu 12/26 · Cocoloop 12/26. ONAA 보고서는 11/15 기준·11/16 발표 원문(on report #1)을 SinoPrism·新华财经이 12/25~26 인용한 것 — 날짜를 밝혀 기록했다. JCB×Google Cloud MOU는 12/22(PR Times·CNET Japan·Nikkei)로 60회차 범위 밖 누락분. groas 12/26은 r/FacebookAds 스레드 분석(개인 블로그 · 운영자 자기보고). «Agent Purchase Intention Hijacking»은 alphaXiv 12/26 제출 프리프린트 · Zenodo 리뷰 12/26. Remesh 12/23 · CNN 12/26 · McKinsey 6월 PDF는 재유통으로 날짜를 명시했다. Threads는 비로그인 열람으로 조회수 미표시 → 좋아요·댓글·리포스트·공유만 기록. 12/27 리서치 기준 원자재 시세 확인(시장 데이터) — 투자 권유 아님.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

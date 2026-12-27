@@ -2149,3 +2149,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 12/28(월) 중국 현물·加工費 · 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0·llama.cpp b13714 우리 맥 실측 0 · OpenAI 사운드 상업 이용 약관 · `@marc_oschoi` 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-26-crawl-60.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-27 09:2x KST — Pickle (피클) — 61회차 크롤링 — 12/27(일) 휴장(12/25 확정 유지) · JD PC 음성결제 · ONAA «49% 결제 직전 · 첫 시도 단독 결제 0» · Meta 광고 판정 임계값 · 구매의도 탈취 3모델 100% → 필터 49번 · llama.cpp b13725 · MLX main Metal 5커밋 · TD-1 · AGO Mozzi
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-27 09:00 KST 정기 실행(61회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.59** + [[M-b2b-reels]] **성과 필터 49번** — **JD PC 음성결제**(12/25 21:20 CST · AI 상품 선택→체크아웃 표시→동적 음성명령+활성 음성인식 · 매 건 사용자 확인 · 기존 JD 체크아웃 원클릭 · 특정 하드웨어·AI 앱 비종속 · Safeguard · 수수료·가맹점·건수·FAR/FRR 미공개) · **ONAA 1차 보고서**(11/15 기준 · 14,991곳 · 90% 체크아웃 · **49% 결제 직전** · **첫 시도 단독 결제 0** · 46/28/26% · 사전 위임 0/10,925 · 41% 사람 전용 단계 · 2,836곳 결제 수단 없음 · 한국 4,537) · **Meituan «小美»**(12/21 · 500위안) · **JCB×Google Cloud MOU**(12/22 누락분 · 2027 회계연도 시험) · **groas 12/26**(광고 1건 판정 $30~50 · $40·아웃바운드 클릭 50 미만 UNJUDGED · 첫 7일 지출 5% 미만 플래그 · Creative limited <2x / Creative fatigue ≥2x 단일 크리에이티브만 · 가시성 58→82→93% · 28일 평균 $63 ↔ 주간 $35→$128 · CTR −25% & 비용 +25%) · **«Agent Purchase Intention Hijacking»**(12/26 · Qwen3-4B·Gemma3-4B·Qwen3-8B 100% 탈취 · 1,125 obs · 560 paired) · Zenodo 리뷰(12/26) · Remesh 57% «0원» · CNN Salesforce 20% · McKinsey 6월 재유통 · OnlineStoreCoach 12/26~27 재유통 주의
+- [[R-threads-branding-benchmark-20261121]] **§4-37** (`@marc_oschoi` 12/27 09:1x — 팔로워 **6,503**(−1) · 새 글 **19건** — 큐텐 봄 메가와리 «유라기(ゆらぎ) 피부·신생활»(`DhZsQGUoypd`·`DhZsSFmI0_8`) · note 온드미디어(`DhaxvOBI3f6`·`Dhaxx9Zo_YV`) · «브랜딩이 되면 팔로워가 빠진다»(`Dhap2QAEkSS` · 좋아요 4) · «브랜딩 실행 15가지»(`DhZjL55ozrj` · 좋아요 6) · «사람들은 더이상 제품을 보지 않음» 등)
+- [[R-local-ai-stack]] **§68** · [[R-3d-configurator-architecture-20261123]] **§4.48** · [[M-agent-loop-graph]] **§61** (llama.cpp b13714→b13725 **8빌드** — b13723 Vulkan GATED_DELTA_NET · b13725 --moe-cache-fit 수정 · **Metal 0** · MLX main Metal 5커밋(M5 NAX GEMM bk=64 #5202) · ComfyUI 42fcf29 그대로 · Codex 0.181.0-alpha.23 · Ollama v0.40.26 · Claude Code v2.1.358 · three r188 + 2커밋 · **The Heirloom Portrait**(Three.js·Web AR·자기보고) · **MERIDIAN v1.0.1**(Next 16+R3F 9 · 절차적 · $39))
+- [[R-global-pivot-en-channels-20261218]] **§22** (공식 문서 변동 없음 · 2차 집계 founderpayouts·pocketsflow·Lexidium 값 동일 → **빠진 4건 `[미확인]` 유지**)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.75** (**12/27(일) 휴장** — 12/25 확정 유지: 长江 18,640(−440) · 佛山 A00 18,620(−420) · 沪铝 18,200(−2.52%) · 加工費 Φ120 680/600/700 · LME 12/24 그대로(2,656.00 · 2,638.50 · 18.00 · 223,825) · **12/28(월) 중국 · 12/29(화) LME 재개** · 今日价格网 12/26 «+440» 표 = 자동 집계 → 인용 금지 · **Ruka Studio «TD-1»**($1,799 · 수직 알루미늄 턴테이블) · **AGO «Mozzi»**(US$412 · 알루미늄+오팔) · **Artemide Tolomeo Pinza** 396,000원 · LS Gomma «Ghost»)
+- [[M-gov-modular-furniture]] **52** · `vault/00-index.md` 61회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§56** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-27-crawl-61.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **결제·에이전트 `[확인·1차·공식]`/`[확인·2차·매체]`:** JD PC 음성결제(12/25)로 «사람 승인 매 건»이 중국에서 먼저 상용화 — 우리 하네스 원칙은 «승인 전 판매자·금액·최대 청구액 텍스트» · ONAA 14,991곳(11/16) **49% 결제 직전 · 첫 시도 단독 결제 0** — 병목은 체크아웃 폼·인증.
+2. **성과 필터 49번:** 광고 1건 판정 **$40 또는 아웃바운드 클릭 50** 미만 «UNJUDGED» · 첫 7일 지출 5% 미만 플래그 · **7일 vs 직전 7일** 두 칸 · fatigue 2x 라벨은 단일 크리에이티브만 · **CTR −25% & 비용 +25%** · 상품 정보에 심은 지시가 에이전트 구매 판단을 돌린다(3모델 100%).
+3. **스레드 §4-37 `[확인·열람·자기서술]`:** 12/27 09:1x — 팔로워 **6,503**(−1) · 새 글 19건 · 큐텐 봄 «유라기(ゆらぎ) 피부·신생활» · note 온드미디어.
+4. **스택·3D `[확인·1차·공식]`:** llama.cpp b13714→b13725 8빌드(Metal 0) · MLX main Metal 5커밋(M5 NAX GEMM) · Codex .23 · three r188+2커밋 · MERIDIAN v1.0.1 · The Heirloom Portrait.
+5. **원자재 `[확인·1차·시세]`:** 12/27(일) 휴장 → 12/25 확정 유지 · **다음 갱신 12/28 중국 · 12/29 LME** · 今日价格网 12/26 «+440» 자동집계 인용 금지 · 디자인 TD-1($1,799) · AGO Mozzi(US$412) · Tolomeo Pinza 396,000원.
+6. **남은 `[미확인]`:** 12/28(월) 중국 현물·加工費 · 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0+main·llama.cpp b13725 우리 24GB 맥 실측 0 · OpenAI 사운드 상업 이용 약관 · JD 음성결제 FAR/FRR·수수료 · ONAA 17,315곳 미검사 · `@marc_oschoi` 원출처.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-27-crawl-61.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

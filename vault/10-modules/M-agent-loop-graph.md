@@ -882,3 +882,15 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Adobe**(12/25) `[확인·2차·매체]`: AEM Sites Optimiser «에이전트가 막히는 지점» 진단·재검사 · Personal Agent Protocol 지원 · Personal Agent Optimisation(Semrush).
 - **스택 `[확인·1차·공식]`:** llama.cpp b13710→b13714 4빌드(gemma4 #31793 · OpenCL subgroups #35794 · Vulkan bf16 #35710 · OpenCL Qwen4 Adreno #35464 · Metal 0) · ComfyUI v0.50.0 + 42fcf29(RAVU #18674) · Codex 0.181.0-alpha.22 최신 · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three r188 + 0커밋.
 - **남은 `[미확인]`:** Twin «10배»의 기준점 · Twin 환불·분쟁 책임 · Forter 가맹점 수.
+
+## §61 12/27 — JD PC «Computer Use 음성결제»(동적 음성명령+활성 음성인식 · Safeguard) · ONAA 14,991곳 «49% 결제 직전 · 첫 시도 단독 결제 0» · Meituan «小美» 지갑(500위안) · JCB×Google Cloud MOU · «구매의도 탈취» 3모델 100% · llama.cpp b13725 (2026-12-27 09:1x · 61회차)
+
+- **JD.com «PC 음성결제»**(12/25 21:20 CST · IT之家 · 新华财经 · SinoPrism 12/26) `[확인·1차·공식]`/`[확인·2차·매체]`: AI가 상품 선택→체크아웃 표시→사용자가 **화면 문구를 말해** «동적 음성명령 + 활성 음성인식» 통과 시 결제 · **매 건 사용자 확인** · 기존 JD 체크아웃 가맹점 원클릭 업그레이드 · 특정 하드웨어·AI 앱 비종속 · 3종(JD AI付·**ClawTip**·음성결제) 공통 **Safeguard** · 2/13 JD AI Pay · 6월 **A2P2**(L0~L5) · **수수료·가맹점·건수·FAR/FRR·제3자 테스트 미공개**. — 하네스 원칙: **«사람 승인 매 건»은 마찰이 아니라 설계** — 승인 전 판매자·금액·최대 청구액을 텍스트로(Twin §60과 같은 선).
+- **ONAA «Agent Checkout Report #1»**(11/15 기준 · 발표 11/16 · SinoPrism·新华财经 12/25~26 인용) `[확인·2차·연구 집계]`: 에이전트 환영 매장 32,306곳 중 14,991곳(거의 Shopify) — 90% 체크아웃 열기 · **49% «결제 직전»** · **첫 시도 단독 결제 0곳** · 13,481곳 분류: 46% 구매자 마무리 / 28% 카드 매번 입력 / 26% Shop Pay 1회 연동 뒤 단독 / **사전 위임 결제(AP2·카드망 토큰·Stripe SPT) 0/10,925** · 41% 사람 전용 추가 단계 · 2,836곳 결제 수단 없음 · 배송 견적 한국 4,537(5위) · **관찰·비검증**. — **우리 체크아웃의 병목은 «결제 직전»의 폼·인증**.
+- **Meituan «小美» AI 지갑**(12/21) `[확인·2차·매체]`: 별도 충전 · **잔액 상한 500위안** · 한도 초과 시 재확인.
+- **JCB × Google Cloud MOU**(12/22 · PR Times·CNET Japan·Nikkei — 60회차 누락분) `[확인·1차·공식]`: 회원 앱 AI · **«이용자 의도 확인·기록» PoC** · Google Wallet 확대 · AP2 참여 2025-10 · **PoC가 AP2 쓴다는 명시 없음** · **2027 회계연도 시험 목표**(Nikkei) · 책임 경계 미해결(Everest Group).
+- **«Agent Purchase Intention Hijacking»**(alphaXiv 12/26 프리프린트) `[확인·1차·프리프린트]`: Qwen3-4B·Gemma3-4B·Qwen3-8B · 12 카테고리 · 1,125 observations · 560 paired · 주입 조건 **100% 직접 탈취** · 대조→주입 차이 66.76pp / 91.58pp / 100pp. — **상품 정보에 심은 지시가 에이전트의 구매 판단을 돌린다** → 우리 상세·FAQ 문장 규칙(필터 49).
+- **Meta 광고 판정 임계값**(groas 12/26) `[확인·2차·개인 블로그]`: **$30~50/광고** 판정 · **$40·아웃바운드 클릭 50 미만 UNJUDGED** · 첫 7일 지출 5% 미만 플래그 · **Creative limited <2x / Creative fatigue ≥2x**(단일 크리에이티브 광고세트만) · 가시성 58%→82%→93% · 28일 평균 $63 ↔ 주간 $35→$128 · **CTR −25% & 비용 +25%** 규칙.
+- **소비자·연구** `[확인·2차·매체]`/`[확인·1차·리뷰]`: CNN 12/26 Salesforce «AI 쇼핑 20%» ↔ 5% · Visa «결제 맡김 편안 23%» · Remesh 12/23(151명) **«승인 없이 쓸 돈 0원» 57%** · Zenodo 리뷰 12/26 — 미는 책 **61%** ↔ 상단 22% · 10모델 중 4개가 자기 회사 먼저 · 11월 3,510만 주문 중 에이전트 5,708건 · McKinsey 6월 PDF 재유통(오픈웹 −8% · 자사 사이트 1% · Gen Z 28%).
+- **스택 `[확인·1차·공식]`:** llama.cpp b13714→b13725 8빌드(b13723 Vulkan GATED_DELTA_NET · b13725 --moe-cache-fit 수정 · **Metal 0**) · MLX main Metal 5커밋(M5 NAX GEMM bk=64 #5202) · ComfyUI 42fcf29 그대로 · Codex 0.181.0-alpha.23 · Ollama v0.40.26 · Claude Code v2.1.358 · three r188 + 2커밋.
+- **남은 `[미확인]`:** JD 음성결제 FAR/FRR·수수료 · ONAA 17,315곳 미검사 · Meta 라벨 라이브 계정 실측 · 3로컬모델 실서비스 재현.

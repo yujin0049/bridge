@@ -1668,3 +1668,24 @@ created: 2026-11-21
 - **변동 없음/소량 `[확인·1차·공식]`:** **Codex 정식 0.180.0**(12/23) 그대로 · 알파 **0.181.0-alpha.24~.32 9개**(12/27 01:07Z~20:21Z · 본문 없음) · Ollama **v0.40.26** · Claude Code **v2.1.358** · MLX **v0.33.0** · three.js **r188**.
 - **three.js dev `[확인·1차·공식]`:** +**4커밋**(head `9f75186`) — `67f4b90` **MeshPhysicalMaterial «retroreflectivityMap» + GLTFLoader** #36145 · `cb5836c` GLTFExporter retroreflectivity·diffuseRoughness #36148 · `9f75186` Editor 누락 재질 속성 #36149 · `7f2efcd` Docs #36146. — 금속·반사 재질(아노다이징·유리) 표현 후보 · **납품본 핀 r187 유지**.
 - **남은 `[미확인]`:** b13735 · MLX 0.33.0+main · ComfyUI 0.50.0 · Ollama 0.40.26 우리 24GB 맥 실측 0(설치 금지 G1) · three r188 승격 검토(핀 r187).
+
+## §70 12/28 저녁 — llama.cpp b13735→b13747 12빌드(SYCL 6 · CUDA 1 · OpenCL 1 · server 대화→프롬프트 캐시 · Metal 0) · MLX main 8커밋(Metal 6: linalg.solve #5276 · depthwise Conv2D #5298 · tri solve #5267 · det/slogdet #5275 · DLPack #5253 · strided FFT #5261) · ComfyUI 3커밋 · Codex 0.181.0-alpha.33 · three dev 10커밋 (2026-12-28 21:1x · 63회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13735→b13747 **12빌드**(b13736~b13747 · master head `b95d4dc` 12/28 11:49Z · 빌드 전) — 전부 비-Metal:
+  - b13736 `4eb33e7` 00:39Z — sycl 비연속 입력 ARGMAX/CROSS_ENTROPY_LOSS/unary #35770
+  - b13737 `4c6c272` 00:43Z — sycl 캐시에서 상태 읽을 때 conv 윈도 퓨즈 #35866
+  - b13738 `b8f8ff2` 00:44Z — sycl comm_allreduce_tensor COMPUTE 플래그 없는 텐서 0화 #35716
+  - b13739 `6ef95e0` 00:49Z — sycl gdn fused prefill 최적화 #35005
+  - b13740 `27f9aba` 01:28Z — sycl `GGML_SYCL_DNN_DETERMINISTIC`(oneDNN 결정론) #35259
+  - b13741 `96585a5` 01:44Z — opencl `GGML_OPENCL_USE_ADRENO_KERNELS=OFF` 빌드 수정 #36000
+  - b13742 `52fa5cb` 05:03Z — sycl TIMESTEP_EMBEDDING 홀수 dim 패딩 #35998
+  - b13743 `7635c1f` 06:06Z — CUDA Inkling 2 BF16 SiTU·depth mix 퓨전 #35361
+  - b13744 `25c79c8` 08:40Z — **server: 나가는 대화를 prompt cache에 저장 #35898**
+  - b13745 `df52187` 08:44Z — llama: device embeddings 디코드 뒤 scheduler 예약 복원 #36083
+  - b13747 `6a1e889` 09:27Z — jinja: float 필터 문자열을 jinja2처럼 파싱 #35831 · (head `b95d4dc` — convert Terminus-1 BPE #35855 · models M3.1 GGUF #36061)
+  - **Metal 파일 변경 0**
+- **MLX `[확인·1차·공식]`:** 릴리스 **v0.33.0 그대로** · main **8커밋**(Metal 6): `4136787` [Metal] **det·slogdet #5275** · `0b62202` [Metal] **triangular solve #5267** · `dc09838` [Metal] strided FFT threadgroup 한계 수정 #5261 · `dadcf7d` [Metal] **depthwise Conv2D 가속 #5298** · `5cb41f9` [Metal] **linalg.solve #5276** · `b4d6ba7` [Metal] DLPack 버퍼 유지 #5253 · `94054b7` complex expm1 #5265 · `b2a956e` cumulative_sum/prod include_initial #5228.
+- **ComfyUI `[확인·1차·공식]`:** v0.50.0 그대로 + **3커밋** — `b893c89` ImageFlip 마스크 #18708 · `f62c550` Google Nano Banana 노드 → Comfy Router #18644 · `f0c5e28` **Tencent Hy3D 3D Part가 GLB 반환 + Polygen Mesh 3.0 파트너 노드 #18660**(3D 생성 노드).
+- **변동 없음/소량 `[확인·1차·공식]`:** Codex 정식 **0.180.0** · 알파 **0.181.0-alpha.33**(12/28 06:53Z · SDK 커밋 다수: TypeScript SDK 실행 중 턴 steer #71230 · per-thread instructions #71229 · thread tags/삭제 #71227 · Python SDK isolated tool jobs #71220 · 턴 중 모델 전환 #71218) · Ollama **v0.40.26** · Claude Code **v2.1.358** · MLX **v0.33.0**.
+- **three.js dev `[확인·1차·공식]`:** r188(태그 **2026-12-21 04:44Z** · releases API 확인 — 62회차 «r188 정식 전» 문구 정정) + 12/27 10:20Z 이후 **10커밋**(head `0a65986`): `cb5836c` GLTFExporter retroreflectivity·diffuseRoughness #36148 · `9f75186` Editor 재질 속성 #36149 · `7f2efcd` Docs #36146 · `565c8d7` **Tests Vitest+Playwright #35323** · `3d762d1` E2E #36156 · `11f182a` BufferAttribute clone 복사 제거 #36153 · `0e62f46` WebGLBindingStates 정점 상태 검사 가속 #36152 · `4218488` StorageInstancedBufferAttribute 인스턴스 #36160 · `a28aea1` WebGLBackend compileAsync 파이프라인 파괴 수정 #36159 · `0a65986` RenderObject 재질 캐시 키 #36154. — **납품본 핀 r187 유지 · r188 승격 검토는 그대로**(grep → AO·금속 룩 재검 → R3F 호환 3단).
+- **남은 `[미확인]`:** b13747 · MLX 0.33.0+main · ComfyUI 0.50.0 · Ollama 0.40.26 우리 24GB 맥 실측 0(설치 금지 G1) · three r188 승격(핀 r187).

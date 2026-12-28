@@ -2197,3 +2197,30 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** 12/28(월) 중국 현물·加工費 · 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0+main·llama.cpp b13735 우리 24GB 맥 실측 0 · レイクラム 외 대조 · Forter 원자료(API 직접 열람 아님) · `@marc_oschoi` 자기서술.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-28-crawl-62.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2026-12-28 21:2x KST — Pickle (피클) — 63회차 크롤링 — 12/28 중국 확정(长江 18,510(−130) · 佛山 A00 18,430(−200) · 沪铝 2702 18,075(−1.39% · 冲高回落) · 加工費 Φ120 佛山 680 · 无锡 570(−30) · 南昌 700) · LME 12/28 휴장 → 12/29 재개 · 2027 창업지원 통합공고(제2026-693호: 모두의 창업 4,411억 · 청년창업사관학교 300억 · 예비창업패키지 이름 소멸) · Conductor($60,338 MRR · 441 subs) · 에스와이유 SYU · Polsia · 클릭AI · 上海 OPC 토큰 · Google AI Mode 스토어 광고 시험 · @marc_oschoi 6,566(+15) 새 글 19건 · llama.cpp b13747 · MLX Metal 6 · three r188 태그 12/21 확인
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-28 21:00 KST 정기 실행(63회차)**. *(브리프 표기는 62회차였으나 62회차는 같은 날 09:00 실행·커밋 `2c3c4be` 완료 → 이번이 63회차.)* `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · **신규 노트 1** · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- **신규 [[R-2027-startup-support-notice-20261228]]** — **2027 창업지원사업 통합공고(중기부 제2026-693호 · 2026-12-24)**: 112개 기관 · 521개 사업 · **4조 6,943억 원**(+35.5% · 역대 최대) · 신규 모집 3조 7,544억 · 사업화 +87.6% · **모두의 창업 4,411억(2~3월 · 연 2회 · 2만 명)** · **청년창업사관학교 300억(3월)** · 창업도시 1,700억(2월) · 초기창업패키지 469.2억(1월) · 창업도약패키지 585억(1월) · 창업중심대학 1,082.3억(2월) · 재도전성공학교 595억(4월 · 신설) · **예비창업패키지 이름이 2027 목록에서 사라짐**(«폐지» 문장은 없음) · «1월 사업자등록 전 예비창업자 정의 확인» `[미확인]`.
+- [[R-ai-agent-startups-blueprint-20261122]] **§10** — **Conductor**(Danny Nemer · QuickBooks Desktop API+MCP · 12/1 $52,802 MRR · 374 subs · 12/9 $54,598 · 389 · **12/28 $60,338 · 441 · 누적 $616,280** · $49/company file/월 · hosted MCP 11월 초 · 마진 95% 자기보고) · **에스와이유 SYU**(카톡 발주→ERP · 11개 기업+관계사 · 은하수산 인력 6→1 · 방산 80여 공급사 오류 96%↓ · 시드 8억 · 목표 500곳+) · **Polsia**(자기보고 $25M 런레이트 → 광고 중단 $13M · 유료 75,000명 · $30M 유치 · 정규직 0 · 런레이트≠ARR) · **클릭AI**(12/14 첫날 1만 다운 · 일 이용자 +20% · 12/21 운영비로 중단 · 1/4 iOS·macOS 재개 · 성공률 70%→99% · 이용자 1인당 월 10~15만 원 연산비 가능 · $16M 시드 추진) · **上海 OPC 토큰 지원**(12/23 · 월 5,000위안 · 누적 5만 위안 · 커뮤니티 연 500만 위안 · 항저우 1억 위안 바우처 · 선전·베이징·저우산).
+- [[R-meta-creative-supply-20261122]] **§4.61** + [[M-b2b-reels]] **성과 필터 51번** — Google AI Mode «스토어 광고» 형식 시험(Search Engine Watch 12/28 · 한 매장 상품 캐러셀 2줄 · «30 days return» 부제) · State of Agentic Commerce 12/28(4개 어시스턴트 공통 매장 미국 112/250 44.8% ↔ 독일 47/247 19% · UCP 프로필 11/147 · 체크아웃 10 · Shop Pay 4) · Shopify Agentic Storefronts × Gemini 호주 확대(미·캐·호 3국 · 기본 켜짐 · Merchant Center 연결 필요).
+- [[R-threads-branding-benchmark-20261121]] **§4-39** — `@marc_oschoi` 12/28 21:0x — 팔로워 **6,566(+15)** · 새 글 **19건** — «일본 K-브랜드 마케팅 순서 4단계»(`DhfTtICI_0Y`) · «현시점 브랜딩의 초필살기는 퍼포먼스 마케팅»(`DhfMaBCo_1H` · 좋아요 16 · 리포스트 8) · «정보성 컨텐츠는 절대 돈을 벌어다주지않음»(`DhfOGe6I_tN`) · «AI로 비주얼만 꾸민 브랜딩은 1년채 못 감»(`DhfB19UI_Po`) · 고객사 베리즈 나고야 팝업 12/26~1/5.
+- [[R-local-ai-stack]] **§70** · [[R-3d-configurator-architecture-20261123]] **§4.50** · [[M-agent-loop-graph]] **§63** — llama.cpp **b13735→b13747 12빌드**(server 대화→prompt cache #35898 · SYCL 6 · CUDA 1 · OpenCL 1 · **Metal 0**) · MLX main **8커밋**(Metal 6: linalg.solve #5276 · det/slogdet #5275 · tri solve #5267 · depthwise Conv2D #5298) · ComfyUI **3커밋**(Hy3D 3D Part GLB #18660 · Nano Banana → Comfy Router #18644) · Codex **0.181.0-alpha.33**(SDK 턴 중 steer #71230) · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · **three r188 태그 12/21 게시 확인**(62회차 «정식 전» 정정) + dev 10커밋 · 납품본 핀 r187 유지.
+- [[R-global-pivot-en-channels-20261218]] **§24** — Polar Fees 문서 변동 없음(Starter 5%+50¢ · Pro $20 3.8%+40¢ · Growth $100 3.6%+35¢ · Scale $400 3.4%+30¢) · 빠진 4건 `[미확인]` 유지.
+- [[R-aluminum-acrylic-actual-20261123]] **§4.77** · [[M-gov-modular-furniture]] **54** — **12/28 중국 확정**: 长江 **18,510(−130)** · 佛山 A00 **18,430(−200)** · 南储佛山 18,450(−170) · 无锡 18,540(−150) · **沪铝主力 18,075(−255 · −1.39%)** 冲高回落(最高 18,590 → 最低 17,870) · 加工費 Φ120 **佛山 680(0) · 无锡 570(−30) · 南昌 700(0)** · 佛山 铝锭 社会库存 **10.2万吨** · 贴水 10~20元/吨 · 氧化铝 山西 2,670(0) · ADC12 宁波 19,500(−100) · 12/28 LME 휴장 → 12/29 재개 · 云南 사고 «冲高回落».
+- `vault/00-index.md` 63회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§58** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-28-crawl-63.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **창업지원 `[확인·1차·정부 공고]`:** 2027 통합공고(제2026-693호) — 모두의 창업 4,411억(2~3월 · 예비창업자) · 청년창업사관학교 300억(3월 · 39세 이하) · 창업도시 1,700억(2월) · 초기창업패키지 469.2억(1월 · 사업자등록 완료 기업) · **예비창업패키지 목록에서 사라짐**.
+2. **1인 SaaS·B2B 자동화 `[확인·2차]`:** Conductor 12/28 $60,338 MRR · 441 subs(1인 · QuickBooks Desktop API+MCP) · SYU(카톡 발주→ERP · 시드 8억) · Polsia(자기보고 런레이트≠ARR) · 클릭AI(운영비로 1주일 중단 → 1/4 재개) · 上海 OPC 토큰 월 5,000위안.
+3. **AI 커머스 `[확인·2차]`:** Google AI Mode «스토어 광고» 캐러셀 2줄 시험 · UCP 프로필 11/147 · Shopify×Gemini 호주.
+4. **스레드 `[확인·열람·자기서술]`:** 6,566(+15) · 새 글 19건 · 일본 K-브랜드 마케팅 순서 4단계 · «초필살기는 퍼포먼스 마케팅»(16 likes) · «AI로 비주얼만 꾸민 브랜딩은 1년 못 간다».
+5. **원자재 `[확인·1차·시세]`:** 12/28 중국 확정(长江 18,510 · 佛山 A00 18,430 · 沪铝 18,075(−1.39%) · 加工費 680/570/700) · **12/29 LME 재개** · 12/31 중국 PMI·연준 의사록.
+6. **남은 `[미확인]`:** 12/29(화) LME 정산 · 모두의 창업 세부 모집공고 «예비창업자» 정의 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0+main·llama.cpp b13747 우리 24GB 맥 실측 0 · Gumroad 첫 정산.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-28-crawl-63.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

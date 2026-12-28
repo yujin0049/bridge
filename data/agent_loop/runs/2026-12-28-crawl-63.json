@@ -1,0 +1,145 @@
+{
+ "run": "2026-12-28-crawl-63",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-2027-startup-support-notice-20261228 신설 — 2027 창업지원사업 통합공고(중기부 제2026-693호 · 2026-12-24): 112개 기관 · 521개 사업 · 4조 6,943억 원(전년 3조 4,645억 대비 +1조 2,298억 · +35.5% · 2016년 이후 최대) · 신규 모집 3조 7,544억(80% · 503개 사업 · 511건) · 사업화 1조 5,292억(+7,141억 · +87.6%) · 융자·보증 1조 8,255억 · 기술개발 8,929억 · 8대 분류 신설 · 모두의 창업 4,411억(신규 모집 4,221억 · 2월 또는 3월 · 예비창업자+다른 업종 기창업자 · 연 2회 · 총 2만 명 · 2026 추경 1,550억의 2.8배) · 청년창업사관학교 300억(3월 · 39세 이하 · 1,025억→300억) · 창업도시 조성 1,700억(2월 · 구 지역창업패키지) · 초기창업패키지 469.2억(1월) · 창업도약패키지 585억(1월) · 초격차 1,563.2억(1월) · 창업중심대학 1,082.3억(2월) · 재도전성공패키지 469억(1월) · 재도전성공학교 595억(4월 · 신설) · 재도전응원프로젝트 334억(신설) · 예비창업패키지 이름이 2027 목록에서 사라짐(«폐지» 문장 없음) · 지방 청년 사업 45세까지 12개 · 49세까지 9개 · «1월 사업자등록 전 예비창업자 정의 확인» [미확인]"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-ai-agent-startups-blueprint §10 — Conductor(Danny Nemer · 1인 · QuickBooks Desktop API+MCP · TrustMRR 12/1 $52,802 MRR · 374 subs · 누적 $558,669 · 12/9 $54,598 · 389 · 12/28 $60,338 · 441 · 누적 $616,280 · $49/company file/월 · hosted MCP 11월 초 · 11개월 연속 상승(1월 $21,794→11월 $53,143) · 마진 95% 자기보고 · 매각 호가 $1.25M→$2.12M) · 에스와이유 SYU(부산 · 2023-01 · 신정환 · 이리고/에스와이유 원 · 카톡 발주→ERP 발주·납품·검수·세금계산 · 도입 11개 기업+관계사 · 은하수산 인력 6→1 · 방산 80여 공급사 오류 96%↓ · 시드 8억 · 디노랩 부산 2기 · 목표 500곳+) · Polsia(Ben Cera 자기보고 $25M 런레이트→광고 중단 $13M · 유료 75,000명 · $30M 유치 · 정규직 0 · 런레이트≠ARR) · 클릭AI(12/14 첫날 1만 다운 · 일 이용자 +20% · 12/21 운영비로 중단 · 1/4 iOS·macOS 재개 · 성공률 70%→99% · 이용자 1인당 월 10~15만 원 연산비 가능 · $16M 시드 추진) · 上海 OPC 토큰 지원(12/23 · 월 최대 5,000위안 · 누적 5만 위안 · 免申即享 · 3유형 · 커뮤니티 연 500만 위안 · 항저우 1억 위안 바우처 · 선전·베이징·저우산)"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-meta §4.61 + M-b2b-reels 성과 필터 51번 — Google AI Mode «스토어 광고» 형식 시험(Search Engine Watch 12/28 · 한 매장 상품 캐러셀 2줄 · «30 days return» 부제 · 이미지·제목·세일가) · State of Agentic Commerce 12/28(4개 어시스턴트 공통 매장 미국 112/250 44.8% ↔ 독일 47/247 19% · UCP 프로필 11/147 · 체크아웃 10 · Shop Pay 4 · 미확인 136) · Shopify Agentic Storefronts × Gemini 호주 확대(미·캐·호 3국 · 적격 매장 기본 켜짐 · Merchant Center 연결 필요 · 사전 결제 동의)"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-39 — @marc_oschoi Threads 프로필 직접 열람(12/28 21:0x KST): 팔로워 6,566명(+15) · 새 글 19건(6시간 전~7분 전) — «일본 K-브랜드 마케팅 순서 4단계»(DhfTtICI_0Y) · «현시점 브랜딩의 초필살기는 퍼포먼스 마케팅»(DhfMaBCo_1H · 좋아요 16 · 리포스트 8 · 공유 6) · «정보성 컨텐츠는 절대 돈을 벌어다주지않음»(DhfOGe6I_tN) · «AI로 비주얼만 꾸민 브랜딩은 1년채 못 감»(DhfB19UI_Po) · 고객사 베리즈 나고야 팝업 12/26~1/5(DhfFccUo-9L) · 1월 5곳·현재 2자리(DhfTxQ7o3Pu) · 조회수 비로그인 미표시"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai §70 + R-3d §4.50 + M-agent-loop §63 — llama.cpp b13735→b13747 12빌드(server 나가는 대화→prompt cache #35898 · SYCL 6 · CUDA Inkling 2 BF16 #35361 · OpenCL 빌드 #36000 · Metal 0 · head b95d4dc 빌드 전) · MLX main 8커밋(Metal 6: linalg.solve #5276 · det/slogdet #5275 · tri solve #5267 · depthwise Conv2D #5298 · DLPack #5253 · strided FFT #5261) · ComfyUI 3커밋(ImageFlip 마스크 #18708 · Nano Banana → Comfy Router #18644 · Tencent Hy3D 3D Part GLB + Polygen Mesh 3.0 #18660) · Codex 0.181.0-alpha.33(SDK 턴 중 steer #71230 · per-thread instructions #71229 · 턴 중 모델 전환 #71218) · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three.js r188 태그 2026-12-21 게시 확인(62회차 «정식 전» 정정) + dev 10커밋 · 납품본 핀 r187 유지 · 새 컨피규레이터 0건"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-global-pivot §24 — Polar Fees 문서 12/28 21:0x 열람: Starter 5%+50¢ · Pro $20 3.8%+40¢ · Growth $100 3.6%+35¢ · Scale $400 3.4%+30¢ 그대로 · 커밋션 없음 · 빠진 4건 [미확인] 유지(나머지 3곳은 62회차 판독값 그대로)"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.77 + M-gov 54 — 12/28 中国 확정: 长江 18,510(−130) · 佛山 A00 18,430(−200) · 南储佛山 18,450(−170) · 无锡 18,540(−150) · 沪铝主力 2702 18,075(−255 · −1.39% · 冲高回落 18,590→17,870) · 当月 2701 18,360(−1.26%) · 加工費 Φ120 佛山 680(0) · 无锡 570(−30) · 南昌 700(0) · 佛山 铝锭 社会库存 10.2万吨 · 贴水 10~20元/吨 · 氧化铝 山西 2,670(0) · ADC12 宁波 19,500(−100) · 铝型材 佛山 23,350(−180) · 12/28 LME 휴장 → 12/29 재개 · 云南 사고 «冲高回落» · 신규 디자인 0건"
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 63회차 절 + 수집함 기준일(63회차 · promoted 44 · held 2 · raw 0) + 조사 행 · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §58 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·63회차·부록 C · 노트 140/점검 135)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-28-crawl-63.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-2027-startup-support-notice-20261228.md",
+   "sha256": "564378ab42140143d2c97161626db6610a154c6dc451b34cd086eae04aab4d9c"
+  },
+  {
+   "path": "vault/70-research/R-ai-agent-startups-blueprint-20261122.md",
+   "sha256": "fc62ac4744c3d14fd7d80fbf2d315707f42b08fd5e71c89fd72de7ccd32aa2ff"
+  },
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "32e10a0d3424a98d0feef5581985f1b5edec2d660b7bfe622c174d70bf9dd485"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "f7d39af67ed475e2eec3dc3e41e5c245bc0b8d8880779955b542ab16d59a5680"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "b1df807e6366a682755069ee70c1761b40e408563fee33e20878c98a09e0c4a4"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "e7ac0bc83898c3ea4005f3f8bcff7e41552fbd4577161e863c57bbe4b723ddbe"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "8d84dbef9a649ab1036a7ba1dfd2107cc6d8bbc6c0237ff55cda6d805fb482f1"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "e1978eee2bbcff3f36fa46d21a88d1e1f9b8fdea8a443de1de60d5ca7d8a0295"
+  },
+  {
+   "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+   "sha256": "4236ba01fe856625758d1ea15ce056aed0ced48610d896b32bee848d2033caa2"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "fcf0c0170bf18b2a951f98bc682a1afa9a0e55e4df825df7024eff04802fcc0a"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "e9979c70a1eea8646ffdd93c1aebcfd760ce7b320bbab0c30e70b01ccab34061"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "a6ff6f020a9097919d60717c40120e1c11d84932950b5c101ea5f22eeccfc14a"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "5d532ec651768b6eb8224a9c72670c1be81b19a8fd33ae9f669c0aa30779c9a8"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "428673bab94b56afff30fcaafdcafdc7f8428844cc77fc61fb8d4bc8604ea70d"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "3e9bae796775325c90d6144a65d48f897688526c431f60cccd772e73d0d88ded"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "6eda2692d55c14932145637613280c7736daedfc787e682146cc7c1cd2cdf25f"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "b405945fbe088b15e0f7c7067e7ec393451c951b1ff69d671bc742302c8790e1"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "63회차는 신규 노트 1(R-2027-startup-support-notice-20261228) + 기존 노트 § 보강. V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw/00-raw-inbox의 요약/상태 줄은 49~62회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~62회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 2026-12-28 21:0x KST(20:0x CST)는 중국 장 종료 후 확정치 — 长江 18,510(−130) · 佛山 A00 18,430(−200) · 沪铝 2702 18,075(−1.39%) · 加工費 Φ120 佛山 680 · 无锡 570 · 南昌 700. 12/28(월) LME는 Boxing Day 대체 휴장 → 12/29(화) 재개, 12/24 공식이 최신(58회차). 云南 电解铝厂 화재는 12/28 Mysteel 午报에 «沪铝 短暂冲高后回落»로만 언급 — 회사명·공식 발표·복산 일정 미확인. 2027 창업지원 통합공고는 korea.kr 보도자료(12/23)·기업마당 공고(제2026-693호 · 12/24)·KDI·뉴시스(12/3)·k-startup.ai(12/24 수정)·brunch(12/23) 교차 — 세부 모집공고 전 수치는 [확인·2차·공고 요약], «예비창업패키지 폐지»·«1월 사업자등록이면 자격 상실»은 단정하지 않고 [미확인]으로 분리. Conductor는 TrustMRR 공개 스냅샷(12/1·12/9·12/28) + fuyeribao 12/28, 95% 마진·런레이트는 자기보고. SYU는 머니투데이 12/28·2026-01-28·스타트업투데이 2026-01-15. Polsia는 창업자 자기보고(런레이트≠ARR). 클릭AI는 이데일리 인터뷰 12/28. 上海 OPC 토큰은 经济参考报·뉴시스·연합 12/24·KSCN 12/25. Google AI Mode 스토어 광고는 Search Engine Watch 12/28(시험 단계), State of Agentic Commerce 12/28, Shopify×Gemini 호주는 smallbizai 12/28(2차). @marc_oschoi는 비로그인 프로필 열람(12/28 21:0x KST) — 조회수 미표시, 자기서술 수치는 무출처로 표시. GitHub Releases/commits API는 12/28 21:0x KST 조회. 12/28 리서치 기준 원자재 시세 확인(시장 데이터) — 투자 권유 아님.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

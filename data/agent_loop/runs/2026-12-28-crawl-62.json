@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-28-crawl-62",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-meta §4.60 + M-b2b-reels 성과 필터 50번 — レイクラム 日本 AI 쇼핑 답변 60건 대조(12/22 · 일치 31 · 불일치 27 · 확인 불가 2 · «제일 싸게?» 19/30 ↔ «공식 판매원» 8/30 · iPhone 17 256GB 3개 AI 모두 129,800엔 ↔ 공식 159,800엔 · 가짜 URL 0/114 · 공식 도메인 내 없는 페이지 3 · Claude는 검색 없는 CLI · 産経 12/20 Trend Micro 6,969건) · Forter 지역 분할(i10X 12/27 · 공개 API 30일 11/27~12/26 · 세계 Muse 50.0% · Grok 20.9% · ChatGPT 17.0% · Instinct 9.0% · 아시아 73.2% · 유럽 36.1% · 유럽 주간 22.3→35.9→44.6% · 실물 49.5% · 디지털 55.8% · 여행 55.3% · 음식 35.4% · 90일 평균 $231) · Amazon×Instinct(Alexa for Shopping 경유 · 스폰서 상품 포함 가능 · Bound 12/27 · 대변인) · LocalCircles 12/26(354개 플랫폼 · 드립 프라이싱 63% · 강제 행동 67% · «다크패턴 없음» 신고 32개사 중 18개에 ≥1 · 인도 규칙 2027-01-01) · Flipkart AI Mode 58% Tier 2·3 · Casio–Yotpo 1,350,867건"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-38 — @marc_oschoi Threads 프로필 직접 열람(12/28 09:0x KST): 팔로워 6,551명(+48) · 새 글 15건(12/27 15:0x~12/28 00:0x KST) — «현시점 브랜딩의 초필살기는 퍼포먼스 마케팅»(DhcpoILo7q0 · 좋아요 21) · «끊임없이 사유하고 파고드는 자에게 유리»(Dhcnuiho6Ct · 41 · 조회 1.4천) · «초사기급 브랜딩»(Dhcg7VDI3UN · 48 · 9/9/6 · 조회 3.5천 · 댓글 «상세페이지 에이전시 운영 중 · 브랜딩 패키지 조만간 런칭») · «1개월 팔로워 1만·매출 2,000만»(DhcfFN5I-Fp · 25 · 조회 1.7천) · «차별성의 부재»(Dhchzx-I4Dj · 2 · 조회 264) · 도쿄 큐텐 2월 MEGA POP UP(62개 브랜드·25,000명) · 1월 5팀·2자리 — 글 상세 페이지에서 비로그인 조회수 확인 가능."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai §69 + R-3d §4.49 + M-agent-loop §62 — llama.cpp b13725→b13735 10커밋(--act-type bf16 #33975 · sampling top-k #32458 · Vulkan mmvq IQ2/3 #34121 · CUDA skinny #36014 · nvcc ≤12.6 #36042 · sycl DPAS decode FA #34832 · Metal 0) · MLX main 8커밋(Metal 4: LU #5274 · arctanh complex #5277 · dilated 1-D conv #5268 · 64-row affine QMM #5249) · ComfyUI 2커밋(lanczos pytorch #18696 · frontend 1.62.4 #18692) · Codex 0.181.0-alpha.24~.32(정식 0.180.0) · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three r188 불변 · three dev 4커밋(retroreflectivityMap #36145) · FORMA v1.0.1 패치(CSP blob: · WebGL 폴백) · Atelier 3D(GLB·300-DPI SVG·$49/$99 월 — 자체 홍보)."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-global-pivot §23 — MoR 공식 문서 12/28 재확인: Polar payout 0.25%+$0.25 · 크로스보더 0~1.25% «계좌 국가별» · Dodo «Payouts Process» Last modified 12/23 그대로 · Creem $7/€7 또는 1% · USDC Polygon 2% · 월 1·15일 · 최소 $50/€50 · Gumroad South Korea ₩130,000 · PayPal 2% → 빠진 4건 [미확인] 유지."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.76 + M-gov 53 — 12/28 09:0x KST 고시 전(08:0x CST): lvdingjiage 12/28 행 当日铝价 공란 · Mysteel 佛山 铝棒 마지막 12/25 11:42 → 12/25 확정 유지(长江 18,640(−440) · 佛山 A00 18,620(−420) · 沪铝 18,200(−2.52%) · 加工費 Φ120 680/600/700 · LME 12/24 2,656.00/2,638.50/223,825) · 12/28 LME 휴장 → 12/29 재개 · 云南 35만 톤 电解铝厂 12/27 새벽 漏铝 화재 전 시리즈 정지 소문(SMM 12/27 17:34 · 시장 소문 · 회사명·공식 발표 없음) · 新湖期货 «2~3개월 시 10만 톤 이내 · 2027 과잉 140만 톤 불변 · 추세 반전 아님» · 上期所 주간 铝 재고 +3,802 t · SMM 铝棒 재고 8.9만 t(12/24 · 연내 최저) · 12/31 중국 PMI·연준 의사록·1/1 휴장 · Andrew King Studio «Segment Table Lamp in Aluminum»(CNC 단일 블록 · 비드 블라스트 아노다이징 · 22×13×26 cm · 2 kg · €500 · Open Edition)."
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 62회차 절 + 수집함 기준일(62회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §57 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·62회차·부록 C · 노트 139/점검 134)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-28-crawl-62.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "d805402e3419e4658ddd91d1c41c32cbb92bba23648b7fba8ec619228137f5ed"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "8133f3d7e09fa5b8df5e7ac3073807a9711e8df7f0b011ce65a4bdb81a5c7a9b"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "7c892c85f7fec56881cf606619c994bcaf3f7e5b971bfa3f8ed15c170ec61652"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "f7df12e20f88a6a97d05cec671db2c03d08210acfeecd319c1240e20f40a6e15"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "c2286446a9bd1fc8dc6c2a368c576747e73a841fd05af17e59f1a36badb40550"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "829504f4d2a0753fd64e57869be848322de23f00adc59151d91371730ab551c4"
+  },
+  {
+   "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+   "sha256": "2f018c2ec96dd9397b3bc658e4338f5e75ecb49da76c507e7d0252d583d2db29"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "436d7c53641da52e04986db52c75a7a67087ec9cb288899131915b41a7066c4c"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "ed8f0867d1af45a46004cdb901a7a2e4e466c06c4d200c9d88b80346f68de54e"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "5fe5bfe1daed81b77d9e939287327a6945243cf4c9700cf13664e79a8ba65e21"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "d53989b77af90f650cf6cc2c6d17eac8164ff4e7427ab0332a2a3909ca8d6c50"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "8e24522c093b8ecd2618b341c683155a67803563289eec66822021e340e3a01d"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "be9bc42d0bc707400346d123736e8e665fe6eb15d9d6fd8d3d89ff0343e580d7"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "f92071036b759fbd3981e274dcaf7697a2156420e466cf46ca4fa62f53d8874d"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "53fe33a4434e90b576f676ff236a67b5d3076453d54aefb96ad411178f53362e"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "62회차는 신규 노트 0(기존 노트 § 보강). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자기서술/미확인/열람/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw·00-raw-inbox의 요약/상태 줄은 49~61회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~61회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 12/28 09:0x KST(08:0x CST)는 중국 현물·加工費·상하이선물 고시 전(长江 12/28 행 공란 · Mysteel 佛山 铝棒 마지막 고시 12/25 11:42)이라 12/25 확정치를 유지했다. LME는 12/28(월) 节礼日补休 휴장 · 12/29(화) 재개 — Westmetall 표 최신 행 12/23. 云南 35만 톤 电解铝厂 화재 정지는 SMM 12/27 17:34 «시장 소문»(회사명·공식 발표 없음) · 新湖期货 12/27 18:35 코멘트(2~3개월 시 10만 톤 이내 · 2027 과잉 140만 톤 불변)를 가정으로 분리. レイクラム 12/22 프레스 릴리스(共同通信 PR 12/22 12:53 · 재유통 12/25~27)는 자체 실험·이해관계 있음 · Claude는 검색 없는 CLI로 조건 상이. i10X 12/27 Forter 지역 분할은 Forter 공개 API 30일(11/27~12/26) 2차 분석. Bound News 12/27 Amazon 대변인 확인. LocalCircles 12/26. @marc_oschoi는 비로그인 프로필 열람(12/28 09:0x KST) · 글 상세 페이지에서만 조회수 4건 확인(3.5천 · 1.7천 · 1.4천 · 264) · 나머지는 좋아요·댓글·리포스트·공유만 기록 · 자기서술 수치는 무출처로 표시. GitHub Releases/commits API는 12/28 09:0x KST 조회. 12/28 리서치 기준 원자재 시세 확인(시장 데이터) — 투자 권유 아님.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

@@ -1649,3 +1649,22 @@ created: 2026-11-21
 - **MLX `[확인·1차·공식]`:** 릴리스 v0.33.0 그대로지만 12/26~27 main에 **Metal 커밋 5건** — «Use bk=64 in NAX GEMM when K < 512 on base M5»(#5202) · «Add cholesky inv»(#5262) · «Add tri_inv support»(#5259) · «short axis argmax/argmin optimization»(#5248) · «Fix int16 overflow on sgp_sn in affine_gather_qmm_rhs_nax»(#5256) — **M5 NAX GEMM·양자화 경로 수정** → 다음 릴리스 포함 예상.
 - **변동 없음/소량 `[확인·1차·공식]`:** ComfyUI `42fcf29` 그대로(0커밋) · Codex **0.181.0-alpha.23**(12/26 20:25 KST · 릴리스 노트 본문 없음) · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0(릴리스) · three.js r188 + **2커밋**(f2397b4 TSL atomicCompareExchangeWeak #36139 12/27 02:16 · 66e8c9b Examples volumetric particles #36137 12/27 02:45).
 - **남은 `[미확인]`:** b13725 · Ollama 0.40.26 · ComfyUI 0.50.0 · MLX 0.33.0+main 우리 24GB 맥 실측 0 · three r188 승격(핀 r187 유지).
+
+## §69 12/28 아침 — llama.cpp b13725→b13735 10커밋(`--act-type bf16` · sampling top-k from logits · Vulkan mmvq IQ2/3 · CUDA skinny · Metal 0) · MLX main 8커밋(Metal 4: LU factorization #5274 · arctanh complex #5277 · dilated 1-D conv #5268 · 64-row affine QMM #5249) · ComfyUI 2커밋 · Codex 0.181.0-alpha.24~.32 · three dev 4커밋(retroreflectivityMap) (2026-12-28 09:1x · 62회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13725→b13735 **10커밋**(릴리스 9개 · b13730 없음 · files 51개 · **Metal 파일 변경 0** · master head `fd36a77`) —
+  - b13726 `5ddea81` 12/27 01:10Z — opencl Conv3D_GMEM `clCreateBufferWithProperties` 회피 #35899
+  - b13727 `cda1baf` 02:48Z — sycl IQ4_NL/IQ4_XS 비트연산 디코드 #35201
+  - b13728 `3aac6b7` 02:51Z — SYCL 같은 device 텐서 plain memcpy #35865
+  - b13729 `a730967` 05:30Z — **vulkan: mmvq for iq2_xxs·iq2_xs·iq2_s·iq3_xxs·iq3_s·iq4_nl #34121**(Assisted-by Claude Opus 5.5·OpenAI Codex)
+  - (b13730 없음) `b9ecced` 11:33Z — sycl DPAS decode FA K/V staging overlap #34832
+  - b13731 `3c13a6e` 11:39Z — CUDA strided batched GEMM(MUL_MAT broadcast dim 3) #35989
+  - b13732 `c75707e` 13:40Z — CUDA skinny matrix mul_mat kernels #36014
+  - b13733 `fa786e7` 13:44Z — **llama: opt-in BF16 activations(`--act-type bf16` · llama-bench `-at`) #33975** — qwen35·qwen35moe·qwen4exp(gated delta net·QSA·PLE는 F32)
+  - b13734 `a83f191` 13:49Z — CUDA nvcc ≤12.6 unroll 버그 워크어라운드 #36042
+  - b13735 `fd36a77` 14:10Z — **sampling: top-k 후보를 logits에서 바로 #32458**
+- **MLX `[확인·1차·공식]`:** 릴리스 **v0.33.0 그대로** · main **8커밋**(그중 Metal 4) — 전회 이후: `e297bd9` [Metal] **LU factorization #5274** · `e2e0e38` [Metal] complex arctanh #5277 · `eb47631` [Metal] **implicit GEMM for input-dilated 1-D conv #5268** · `0b51847` 12/28 00:02Z [Metal] **dequantized weights 64행 재사용 in affine QMM #5249** · `528134d` mx.copysign #5237 · `cedc32e` [Export] I/O 오류·성공 시만 교체 #5218 · `d1577c3` SDPA fallback safe softmax #5258 · `b9699e5` vmap array_equal equal_nan #5278.
+- **ComfyUI `[확인·1차·공식]`:** v0.50.0 그대로 + **2커밋** — `3640a9f` 12/27 00:11Z lanczos pytorch 우선 #18696 · `798b234` 12/27 17:46Z comfyui-frontend-package **1.62.4** #18692.
+- **변동 없음/소량 `[확인·1차·공식]`:** **Codex 정식 0.180.0**(12/23) 그대로 · 알파 **0.181.0-alpha.24~.32 9개**(12/27 01:07Z~20:21Z · 본문 없음) · Ollama **v0.40.26** · Claude Code **v2.1.358** · MLX **v0.33.0** · three.js **r188**.
+- **three.js dev `[확인·1차·공식]`:** +**4커밋**(head `9f75186`) — `67f4b90` **MeshPhysicalMaterial «retroreflectivityMap» + GLTFLoader** #36145 · `cb5836c` GLTFExporter retroreflectivity·diffuseRoughness #36148 · `9f75186` Editor 누락 재질 속성 #36149 · `7f2efcd` Docs #36146. — 금속·반사 재질(아노다이징·유리) 표현 후보 · **납품본 핀 r187 유지**.
+- **남은 `[미확인]`:** b13735 · MLX 0.33.0+main · ComfyUI 0.50.0 · Ollama 0.40.26 우리 24GB 맥 실측 0(설치 금지 G1) · three r188 승격 검토(핀 r187).

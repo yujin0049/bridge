@@ -1066,3 +1066,11 @@ created: 2026-11-23
 - **INTR(3dintr.com) 4계층 글**(掘金 12/26) `[확인·2차·업체 글]`: ⑴ 자산 파이프라인(STEP/FBX→glTF/GLB · Draco/Meshopt · PBR) ⑵ 실시간 렌더(WebGL/Three.js · 픽셀비·환경맵·댐핑 카메라) ⑶ **설정 상태기계**(부품·재질·치수·상호배제 → «제조 불가 조합» 금지) ⑷ 비즈니스 통합(Shopify·견적·SKU·스크린샷). 사례: **Outer**(모듈 소파·Shopify 연동) · **ZONSEN 宗申**(C2M 모터사이클). **표준 SaaS vs 커스텀** 비교표 — 우리 모듈가구 견적의 «규칙 엔진» 자리는 3계층.
 - **스택 `[확인·1차·공식]`:** three r188 + 2커밋(12/27) · 납품본 핀 r187 유지.
 - **가져오지 않을 것 `[설계]`:** Heirloom +120%를 벤치마크로 · $39 템플릿을 우리 시공 견적으로 · INTR 업체 글의 비교표를 독립 평가로.
+
+## §4.49 12/28 — FORMA v1.0.1 패치(CSP `blob:` · WebGL 폴백) · Atelier 3D(GLB 업로드·300-DPI SVG 각인 출력·카트 동기화 · $49/$99 월 — 자체 홍보) · three dev «retroreflectivityMap»(MeshPhysicalMaterial) · Three.js 서랍장 컨피규레이터 프리랜서 포트폴리오 (2026-12-28 09:1x · 62회차)
+
+- **FORMA 3D Fashion 이커머스 템플릿 v1.0.1(DEV3 · dev3.tech 12/26)** `[확인·1차·판매 페이지]`: v1.0.0 10/31 → **v1.0.1 12/26**. 패치 2줄 — ⑴ 콘텐츠 보안 정책(CSP)이 `connect-src`에 **`blob:`를 허용하지 않는 사이트**에서도 3D 스니커가 뜨도록(모델 안 이미지를 일반 이미지로 로드) ⑵ **WebGL 없는 브라우저·3D 파일 로드 실패 시 3D만 빠지고 페이지는 뜬다**(전에는 «This page couldn't load»로 전체 정지). 스택: Next.js 16 App Router · React 19.3 · **three 0.187 + React Three Fiber 9** · `KHR_materials_variants` · 절차적 의류 · View Transitions. — **«CSP blob:»와 «WebGL 폴백» 두 줄은 우리 납품 체크리스트에 그대로 옮긴다.**
+- **Atelier 3D(dev.to 12/26 · Mo Tawfik Khalifa)** `[확인·2차·자체 홍보]`: GLB 업로드·브라우저 WebGL 커스터마이즈(재질·색·각인)·**300-DPI SVG 각인 파일 출력**·카트로 설정 동기화 · **$49/월 또는 $99/월 · 거래 수수료 0%** — 자기 제품 홍보 글, 실사용 수치 없음. — «컨피규레이터의 출력물이 제작 파일(SVG)까지 가야 한다»는 포인트만 가져온다.
+- **Three.js 서랍장 컨피규레이터(weblancer 12/27 · «FORMA»)** `[확인·열람·프리랜서 포트폴리오]`: Three.js · 치수·마감·전면·하단·손잡이 옵션 · 도어 열기·서랍 빼기 · **가격 재계산** — 개인 포트폴리오·가격 없음. 같은 날 폴란드 freelancehunt «여행가방·펜 3D 컨피규레이터 + Stripe LIVE»(8,500·7,500 PLN) 포트폴리오 2건도 같은 범주.
+- **스택 `[확인·1차·공식]`:** three dev **+4커밋**(head `9f75186`) — **`MeshPhysicalMaterial.retroreflectivityMap` + GLTFLoader #36145** · GLTFExporter `retroreflectivity`·`diffuseRoughness` #36148 · Editor 누락 재질 속성 #36149 · Docs #36146. — 반사·금속 재질(아노다이징 알루미늄·유리·아크릴) 표현 후보 · **r188 정식 전 · 납품본 핀 r187 유지**.
+- **가져오지 않을 것 `[설계]`:** Heirloom Portrait(+120%)·MERIDIAN 처럼 자기보고 수치를 벤치마크로 · Atelier 3D 가격을 우리 시공 견적으로 · 프리랜서 포트폴리오를 컨피규레이터 시세로.

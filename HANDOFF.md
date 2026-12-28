@@ -2173,3 +2173,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** 12/28(월) 중국 현물·加工費 · 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0+main·llama.cpp b13725 우리 24GB 맥 실측 0 · OpenAI 사운드 상업 이용 약관 · JD 음성결제 FAR/FRR·수수료 · ONAA 17,315곳 미검사 · `@marc_oschoi` 원출처.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-27-crawl-61.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-28 09:2x KST — Pickle (피클) — 62회차 크롤링 — 12/28 고시 전(12/25 확정 유지 · 12/28 LME 휴장 → 12/29) · 云南 35만 톤 제련소 화재 정지 소문 · レイクラム AI 쇼핑 답변 60건 대조(27건 불일치 · 공식 판매처 19→8) → 필터 50번 · Forter 지역 분할(아시아 Muse 73.2% · 유럽 주간 44.6%) · @marc_oschoi 6,551(+48) 새 글 15건(조회수 3.5천) · llama.cpp b13735(--act-type bf16) · MLX Metal 4커밋 · three dev retroreflectivityMap · Andrew King Segment Lamp(€500)
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-28 09:00 KST 정기 실행(62회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · 신규 노트 0(기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.60** + [[M-b2b-reels]] **성과 필터 50번** — **レイクラム 12/22** AI 쇼핑 답변 60건 대조(일치 31 · 불일치 27 · 확인 불가 2 · «제일 싸게?» 19/30 ↔ «공식 판매원» 8/30 · iPhone 17 256GB 3개 AI 모두 129,800엔 ↔ 공식 159,800엔 · 가짜 URL 0/114 · Claude는 검색 없는 CLI · 産経 12/20 Trend Micro 6,969건) · **Forter 지역 분할**(i10X 12/27 · 공개 API 30일 11/27~12/26: 세계 Muse 50.0% · 아시아 73.2% · 유럽 36.1% · 유럽 주간 22.3→35.9→44.6% · 실물 49.5% · 디지털 55.8% · 여행 55.3% · 음식 35.4% · 90일 평균 $231) · **Amazon×Instinct** — Alexa for Shopping 경유 · 스폰서 상품 포함 가능(Bound 12/27 · 대변인) · **LocalCircles 12/26** 354개 플랫폼 드립 프라이싱 63% · 인도 규칙 2027-01-01 · Flipkart AI Mode 58% Tier 2·3 · Casio–Yotpo 1,350,867건.
+- [[R-threads-branding-benchmark-20261121]] **§4-38** (`@marc_oschoi` 12/28 09:0x — 팔로워 **6,551**(+48) · 새 글 **15건** — «현시점 브랜딩의 초필살기는 퍼포먼스 마케팅»(`DhcpoILo7q0` · 좋아요 21) · «끊임없이 사유하고 파고드는 자에게 유리»(`Dhcnuiho6Ct` · 41 · 조회 1.4천) · «초사기급 브랜딩»(`Dhcg7VDI3UN` · 48 · 9/9/6 · 조회 3.5천 · 댓글 «상세페이지 에이전시 운영 중 · 브랜딩 패키지 조만간 런칭») · «1개월 팔로워 1만·매출 2,000만»(`DhcfFN5I-Fp` · 25 · 조회 1.7천) · «차별성의 부재»(`Dhchzx-I4Dj` · 2 · 조회 264) · 도쿄 큐텐 2월 MEGA POP UP(62개 브랜드·25,000명) · 1월 5팀·2자리 — **글 상세 페이지에서 비로그인 조회수 확인 가능**)
+- [[R-local-ai-stack]] **§69** · [[R-3d-configurator-architecture-20261123]] **§4.49** · [[M-agent-loop-graph]] **§62** (llama.cpp **b13725→b13735 10커밋** — `--act-type bf16` #33975 · sampling top-k #32458 · Vulkan mmvq IQ2/3 #34121 · CUDA skinny #36014 · nvcc ≤12.6 #36042 · sycl DPAS decode FA #34832 · **Metal 0** · MLX main **8커밋**(Metal 4: LU #5274 · arctanh complex #5277 · dilated 1-D conv #5268 · 64-row affine QMM #5249) · ComfyUI **2커밋** · Codex **0.181.0-alpha.24~.32**(정식 0.180.0) · Ollama v0.40.26 · Claude Code v2.1.358 · MLX v0.33.0 · three r188 불변 · three dev **4커밋**(retroreflectivityMap #36145) · **FORMA v1.0.1 패치**(CSP `blob:` · WebGL 폴백) · **Atelier 3D**(GLB·300-DPI SVG·$49/$99 월 — 자체 홍보))
+- [[R-global-pivot-en-channels-20261218]] **§23** (Polar·Dodo(12/23)·Creem·Gumroad 공식 문서 값 그대로 → **빠진 4건 `[미확인]` 유지**)
+- [[R-aluminum-acrylic-actual-20261123]] **§4.76** (**12/28 09:0x KST 고시 전** — 12/25 확정 유지: 长江 18,640(−440) · 佛山 A00 18,620(−420) · 沪铝 18,200(−2.52%) · 加工費 Φ120 680/600/700 · LME 12/24 2,656.00/2,638.50/223,825 · **12/28 LME 휴장 → 12/29 재개** · **云南 35만 톤 电解铝厂 12/27 새벽 漏铝 화재 전 시리즈 정지**(SMM 12/27 17:34 · 시장 소문 · 회사명·공식 발표 없음) · **新湖期货** «2~3개월 시 10만 톤 이내 · 2027 과잉 140만 톤 불변 · 추세 반전 아님» · 上期所 주간 铝 재고 +3,802 t · SMM 铝棒 재고 8.9만 t(12/24 · 연내 최저) · 12/31 중국 PMI·연준 의사록·1/1 휴장 · **Andrew King Studio «Segment Table Lamp in Aluminum»**(단일 블록 CNC · 비드 블라스트 아노다이징 · 22×13×26 cm · 2 kg · **€500** · Open Edition))
+- [[M-gov-modular-furniture]] **53** · `vault/00-index.md` 62회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§57** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-28-crawl-62.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **AI 커머스·CRO `[확인·1차·프레스 릴리스]`:** AI 쇼핑 답변 불일치 27/60의 중심은 **낡은 가격**(iPhone 17 3만 엔 차) · «공식 판매원» 질문엔 19→8 · 가짜 사이트 0/114 → 상세·FAQ·JSON-LD에 **현재가·판매방식·공식 URL**.
+2. **에이전트 커머스 `[확인·2차]`:** Forter 30일 지역 분할 — **아시아 Muse 73.2%** · 유럽 주간 22.3→35.9→44.6% · 실물 49.5% · 평균 $231 · Amazon×Instinct는 **Alexa for Shopping 경유 · 스폰서 가능** · 인도 드립 프라이싱 63%.
+3. **스레드 §4-38 `[확인·열람·자기서술]`:** 12/28 09:0x — 팔로워 6,551(+48) · 새 글 15건 · **조회수 4건 확인(3.5천·1.7천·1.4천·264)** · 도쿄 큐텐 2월 MEGA POP UP · 1월 5팀.
+4. **스택·3D `[확인·1차·공식]`:** llama.cpp b13735(`--act-type bf16` · Metal 0) · MLX main 8커밋(Metal 4) · ComfyUI 2커밋 · Codex alpha .32 · three dev 4커밋(retroreflectivityMap) · FORMA v1.0.1 · Atelier 3D.
+5. **원자재 `[확인·1차·시세]`:** 12/28 고시 전 → 12/25 확정 유지 · **云南 화재 정지 소문·新湖 10만 톤 이내** · 上期所 알루미늄 재고 +3,802 t · 铝棒 재고 8.9만 t 연내 최저 · **12/28 고시는 21:00 회차** · 디자인 Andrew King Segment Lamp €500.
+6. **남은 `[미확인]`:** 12/28(월) 중국 현물·加工費 · 12/29(화) LME 정산 · Polar 한국 크로스보더 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0+main·llama.cpp b13735 우리 24GB 맥 실측 0 · レイクラム 외 대조 · Forter 원자료(API 직접 열람 아님) · `@marc_oschoi` 자기서술.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-28-crawl-62.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

@@ -2224,3 +2224,28 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** 12/29(화) LME 정산 · 모두의 창업 세부 모집공고 «예비창업자» 정의 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · Ollama 0.40.26·MLX 0.33.0+main·llama.cpp b13747 우리 24GB 맥 실측 0 · Gumroad 첫 정산.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-28-crawl-63.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2026-12-29 09:2x KST — Pickle (피클) — 64회차 크롤링 — 12/29 09:0x KST 고시 전(12/28 확정 유지: 长江 18,510 · 佛山 A00 18,430 · 沪铝 18,075(−1.39%) · 加工費 680/570/700) · 夜盘 沪铝 −0.19% · Mysteel 社库 40.3万吨(+0.3) · 2027 涉铝 관세 불변 · LME 12/29 재개 · TrueROAS «154개 중 4개가 주문 절반 · 72% 0건» · Adge Kitsch «고객 리뷰 59일 ↔ 브랜드 데모 10일» · PYMNTS «에이전트 13%» · @marc_oschoi 6,587(+21) 새 글 15건(«진짜 고수는… 홍보하지 않는다» 좋아요 208) · llama.cpp b13791 · DeskForge
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-29 09:00 KST 정기 실행(64회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · **신규 노트 0** · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-meta-creative-supply-20261122]] **§4.62** + [[M-b2b-reels]] **성과 필터 52번** — **TrueROAS(12/27 · 48곳 · 10/28~12/25)**: 중간값 상점 8주 **Meta 광고 154개 중 4개가 주문 절반 · 72% 주문 0건** · 한 상점 신규 93개=970건 ↔ 이미지 광고 1개=2,900건 · **Adge(12/27)**: Kitsch 새 아이디어 622개 중 26일차 생존 63% ↔ 카테고리 13% · **고객 리뷰 59일·고객 데모 58일·tips 56일·언박싱 55일 ↔ 브랜드 데모 10일** · **PYMNTS Intelligence(12/28 · 상인 60명)**: 2년 내 AI 에이전트 **13%** · 매출↑ 82% ↔ 마진↑ 42% · 수수료 80% · **37% 구매 전 이탈 미추적** · **Jurni×Wonderskin(벤더 자기보고)**: 크리에이터 5.4% · 번들 7.4%·AOV +32% · **Shopify Help(12/28)**: agentic checkout OFF ≠ ChatGPT 판매 중단(Shop 스킬 잔존 · Catalog 접근 차단이 전체 차단) · **DeepLumen 3,000+ 매장(PR 12/29)** · **일본 소비자위원회 «AI판 판매원»(12/22)** · **CU MCP 개방(12/28)**.
+- [[R-threads-branding-benchmark-20261121]] **§4-40** — `@marc_oschoi` 12/29 09:0x — 팔로워 **6,587(+21)** · 새 글 **15건(14글+1인용)** — **«진짜 고수는 자기가 판매할 제품을 대놓고 홍보하지 않는다»**(`Dhfhkv3I68T` · 좋아요 208 · 댓글 25 · 리포스트 26 · 공유 18 · 조회 8.5천) · «브랜딩은 사유하는 자에게 유리»(16) · «대표 스토리·하루 20~30개»(9) · «컨텐츠 스트레스 받지마»(6) · «마케팅 대행 월 400~500»(5) · «초필살기는 퍼포먼스 마케팅»(5) · «스레드 하루 100개도 가능»(4 · 조회 289) · «런칭 전 고객 확보·체험단 1,200명»(조회 232) · «AI에 대체될 위험 브랜드 3가지» · «도쿄 큐텐 MEGA POP UP 62개·25,000명»(조회 92).
+- [[R-local-ai-stack]] **§71** · [[R-3d-configurator-architecture-20261123]] **§4.51** · [[M-agent-loop-graph]] **§64** — llama.cpp **b13747→b13791 15빌드**(**Metal fa-vec 표 #34978 1건** · Vulkan 11 · WebGPU TOP_K_MASK #33988 · **llama serve 모델 없이 #35585** · **디스크 host 캐시 #33248** · MiniCPM-o 5.5) · MLX main **+2(non-Metal)** · ComfyUI **#18719** · Codex **0.181.0-alpha.34** · three **r188 유지 + dev 1커밋 #36162** · Ollama v0.40.26 · Claude Code v2.1.358 · **DeskForge(Mainlane 12/26 · 3D 책상 셋업 컨피규레이터 — 호환 규칙 엔진 VESA·하중·클램프 · 셋업 통째 1클릭 장바구니 · 임베드 <10KB gzip · 사진 60장 18.8MB→124.5KB)**.
+- [[R-global-pivot-en-channels-20261218]] **§25** — Polar·Creem·Gumroad 문서 값 그대로 · **Dodo Payouts Process(12/23 갱신)** — 00:00 UTC 개시·3~5영업일 · USD/GBP/EUR 지갑만 · Local=현지 통화·국내 이체 · 국가별 support → **빠진 4건 `[미확인]` 유지**.
+- [[R-aluminum-acrylic-actual-20261123]] **§4.78** · [[M-gov-modular-furniture]] **55** — **12/29 09:0x KST(08:0x CST) 고시 전 → 12/28 확정 유지**(长江 **18,510(−130)** · 佛山 A00 **18,430(−200)** · 沪铝 2702 **18,075(−1.39%)** · 加工費 Φ120 **680/570/700**) · **夜盘 沪铝 −0.19% · 氧化铝 −0.88% · 铝合金 −0.22%** · **Mysteel 12/28 전해 알루미늄 사회재고 40.3万吨(+0.3) · 알루미늄 봉 9.7万吨(+0.4)** · **2027 涉铝 관세 불변** · **LME 12/29 재개**(최신 확정 12/24 Cash 2,657.00 · 3M 2,639.00 · 223,825 · 백워데이션 18.00) · **일본 Q1 프리미엄 $125/t(−51%)** · 国投期货 가동능력 ~4,530万吨 · **디자인 Bulp(Ömer Tuğrul · CNC 알루미늄) · KUO DUO «HIKOU»(Japan Benex 판금) · KETTAL «Area»(알루미늄 기둥+배선·조명 통합)**.
+- `vault/00-index.md` 64회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§59** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-29-crawl-64.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **CRO `[확인·2차]`:** 새 광고를 늘리지 말고 이겨서 오래 사는 1개에 예산 몰기(154개 중 4개가 주문 절반) · 고객이 나온 리뷰·데모가 브랜드 데모보다 6배 오래 산다 · 광고 1개=랜딩 1개.
+2. **AI 커머스 `[확인·2차]`:** 상인 기대 13%(60명)는 방향 신호로만 · Shopify agentic checkout OFF만으로 ChatGPT 판매가 끝나지 않는다(Catalog 접근 차단이 전체 차단) · CU MCP 개방 «검색은 열고 결제는 자사».
+3. **스레드 `[확인·열람·자기서술]`:** 6,587(+21) · 15건 · «진짜 고수는 자기가 판매할 제품을 대놓고 홍보하지 않는다» 208 likes/8.5천 조회 · «AI에 대체될 위험 브랜드 3가지».
+4. **스택·3D `[확인·1차·공식]`:** llama.cpp b13791(Metal fa-vec 1) · MLX +2 · ComfyUI #18719 · Codex alpha.34 · three r188 유지 · DeskForge 규칙 엔진·1클릭 장바구니·임베드 10KB.
+5. **원자재 `[확인·1차·시세]`:** 12/29 고시 전 → 12/28 확정 유지 · 夜盘 −0.19% · 社库 40.3万吨(+0.3) · 2027 관세 불변 · LME 12/29 재개 · 日 Q1 $125/t.
+6. **남은 `[미확인]`:** 12/29 LME 재개 정산 · 12/29 중국 현물·加工費 확정 · 12/31 중국 PMI·연준 의사록 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · 우리 24GB 맥 실측 0 · Gumroad 첫 정산.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-29-crawl-64.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

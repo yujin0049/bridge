@@ -909,3 +909,12 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **MLX `[확인·1차·공식]`:** main Metal 6커밋 — linalg.solve #5276 · det/slogdet #5275 · triangular solve #5267 · depthwise Conv2D #5298 · DLPack 유지 #5253 · strided FFT #5261.
 - **우리에게 `[설계]`:** «턴 중 steer·per-thread instructions»는 우리 서브에이전트 오케스트레이션과 같은 결 — Codex SDK를 쓸 때 «실행 중 턴 수정»이 가능해지면 **중간 보고·정정 루프**를 SDK 레벨에서 붙일 후보(설치·도입 0).
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · Codex SDK 실사용 0.
+
+## §64 12/29 아침 — llama.cpp b13747→b13791 15빌드(Metal fa-vec 표 #34978 · WebGPU TOP_K_MASK · llama serve 모델 없이 #35585 · 디스크 host 캐시 #33248) · MLX +2(Metal 0) · ComfyUI #18719 · Codex alpha.34 · three dev +1 #36162 (2026-12-29 09:1x · 64회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13748~b13791 **15빌드** — **metal fa-vec 표 재작성·점수화 #34978**(Metal 1건) · `--swa-full` SWA 셀 유지 #34469 · K-shift RoPE 재적용 수정 #36012 · WebGPU TOP_K_MASK #33988 · Vulkan 11커밋 · MiniCPM-o 5.5 #35686 · **모델 없이 llama serve #35585** · **디스크 기반 host 캐시 #33248** · OpenCL Intel FA #36129 · SYCL MMVQ #34070.
+- **MLX `[확인·1차·공식]`:** main +2(non-Metal) — 셰이프 오버플로 거부 #5301 · nn.RNN 수정 #5290.
+- **ComfyUI `[확인·1차·공식]`:** GetImageSize 이미지+마스크 #18719 (v0.50.0 그대로).
+- **Codex 알파 `[확인·1차·공식]`:** 0.181.0-alpha.34 · TUI 선택 복사 Command+C #71421.
+- **우리에게 `[설계]`:** ⑴ **«모델 없이 llama serve» #35585** — 서비스 모드와 모델 로드를 분리하는 방향(우리 로컬 스택은 설치 금지 G1 유지 · 기록만) ⑵ **디스크 host 캐시 #33248** — 24GB 맥에서 MoE 캐시를 SSD로 내리는 흐름(실측 0) ⑶ Codex SDK «턴 중 steer·per-thread instructions»(63회차 §63)와 함께 **«실행 중 정정·중간 보고»** 후보로만.
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · Codex SDK 실사용 0 · Metal fa-vec 변경의 체감 차이.

@@ -406,3 +406,12 @@ created: 2026-12-18
 - **나머지 3곳(Dodo·Creem·Gumroad):** 이번 회차 재열람 안 함 — **62회차 판독값 그대로**(Dodo 12/23 갱신 · Creem $7/€7 또는 1% · Gumroad ₩130,000) → **빠진 4건 `[미확인]` 유지**(Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 한국 환전 요율 · Gumroad 은행 출금 수수료).
 - **결론 불변:** 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변 · **새 사실 0(재확인만)**.
 - **금지 `[설계]`:** «5%+50¢»를 한국 판매자 총수수료로 · 2차 정리사 값을 공식으로.
+
+## §25 MoR — 12/29 아침 재확인: Polar·Creem·Gumroad 문서 값 그대로 · Dodo «Payouts Process»(12/23 갱신) 재열람 — USD/GBP/EUR 지갑만 · Local 이체=현지 통화·국내 이체 수수료 없음 · «국가별 경로 상이 → support 문의» · 빠진 4건 `[미확인]` 유지 (2026-12-29 09:1x · 64회차)
+
+- **Polar `[확인·1차·공식]`**(polar.sh/docs/merchant-of-record/fees 12/29 08:5x 열람): 플랜 표 그대로 — Starter 무료 **5% + 50¢** · Pro $20/월 3.8% + 40¢ · Growth $100/월 3.6% + 35¢ · Scale $400/월 3.4% + 30¢ · **한국 크로스보더 요율 값 없음 → `[미확인]`**.
+- **Dodo `[확인·1차·공식]`**(docs.dodopayments.com/features/payouts/payout-structure · 12/23 갱신 · 12/29 열람): 지급일은 **개시일(00:00 UTC)** · **3~5영업일** 뒤 입금 · **잔액은 USD·GBP·EUR 지갑만**(INR 네이티브 지갑 중단 · INR은 결제 통화로만) · **Local bank transfer = 현지 통화 · 국내 이체로 처리돼 해외송금 수수료 없음** · SWIFT는 USD·수수료 차감 · **Settlement Currencies(USD/EUR/GBP 지갑을 각 계좌에 연결)는 support가 켜야** · **«Payout routes and currencies vary by country — contact support»** → **한국 로컬 송금 가능 여부·요율은 문서에 없음 → `[미확인]`**.
+- **Creem `[확인·1차·공식]`**(creem.io/pricing 12/29 열람): 비교표에 **3.9% + $0.40/거래** 표기 그대로 · 입금은 매월 1일·15일 · **한국 환전 요율 없음 → `[미확인]`**.
+- **Gumroad `[확인·1차·공식]`**(gumroad.com/help/article/13-getting-paid 12/29 열람): 통화 목록 **South Korea ₩130,000 최소** · PayPal 지급 2% · **은행 출금 수수료 기재 없음 → `[미확인]`**.
+- **결론 불변:** **Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 한국 환전 요율 · Gumroad 은행 출금 수수료 — 4건 모두 공식 문서에 없음 → `[미확인]` 유지** · 후보 순위(제안 Creem → Polar → Paddle → Dodo) · `$12/$19` · Gumroad 1순위 불변 · **새 사실 0(재확인만)**.
+- **금지 `[설계]`:** «0~1.25%»를 한국 요율로 · 결제 통화(KRW)를 정산 통화로 · Dodo «Local transfer»를 한국 가능으로 단정.

@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-29-crawl-64",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-meta-creative-supply §4.62 + M-b2b-reels 성과 필터 52번 — TrueROAS 12/27(상점 48곳 · 10/28~12/25 · 중간값 8주 Meta 광고 154개 중 4개가 주문 절반 · 72% 주문 0건 · 한 상점 신규 93개=970건 ↔ 이미지 광고 1개=2,900건 · 주문당 ~25% 비쌈 · 9주 중 8주에서 1개가 신규 전부에 이김) · Adge 12/28 Kitsch(새 아이디어 622개 중 26일차 생존 63% ↔ 카테고리 13% · 중간 수명 51일 ↔ 8일 · 고객 리뷰 59일 · 고객 데모 58일 · tips 56일 · 언박싱 55일 ↔ 브랜드 데모 10일) · PYMNTS Intelligence The Agent Advantage(10월 · 8월 설문 상인 60명 $50M~$1B · 2년 내 디지털 매출 13% · 매출↑ 82% ↔ 마진↑ 42% · 수수료 지불 80% · AI 조사 후 방문 85% · 37% 구매 전 이탈 미추적 · 하이브리드 86% · 고가품 보류 62% · 에이전트 허용 상품 정의 17% 미만 · Stripe 추천 수수료 최대 절반 시험 · Daydream 20%) · Jurni×Wonderskin(12/28 벤더 자기보고 · DTC 126곳 중간값 활성 광고 450개+ · 크리에이터 랜딩 5.4% · 번들 7.4%·AOV +32% · 63실험 · +65%) · Shopify Help(12/28 · agentic checkout OFF ≠ ChatGPT 판매 중단 · Shop 스킬 잔존 · Shopify Catalog 접근 차단이 전체 차단 · 최대 7일) · DeepLumen Agentic Page 3,000+ Shopify 매장(PR 12/29) · 일본 소비자위원회 AI판 판매원 보고서(12/22 · PPC Land 12/28) · CU Pocket CU 데이터 MCP로 ChatGPT·Claude 개방(Aju Press 12/28) · SyntexDev 지역 경계(ChatGPT 미국만 · Google UCP 미→호주·캐나다 내년)"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-40 — @marc_oschoi 12/29 09:0x KST 직접 열람: 팔로워 6,587(+21) · 새 글 15건(14글+1인용) — «진짜 고수는 자기가 판매할 제품을 대놓고 홍보하지 않는다»(Dhfhkv3I68T · 좋아요 208 · 댓글 25 · 리포스트 26 · 공유 18 · 조회 8.5천) · «브랜딩은 사유하는 자에게 유리»(DhffOwPo7ll · 16) · «대표 스토리·하루 20~30개»(Dhff6ckox5K · 9) · «컨텐츠 스트레스 받지마»(DhfjgpxoxXD · 6) · «마케팅 대행 월 400~500·하루 100개→매출 10배»(DhfjQbeI4bp · 5) · «초필살기는 퍼포먼스 마케팅»(DhfiKVno_u6 · 5) · «스레드 하루 100개도 가능»(DhflKO2o_tR · 4 · 조회 289) · «런칭 전 고객 확보·체험단 1,200명»(Dhfq97rIzLS · 2 · 조회 232) · 고객사 사례(DhfrYFYox9K · 조회 64) · «AI에 대체될 위험 브랜드 3가지»(DhfeuGUI4ot) · «도쿄 큐텐 MEGA POP UP 62개·25,000명»(DhfsFUoI2DX · 조회 92) · 인용(DhfiLm8o3RL · 조회 79) · 댓글 반론 microdust1987"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai-stack §71 + R-3d §4.51 + M-agent-loop-graph §64 — llama.cpp b13747→b13791 15빌드(Metal fa-vec 표 재작성 #34978 1건 · --swa-full #34469 · K-shift RoPE #36012 · CUDA Volta #36106 · Muse Glimmer response_format #35795 · Ministral 3 #35511 · CANN gated delta net #34803 · OpenCL Intel FA #36129 · WebGPU TOP_K_MASK #33988 · Vulkan 11 · MiniCPM-o 5.5 #35686 · CUDA MoE MMQ #34310 · llama serve 모델 없이 #35585 · 디스크 host 캐시 #33248) · MLX main +2(non-Metal #5301 #5290) · ComfyUI GetImageSize 이미지+마스크 #18719 · Codex 0.181.0-alpha.34 + #71421 · three r188 유지 + dev 1커밋 #36162 · Ollama v0.40.26 · Claude Code v2.1.358 · DeskForge(Mainlane 12/26 · 3D 책상 셋업 컨피규레이터 · 호환 규칙 엔진 VESA·하중·클램프 · 셋업 통째 1클릭 장바구니 · 임베드 <10KB gzip · 사진 60장 18.8MB→124.5KB · 전환 135ms 미만 · Shopify 첫 통합 예정)"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-global-pivot §25 — Polar 요금표 그대로(5%+50¢ · 3.8%+40¢ · 3.6%+35¢ · 3.4%+30¢) · Dodo Payouts Process(12/23 갱신) 재열람 — 00:00 UTC 개시·3~5영업일 · USD/GBP/EUR 지갑만(INR 지갑 중단) · Local transfer=현지 통화·국내 이체 · Settlement Currencies support 활성화 · 국가별 상이 → support 문의 · Creem 3.9%+$0.40 · Gumroad ₩130,000 최소·PayPal 2% → 빠진 4건 [미확인] 유지"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.78 + M-gov 55 — 12/29 09:0x KST(08:0x CST · 개장 전) 고시 전 → 12/28 확정 유지(长江 18,510(−130) · 佛山 A00 18,430(−200) · 沪铝 2702 18,075(−1.39%) · 加工費 Φ120 680/570/700) · 夜盘 12/29 01:00 CST 沪铝 −0.19% · 氧化铝 −0.88% · 铝合金 −0.22% · 2701 18,400(−30) · Mysteel 12/28 전해 알루미늄 사회재고 40.3万吨(+0.3 · 无锡 10.7 +0.9 · 佛山 10.2 0 · 巩义 10.6 +0.1 · 上海 3.2 −0.8) · 알루미늄 봉 9.7万吨(+0.4) · 2027 涉铝 관세 불변 · LME 12/29 재개(최신 확정 12/24 Cash 2,657.00 · 3M 2,639.00 · 223,825 · 백워데이션 18.00) · 일본 Q1 프리미엄 $125/t(−51% vs $255) · 国投期货 가동능력 ~4,530万吨 · LME 재고 22.4万吨 2주 연속 증가 · 디자인 Bulp(Ömer Tuğrul · CNC 알루미늄 3파트 · A' Design Award 2026) · KUO DUO HIKOU(Japan Benex 판금 · Elle 12/20) · KETTAL Area(알루미늄 기둥+배선·조명 통합) · LYFA Kassablanka 142($469) · Kaiser Idell 6631-T Luxus($850)"
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 64회차 절 + 수집함 기준일(64회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §59 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·64회차·부록 C · 노트 140/점검 135)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-29-crawl-64.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "c3f334b10017a34d6d80e742dc0b9e09c554d1e170217fd811a1f5a24c99106b"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "669bd2dab582c7c4578548f038940830e614ac105544fe52ac457cddd1be8bb1"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "57e66aca6e0c0efa03099bc3585f6b19c78175fc67cb529d6e33d88ce7b3e3e8"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "42d764b599d14a5dadffd8e82fc666c963c3b9566af11e5262ad6df51c603591"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "150653c0cf80e3e3004d92c2d8784e1fe4c52c6423c89bcd26009092cec7c6bc"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "52ebe70697f517f18056ee74552e535d2c0aa13f5807a329a1eeb91df69e2b66"
+  },
+  {
+   "path": "vault/70-research/R-global-pivot-en-channels-20261218.md",
+   "sha256": "054aab7fb1ee285039ae5325f5370f6feb74e3e413a697b10246a48b3bc1482c"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "461bc59015e815a311929fae297ba28d66d07c10399f2978469e079ca1264ebb"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "65e32f1d3965ee3d0f80f5fc62a84b906e13ef7a44389839601d99508fb14c61"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "61f94c9134953b863af8732fce9f207917c5860d23822b9b7d573d05f77d7902"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "e4a4a69df44cb818316bb086bf761b05f45412f88928d9177124d5dbc7ec1ed1"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "eb10a6e0060815838b67fed6e9a32f9f0fbc1ac234a923ac49f0b565042b0554"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "6b5061e29620fce2481e58c36e5bc5d97b257ec34f7c141d0ffe187f90878d7b"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "25bda7a0ed97cf04c2cce9f46b13222f1fdd0bf38cf97430b3253035ac1de4a8"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "86acaf79e799724587db339525b24fc35ea6ab7be0d85a2ecf772f8cfa9a25c1"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "64회차는 신규 노트 0 + 기존 노트 § 보강 + 모듈 3곳(성과 필터 52번 · M-agent-loop §64 · M-gov 55). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 검사했다 — 새로 쓴 불렛에 [확인·1차/2차/자사 데이터/업체 자기보고/열람/설계/미확인] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw/00-raw-inbox의 요약/상태 줄은 49~63회차와 같은 이유로 제외했다. 전체 파일로 켜면 기존 문장이 대량으로 잡히고 V5 금지어도 «금지·인용 문맥» 오탐이 있어(45~63회차와 같은 이유) numbers_paths/phrase_paths를 빈 배열로 두어 not_checked로 정직 표기한다. 외부 발송·결제·계정·설치·게시 0건 · 0원. 2026-12-29 09:0x KST(08:0x CST · 중국 개장 전) 시점 중국 현물·加工費는 고시 전 → 12/28 확정 유지(长江 18,510(−130) · 佛山 A00 18,430(−200) · 沪铝 2702 18,075(−1.39%) · 加工費 Φ120 佛山 680 · 无锡 570 · 南昌 700). 12/29 LME는 재개일이며 09:0x KST 시점 최신 확정은 12/24(Cash 2,657.00 · 3M 2,639.00 · 재고 223,825 · 백워데이션 18.00 — Westmetall 12/29 열람; 58회차 2,656.00/2,638.50과 差 1.00/0.50은 표 재게시 차). 夜盘·库存은 每经·汇通 12/29 01:09 / 世铝网 12/29 06:40 早班车 / Mysteel. @marc_oschoi는 비로그인 프로필·글 상세 열람(12/29 09:0x KST) — 조회수는 글 상세 페이지에서 확인(92·232·64·289·8.5천·79), 자기서술 수치는 무출처로 표시. GitHub Releases/commits API는 12/29 08:5x KST 조회. TrueROAS·Adge는 자사 데이터 2차 공개, PYMNTS Intelligence는 상인 60명 설문, Jurni×Wonderskin·DeepLumen은 업체 자기보고·PR — [확인] 태그에 출처 성격을 병기했다. 12/29 리서치 기준 원자재 시세 확인(시장 데이터) — 투자 권유 아님.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

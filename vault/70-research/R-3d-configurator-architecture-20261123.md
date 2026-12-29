@@ -1090,3 +1090,11 @@ created: 2026-11-23
 - **three.js `[확인·1차·공식]`:** r188 태그(12/21) 그대로 · dev **+1커밋**(head `3d66caa`) — Instanced/BatchedMesh 텍스처 clone 수정 #36162. 납품본 핀 r187 유지.
 - **우리에게 `[설계]`:** ⑴ DeskForge의 **«호환 규칙 엔진»(VESA·하중·클램프 → 경고·원클릭 수정)** 이 우리 모듈 가구의 «프로파일 길이 · 판재 두께 · 클램프 → 조립 가능성·하중 경고»와 같은 결 — 견적 도구에 규칙 3종(길이 호환·하중·부품 누락)을 먼저 둔다 ⑵ **«셋업 통째 1클릭 장바구니»** — 단품이 아니라 «책상 + 선반 + 조명» 세트 견적을 한 번에 ⑶ **임베드 로더 10KB 미만·지연 로드(LCP 35~40ms 절감)** — 상세페이지에 3D 뷰어를 붙일 때 첫 화면을 막지 않는 패턴 ⑷ **«상품 사진 60장 18.8MB → 124.5KB»** — 우리 상세페이지 자산 경량 기준으로.
 - **가져오지 않을 것 `[설계]`:** DeskForge 측정치(135ms 등)를 우리 뷰어 SLA로 · «38개·14 카테고리»를 우리 카탈로그 규모로 · 아직 개발 중인 포트폴리오를 상용 사례로.
+
+## §4.52 12/29 저녁 — three dev +5(WebGPU texture source sharing · texture cache key · Inspector 크래시) · r188 유지 · 새 컨피규레이터 조사 0건(이번 회차 범위 밖) · llama.cpp·MLX (2026-12-29 21:1x · 65회차)
+
+- **three.js `[확인·1차·공식]`:** **r188 그대로** · dev 12/29 **+5** — WebGPURenderer texture source sharing #36168 · texture handling 정리 #36178 · externalTexture→isXRTexture #36179 · Backend texture cache key 공유 #36181 · Inspector 중첩 render/compute 크래시 #36147. **납품본 핀 r187 유지**.
+- **스택 `[확인·1차·공식]`:** llama.cpp b13792→b13799 5빌드(Metal 0) · MLX +5(Metal 4: linalg.inv #5309 등) · ComfyUI 0 · Codex alpha.34 그대로. → [[R-local-ai-stack]] §72.
+- **새 컨피규레이터·디자인 레퍼런스:** 이번 회차는 **조사하지 않았다**(브리프 §3 밖) — 64회차 DeskForge·Bulp·KUO DUO HIKOU가 최신.
+- **우리에게 `[설계]`:** ⑴ WebGPU 텍스처 자원 공유 #36168·캐시 키 #36181 — **컨피규레이터가 여러 씬·인스턴스를 한 캔버스에** 올릴 때 자원 중복을 줄이는 흐름 ⑵ 납품본 r187·WebGL 그대로 → **three r188 승격은 계속 보류**.
+- **가져오지 않을 것 `[설계]`:** dev 커밋을 «다음 버전 기능 확정»으로 · r188을 «우리 납품본에 이미 적용»으로.

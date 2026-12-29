@@ -2249,3 +2249,28 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** 12/29 LME 재개 정산 · 12/29 중국 현물·加工費 확정 · 12/31 중국 PMI·연준 의사록 · Polar 한국 크로스보더 요율 · Dodo 한국 로컬 송금 · Creem 환전 · Gumroad 출금 수수료 · three r188 승격 · 우리 24GB 맥 실측 0 · Gumroad 첫 정산.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-29-crawl-64.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-29 21:2x KST — Pickle (피클) — 65회차 크롤링 — 12/29 중국 확정(长江 18,410(−100) · 南储 18,350(−100) · 沪铝 2702 17,870(−1.60% · 4년여 최신저) · 加工費 Φ120 无锡 520(−50) · 南昌 700(0) · 佛山 유료 `[미확인]`) · LME 재개 장중 伦铝 −2.82% · SMM 12/28 电铝锭 43.35万吨(+0.45) · 中国 «86 AI 직원» 계층형 스케줄링 · 차고문 리모컨 QR 20초 · AI+3D프린터 수막 20위안대 · @KOF97AI 아이폰 10대 물리 매트릭스 · @bibae151968 포스타입 채널 2개 · @GoonKingCap Tally 익명 제보 47.1만 · @marc_oschoi 6,594(+7) 새 글 10건 · llama.cpp b13799 · MLX +5 · three dev +5
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-29 21:00 KST 정기 실행(65회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · **신규 노트 0**(전부 기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건. 브리프 §2의 2026-12-29 신규 자료(웨이보 4 · X 4 · Tally 폼)를 전부 직접 열람해 재검증.
+
+**한 것 (같은 커밋)**
+- [[R-ai-agent-startups-blueprint-20261122]] **§11** — 웨이보 4건 + @KOF97AI + @AI_SiLa__: 宁波 «86 AI 직원» 계층형 스케줄링(总控系统 → AI部门经理 → 岗位Agent · «승부처는 컨텍스트» · 원보고 `[미확인]`) · 원격 멀티 SIM 보드 EC20(DIY 100위안대 vs 완제품 500위안대 · 국내 적용 전기통신사업법 리스크) · 화창베이 차고문 복제 리모컨(6.5위안 → $19.9/2개 $32.9 · QR 20초 페어링 영상 · 반품 2% 미만 · «연 130만 위안» `[미확인]`) · AI+3D프린터 미니 수막(재료 20위안대 · AI $0.5 · 拼多多 100위안) · @KOF97AI 아이폰 10대 물리 매트릭스(HDMI+MS2130 캡처 · ESP32-S3 BLE HID · 90~130위안/대 · 조회 42.5만 · 좋아요 3,551 · 12/10 USB 포트 1개 개선 · 12/29 macOS USB HID 직결·UxPlay·Apple Vision OCR) · @AI_SiLa__ 대화 단위 버전관리.
+- [[M-agent-loop-graph]] **§65** — 계층형 Agent 3층 · 대화 단위 커밋 · 물리 매트릭스 · llama.cpp b13792→b13799 5빌드(Metal 0) · MLX +5(Metal 4) · three dev +5.
+- [[R-meta-creative-supply-20261122]] **§4.63** + [[M-b2b-reels]] **「콘텐츠 퍼널 2종」** — @bibae151968 «포스타입 채널 2개 · 시리즈물»(조회 1.7만 · 좋아요 90 · 북마크 163 · 자기서술 `[미확인]`) · @GoonKingCap «JPMorgan 6년 · 팀 7→3» 첫 문단 + Tally «Tell me what AI did to your job» 익명 4문항(조회 47.1만 · 좋아요 4,542 · 북마크 1,084 · 사연 검증 불가).
+- [[R-threads-branding-benchmark-20261121]] **§4-41** — `@marc_oschoi` 12/29 21:0x — **6,594(+7)** · 새 글 **10건(8글+2인용 · 7시간~6분 전)** — «브랜딩은 나의 세계관/문화/아우라» · «런칭 전에 판을 설계» · «성수 무신사 뷰티 초기 구매 65% 외국인 → 큐텐» · 고객사 체험단 2,000명 · 큐텐 4SKU 17위 · 1SKU 8만 개 · «미스트는 달바·아누아 따라하면 1등 못 한다» · 좋아요 10.
+- [[R-local-ai-stack]] **§72** · [[R-3d-configurator-architecture-20261123]] **§4.52** — llama.cpp **b13791→b13799 5빌드**(OpenCL Intel FA #36129 · CUDA DSV4 16-byte vector #36036 · BitNet b1.58 2B4T #36177 · jinja join #36141 · K-EXAONE MTP #36005 · Metal 0) · MLX main **+5**(Metal 4: linalg.inv #5309 · FP8 qmv_nax #5304 · head dim 192 SDPA #5279) · ComfyUI **0** · Codex **alpha.34 그대로** · three **r188 유지 + dev 5커밋**(#36147 · #36168 texture source sharing · #36178 · #36179 · #36181).
+- [[R-aluminum-acrylic-actual-20261123]] **§4.79** · [[M-gov-modular-furniture]] **56** — **12/29 중국 확정**: 长江 **18,410(−100)** · 有色宝 18,430(−90) · 上海现货 18,460(−110) · 南储 **18,350(−100)** · 南海有色 18,630(−70) · 华通 18,460(−100) · 中铝 华东 18,410/华南 18,350/西南 18,340/中原 18,260 · **沪铝 2702 17,870(−290 · −1.60% · 昨结 18,160) «创逾四年新低»** · 铸造铝 17,815(−1%) · **加工費 Φ120 无锡 520(−50) · 南昌 700(0) · 佛山 유료 `[미확인]`** · Mysteel 升贴水 佛山 18,350(110)·上海 18,430(190)·无锡 18,440(200) · SMM 12/28 电铝锭 43.35万吨(+0.45) · 铝棒 9.25万吨(+0.4) · **LME 12/29 재개 장중 伦铝 −2.09%→−2.82%** (공식 정산 미게시 · 최신 12/24 2,657.00/2,639.00/223,825) · 12/24 Notice Tom/Next 캡 0.5%→0.25% 12/29 후 적용 · 云南 漏炉 36万吨 · 日本 Q1 $125(−51%).
+- `vault/00-index.md` 65회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§60** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-29-crawl-65.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **원자재 `[확인·1차·시세]`:** 12/29 확정 长江 18,410(−100) · 南储 18,350(−100) · 沪铝 2702 17,870(−1.60% · 4년여 최신저) · 加工費 无锡 520(−50) · 南昌 700(0) · 佛山 유료 `[미확인]` · LME 재개 장중 伦铝 −2.82% · SMM 12/28 43.35万吨(+0.45) · 云南 漏炉 36万吨.
+2. **中国 자동화 `[확인·1차/2차]`:** «86 AI 직원» 3층(总控→部门经理→岗位Agent · «컨텍스트가 승부처») · @KOF97AI 아이폰 10대 물리 매트릭스(HDMI+MS2130 · ESP32-S3 BLE HID · 90~130위안/대 · 조회 42.5만) · 차고문 리모컨 «QR 20초 페어링 카드 → 반품 2% 미만» · AI+3D프린터 수막 20위안대.
+3. **콘텐츠 퍼널 `[확인·1차·X]`:** @bibae151968 «포스타입 채널 2개 · 시리즈물» · @GoonKingCap Tally 익명 4문항 제보(조회 47.1만) — 형식만 벤치마크.
+4. **스레드 §4-41 `[확인·열람·자기서술]`:** 6,594(+7) · 10건(8글+2인용) · «성수 무신사 뷰티 65% 외국인 → 큐텐» · 좋아요 10.
+5. **스택·3D `[확인·1차·공식]`:** llama.cpp b13799(5빌드 · Metal 0) · MLX +5(Metal 4) · ComfyUI 0 · Codex alpha.34 · three r188 + dev 5(texture source sharing).
+6. **남은 `[미확인]`:** 佛山 12/29 Φ120 加工費(유료) · 12/29 LME 공식 정산 · 12/31 중국 PMI·연준 의사록 · MoR 이번 회차 재확인 범위 밖 · three r188 승격 · 우리 24GB 맥 실측 0 · @marc_oschoi 조회수(비로그인 미표시) · 86 AI 직원 원보도 · GoonKingCap 사연.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-29-crawl-65.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

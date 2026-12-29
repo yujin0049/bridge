@@ -1699,3 +1699,13 @@ created: 2026-11-21
 - **three.js `[확인·1차·공식]`:** **r188 태그(12/21) 그대로 · 최신 태그 = r188** · dev **+1커밋**(head `3d66caa`) — **Instanced/BatchedMesh 텍스처 clone 수정 #36162**(12/28 13:20Z) · 납품본 핀 r187 유지.
 - **변동 없음 `[확인·1차·공식]`:** Ollama **v0.40.26**(12/24) · Claude Code **v2.1.358**(npm latest) · MLX **v0.33.0**.
 - **남은 `[미확인]`:** b13791 · MLX 0.33.0+main · ComfyUI 0.50.0 · Ollama 0.40.26 우리 24GB 맥 실측 0(설치 금지 G1) · three r188 승격(핀 r187) · Metal fa-vec 표 변경의 우리 M-시리즈 실측.
+
+## §72 12/29 저녁 — llama.cpp b13791→b13799 5빌드(OpenCL Intel FA · CUDA DSV4 16-byte 벡터 · BitNet b1.58 2B4T · jinja join · K-EXAONE MTP · **Metal 0**) · MLX main +5(Metal 4: linalg.inv · FP8 qmv_nax · head dim 192 SDPA) · ComfyUI 0 · Codex alpha.34 그대로 · three dev +5(WebGPU texture source sharing) (2026-12-29 21:1x · 65회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13791→b13799 **5빌드**(b13792 00:07Z · b13793 07:26Z · b13795 10:14Z · b13797 10:59Z · b13799 11:36Z = 09:07~20:36 KST) — opencl Intel GPU FA 2048+ 수정 #36129 · CUDA DSV4_HC_PRE/POST 16-byte vector #36036 · **Microsoft BitNet b1.58 2B4T 지원 #36177** · jinja join 임의 타입 #36141 · **K-EXAONE MTP #36005** · gguf-py shard 정렬 #36147 · transformers 5 GPT-NeoX·Nemotron-H config #36192 · EXAONE 중복 정리 #36002. **Metal 0**.
+- **MLX `[확인·1차·공식]`:** main **+5**(12/29 04:03~09:37Z) — **Metal 4**: `linalg.inv` #5309 · FP8 qmv_nax dispatch 수정 #5304 · head dim 192 SDPA threadgroup 메모리 오버플로 수정 #5279 · + argmax/argmin 빈 배치 오류 #5308 · import_function dtype·출력 목록 검증 #5302. (v0.33.0 그대로)
+- **ComfyUI `[확인·1차·공식]`:** 새 커밋 **0**(v0.50.0 · #18719 그대로).
+- **Codex `[확인·1차·공식]`:** **0.181.0-alpha.34 그대로**(12/28 17:39Z).
+- **three.js `[확인·1차·공식]`:** **r188 그대로** · dev **+5**(12/29) — #36147 Inspector 중첩 render/compute 크래시 · #36168 WebGPURenderer **texture source sharing** · #36178 texture handling 정리 · #36179 externalTexture → isXRTexture 이름 정리 · #36181 Backend texture cache key 공유. — **텍스처 자원 공유 계열**이 이어짐(컨피규레이터 다중 씬엔 참고). 납품본 핀 r187 유지.
+- **우리에게 `[설계]`:** ⑴ BitNet·K-EXAONE MTP는 **모델 지원 확대**(우리 24GB 맥 실측 0) ⑵ MLX Metal 4는 **선형대수·SDPA 안정화** — 로컬 추론 후보를 늘리진 않지만 «긴 컨텍스트 헤드 dim 192» 오류 수정은 참고 ⑶ three dev는 WebGPU 텍스처 공유 쪽 — 우리 납품본은 WebGL(r187)이라 **변경 없음**.
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · BitNet b1.58 2B4T 한국어 품질 0 · three r188 승격(핀 r187 유지).

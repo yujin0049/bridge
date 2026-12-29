@@ -918,3 +918,14 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **Codex 알파 `[확인·1차·공식]`:** 0.181.0-alpha.34 · TUI 선택 복사 Command+C #71421.
 - **우리에게 `[설계]`:** ⑴ **«모델 없이 llama serve» #35585** — 서비스 모드와 모델 로드를 분리하는 방향(우리 로컬 스택은 설치 금지 G1 유지 · 기록만) ⑵ **디스크 host 캐시 #33248** — 24GB 맥에서 MoE 캐시를 SSD로 내리는 흐름(실측 0) ⑶ Codex SDK «턴 중 steer·per-thread instructions»(63회차 §63)와 함께 **«실행 중 정정·중간 보고»** 후보로만.
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · Codex SDK 실사용 0 · Metal fa-vec 변경의 체감 차이.
+
+## §65 12/29 저녁 — 中国 «86 AI 직원» 계층형 스케줄링(总控系统 → AI部门经理 → 岗位Agent) · @AI_SiLa__ «대화 단위» 자체 버전관리 · @KOF97AI 아이폰 10대 물리 매트릭스(HDMI+MS2130 캡처+ESP32-S3 BLE HID · 90~130위안/대) · llama.cpp b13792→b13799 5빌드 · MLX +5(Metal 4) · three dev +5 (2026-12-29 21:1x · 65회차)
+
+- **계층형 Agent `[확인·2차·웨이보 논평]`:** 宁波 창업자 «86 AI 직원» — 总控系统 → AI部门经理 → 岗位Agent 3층 · 본인은 임무 분배·최종 심사 · «승부처는 컨텍스트» · 원 보고·매출 `[미확인]`(逸镜探微 12/28). → [[R-ai-agent-startups-blueprint-20261122]] §11.
+- **대화 단위 버전관리 `[확인·1차·X 게시글]`:** @AI_SiLa__ 12/8 — 컨텍스트·코드 수정 내역을 **대화 단위**로 묶어 **모델별** 추적 · GitHub는 특정 시점 커밋→푸시.
+- **물리 자동화 `[확인·1차·X 게시글]`:** @KOF97AI 12/9(조회 42.5만 · 좋아요 3,551) — HDMI + MS2130 USB 캡처 + ESP32-S3 BLE HID · 기기당 90~130위안 · Mac mini 1대+허브 2개=10대 · 12/10 허브 대역폭 포화 → USB 포트 1개 구성 · 12/29 macOS USB HID 직결(iMouse 3세대)+UxPlay+Apple Vision OCR. — 2.4GHz 간섭·플랫폼 제재 리스크·자기보고.
+- **llama.cpp `[확인·1차·공식]`:** b13792·b13793·b13795·b13797·b13799 **5빌드** — OpenCL Intel FA #36129 · CUDA DSV4 16-byte vector #36036 · BitNet b1.58 2B4T #36177 · jinja join 임의 타입 #36141 · K-EXAONE MTP #36005 · gguf-py shard 정렬 #36147 · transformers 5 config #36192 · EXAONE 중복 정리 #36002. **Metal 0**.
+- **MLX `[확인·1차·공식]`:** main **+5**(12/29) — Metal 4: `linalg.inv` #5309 · FP8 qmv_nax dispatch 수정 #5304 · head dim 192 SDPA threadgroup 메모리 오버플로 수정 #5279 · argmax/argmin 빈 배치 #5308 · import_function dtype·출력 검증 #5302. (v0.33.0 그대로)
+- **ComfyUI 0 · Codex 0.181.0-alpha.34 그대로 · three r188 그대로 + dev +5**(#36147 · #36168 texture source sharing · #36178 · #36179 · #36181 texture cache key).
+- **우리에게 `[설계]`:** ⑴ 계층 3층·대화 단위 커밋 = [[M-agent-loop-graph]] 검토 후보 ⑵ 물리 자동화는 **관찰만**(설치 0건) ⑶ **Metal 0** 이어짐 — 우리 24GB 맥 체감 변화 없음.
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · 계층형 3층의 실패율·비용 · 물리 매트릭스 플랫폼 탐지율.

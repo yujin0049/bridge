@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-29-crawl-65",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-ai-agent-startups-blueprint §11 + M-agent-loop-graph §65 — 웨이보 4건(宁波 «86 AI 직원» 계층형 스케줄링 总控系统→AI部门经理→岗位Agent · 原보고 [미확인] · 远程 멀티 SIM 보드 EC20 DIY 100위안대 vs 완제품 500위안대 · 전기통신사업법 리스크 · 화창베이 차고문 복제 리모컨 6.5위안→$19.9/$32.9 · QR 20초 페어링 영상 · 반품 2% 미만 · 연 130만 위안 [미확인] · AI+3D프린터 미니 수막 재료 20위안대 · AI $0.5 vs 拼多多 100위안) · @KOF97AI 아이폰 10대 물리 매트릭스(12/9 · HDMI+MS2130 USB 캡처 · ESP32-S3 BLE HID · 90~130위안/대 · Mac mini+허브2=10대 · 조회 42.5만 · 좋아요 3,551 · 북마크 6,417 · 12/10 USB 포트1 개선 · 12/29 macOS USB HID 직결+UxPlay+Apple Vision OCR) · @AI_SiLa__ 대화 단위 자체 버전관리(12/8 · 12/12 인용 · 조회 863)"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-meta-creative-supply §4.63 + M-b2b-reels 「콘텐츠 퍼널 2종」 — @bibae151968 12/29 07:22 «포스타입 무조건 채널 2개 · 시리즈물»(조회 1.7만 · 좋아요 90 · 북마크 163 · 월 700 [미확인] · 세일즈 퍼널) · @GoonKingCap 12/28 21:35 «JPMorgan 6년 · 팀 7→3» + Tally «Tell me what AI did to your job» tally.so/r/o9o6z5 익명 4문항(직업/입장 4택/무슨 일/익명 게시·축약 동의 · No name, no email, no login · 조회 47.1만 · 좋아요 4,542 · 북마크 1,084) — 형식만 벤치마크 · 사연 검증 불가"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads §4-41 — @marc_oschoi 12/29 21:0x KST: 팔로워 6,594(+7) · 새 글 10건(8글+2인용 · 7시간~6분 전) — «진짜 솔직하고 차별화된 브랜딩은 나의 세계관/문화/아우라» · «요즘 브랜딩의 치트키는 런칭 전에 꿈의 고객 파악·유입»(lecellju.official 인용: 체험단 2,000명 · 도쿄 긴자·유라쿠초 마루이백화점 · 후쿠오카 팝업) · 고객사 사례(큐텐 4SKU 17위 · 1SKU 8만개 · 5개월 전 예약 · 3년 매시즌 완판 · 27개국 5~7배) · «성수 무신사 뷰티 초기 구매 65% 외국인→큐텐» [미확인] · «브랜딩을 진짜 잘하려면» 좋아요 10 · «미스트는 달바·아누아 따라하면 1등 못 한다»"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai-stack §72 + R-3d-configurator §4.52 — llama.cpp b13791→b13799 5빌드(OpenCL Intel FA #36129 · CUDA DSV4 16-byte vector #36036 · BitNet b1.58 2B4T #36177 · jinja join #36141 · K-EXAONE MTP #36005 · gguf-py shard #36147 · transformers 5 config #36192 · EXAONE #36002 · Metal 0) · MLX main +5(Metal 4: linalg.inv #5309 · FP8 qmv_nax #5304 · head dim 192 SDPA #5279 · argmax/argmin 빈 배치 #5308 · import_function #5302) · ComfyUI 0 · Codex 0.181.0-alpha.34 그대로 · three r188 유지 + dev +5(#36147 · #36168 texture source sharing · #36178 · #36179 · #36181 cache key) · 납품본 핀 r187 유지 · 새 컨피규레이터 조사 0건"
+  },
+  {
+   "type": "file_write",
+   "detail": "R-aluminum §4.79 + M-gov 56 — 12/29 중국 확정: 长江 18,410(−100) · 有色宝 18,430(−90) · 上海现货 18,460(−110) · 南储 18,350(−100) · 南海有色 18,630(−70) · 华通 18,460(−100) · 中铝 华东18,410/华南18,350/西南18,340/中原18,260 · 沪铝 2702 17,870(−290 · −1.60% · 昨结 18,160 · 开盘 18,050 · 最高 18,305 · 最低 17,820) «创逾四年新低» · 铸造铝 17,815(−1%) · 加工費 Φ120 无锡 520(−50) · 南昌 700(0) · 佛山 유료 [미확인] · Mysteel 升贴水 佛山 18,350(110) · 上海 18,430(190) · 无锡 18,440(200) · SMM 12/28 电铝锭 43.35万吨(+0.45) · 铝棒 9.25万吨(+0.4) · LME 12/29 재개 장중 伦铝 −2.09%→−2.82% · 공식 정산 미게시(최신 12/24 2,657.00/2,639.00/223,825) · 12/24 Notice Tom/Next 캡 0.5%→0.25% · 云南 漏炉 36万吨 · 日本 Q1 $125(−51%)"
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 65회차 절 + 수집함 기준일(65회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §60 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·65회차·부록 표 · 노트 140/점검 135)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-29-crawl-65.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-ai-agent-startups-blueprint-20261122.md",
+   "sha256": "cb155140757e6d0bd8d398e56b96b5beda0e89c2d203e74b49f86de0709ba33b"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "a8e672b942fb3d3b30d7f8545dc97f725e036b55273f75f3e35369d61f05ed88"
+  },
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "dabcd11422042df102613908ee2dbf397e640e27801418bbaf0ede82d409addf"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "7bb2fe5050599a3f736b8ca34621d00aa2a8be72c19b8262fffbe64b66c7de60"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "8fc03bce93d904460cc8da5886d1dce8bf3c9f2e2de3874198f615c9511c037d"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "2a7251ae15222e1d6e1b74d3c534ad19004026d9f49b2bf39f96794f919f5280"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "68abb60ff1bee2acabd28febbcfb1ff511e5e0843cb47b8fa4d9b31f8096c7f4"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "0d4a9ef39bcdf89918211551ab785b491f8faff401979b80621ea8a2d4fb6e77"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "116861a43145c02a160b58edab591b1c861452566a6abebe7dea2a9f58108227"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "be1c2d40a3f363fe07d9e3ffd52d533c871729ee920261e8a2a7733147f3aa88"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "8e1d17ac45d009bc3395d49e76d0e6a6dcd89d5e015d4934f4822f9168ee692f"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "24ffe41bb14fb0365f4c86fe76484e90481b14c0ed20ae8ebdc027c977cbdee2"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "307b6f4906177011f8635492fabe70b152211e2a59667da493e5936e09950bdd"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "470f4d4956347a4d620d05f2f5fc9b2f43c96ccaa681ac660c76f59b96cc0a06"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "1cd13b96b13c6557f54b6dd0d5adb3aaf255aa20eb259a39d4b64e6282fa6bdb"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "65회차는 신규 노트 0 + 기존 노트 § 보강(7곳) + 모듈 3곳(M-agent-loop §65 · M-b2b-reels 콘텐츠 퍼널 2종 · M-gov 56) + TASK §60. V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 확인했다 — 새 불렛마다 [확인·1차/2차/웨이보 논평/X 게시글/폼/열람/설계/미확인] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw/00-raw-inbox의 요약/상태 줄은 49~64회차와 같은 이유로 제외했다. numbers_paths/phrase_paths는 49~64회차와 같은 이유로 빈 배열(not_checked 정직 표기). 외부 발송·결제·계정·설치·게시 0건 · 0원. 시각: 2026-12-29 21:0x~21:3x KST. 12/29 중국 현물·加工費는 11:40 KST 고시 후 확인 — 长江 18,410(−100, 铝道网), 有色宝/长江 18,430(−90, 兰格), 上海现货 18,460(−110), 南储 18,350(−100), 南海有色 18,630(−70), 华通 18,460(−100, 兰格 12/29); 沪铝 2702 17,870(−290·−1.60% 对昨结 18,160; 전일 종가 기준 −1.13%; SHFE 12/29 日交易快讯 · 长江有色 15:49 · Mysteel 15:54 · SMM 17:26 文华综合 «创逾四年新低»); 加工費 Φ120 无锡 520(−50)·南昌 700(0) (Mysteel 快讯 11:39·11:48), 佛山은 유료 노출(6**) → [미확인] (12/28 680 임시). Mysteel 升贴水 12/29 14:37 · Mysteel 今日价格 12/29. SMM 12/28 电铝锭 43.35万吨(+0.45)·铝棒 9.25万吨(+0.4)는 金源期货·铜冠金源 12/29 코멘트 인용 — Mysteel 12/28 社库 40.3万吨과 집계 시리즈가 달라 따로 표기. LME 12/29 재개 — 21:0x KST 시점 공식 정산 미게시(Westmetall 표 최신 행 24 Dec: Cash 2,657.00 · 3M 2,639.00 · 223,825), 장중 SMM 11:39 CST 伦铝 −2.09% → 15:03 CST −2.82%. 웨이보 4건은 web_fetch 직접 열람(본문 확인), X 4건(@KOF97AI · @bibae151968 · @GoonKingCap · @AI_SiLa__)과 Tally 폼은 브라우저 직접 열람(비로그인 공개 범위). @marc_oschoi는 Threads 프로필 비로그인 열람(12/29 21:0x KST · 6,594명 · 로그인 벽까지 10건 확인), 조회수는 비로그인 미표시 → 안 씀. llama.cpp·MLX·ComfyUI·Codex·three.js는 GitHub API 12/29 12:0x UTC(=21:0x KST) 조회. MoR 문서는 이번 회차 재확인하지 않았다(64회차 값 그대로, 범위 밖). 원자재 시세는 시장 데이터 — 투자 권유 아님.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

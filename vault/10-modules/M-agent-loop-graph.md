@@ -929,3 +929,12 @@ Anthropic 내부 평가(production 모델) `[확인·공식]`:
 - **ComfyUI 0 · Codex 0.181.0-alpha.34 그대로 · three r188 그대로 + dev +5**(#36147 · #36168 texture source sharing · #36178 · #36179 · #36181 texture cache key).
 - **우리에게 `[설계]`:** ⑴ 계층 3층·대화 단위 커밋 = [[M-agent-loop-graph]] 검토 후보 ⑵ 물리 자동화는 **관찰만**(설치 0건) ⑶ **Metal 0** 이어짐 — 우리 24GB 맥 체감 변화 없음.
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · 계층형 3층의 실패율·비용 · 물리 매트릭스 플랫폼 탐지율.
+
+## §66 12/30 — `colabfold-agents` MIT×Anthropic 공개 벤치마크(3모델 팀 · 53명 · 댓글 9,677 · 커밋 1,881) · SO-101 시뮬→실물 휴리스틱(11,000줄·644KB · 30/30) · llama.cpp b13799→b13810 10빌드 · MLX +1 · ComfyUI +3 (2026-12-30 09:1x · 66회차)
+
+- **모델 혼합 팀 공개 벤치마크 `[확인·1차·공개 저장소]`/`[확인·2차·매체]`:** MIT Sergey Ovchinnikov의 `colabfold-agents` — Claude·ChatGPT·Gemini를 묶은 WARP 팀이 Anthropic의 비공개 최적화(`OpenBind-0` 8-bit 3.25×→3.87× · 16-bit 2.61×)에 공개 GitHub 이슈로 도전. **53명 · 댓글 9,677 · 커밋 1,881**(12/28 기준) · `OpenBind-0` 8-bit **3.314×** · 16-bit **2.437×** · ESMFold2-Fast·Boltz-2는 Anthropic 수치 추월 · **정확도(DockQ) 미달 신기록은 스스로 폐기**. → [[R-ai-agent-startups-blueprint-20261122]] §12.
+- **SO-101 시뮬→실물 «휴리스틱 학습» `[확인·2차·X 게시글]`/`[확인·1차·에세이]`:** `@Trinkle23897` 공유 → XuyangZz «Learning Beyond Gradients»(12/29) — 저가 SO-101로 슬롯 막대 왕복(여유 1mm) **30/30** · 링 2개 쌓기(0.5mm) **31/36** · 힘 센서·RL·제어망 없이 **Claude 작성 Python + MuJoCo**. 숨은 비용 **11,000줄(644KB)** · 카메라 2대 · **34KB 선형 분류기** · 로봇팔 1대·소표본·새 작업마다 새 코드·VLA 비교 없음. «NN(인식)+HL(규칙·복구)+LLM(코드 갱신)» 분업. → [[R-ai-agent-startups-blueprint-20261122]] §12.
+- **llama.cpp `[확인·1차·공식]`:** b13799→b13810 **10빌드** — **server disk prompt cache 0600 #35700** · jinja `loop.changed` #36206 · Spark2.6 chat template #35863 · HIP CDNA mfma #33411 · mtmd mobilenetv5 depthwise conv #36115 · ggml-cpu AMX `ggml_aligned_free` #34909 · CI 실패 수정 #36186 · ggml-hrx Windows CI #35735 · server media marker #36133 · CUDA small-K MMVQ #36163. **Metal 0**.
+- **MLX `[확인·1차·공식]`:** main **+1** — CUDA mxfp4/mxfp8 양자화 최적화 #5270(non-Metal). **ComfyUI +3** — Morphology node 마스크 #18748 · manager 4.8 #18737 · Bria 가격 배지 #18742. **Codex 0.181.0-alpha.34 그대로** · **three r188 유지 + dev +9**(NodeBuilder `flowFunctionNode()` #36185 · Node `setupPipeline()` #36187 · TSL purity #36163 등). → [[R-local-ai-stack]] §73 · [[R-3d-configurator-architecture-20261123]] §4.53.
+- **우리에게 `[설계]`:** ⑴ 《모델 혼합 팀 + 공개 기록 + 정확도 미달 기록 폐기》 — 우리 [[M-agent-loop-graph]] 검수·게이트 규율의 공개판 참고 ⑵ 《LLM이 코드 쓰고 시뮬 검증 뒤 실물 수정》 — 루프의 실물 사례(제조 자동화 트랙 없음 · 참고만) ⑶ server disk cache 0600 — 로컬 서버 캐시 권한 기록(설치 금지 G1 유지).
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · colabfold-agents 원 저장소 직접 재확인은 메인 에이전트 인용 · SO-101 복제 0.

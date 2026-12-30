@@ -2274,3 +2274,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** 佛山 12/29 Φ120 加工費(유료) · 12/29 LME 공식 정산 · 12/31 중국 PMI·연준 의사록 · MoR 이번 회차 재확인 범위 밖 · three r188 승격 · 우리 24GB 맥 실측 0 · @marc_oschoi 조회수(비로그인 미표시) · 86 AI 직원 원보도 · GoonKingCap 사연.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-29-crawl-65.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-30 09:2x KST — Pickle (피클) — 66회차 크롤링 — 12/29 LME 공식 정산 Cash 2,560.00 · 3M 2,560.00(백워데이션 0.00) · 재고 223,325(−500) · 3M 2,523(18개월 최저) · 佛山 Φ120 加工費 650(−30) 확인 · 12/30 고시 전(12/29 확정 유지) · 夜盘 沪铝 −0.31% · 氧化铝 +1.61% · SMM 12/29 三地 32.0万吨(+0.25) · 铝棒 5.05万吨(−0.15) · Pickle×Imweb · Shopify 45% 랠리 · TikTok Shop 1.55× → 필터 53번 · @marc_oschoi 6,601(+7) 새 글 6건 · llama.cpp b13810 · MLX +1 · ComfyUI +3 · three dev +9 · colabfold-agents · SO-101 · 동전형 부조 1688
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-30 09:00 KST 정기 실행(66회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · **신규 노트 0**(전부 기존 자리 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-aluminum-acrylic-actual-20261123]] **§4.80** · [[M-gov-modular-furniture]] **57** — 12/29 LME 공식 정산 Cash 2,560.00 · 3M 2,560.00 · 재고 223,325(−500) · 백워데이션 0.00 · 3M 2,523(2025년 6월 이후 최저) · **佛山 Φ120 加工費 650(−30) 확인**(65회차 유료 `[미확인]` 해소) · 12/30 08:0x CST 고시 전(12/29 확정 유지) · 夜盘 沪铝 −0.31% · 氧化铝 +1.61% · SMM 三地 32.0万吨(+0.25) · 铝棒 5.05万吨(−0.15) · 동전형 부조 1688 참고 단가.
+- [[R-meta-creative-supply-20261122]] **§4.64** · [[M-b2b-reels]] **성과 필터 53번** — Pickle×Imweb(12/29 · 토리든 1월 · MAU 100만) · Shopify 45% 랠리(12/29 · C$257.88) · Everli · ABB×Mastercard · UK FCA 경고 · HFS×EXL·LexisNexis·NRF · MediaLabs TikTok Shop(가격·할인 훅 1.55× · 리뷰 1.18× ↔ 데모 0.93× · 첫 1초 상품 1.04× vs 0.84×) · Shopify 상품 세션 리포트(12/22) · Noibu · Atlas Coffee.
+- [[R-threads-branding-benchmark-20261121]] **§4-42** — `@marc_oschoi` 6,601(+7) · 새 글 6건(12/29 21:17~23:47 KST).
+- [[R-local-ai-stack]] **§73** · [[R-3d-configurator-architecture-20261123]] **§4.53** · [[M-agent-loop-graph]] **§66** — llama.cpp b13799→b13810 10빌드(Metal 0) · MLX +1 · ComfyUI +3 · Codex alpha.34 그대로 · three r188 유지 + dev +9 · Fabglass «Light Master Studio».
+- [[R-ai-agent-startups-blueprint-20261122]] **§12** — colabfold-agents(MIT×Anthropic · 53명 · 댓글 9,677 · 커밋 1,881 · 3.314×/2.437×) · SO-101(30/30 · 31/36 · 11,000줄/644KB) · (동전형 부조 §4.80).
+- `vault/00-index.md` 66회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§61** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-30-crawl-66.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **원자재 `[확인·1차·시세]`:** 12/29 LME Cash 2,560.00 · 3M 2,560.00 · 백워데이션 0.00 · 재고 223,325(−500) · 3M 장중 2,523(18개월 최저) · 佛山 Φ120 650(−30) 확인 · 12/30 고시 전 12/29 확정 유지(长江 18,410 · 南储 18,350 · 沪铝 2702 17,870) · 夜盘 沪铝 −0.31% · 氧化铝 +1.61% · SMM 三地 32.0万吨(+0.25) · 铝棒 5.05万吨(−0.15).
+2. **AI 커머스 `[확인·2차·매체]`:** Pickle×Imweb 공식 제휴(토리든 1월 · 피클 MAU 100만) · Shopify 45% 랠리(C$257.88) · Everli · ABB×Mastercard · UK FCA 경고 · MediaLabs TikTok 1.55×.
+3. **스레드 §4-42 `[확인·열람·자기서술]`:** 6,601(+7) · 6건 · «성공의 치트키는 간절함» · «성수 65% 외국인(513만·+57.3%)» · «남들이 하지 않는 것» 27 · «질문 20개» 24.
+4. **스택·3D `[확인·1차·공식]`:** llama.cpp b13810 · MLX +1 · ComfyUI +3 · Codex alpha.34 · three r188 + dev +9 · Fabglass Light Master Studio.
+5. **유진 님 대화 발굴 `[확인·1차]`:** colabfold-agents(MIT×Anthropic · 53명 · 댓글 9,677 · 커밋 1,881 · 3.314×/2.437×) · SO-101(30/30 · 31/36 · 11,000줄/644KB) · 동전형 부조 1688 단가.
+6. **남은 `[미확인]`:** 12/30 중국 현물·加工費(고시 후 21:00 회차) · 12/31 중국 PMI·연준 의사록 · @marc_oschoi 조회수 · three r188 승격(핀 r187 유지) · MoR 재확인(65회차 범위 밖) · 우리 24GB 맥 실측 0 · Pickle×Imweb 수수료·기술·주문 건수 · MediaLabs 관찰 연구 인과 아님 · 샤오홍슈 504 · 1688 단가 검색 집계.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-30-crawl-66.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

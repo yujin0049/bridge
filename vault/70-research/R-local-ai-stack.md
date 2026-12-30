@@ -1709,3 +1709,13 @@ created: 2026-11-21
 - **three.js `[확인·1차·공식]`:** **r188 그대로** · dev **+5**(12/29) — #36147 Inspector 중첩 render/compute 크래시 · #36168 WebGPURenderer **texture source sharing** · #36178 texture handling 정리 · #36179 externalTexture → isXRTexture 이름 정리 · #36181 Backend texture cache key 공유. — **텍스처 자원 공유 계열**이 이어짐(컨피규레이터 다중 씬엔 참고). 납품본 핀 r187 유지.
 - **우리에게 `[설계]`:** ⑴ BitNet·K-EXAONE MTP는 **모델 지원 확대**(우리 24GB 맥 실측 0) ⑵ MLX Metal 4는 **선형대수·SDPA 안정화** — 로컬 추론 후보를 늘리진 않지만 «긴 컨텍스트 헤드 dim 192» 오류 수정은 참고 ⑶ three dev는 WebGPU 텍스처 공유 쪽 — 우리 납품본은 WebGL(r187)이라 **변경 없음**.
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · BitNet b1.58 2B4T 한국어 품질 0 · three r188 승격(핀 r187 유지).
+
+## §73 12/30 아침 — llama.cpp b13799→b13810 10빌드(Prompt cache 파일 0600 · jinja loop.changed · Spark2.6 · HIP CDNA mfma · mtmd mobilenetv5 · Metal 0) · MLX +1(CUDA mxfp4/mxfp8) · ComfyUI +3(Morphology 마스크 · manager 4.8) · Codex alpha.34 그대로 · three dev +9 (2026-12-30 09:1x · 66회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13799→**b13810 · 10빌드**(12/29 12:18Z~23:46Z = 12/29 21:18~12/30 08:46 KST) — b13800 ggml-cpu AMX 버퍼 `ggml_aligned_free` #34909 · b13801 spark **Spark2.6 chat template**·4B type label #35863 · b13802 CUDA small-K MMVQ 루프 오버헤드 제거 #36163 · b13804 CI 반복 실패 수정(HRX·Metal·OpenVINO·test-backend-ops) #36186 · b13805 **jinja `loop.changed`** #36206 · b13806 HIP wmma mmq-few 개선·CDNA mfma 이식 #33411 · b13807 ggml-hrx Windows CI(Strix Halo·Radeon R9700) #35735 · b13808 **server disk prompt cache 파일 mode 0600** #35700 · b13809 server `/completion` media marker를 `/apply-template` prompts에 #36133 · b13810 **mtmd mobilenetv5 direct depthwise conv** #36115. **Metal 0**.
+- **MLX `[확인·1차·공식]`:** main **+1** — `dc57a46` [CUDA] **mxfp4/mxfp8 양자화 최적화** #5270(12/29 15:18Z · **non-Metal**). v0.33.0 그대로.
+- **ComfyUI `[확인·1차·공식]`:** **+3** — b4856d1 [Partner Nodes] Bria image editing 가격 배지 #18742 · 506bd3a manager 버전 4.8 #18737 · b123640 **Morphology node 마스크 지원** #18748. v0.50.0 그대로.
+- **Codex `[확인·1차·공식]`:** **0.181.0-alpha.34 그대로**(12/28 17:39Z · 이후 릴리스 없음).
+- **three.js `[확인·1차·공식]`:** **r188 유지 · dev +9** — #36138 texture matrixAutoUpdate·matrix 직렬화 보존 · #36163 TSL purity 공유 · #36184 Audio pause rate · #36183 ESLint jsdoc · #36185 **NodeBuilder `flowFunctionNode()`** · #36186 Global 정리 · #36187 **Node `setupPipeline()`** · #36189 SSSNode `_frameId` 제거 · #36191 FX Nodes RGB/type 수정. **납품본 핀 r187 유지**(WebGPU·WebGL 납품본 변경 없음). → [[R-3d-configurator-architecture-20261123]] §4.53.
+- **우리에게 `[설계]`:** ⑴ **server disk prompt cache 0600 #35700** — 로컬 서버 캐시 파일 권한(참고만 · 설치 금지 G1 유지) ⑵ **jinja `loop.changed`·Spark2.6·mtmd mobilenetv5** — 로컬 모델 지원 범위 확장 기록(실측 0) ⑶ **Metal 0 이어짐** — 우리 24GB 맥 체감 변화 없음.
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · MLX mxfp4/mxfp8 체감 · Codex alpha.34 이후 릴리스 · three r188 승격(핀 r187 유지).

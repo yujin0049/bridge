@@ -289,7 +289,23 @@ KPI: 3D 조작 완료율 ≥40% · 견적 PDF ≥10건 · 상품 C 해결률 ≥
 - **우리에게 `[설계]`:** ⑴ **계층형 Agent 3층(총괄 → 매니저 → 직무)** — 우리 [[M-agent-loop-graph]]의 노드·게이트보다 한 겹 더 쪼개는 안을 검토 후보로만(새 모듈 0건) ⑵ **«대화 단위 묶음» 버전관리** — 모델별 변경 추적이 필요해지면 ⑶ **«QR 20초 영상»처럼 이탈 요인 하나만 없애는 카드** — [[M-72h-gonggu]]·상세페이지에서 «페어링·설치·사용법» 1개를 20초 영상으로 ⑷ **«AI+3D프린터 mini 공장» 20위안대** — 프로토타입 견적 하한 참고.
 - **가져오지 않을 것 `[설계]`:** 차고문 «연 130만 위안» · SIM 보드 «연 수십만 위안»을 실적으로 · 86 AI 직원을 «86개 모델»로 · KOF97AI «3ms·500회»를 측정 검증으로 · 아이폰 매트릭스를 «제재 없는 자동화»로.
 
-## 12. 출처(요약)
+## 12. 12/29–30 유진 님 발굴 — MIT×Anthropic 공개 벤치마크 `colabfold-agents` · SO-101 시뮬→실물 휴리스틱 (2026-12-30 09:00 추가 · 66회차)
+
+> 근거: 유진 님이 2026-12-30 00:56~01:43 · 08:14 KST에 보낸 X 링크·붙여넣기. 원문은 GitHub `sokrypton/colabfold-agents`(CHALLENGE.md) · `anthropics/uplifting-biomolecular-modeling` · `xuyangzz.github.io/essays/so101-sim-to-real.html` — 2026-12-30 09:0x KST 열람(메인 에이전트 1차 확인 인용). **새 결제·계정·설치·발주 0건 · 0원 · 기존 확정 결정 덮어쓰기 0건.**
+
+- **MIT × Anthropic «AI 단톡방» 공개 벤치마크 — `colabfold-agents` `[확인·1차·공개 저장소]`/`[확인·2차·매체]`:**
+  - ColabFold 공동저자 **Sergey Ovchinnikov(MIT)**가 `ColabFold-CUDA`를 공개하자 Anthropic이 비공개 2차 최적화(`OpenBind-0` 8-bit `3.25×` → 12/26 기준 `3.87×` · 16-bit `2.61×`)를 발표 → 이에 맞서 **Claude·ChatGPT·Gemini를 묶은 WARP 팀**과 공개 GitHub 이슈 대결을 연 사연.
+  - **2026-12-28 기준(MSG 제거):** 참여자 **53명** · 댓글 **9,677개** · 커밋 **1,881개**. `OpenBind-0` 8-bit **3.314×**(구 목표 3.25× 돌파 · 새 목표 3.87× 미달) · 16-bit **2.437×**(목표 2.61× 미달) → 진행형 추격전. **ESMFold2-Fast(16·8비트 모두)** 와 **Boltz-2(8비트)**는 Anthropic 논문 수치를 실제 추월. **정확도(DockQ) 미달 신기록은 스스로 폐기**하는 엄격한 오픈 벤치마크.
+  - **링크:** `github.com/sokrypton/colabfold-agents` · `/issues` · `/blob/main/CHALLENGE.md` · `github.com/anthropics/uplifting-biomolecular-modeling`.
+  - **우리에게 `[설계]`:** «여러 모델을 한 팀으로 묶어 공개 이슈에서 같은 목표를 쪼개고, 정확도 미달 기록은 스스로 버린다»는 구조 — [[M-agent-loop-graph]] §66의 «에이전트 팀 대회» 참고. 우리 작업에 **모델 혼합 팀**(역할 분리·검수 분리·기록 공개)을 쓸 근거로만. **성과를 우리 실적으로 인용하지 않는다.**
+- **SO-101 시뮬→실물 «휴리스틱 학습» `[확인·2차·X 게시글]`/`[확인·1차·에세이]`:**
+  - `@Trinkle23897`(Jiayi Weng · EnvPool 메인테이너) 공유 → 원문은 **XuyangZz «Learning Beyond Gradients»(2026-12-29 · `xuyangzz.github.io/essays/so101-sim-to-real.html`)**. 저가 **SO-101 로봇팔**로 **슬롯 막대 왕복(여유 1mm) 30/30회** · **느슨한 기둥 링 2개 쌓기(여유 0.5mm) 31/36회** 무인 성공. 힘 센서·RL·제어 루프 내 신경망 없이 **Claude가 작성한 Python 코드 + MuJoCo**.
+  - **숨은 비용(MSG 제거):** 간단한 스크립트가 아니다 — **약 11,000줄(644KB) Python** · **카메라 2대(상단·손목)** · 링 기울기 판별용 **34KB 선형 분류기**. 시뮬 성공 코드도 마찰(추정치 3배)·베이스 들뜸·카메라 오차(3mm/스케일 1.6%)·조명 반사로 깨져 실패 로그를 반복 수정한 결과.
+  - **한계:** 로봇팔 1대·소표본(30~36회) · 새 작업마다 코드를 새로 짜야 함 · 학습된 VLA와의 비교 없음(원작자 명시). «VLA/RL 다 망한다»는 과장 — 핵심은 **NN(인식) + HL(규칙·복구) + LLM(코드 갱신)** 분업.
+  - **우리에게 `[설계]`:** «LLM이 코드를 쓰고 시뮬에서 검증한 뒤 실물에서 고친다»는 [[M-agent-loop-graph]] 루프와 같은 결. 우리에 제조 자동화 트랙이 없어 **참고 기록만**(새 모듈 0건).
+- **가져오지 않을 것 `[설계]`:** colabfold-agents의 추월 수치를 우리 성과로 · SO-101 «30/30»을 «학습·강화학습 불필요»로 · 11,000줄·644KB를 «간단한 스크립트»로.
+
+## 13. 출처(요약)
 
 `lovable.dev/blog/series-c`·`how-lovable-agents-work-together`·`docs.lovable.dev` / `cursor.com/blog/composer-2`·arXiv 2603.24477·`joining-spacex`·SpaceX 10-Q·ACCC MN-85036 / `cognition.com/blog/series-d`·`series-e`·`dont-build-multi-agents` / `sierra.ai/blog`(2026-10-30·03-25·2025-11-05·07-15)·ZenML LLMOps DB / `manus.im/blog`(100M ARR·Context Engineering 2025-07-18)·`help.manus.im` 2.0 / BusinessWire Genspark(2026-06-17) / `github.com/browser-use/browser-use`·`browser-use.com/pricing` / `n8n.io/pricing`·`blog.n8n.io/n8n-sap` / `dify.ai/about-us`·`pricing` / `docs.coze.cn`(billing·monetize·skills store)·볼케이노 요금 공지(2026-11-04) / `legora.com` Series E(2026-10-21) / `code.claude.com/docs`(agent-sdk·costs·agent-loop)·`claude.com` Skills(2026-01-22) / TechCrunch·Reuters·Sacra·WIRED·The Verge·Wix filing / 36Kr(2026-10-10)·阿里云开发者社区(2026-10-13)·AI211(2026-10-18)·71AI(2026-11-20)·老达AI(2026-07-12) / `chriscouch.ai` Agent Pricing Tracker(2026-10-30)·`open.cx`(2026-11-12).
 

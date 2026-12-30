@@ -1098,3 +1098,11 @@ created: 2026-11-23
 - **새 컨피규레이터·디자인 레퍼런스:** 이번 회차는 **조사하지 않았다**(브리프 §3 밖) — 64회차 DeskForge·Bulp·KUO DUO HIKOU가 최신.
 - **우리에게 `[설계]`:** ⑴ WebGPU 텍스처 자원 공유 #36168·캐시 키 #36181 — **컨피규레이터가 여러 씬·인스턴스를 한 캔버스에** 올릴 때 자원 중복을 줄이는 흐름 ⑵ 납품본 r187·WebGL 그대로 → **three r188 승격은 계속 보류**.
 - **가져오지 않을 것 `[설계]`:** dev 커밋을 «다음 버전 기능 확정»으로 · r188을 «우리 납품본에 이미 적용»으로.
+
+## §4.53 12/30 아침 — three dev +9(NodeBuilder `flowFunctionNode()` · Node `setupPipeline()` · TSL purity · texture matrix 직렬화) · r188 유지 · 새 레퍼런스 Fabglass «Light Master Studio»(유리 조명 3D 컨피규레이터 · Gemini로 방에 배치) (2026-12-30 09:1x · 66회차)
+
+- **three.js `[확인·1차·공식]`:** **r188 유지** · dev 12/29 **+9** — #36138 texture matrixAutoUpdate·matrix 직렬화 보존 · #36163 TSL 함수 purity 공유 · #36184 Audio `pause()` rate · #36183 ESLint jsdoc param names · #36185 **NodeBuilder `flowFunctionNode()`** · #36186 Global 정리 · #36187 **Node `setupPipeline()`** · #36189 SSSNode `_frameId` 제거 · #36191 FX Nodes RGB/format/type 수정. **납품본 핀 r187 유지 · WebGL 납품본 변경 없음**. → [[R-local-ai-stack]] §73.
+- **새 레퍼런스 — Fabglass «Light Master Studio» `[확인·1차·판매/제조사 페이지]`(2026-12-17 게시 · 이탈리아 Fabglass):** 조명(서스펜션·테이블·스탠드·벽등 4종) **3D 컨피규레이터** — 유리를 하나씩 추가·이동·크기·마감 변경(로즈·페트롤·크롬·로즈골드 등 유리 마감), 결과를 **견적(quotazione)에 저장**. «**Ambienta con Gemini**» — 조합한 조명을 실제 방 사진에 배치(자기 Google 계정 필요). **접근은 대리점·에이전트(Fabglass rivenditori e agenti) 전용** — B2B 견적 도구.
+  - **우리에게 `[설계]`:** ⑴ **«대리점·영업 전용 로그인 + 견적 저장»** — 우리 3D 쇼룸·견적 PDF([[M-3d-minitool]])의 B2B 흐름과 같은 결 ⑵ **«실제 공간에 배치»**를 정적 렌더가 아니라 사용자 계정의 생성 모델로 — 우리는 비용·약관 `[미확인]` → 참고만 ⑶ Fabglass 외 신규 컨피규레이터는 이번 회차 **추가 0건**(65회차 «조사 0건»에서 1건 확보).
+- **우리에게 `[설계]`:** Node `setupPipeline()`·`flowFunctionNode()`는 컨피규레이터 셰이더 그래프를 «함수화»하는 흐름 — 납품본 r187에는 영향 없음 · 승격 보류 유지.
+- **가져오지 않을 것 `[설계]`:** dev 커밋을 «다음 버전 확정»으로 · Fabglass의 «Gemini 배치»를 우리 기능으로 약속 · r188을 «납품본 적용»으로.

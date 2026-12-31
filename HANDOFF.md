@@ -2322,3 +2322,27 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 6. **남은 `[미확인]`:** 12/31 10:30 KST 중국 12월 공식 PMI · 12/31 中国 현물·加工費 · 12/31 LME 정산 · @marc_oschoi 로그인 벽 밖 글 · three r188 승격(핀 r187 유지) · MoR 재확인 · 우리 24GB 맥 실측 0 · AX補助金 생성형 AI 구독·토큰 포함 여부 · 曲率 원문(gaystar 500) · FDE 매출 감사 · 크몽 판매량.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-31-crawl-67.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2026-12-31 22:0x KST — Pickle (피클) — 68회차 크롤링 — 12/31 中国 확정(연말 폐장): 长江 17,850(−350) · 南储 17,790(−340) · 沪铝 2702 18,070(+220 · +1.23% · 17,375→18,275) · 加工費 Φ120 佛山 500(−40) · 无锡 500(0) · 南昌 700(0) · 2026 연평균 加工費 佛山 216/无锡 267/南昌 278 · 12월 공식 PMI 49.5/50.0/50.4 · 정제 구리 15%(2027)→30%(2028) · CVSA 서명 · 12/31 LME 정산 `[미게시]` · 한국 금융위 AI 에이전트 2027 Q1 샌드박스 · Modern Retail «에이전트는 검색, 결제는 사람» → R-meta §4.66 · 필터 55번 · @marc_oschoi 6,597(+2) 노출 5건 · llama.cpp b13853 · three dev +4 · Kestrelwork Space Planner · Element Digital Crafter · R-ai-agent §15 신설(항공사업법 §48 · OpenDroneKit AGPL · 앱인토스 비사업자 조건)
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2026-12-31 21:00 KST 정기 실행(68회차 · action version d033a9953e34b347)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · **신규 노트 0**(R-ai-agent §15 신설 · 출처 §16 · 나머지 기존 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-aluminum-acrylic-actual-20261123]] **§4.82** · [[M-gov-modular-furniture]] **59** — 12/31 中国 확정: 长江 17,850(−350) · 上海金属网 17,850 · 南储 17,790(−340)↔中国有色网 17,860(−340) · 南海灵通 18,290 · 中铝 华东 17,850/华南 17,800/中原 17,670 · ADC12 19,800 · **沪铝 2702 18,070(+220 · +1.23% · 低 17,375 · 高 18,275 · 成交量 690,383 · 持仓 230,582(−30,466))** · 沪铜 +8.18% · 氧化铝 +1.03% · 铸造铝 +2.27% · 연간 沪铝 −21.18% · **加工費 Φ120 佛山 500(−40) · 无锡 500(0) · 南昌 700(0)** · **2026 연평균 佛山 266/216/216 · 无锡 370/267/215 · 南昌 337/278/272** · **SMM 주간 电铝锭 42.10万吨(−0.80) · 铝棒 8.85万吨(−0.40) · 上期所 仓单 24,551** · **12월 PMI 49.5/50.0/50.4** · **정제 구리 15%(2027-01-01)→30%(2028-01-01)·CVSA** · **12/31 LME 정산 `[미게시]`** · 上期所 1/1~1/3 휴장 → 1/4 재개.
+- [[R-ai-agent-startups-blueprint-20261122]] **§15(신설) · 출처 §16** — 항공사업법 §48②1(25kg 이하 자본금 3천만 원 면제 · 시행령 별표 9 조종자 1·기체 1·보험) · `00PrabalK00/OpenDroneKit` GitHub license 미감지(README: 코드 MIT · Ultralytics AGPL-3.0 모델 · ★5 · push 2026-10-23) · `GSumanth109/pv-thermal-defect-detection` MIT ★0 · **앱인토스**: 사업자 없이 출시 가능 · 인앱 광고 5,000원까지 유예(5,000원 도달 시 5영업일) · **12/26부터 자연 유입 500명부터 광고** · 수수료 15%(면제 프로모션 문구)+운영비 ~30% · 인앱 결제 앱마켓 15%+토스 5% · 스마트 발송 9.9원.
+- [[R-meta-creative-supply-20261122]] **§4.66** · [[M-b2b-reels]] **성과 필터 55번** · [[M-agent-loop-graph]] **§68** — **한국 금융위 AI 에이전트 실증(12/30 · 2027 Q1 샌드박스 · 본인계좌 이체·한도 내 일반상거래 결제 · 신원·권한·이용자 최종 승인 · K-Agent 프로토콜 2027-02 16개사 PoC)** · **Modern Retail 12/31**(Muse 40일 1,000만 · Visa 신뢰 23% · Cyber Five Stripe Link 에이전트 결제 ~$20M ↔ Stripe 전체 $40B · Walmart 챗봇 직판 전환 1/3 · Smarty AI 가격 인용 절반 오답 · Coach 탐색 허용·buy는 사람) · Prava Commerce API(15,000+ 매장) · Razorpay ACE(5,000+) · ABB Bank×Mastercard Agent Pay · NYC DCWP.
+- [[R-threads-branding-benchmark-20261121]] **§4-44** — `@marc_oschoi` 6,597(+2) · 노출 5건(3~4시간 전) — «전문적이라서 어필? 런칭 전 포지셔닝» · «실제 고객사(런칭 2개월·체험단 2,000명·병원 입점 미팅)»(lecellju 12/16 인용) · «가격비교 고객은 무시» · «진짜 브랜딩 초고수는 판매하려고 하지 않음»(좋아요 4) · «AI 직역 상세페이지·견적 한정선 없어짐».
+- [[R-local-ai-stack]] **§75** · [[R-3d-configurator-architecture-20261123]] **§4.55** — llama.cpp b13844→b13853 9빌드(Metal 2: BF16 FA F32 accumulator #36385 · misaligned MUL_MAT views #36384 · Vulkan Xe2 matvec #35859 · CUDA FA F16 overflow #36325 · SYCL 5 · jinja 2 · mtmd 2) · MLX +0 · ComfyUI +3(Qwen-Image 3.5 #18770 · Quiver·Google → Comfy Router #18740 · PyTorch 문서 #18784) · Codex alpha.34 그대로 · three r188 + dev +4 · **Kestrelwork AI Space Planner(12/11)** · **Element Furniture Digital Crafter(12/3)**.
+- `vault/00-index.md` 68회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§63** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2026-12-31-crawl-68.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **원자재 `[확인·1차·시세]`:** 12/31 중국 확정(长江 17,850 · 南储 17,790 · 沪铝 2702 18,070 +1.23% · 加工費 Φ120 佛山 500/无锡 500/南昌 700 · 2026 연평균 佛山 Φ120 216/无锡 267/南昌 278) · 12월 PMI 49.5/50.0/50.4 · 정제 구리 15%(2027)→30%(2028) · CVSA · 12/31 LME 정산 `[미게시]` · SMM 주간 42.10万吨(−0.80) · 上期所 1/1~1/3 휴장 → 1/4 개장·夜盘 재개.
+2. **AI 커머스·에이전트 결제 `[확인·1차·정부 보도자료]`/`[확인·2차·업계지]`:** 한국 금융위 2027 Q1 샌드박스(이용자 최종 승인 필수 · K-Agent) · Modern Retail «에이전트는 검색, 결제는 사람»(Visa 신뢰 23% · Stripe Link $20M ↔ $40B · 챗봇 직판 전환 1/3 · AI 가격 절반 오답) → 성과 필터 55번.
+3. **스레드 `[확인·열람·자기서술]`:** @marc_oschoi 6,597(+2) · 노출 5건 · «AI 직역 상세페이지» · «가격비교 고객은 타겟 아님».
+4. **스택·3D `[확인·1차·공식]`:** llama.cpp b13853 · MLX +0 · ComfyUI +3 · Codex alpha.34 · three r188 + dev +4 · Kestrelwork Space Planner · Element Digital Crafter.
+5. **신규 트랙 1차 출처 `[확인·1차·법령]`:** 항공사업법 §48②1 25kg 면제 · OpenDroneKit 라이선스 미감지/AGPL 모델 · 앱인토스 비사업자 5,000원 유예 · 자연 유입 500명 · 수수료 구조.
+6. **남은 `[미확인]`:** 12/31 LME 공식 정산 · 12월 财新 PMI · 1/4 첫 고시 · @marc_oschoi 조회수 · three r188 승격(핀 r187 유지) · MoR 재확인 · 우리 24GB 맥 실측 0 · FSC 샌드박스 참여사 · 앱인토스 15% «면제 프로모션» 종료 시점.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2026-12-31-crawl-68.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

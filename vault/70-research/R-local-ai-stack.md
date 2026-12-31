@@ -1737,3 +1737,19 @@ created: 2026-11-21
 - **three.js `[확인·1차·공식]`:** **r188 유지**(12/21 태그) · dev **+6** — #36193 WebGLRenderer clearColor·clearAlpha 컨텍스트 복원 보존 · #36202 minimatch 11.0.31 · #36204 `compileAsync()` 소재 검사 · #36207 WebGPURenderer `ClippingContext` 견고화 · #36208 Docs 링크 · webgpu_compute_particles 예제. **납품본 핀 r187 유지**. → [[R-3d-configurator-architecture-20261123]] §4.54.
 - **우리에게 `[설계]`:** ⑴ **Metal fa-vec M6·M5 Ultra 튜닝은 우리 M5 계열 Mac에 직결 후보**(실측 0 · 설치 금지 G1) ⑵ **server Anthropic /v1/messages streaming 수정** — 로컬 서버를 Claude 호환으로 붙일 때 참고 ⑶ **mtmd Granite Docling V2** — 로컬 문서 인식·OCR 파이프라인 후보 ⑷ **yield worker·MoE 캐시 통합GPU** — 저RAM 기기 대응 ⑸ **`project_root_markers`** — 유진 님 맥 Codex 설정 1줄 후보.
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · fa-vec M6/M5 Ultra 체감 · Codex alpha.34 이후 릴리스 · three r188 승격(핀 r187 유지).
+
+## §75 12/31 저녁 — llama.cpp b13844→b13853 9빌드(15커밋: **Metal 2 — BF16 flash attention F32 accumulator #36385 · misaligned MUL_MAT views #36384** · Vulkan Xe2 matvec #35859 · CUDA FA F16 overflow #36325 · SYCL 5 · jinja 2 · mtmd 2) · MLX +0 · ComfyUI +3(Qwen-Image 3.5 파트너 노드 #18770 · Quiver·Google → Comfy Router #18740) · Codex alpha.34 그대로 · three dev +4 (2026-12-31 21:5x · 68회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13844→**b13853 · 9빌드**(b13845~b13853 · 12/31 02:32Z~11:44Z = 12/31 11:32~20:44 KST · 15커밋).
+  - **Metal 2:** **BF16 flash attention에 F32 accumulator #36385** · **misaligned MUL_MAT views 수정 #36384**.
+  - Vulkan 2: Intel Xe2 행렬-벡터 최적화 #35859 · 더 많은 TOP_K shape에 radix select #36316.
+  - CUDA 1: **flash attention accumulator F16 overflow 방지 #36325**(CI 수정).
+  - SYCL 5: bf16 정렬 oneDNN m=1,k=1 경로 #36010 · deprecated barrier→group_barrier #35472 · SSM_CONV non-contiguous #36144 · top_k_rows sub-group별 rank #35256 · 경고 pragma 제거 #35830.
+  - jinja 2: **fallback 없이 default() 허용 #36400** · sort 다중 속성 #36349.
+  - mtmd 2: yasa2 direct depthwise conv #36261 · **다른 shape 이미지 배치 금지 #35838**. OpenVINO: SSM_CONV view 입력 #36373.
+- **MLX `[확인·1차·공식]`:** main **dc57a46 그대로**(12/29 15:18Z 이후 커밋 0) · v0.33.0 그대로.
+- **ComfyUI `[확인·1차·공식]`:** **+3** — `986ebad` [Partner Nodes] Quiver·Google 노드를 Comfy Router로 이동 #18740 · `d23ff2d` **Qwen-Image 3.5 파트너 노드 #18770** · `507b583` PyTorch 설치 명령(CUDA·ROCm) 문서 갱신 #18784. v0.50.0 그대로.
+- **Codex `[확인·1차·공식]`:** **0.181.0-alpha.34 그대로**(12/28 17:39Z · 새 릴리스 0).
+- **three.js `[확인·1차·공식]`:** **r188 유지**(12/21 태그) · dev **+4** — #36206 Line2NodeMaterial «카메라 평면에서 세그먼트가 끝날 때 trimming 수정» · #36216 WebGLRenderer «depth texture resolve와 multisampled RTT 비활성» · #36212 ws 8.23.4 · #36164 StackNode 미사용 호출 제거. **납품본 핀 r187 유지**. → [[R-3d-configurator-architecture-20261123]] §4.55.
+- **우리에게 `[설계]`:** ⑴ **Metal BF16 flash attention F32 accumulator** — M5 계열에서 긴 컨텍스트 안정성 후보(실측 0 · 설치 금지 G1) ⑵ **이미지 다른 shape 배치 금지 #35838** — 로컬 OCR·문서 멀티모달 파이프라인 버그 회피 ⑶ **Qwen-Image 3.5 파트너 노드** — 상세페이지 이미지 로컬/파트너 워크플로 후보 ⑷ **Line2NodeMaterial trimming·multisampled RTT 수정** — 컨피규레이터 선·단면 렌더 안정성 참고.
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · Metal BF16 FA 체감 · Codex alpha.34 이후 릴리스 · three r188 승격(핀 r187 유지).

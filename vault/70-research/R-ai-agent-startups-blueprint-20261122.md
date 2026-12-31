@@ -346,7 +346,21 @@ KPI: 3D 조작 완료율 ≥40% · 견적 PDF ≥10건 · 상품 C 해결률 ≥
 - **우리에게 `[설계]`:** ⑴ **크몽 시세 밴드 = 우리 B2B 세팅 상품의 가격 앵커**(진입 9.9~12만 · 주력 19.9~28만 · 상위 34.9~55만) — 12/30 카드 «30~100만 원»과 정합 · **선행 유료 진단(9,000원)** 형식 차용 후보 ⑵ «계정 비밀번호 0 · 원격 권한 삭제 확인 · 4줄 SOW · Red-line 명시»는 우리 [[M-b2b-reels]]·[[M-agent-loop-graph]] 원칙과 같은 결 ⑶ **FDE 매출 수치는 «보도·자기보고 · 미감사»로만** 인용하고 «재현 사례»로 쓰지 않는다 ⑷ 포워딩 FDE 무산 사례는 우리 [[M-agent-loop-graph]] «사람 승인·복구» 게이트의 반증 사례로.
 - **가져오지 않을 것 `[설계]`:** 200만·100만 위안을 «검증된 시장»으로 · 曲率 «40개사»를 감사된 매출로 · 88%/42%/90억 달러를 1차 통계로 · 크몽 판매량을 «수요 증명»으로.
 
-## 15. 출처(요약)
+## 15. 12/31 유진 님 신규 트랙 1차 출처 — 드론 촬영·검사 사업의 법령·라이선스 제약 · 앱인토스 비사업자 조건 (2026-12-31 21:00 추가 · 68회차)
+
+- **드론(초경량비행장치사용사업) 법령 `[확인·1차·법령]`:** **항공사업법** [시행 2026-06-03] [법률 제21189호] **제48조②1** — 등록 요건 «자본금 또는 자산평가액이 3천만 원 이상», **단 «최대이륙중량 25킬로그램 이하인 무인비행장치만을 사용하여 초경량비행장치사용사업을 하려는 경우는 제외»** (law.go.kr 조문정보 · 12/31 열람). **시행령 [별표 9] 등록요건**: 법인 납입자본금 3천만 원/개인 자산평가액 3천만 원 · **조종자 1명 이상** · 무인비행장치 1대 이상 · 제3자 보험(공제 포함) 가입. **항공안전법 시행규칙 §308①4** — 비행승인 제외 초경량비행장치에 «최대이륙중량 25kg 이하 무인동력비행장치» 포함 (시행 2026-11-20). → «25kg 이하» 선택 시 **자본금 3천만 원 면제**이지 «조종자·기체·보험» 면제가 아님.
+- **드론 오픈소스 라이선스 `[확인·1차·공식]`:** GitHub API 12/31 열람 —
+  - **`00PrabalK00/OpenDroneKit`**: ★5 · 포크 1 · 생성 2026-02-27 · 마지막 push 2026-10-23 · Python — **GitHub license 감지 없음(license: null)**. README는 «Code is MIT licensed … The model was trained with Ultralytics, which is AGPL-3.0; check its terms before distributing the weights or a service built on them» → **README의 «MIT» 표기만 보고 코드·가중치를 배포하면 안 됨 · LICENSE 파일 원문 확인 필요 · 모델 가중치·서비스는 AGPL-3.0 검토**.
+  - **`GSumanth109/pv-thermal-defect-detection`**: **MIT** · ★0 · 포크 1 · 2026-09-05 생성·당일 push · Python — «aerial IR frames → prioritised, costed repair work order · two-stage pipeline(module localization → 12-class anomaly classification) · severity policy · CSV work orders · local web UI».
+- **앱인토스(토스 미니앱) 공식 조건 `[확인·1차·공식]`** (developers-apps-in-toss.toss.im · 12/31 열람):
+  - **사업자 없이도 미니앱 출시 가능** — 단 사업자 등록이 필요한 기능: 토스 로그인 · 비즈월렛 · 프로모션 · **인앱 광고(광고 수익 5,000원 초과 시)** · 인앱 결제 · 토스페이.
+  - **인앱 광고 사업자 등록 유예**(2026-08-28 시행): 워크스페이스 **누적 예상수익 5,000원 미만**이면 사업자·정산정보 등록 유예 · 5,000원 도달 시 **5영업일 유예** · 미등록 시 **미니앱 일시 비노출** · 등록·승인 완료 후 재노출. 부가세법상 «사업 개시 전 등록» 규정 → **등록 지연 가산세 1%** 등 리스크를 공식 문서가 명시.
+  - **12/26부터 새 광고 운영 기준: 자연 유입 방문자 500명을 모아야 인앱 광고 시작** — 자연 유입 = 전체탭·검색·최근 사용·홈 화면 바로가기·기능성 알림·토스 밖 공유 링크 유입 / 제외 = 혜택탭·프로모션·토스애즈 광고·광고성 알림 · **누적 산정(한 번 포함되면 유지)**.
+  - **수수료**: 인앱 광고 — **광고 매출의 약 30% 수준 운영비 공제**(외부 미디에이션·Toss Ads) 후 **광고 수익의 15% 앱인토스 수수료**(정산 가이드에 «현재 수수료 면제 프로모션 진행 중» 문구 · FAQ는 «현재 별도 수수료 없음»이라 서술 — **둘을 병기, «현재 15% 부과»로 단정 금지**) · 인앱 결제 — **앱마켓 15%(현재 · 최대 30%) + 토스 5%**(CBT 0%) · 스마트 발송 건당 9.9원(vat 포함) · **정산 수입 5,000원 미만 이월** · 정산은 사업자 단위 합산 · 익월 3영업일 확정 → 10일까지 세금계산서 승인 → 익월 말일 지급.
+- **우리에게 `[설계]`:** ⑴ **드론 «비행 외주 + 리포트 납품»**은 25kg 이하 기체면 자본금 요건이 사라짐 — 조종자 1명·기체 1대·보험·등록은 남는다(시행령 별표 9) ⑵ **«코드 MIT ≠ 가중치 MIT»** — 드론·비전 오픈소스를 납품물에 넣기 전 LICENSE 원문과 모델 라이선스(AGPL-3.0)를 확인 ⑶ **앱인토스는 «사업자 없이 광고 수익»도 5,000원까지이고, 광고를 켜려면 자연 유입 500명** — 뉴스화용 무료 도구는 **광고 없이 링크·저장·공유 기능만으로 먼저 출시**(인앱 결제는 사업자 필수) ⑷ 앱인토스 정책은 12/26·8/28처럼 자주 바뀜 → 출시 직전 재확인.
+- **가져오지 않을 것 `[설계]`:** OpenDroneKit을 «MIT 프로젝트»로 단정 · 앱인토스 15%를 «확정 부과»로 · «자연 유입 500명»을 «다운로드 500»으로 · 25kg 이하 면제를 «등록 면제»로.
+
+## 16. 출처(요약)
 
 `lovable.dev/blog/series-c`·`how-lovable-agents-work-together`·`docs.lovable.dev` / `cursor.com/blog/composer-2`·arXiv 2603.24477·`joining-spacex`·SpaceX 10-Q·ACCC MN-85036 / `cognition.com/blog/series-d`·`series-e`·`dont-build-multi-agents` / `sierra.ai/blog`(2026-10-30·03-25·2025-11-05·07-15)·ZenML LLMOps DB / `manus.im/blog`(100M ARR·Context Engineering 2025-07-18)·`help.manus.im` 2.0 / BusinessWire Genspark(2026-06-17) / `github.com/browser-use/browser-use`·`browser-use.com/pricing` / `n8n.io/pricing`·`blog.n8n.io/n8n-sap` / `dify.ai/about-us`·`pricing` / `docs.coze.cn`(billing·monetize·skills store)·볼케이노 요금 공지(2026-11-04) / `legora.com` Series E(2026-10-21) / `code.claude.com/docs`(agent-sdk·costs·agent-loop)·`claude.com` Skills(2026-01-22) / TechCrunch·Reuters·Sacra·WIRED·The Verge·Wix filing / 36Kr(2026-10-10)·阿里云开发者社区(2026-10-13)·AI211(2026-10-18)·71AI(2026-11-20)·老达AI(2026-07-12) / `chriscouch.ai` Agent Pricing Tracker(2026-10-30)·`open.cx`(2026-11-12).
 

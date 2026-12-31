@@ -1719,3 +1719,21 @@ created: 2026-11-21
 - **three.js `[확인·1차·공식]`:** **r188 유지 · dev +9** — #36138 texture matrixAutoUpdate·matrix 직렬화 보존 · #36163 TSL purity 공유 · #36184 Audio pause rate · #36183 ESLint jsdoc · #36185 **NodeBuilder `flowFunctionNode()`** · #36186 Global 정리 · #36187 **Node `setupPipeline()`** · #36189 SSSNode `_frameId` 제거 · #36191 FX Nodes RGB/type 수정. **납품본 핀 r187 유지**(WebGPU·WebGL 납품본 변경 없음). → [[R-3d-configurator-architecture-20261123]] §4.53.
 - **우리에게 `[설계]`:** ⑴ **server disk prompt cache 0600 #35700** — 로컬 서버 캐시 파일 권한(참고만 · 설치 금지 G1 유지) ⑵ **jinja `loop.changed`·Spark2.6·mtmd mobilenetv5** — 로컬 모델 지원 범위 확장 기록(실측 0) ⑶ **Metal 0 이어짐** — 우리 24GB 맥 체감 변화 없음.
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · MLX mxfp4/mxfp8 체감 · Codex alpha.34 이후 릴리스 · three r188 승격(핀 r187 유지).
+
+## §74 12/31 아침 — llama.cpp b13810→b13844 14빌드(34커밋: Metal 2 — fa-vec M6·M5 Ultra 튜닝 #36169 · metallib 빌드 수정 #35433 · Vulkan Xe2 2 · CUDA counting sort #36189 · server Anthropic streaming #35853 · mtmd Granite Docling V2 #33607 · speculative DFly2 HY4 #35929) · MLX +0 · ComfyUI +1(ImageInvert 마스크 #18777) · Codex alpha.34 그대로 · three dev +6 (2026-12-31 09:1x · 67회차)
+
+- **llama.cpp `[확인·1차·공식]`:** b13810→**b13844 · 14빌드**(b13812·b13813·b13815·b13816·b13833·b13836~b13844 · 34커밋 · 12/30 04:28Z~12/30 23:39Z = 12/30 13:28~12/31 08:39 KST).
+  - **Metal 2:** `ggml-metal` **fa-vec 튜닝 M6·M5 Ultra** #36169 · **tensor metallib 빌드 `GGML_METAL_MACOSX_VERSION_MIN` 수정** #35427/#35433.
+  - Vulkan: Intel Xe2 Mesa multi-column K-quant MMVQ 2행 #35836 · quantize_q8_1 subgroup<8 #35980 · BF16 activations 누락 op #36041 · **Intel Xe2 tile reuse flash attention shader #36067**.
+  - CUDA: **`ggml_cuda_mul_mat_id` expert scan→counting sort #36189** · DSV4_HC_POST/PRE fusion #36190 · fusion debug API #36126 · misaligned MUL_MAT views #36267.
+  - OpenVINO: 수정·성능·speculative decoding 수정·CPU offload·NPU vision 입력 #36281 · OpenCL: Intel GPU 단일 열 f16 MUL_MAT #36201 · Adreno 커널 없이 CI 빌드 #36254 · HIP gfx1011 RDNA1 #36072 · SYCL q4_0 fg_reorder #35569 · SYCL fp32/fp16 단일 빌드 #35351 · ggml-hrx F32/F16/BF16 MUL_MAT #34823.
+  - **common: 통합 GPU에서 모델이 RAM에 안 들어가면 MoE 캐시 맞춤 #36149** · dflash draft graph 출력 row slice #33537 · **speculative: HY4 Flash native DFly2 drafting #35929** · vocab EXAONE 4.5·K-EXAONE NFC #36256 · `</s>` EOG 제어토큰만 #36296 · chat LFM2/LFM2.5 구분자 #36220 · jinja indent 음수 width #36333 · convert --mistral-format #36294 · quantize layer counter #35196 · --tensor-type 비양자화 타입 #36307 · protobuf 7.36.1 #36224.
+  - **server: Anthropic `/v1/messages` streaming content block lifecycle 수정 #35853** · yield worker 큐 있을 때만 깨움 #36248 · non-causal 결정 모델 프롬프트 공유 중단 #35597.
+  - **mtmd: Granite Docling V2 core 지원 part 1 #33607**.
+- **MLX `[확인·1차·공식]`:** main **dc57a46 그대로**(12/29 15:18Z 이후 커밋 0) · v0.33.0 그대로.
+- **ComfyUI `[확인·1차·공식]`:** **+1** — `efec4b0` **ImageInvert 마스크 지원 #18777**(12/30 22:52Z). v0.50.0 그대로.
+- **Codex `[확인·1차·공식]`:** **0.181.0-alpha.34 그대로**(12/28 17:39Z · 새 릴리스 0).
+- **Codex + 옵시디언 `project_root_markers` `[확인·1차·공식]`:** `openai/codex` PR #12639(2026-02-24 머지 · fixes #12128) — `project_root_markers`(기본 `[".git"]`)가 AGENTS.md 탐색에도 적용됨 → 옵시디언 볼트엔 `project_root_markers = [".git", ".obsidian"]`을 넣어야 하위 폴더에서 상위 `AGENTS.md`가 안 빠진다 · 공식 문서: 전역 `~/.codex/AGENTS.md`(또는 AGENTS.override.md) → 프로젝트 루트부터 cwd까지 내려가며 디렉터리당 1개(`AGENTS.override.md` > `AGENTS.md` > `project_doc_fallback_filenames`) · `project_doc_max_bytes` 기본 32KiB · `codex debug prompt-input`으로 실제 전달 지시 대조(유진 님 12/30 공유 글 검증).
+- **three.js `[확인·1차·공식]`:** **r188 유지**(12/21 태그) · dev **+6** — #36193 WebGLRenderer clearColor·clearAlpha 컨텍스트 복원 보존 · #36202 minimatch 11.0.31 · #36204 `compileAsync()` 소재 검사 · #36207 WebGPURenderer `ClippingContext` 견고화 · #36208 Docs 링크 · webgpu_compute_particles 예제. **납품본 핀 r187 유지**. → [[R-3d-configurator-architecture-20261123]] §4.54.
+- **우리에게 `[설계]`:** ⑴ **Metal fa-vec M6·M5 Ultra 튜닝은 우리 M5 계열 Mac에 직결 후보**(실측 0 · 설치 금지 G1) ⑵ **server Anthropic /v1/messages streaming 수정** — 로컬 서버를 Claude 호환으로 붙일 때 참고 ⑶ **mtmd Granite Docling V2** — 로컬 문서 인식·OCR 파이프라인 후보 ⑷ **yield worker·MoE 캐시 통합GPU** — 저RAM 기기 대응 ⑸ **`project_root_markers`** — 유진 님 맥 Codex 설정 1줄 후보.
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · fa-vec M6/M5 Ultra 체감 · Codex alpha.34 이후 릴리스 · three r188 승격(핀 r187 유지).

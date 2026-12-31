@@ -1106,3 +1106,10 @@ created: 2026-11-23
   - **우리에게 `[설계]`:** ⑴ **«대리점·영업 전용 로그인 + 견적 저장»** — 우리 3D 쇼룸·견적 PDF([[M-3d-minitool]])의 B2B 흐름과 같은 결 ⑵ **«실제 공간에 배치»**를 정적 렌더가 아니라 사용자 계정의 생성 모델로 — 우리는 비용·약관 `[미확인]` → 참고만 ⑶ Fabglass 외 신규 컨피규레이터는 이번 회차 **추가 0건**(65회차 «조사 0건»에서 1건 확보).
 - **우리에게 `[설계]`:** Node `setupPipeline()`·`flowFunctionNode()`는 컨피규레이터 셰이더 그래프를 «함수화»하는 흐름 — 납품본 r187에는 영향 없음 · 승격 보류 유지.
 - **가져오지 않을 것 `[설계]`:** dev 커밋을 «다음 버전 확정»으로 · Fabglass의 «Gemini 배치»를 우리 기능으로 약속 · r188을 «납품본 적용»으로.
+
+## §4.54 12/31 아침 — three dev +6(clearColor 복원 #36193 · compileAsync 소재 검사 #36204 · WebGPURenderer ClippingContext #36207) · r188 유지 · 새 컨피규레이터 0건 (2026-12-31 09:1x · 67회차)
+
+- **three.js `[확인·1차·공식]`:** **r188 유지**(dev 태그 12/21) · dev 12/29~30 **+6** — #36193 WebGLRenderer 컨텍스트 복원 시 clearColor·clearAlpha 보존 · #36202 minimatch 11.0.31 · #36204 WebGLRenderer `compileAsync()` 소재 검사 견고화 · #36207 WebGPURenderer `ClippingContext` 견고화 · #36208 Docs 링크 · webgpu_compute_particles 예제. **납품본 핀 r187 유지**. → [[R-local-ai-stack]] §74.
+- **새 레퍼런스 `[확인·1차·검색]`:** 새 컨피규레이터 **0건**(66회차 Fabglass «Light Master Studio» 외 신규 없음).
+- **우리에게 `[설계]`:** #36193·#36204·#36207은 컨텍스트 손실·비동기 컴파일 안정성 수정 — 캔버스 다중인 컨피규레이터의 컨텍스트 손실 복구 참고 · 납품본 r187 영향 없음.
+- **가져오지 않을 것 `[설계]`:** dev 커밋을 «다음 버전 확정»으로 · r188을 «납품본 적용»으로.

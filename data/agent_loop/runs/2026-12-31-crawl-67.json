@@ -1,0 +1,129 @@
+{
+ "run": "2026-12-31-crawl-67",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-aluminum-acrylic-actual §4.81 + M-gov-modular-furniture 58 — 12/30 中国 확정: 长江 18,200(−210) · 上海金属网 18,200 · 上海现货 18,190 · 南储 18,130(−220) · 南海灵通 18,390 · 华通 18,240 · 中国宏桥 18,370 · 中铝 华东 18,190/华南 18,130/西南 18,110/中原 18,020 · ADC12 长江 20,100 · 沪铝主力 AL2702 17,645(−390 · −2.16% · 低 17,575 · 高 18,145 · 昨结 18,035 · 成交量 343,385 · 持仓 261,048 · 18,000 下破 · 逾四年低位) · 氧化铝主连 +1.19% · 铸造铝 −1.37% · 沪锡 −3.09% · 加工費 Φ120 佛山 540(−110) · 无锡 500(−20) · 南昌 700(0). SMM 三地 铝锭 12/30 31万吨级(小幅去库) · SMM 6063 铝棒 4万吨级(小幅去库) · Mysteel 铝棒库存 持平. LME 12/30 공식 정산 Cash 2,538.00 · 3M 2,532.00 → 백워데이션 6.00 · 재고 221,975(−1,350) · 注销仓单 7,075(−1,325 · 3.19%) · 3M 收 2,506(−44 · −1.7% · 18개월 최저) ↔ MoneyDJ 2,497. 아시아 2,518 → 盘中 2,511~2,515 · EGA Al Taweelah 150만 톤 12/30 조기 全面复产 · Alba 81만 톤 복산 · 2027 과잉 27~199만 톤 · 中铝 几内亚 Boffa 120万吨氧化铝 · 印尼 PMK 95/2026 · 南山铝业 3~6억 위안 자사주 소각. 12/31 08:0x CST 고시 전(12/30 확정 유지) · 夜盘 沪铝 −1.63% · 氧化铝 −0.42% · 铝合金 −0.23% · 沪铜 +0.42% · 沪锡 −1.88% · 12/31 10:30 KST 중국 12월 공식 PMI [미발표]."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-ai-agent-startups-blueprint §13(신설) · §14(신설) · 출처 §15로 이동 + M-b2b-reels 「B2B AI 업무자동화 턴키 세팅 시세」 — 日 AX実装・デジタル化投資補助金 799억 엔(+36.6% vs 585억 · 2026-12-25 각의결정 · 국회 심의 전 予算案 · 12/28 치라시 최대 450만 엔 · 小規模 최대 4/5 · 클라우드 이용료 최대 2년분 · 생성형 AI 구독·토큰 포함 여부 [미확인] · 현행 2026년판 마감 2027-01-07) · 中 OPC 券(베이징 Token·算力·数据券 입주 3개월 무상 최대 10만 위안 · 海淀 模型券 50%·연 200만 · 通州 30만/50만 · 丰台 50%·연 200만 · 广州 海珠 연 30만·算力 20만 · 广东 2028년 1,000개 OPC) · 美 Google for Startups $350K(AI Y1 $250K+Y2 $100K) · Microsoft for Startups $150K · AWS Activate Portfolio $200K(2차) · NSF SBIR Phase I $305K 마감 2027-03-04(Project Pitch 초대 · UEI 필수). 크몽 962066 12만/28만/55만 원(9,000원 선행 진단 · 4줄 SOW · 14일 무상 패치) · 854918 9.9만/19.9만/34.9만 원(CLAUDE.md · 원격 권한 삭제) → 밴드 진입 3.9~12만 · 주력 15~28만 · 상위 30~55만. 中国 FDE 曲率 반년 40개사·100만 위안+(播客 자기보고 · gaystar 500) · hncyxsy 1인 17개사 200만 위안(12/31 · 报道口径·미감사) ↔ 36氪 百万年薪 없음·尾款 70~80% · 포워딩 FDE 무산(24시간 유지보수). Codex+옵시디언 project_root_markers = [\".git\", \".obsidian\"] (PR #12639)."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-meta-creative-supply §4.65 + M-b2b-reels 성과 필터 54번 — Meta Match More Events to Your Customers(12/30 · 해시 이메일·전화 쿠키 90일 · Conversions API 필수 · EU 불가) · At Home×Angler AI 4주 Conversion Lift 4.04× ↔ 기존 0.79×(벤더 자기보고 · 예측 모델 동시 변경) · Meta Report Card 2026(1~9월 광고매출 $177.45B +28.6% · Q3 생성AI 크리에이티브 광고주 ~1,000만 · GEM 앱 전환 +9.6% · Muse 1.5개월 1,000만 설정 · 쇼핑 25%+ · 평균 $200+ · Q2 랭킹 클릭 +8.3%·FB 전환 +15.7% · Messenger 내 Shopify 체크아웃 시험 · Meta AI 내 Adyen·PayPal·Shopify·Stripe 체크아웃 시험) · State of Agentic Commerce 12월(4개 어시스턴트 동일 리테일러 언급 미 112/250 44.8% ↔ 독 47/247 19% · B2B 38% vs 14%) · Adobe Cyber Monday AI 링크 방문 전환 +17%→+72% · 방문당 매출 +103% · Microsoft Clarity 500세션 중 1건 구매 감지 · Qlik 성인 18% 위임·16% 계획 · OnlineStoreCoach 12/31(2차)."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads-branding-benchmark §4-43 — @marc_oschoi 12/31 09:1x KST 비로그인 열람: 팔로워 6,595(−6, 66회차 6,601) · 비로그인 뷰 로그인 벽으로 3건까지만 노출 — ① Dhk3Sqeo2qD(9h) 65회차 글 재게시 [중복](lecellju.official DhAwurgIN1N 인용 좋아요 44·댓글 21·리포스트 7·공유 5) · ② Dhk0BZuo6_K(10h · 좋아요 5·댓글 3·리포스트 1) 오늘 스레드 40개 쓰고 잔다 · ③ DhkxaY_o0-0(10h · 좋아요 4·리포스트 1) 브랜딩이 되면 실속 팔로워가 취소된다. 조회수 비로그인 미표시."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-local-ai-stack §74 + R-3d-configurator §4.54 + M-agent-loop-graph §67 — llama.cpp b13810→b13844 14빌드(34커밋 · Metal 2: fa-vec M6·M5 Ultra #36169 · metallib #35433 · Vulkan Xe2 tile reuse FA #36067 · BF16 #36041 · CUDA counting sort mul_mat_id #36189 · DSV4_HC fusion #36190 · common MoE 캐시 통합GPU #36149 · speculative DFly2 HY4 #35929 · server Anthropic /v1/messages streaming #35853 · yield worker #36248 · mtmd Granite Docling V2 #33607 · OpenVINO #36281 · opencl #36201 · CI #36254 · HIP gfx1011 #36072 · SYCL #35569/#35351 · ggml-hrx #34823) · MLX main dc57a46 그대로 · ComfyUI +1(efec4b0 ImageInvert 마스크 #18777) · Codex 0.181.0-alpha.34 그대로 · three r188 유지 + dev +6(#36193 clearColor 복원 · #36202 · #36204 compileAsync · #36207 WebGPURenderer ClippingContext · #36208) · 납품본 핀 r187 유지 · 새 컨피규레이터 0건."
+  },
+  {
+   "type": "file_write",
+   "detail": "00-index 67회차 절 + 수집함 기준일(67회차 · promoted 44 · held 2 · raw 0) · 05-raw/00-raw-inbox 기준일 · tasks/inbox/TASK-20261122-001 §62 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md(최신 추가·67회차·부록 C)"
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2026-12-31-crawl-67.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-ai-agent-startups-blueprint-20261122.md",
+   "sha256": "1d16f753ad70f4cb662b8e496103cbaa4700182f36616dbdd85dfcf8d204c7b6"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "5b0dc0844037a7efaa9367444728c35e115167df61be47556573f9ecc1c722ab"
+  },
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "916b45415d03812f105125826fa6c949bbdaa620431d1896fdddc1adb86d3a59"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "59fa95a547468198a8a43911ffe7234f8f408c004df6296df96b1291b3deb6bf"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "f74f8094321859b3b157ebe04714aac156b5f4e0bcd18c07c17b425a06e50b1d"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "e6a88c7692efb83a6cafaa8175fa76d5e1a152ef58fc5fc403c29639479617c5"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "f4c4042f275a541fc751097411e2b0c914fe588d8167e27a6937b13ff38e772f"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "d090ff1c1345830cfea3f20f19c510e3bd8ad7732ab6c15e6ea902d90fc7daff"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "c669e7e0ff38aeb00a888aca466cc7df65e9d9c4403afe3a11a77a1574c44b65"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "8f99023542b7c41564b89f787bcee2701334f514cfa5bfa9e19219795fe1f561"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "bfaee18e0f0b47207267bc4a732f15493fec19c51ce2aec82d2d59f898300ddd"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "3808f1e3a2c44612c3376fad184034fb820d9a2099ee13511cc2bcd25fa50e0f"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "b6b0c6d8daf31cb0eada719c998c5530ad05d3127055aed341a097dccbe36bba"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "0e8c7946b2aa22db8d28607a2d6fe3fe93b33567926027ae54626986cb63c435"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "a619cc34b0dc7fc7fbb66d394a8443011aabd12ff2dfe7bdd7dada9e1c46d659"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "67회차는 신규 노트 0 + 기존 노트 § 보강(R-ai-agent §13·§14 신설 포함 5곳: R-ai-agent · R-meta · R-threads · R-local-ai · R-3d · R-aluminum) + 모듈 3곳(M-agent-loop §67 · M-b2b-reels 성과 필터 54번 + 턴키 시세 · M-gov 58) + TASK §62. V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 확인했다 — 새 불렛마다 [확인·1차/2차/정부 예산안 보도/정부 포털/판매 페이지/매체/연구 관측/실무·판매 페이지/열람·자기서술/미확인/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw/00-raw-inbox의 요약/상태 줄은 49~66회차와 같은 이유로 제외했다. numbers_paths/phrase_paths는 49~66회차와 같은 이유로 빈 배열(not_checked 정직 표기). 외부 발송·결제·계정·설치·게시 0건 · 0원. 시각: 2026-12-31 09:0x~10:0x KST. 원자재 — 12/30 중국 확정은 铝道网 hq.alu.cn 12/30 · SHMET(同花顺 12/30 12:30) · pobo 12/30 15:08 · chinascrap 12/30 · CCMN/worldmetalres 12/30 · Mysteel 快讯 12/30 11:42~11:57 · SMM 12/30 09:08 · Mysteel 12/30 08:55 · SMM 日评 12/30 · 长江有色 12/30 17:29 · 光大期货 12/30. 12/30 LME 공식 정산은 Westmetall 12/30 행(Cash 2,538.00 · 3M 2,532.00 · 재고 221,975)과 世铝网 12/30 17:18 · 中金网 12/30 17:17 · 新华财经 12/30 17:15(注销仓单 7,075) · 3M 마감은 每经 12/31 05:20 · 新浪 12/31 04:23(2,506) ↔ MoneyDJ 12/31 06:14(2,497) · 财联社 12/31 · 智通财经 12/30 · 12/31 夜盘은 汇通 12/31 01:07 · 每经 12/31 06:04. AI 정부지원금 — london3.jp 12/28 · 岩本IT 12/30 · 潮海 10/22 갱신 · 11consul 8/31(中小企業庁 12/25 資料 인용) · beijing.gov.cn(京经信发〔2026〕34号) · bjhd.gov.cn · beijing.gov.cn 通州 5/25 · bjft.gov.cn 12/25 · gz.gov.cn 海珠 海智规字〔2026〕2号 · gd.gov.cn 3/17 · cloud.google.com/startup · microsoft.com/en-us/startups · nsf.gov NSF 26-510 · seedfund.nsf.gov/apply/full-proposal · shattered.io 12/14(AWS 2차). B2B 턴키·FDE — kmong.com/gig/962066 · /854918 · /843958 · /962307 · /881482 · /961237 · /972165(12/31 09:1x KST 열람) · castro.fm / xiaoyuzhoufm / bilibili(曲率 · 上桌! 9/16) · hncyxsy.com/news/209373(12/31 06:23) · 36kr.com/p/3928773378668676(定焦One 8/7) · nbd.com.cn 11/18. gaystar.cn/news/4483는 HTTP 500 → [미확인]. Suleyman 2027 15대 예측 인용 사건 — threadreaderapp.com/thread/2137942334503370810(원문) · science.org/doi/10.1126/science.aeh7930(2026-10-22) · microsoft.ai/news/building-medical-superintelligence(10/22) · fortune.com 7/14 · delawarepublic.org 12/16 · inquirer.com 12/26(Hugging Face 7월 사건) · 메인 에이전트 12/30 팩트체크(9월 미·중 핫라인 합의 인용). Codex — learn.chatgpt.com/docs/agent-configuration/agents-md · github.com/openai/codex/pull/12639 · issue #12128. AI 커머스 — practicalecommerce.com/new-ecommerce-tools-december-30-2026 · retailruntime.com 12/29(12/30 갱신) · exchange4media.com 12/30 · storyboard18.com 12/30 · agentic-commerce.sh 2026-12/ · onlinestorecoach.com 12/31. @marc_oschoi는 Threads 프로필 비로그인 열람(12/31 09:1x KST · 6,595명 · 비로그인 뷰 3건 · 로그인 벽으로 나머지 미확인) — ①은 65회차 기재 글 재게시. llama.cpp·MLX·ComfyUI(Comfy-Org/ComfyUI 리다이렉트)·Codex·three.js는 GitHub API 12/31 09:0x KST 조회. MoR·three r188 승격은 이번 회차 범위 밖. 원자재 시세는 시장 데이터 — 투자 권유 아님.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

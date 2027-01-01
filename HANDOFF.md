@@ -2368,3 +2368,29 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 财新/RatingDog 12월 PMI(1/4) · 1/4 중국 첫 고시 · 1/5 LME 정산 표시 · 12/31 17:00 ET 이후 유예 서명 · FSC 샌드박스 참여사 · three r188 승격(핀 r187 유지) · MoR 재확인 · 우리 24GB 맥 실측 0 · SBFS·Orbit Studio 성과/출시 여부.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2027-01-01-crawl-69.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+
+---
+
+## 2027-01-01 21:4x KST — Pickle (피클) — 70회차 크롤링 — 1/1 휴장(LME·上期所 → 1/4) · CBP CSMS #70789607: 미 정제구리 15% 1/1 00:01 ET 발효(9903.82.27 · ACE 2/1~) · 恒大地产 파산 선고 · 碧桂园 $120억 지급 중단 · Fortune 1/1 Amazon Instinct ↔ Muse 차단 · 쿠팡 외부 에이전트 금지 · Hookpair «Andromeda 랜딩 채점 아님» · @Stellakjbk 리텐션 → 필터 57번 · @GeekCatX 中 5플랫폼 → R-crazygames §10 · 수의계약 법령 원문 → R-2026-gov §9 · @marc_oschoi 6,625(+10) · llama.cpp b13880 · ComfyUI +1 · three dev +12 · BACKSTOCK · 알루퍼스
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2027-01-01 21:00 KST 정기 실행(70회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · **신규 노트 0**(전부 기존 노트 § 보강) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-aluminum-acrylic-actual-20261123]] **§4.84** · [[M-gov-modular-furniture]] **61** — 1/1 휴장 재확인(LME Notice 26/231 · 上期所 1/1~1/3 → 1/4 재개 · 财新/RatingDog 12월 PMI 1/4 09:45 CST `[미발표]`) · **CBP CSMS #70789607(12/31 16:46 EST)** — 미 정제구리 15% **1/1 00:01 ET 발효** · HTS 9903.82.27 · 2028-01-01 30% · ACE 제련·주조국 보고 2027-02-01~ · **美 가구 30%·캐비닛 50% 1/1 발효 유지**(새 유예 없음 · CBP 2027 지침 `[미확인]`) · **恒大地产 파산 선고**(2026-12-31 广州中院 (2026)粤01破395-1호 · 채권 신고 약 1.2조 위안 vs 화폐자금 3.8억 위안 · 회생·화해 신청 0) · **碧桂园 해외채무 원금 $120억 초과 지급 중단(12/30~ · 9개 수단)** — 알고리즘 수요는 방향성 추정(직접 수치 `[미확인]`).
+- [[R-meta-creative-supply-20261122]] **§4.68** · [[M-agent-loop-graph]] **§70** — Fortune 1/1 **Amazon Instinct 텍스트 추천 허용(12/21~ · 초대제 · 건별 승인/지출 한도 · 스폰서는 클릭 후)** ↔ Muse 차단 · Walmart Muse 체크아웃 · **쿠팡 외부 AI 에이전트·봇 무단 접속 금지(1/1)** · **Hookpair 12/31 «Andromeda는 랜딩페이지를 채점하지 않는다»** · Grok Bot 머천트 포털(Signature-Agent) · JCB×Google Cloud 의도 검증 PoC.
+- [[M-b2b-reels]] **성과 필터 57번** — **GameAnalytics 2026** 중앙값 D1 22% · D7 <4% · D30 0.68~0.79% · 상위 1% D1 64~68% · **@Stellakjbk X Article** — SDT(유능감 1순위)·Andersen 2012 4.5만 명 튜토리얼 실험(복잡 +29%)·가변 보상·«아까운 실패»·미완성 훅·STEPPS 6요소.
+- [[R-crazygames-html5-sdk-20261216]] **§10** — **@GeekCatX X Article «2027 春节 AI 轻游戏»** 교차검증: 小红书 小工具 12/7 买断 1~500元 · 抖音小站 12/15 · TapTap Play 12/18 · B站 Toy 2亿 · 快手 Yoola 12/19 公测 · 春节 2/5~13 9일 · **刷广告/打金** 리스크 · 21jingji 반대 증거(B站 Toy 12/21 13,411 作品 · 최근 30일 1만+ 체험 7.5% · 중앙값 98회).
+- [[R-2026-gov-furniture-procurement]] **§9** — **수의계약 법령 원문 교차확인**: 국가계약법 시행령[시행 2027-01-01] 제26조①5호가목(2,000만 원 이하 일반 · 2,000만 원 초과~1억 원 이하 소기업·소상공인/여성기업 등 · 5,000만 원 이하 청년창업기업(대표자 39세 이하)) · 제30조①2호(1인 견적 2,000만 원 · 여성기업·장애인기업·사회적기업 5,000만 원) / 지방계약법 시행령 제25조①5호·제30조 · **«1인 창업» 특례 조문 없음** · 국립대·국가기관은 국가계약법.
+- [[R-threads-branding-benchmark-20261121]] **§4-46** — @marc_oschoi **6,625(+10)** · 새 글 4건+답글 2건(조회 296·50·528·354·36) — «런칭 전 타겟고객 확보» · «질문 20개».
+- [[R-local-ai-stack]] **§77** · [[R-3d-configurator-architecture-20261123]] **§4.57** — llama.cpp **b13876→b13880 3빌드(4커밋 · Metal 0 · #31156 graph arenas per topology · #36408 OpenCL FA decode GQA2 · #36367 UTF-8 커널 · #36357 Adreno fix)** · MLX +0 · ComfyUI +1(Tencent Hy3D UV 4.0 #18794) · Codex +0 · three dev +12(r188 유지) · **BACKSTOCK**(벽면 수납 3D 컨피규레이터 · 치수 검산 · 도면 저장) · **알루퍼스 alendless_modular system S01**(알루미늄+유리 · 2724×424×1660mm · 6,578,000원).
+- `vault/00-index.md` 70회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§65** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2027-01-01-crawl-70.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **원자재 `[확인·1차·공식]`:** 1/1 휴장(LME·上期所 → 1/4 재개) · 财新/RatingDog PMI 1/4 09:45 CST `[미발표]` · CBP CSMS #70789607 미 정제구리 15% 1/1 00:01 ET 발효 · 美 가구 30%·캐비닛 50% 1/1 유지 · 恒大地产 파산 선고 · 碧桂园 $120억 지급 중단.
+2. **AI 커머스 `[확인·2차·매체]`:** Amazon Instinct 텍스트 추천 허용 ↔ Muse 차단 · 쿠팡 외부 에이전트 금지 · Hookpair «Andromeda 랜딩 채점 아님».
+3. **유진 님 대화 3건 `[확인·2차·아티클 인용]`/`[확인·1차·법령]`:** Stellakjbk → 필터 57번 · GeekCatX → R-crazygames §10 · 수의계약 → R-2026-gov §9.
+4. **스레드·스택 `[확인·1차·공식]`:** @marc_oschoi 6,625(+10) · llama.cpp b13880 3빌드 · ComfyUI +1 · three dev +12.
+5. **남은 `[미확인]`:** 财新/RatingDog PMI(1/4) · 1/4 중국 첫 고시 · 1/5 LME 정산 표시 · 美 목재·가구 CBP 2027 지침 · 恒大 파산 충격의 알루미늄 수요 직접 지표 · three r188 승격(핀 r187 유지) · 우리 24GB 맥 실측 0.
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2027-01-01-crawl-70.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

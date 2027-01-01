@@ -1764,3 +1764,14 @@ created: 2026-11-21
 - **three.js `[확인·1차·공식]`:** **r188 유지**(태그 ef8cc6431e · r187 7e89746a68) · **12/31 12:15Z 이후 +0**(최신 a4b7d83 #36206 · 68회차 보도분).
 - **우리에게 `[설계]`:** ⑴ **llama.cpp 정식 v1.3.0·ggml 1.4.0** — 납품·스크립트 핀 버전을 적을 때 «b138xx nightly» 대신 **v1.3.0**을 기준선으로(설치 금지 G1 유지) ⑵ **BPE pre-tokenizer regex 엔진** — 로컬 한국어·중국어 토큰화 불일치 이슈 추적 후보 ⑶ **mtmd 이미지 크기 상한 #35120** — 로컬 OCR·문서 파이프라인 안전 기본값 ⑷ **MoE 캐시 Vulkan·host tier** — 24GB 맥 실측은 여전히 0.
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · v1.3.0 릴리스 본문 전문 · Codex alpha.34 이후 릴리스 · three r188 승격(핀 r187 유지).
+
+
+## §77 1/1 저녁 — llama.cpp **b13876→b13880 3빌드**(4커밋 · Metal 0: graph arenas per topology #31156 · OpenCL FA decode GQA2 #36408 · OpenCL UTF-8 임베딩 #36367 · Adreno A6x q4_0 fix #36357) · MLX +0 · ComfyUI **+1**(Tencent Hy3D UV 4.0 #18794) · Codex +0(alpha.34 그대로) · three dev **+12** (2027-01-01 21:1x KST · GitHub API)
+
+- **llama.cpp `[확인·1차·공식]`:** 새 릴리스 **b13877 · b13879 · b13880 — 3빌드 · 4커밋**(b13876 12/31 18:47Z 이후) — ① `2dfe4b4a` opencl: flash attention decode GQA 2·head 128 속도 향상 #36408 ② `87e4d57f` opencl: 비UTF-8 호스트에서 커널 임베딩 UTF-8 #36367 ③ `9965d267` **llama: graph arenas per topology — compute buffer를 공유하는 scheduler #31156** ④ `2836c22f` opencl: Adreno A6x q4_0 noshuffle GEMM 부모 버퍼 경유 수정 #36357. **이 구간 Metal 0.** 최신 태그 v1.3.0(12/31 14:33Z) 그대로.
+- **MLX `[확인·1차·공식]`:** 1/1 커밋 **+0** — 최신 릴리스 v0.33.0(12/18) 그대로.
+- **ComfyUI `[확인·1차·공식]`:** **+1** — `0aa03ca6` [Partner Nodes] Tencent Hy3D UV 4.0 노드 #18794(10:42Z) · 최신 태그 v0.50.0(12/23) 그대로.
+- **Codex `[확인·1차·공식]`:** **+0** — 최신 0.181.0-alpha.34(12/28) 그대로.
+- **three.js `[확인·1차·공식]`:** dev **+12**(1/1 06:52~10:54Z) — SMAA edge flag RG8 텍스처(#36226·#36230·#36231) · WebGLRenderer `floor()` vs `round()` #36217 · LDrawLoader 반복 부품 중복 처리 #36223 · copyright 2027 · builds 갱신. **r188이 최신 태그**(12/21) — 우리 핀 r187 유지.
+- **우리에게 `[설계]`:** ⑴ **#31156 graph arenas(토폴로지별 arena · scheduler가 compute buffer 공유)** — 로컬 멀티 scheduler 서버 메모리 구조 변경, self-host·로컬 서버 계획에 직접 관련(우리 실측은 아직 0) ⑵ **ComfyUI Hy3D UV 4.0** — 3D 에셋 UV 자동화 후보(설치 0) ⑶ three dev는 추적만 — r188 승격 판단 유지(핀 r187).
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · #31156 성능 수치(벤치 미열람) · Codex alpha.34 이후 릴리스 · three r188 승격 여부.

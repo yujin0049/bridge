@@ -1,0 +1,129 @@
+{
+ "run": "2027-01-01-crawl-70",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-aluminum-acrylic-actual §4.84 + M-gov-modular-furniture 61 — 1/1 휴장 재확인(LME Notice 26/231: 1/1 휴장 · 대체 3M prompt 1/4 → 다음 정산 1/4 → 1/5 KST 표시 · 上期所 公告 302호·工作安排 455호 1/1~1/3 휴장 · 1/4 08:55~09:00 집합경매 · 夜盘 재개 · 12/31 중국 확정 유지 长江 17,850 · 南储 17,790 · 加工費 500/500/700 · 财新/RatingDog 12월 제조업 PMI 1/4 09:45 CST [미발표]). CBP CSMS #70789607(12/31 16:46 EST · govdelivery): 12/30 포고 집행 지침 — 2027-01-01 00:01 ET부터 반입·보세창고 반출 기준 15% 추가 · HTS 9903.82.27(7403.11.00·7403.12.00·7403.13.00·7403.19.00 + 7403.21.00·7403.22.00·7403.29.01) · 2028-01-01 30% · drawback 조건 · FTZ privileged foreign status · 제련·주조국 보고 ACE 2027-02-01~ · country of smelt 정의. 美 목재·가구·캐비닛 1/1 발효 유지(The Company Chronicle 12/30 · Peacock Tariff 12/31 16:48 · Bloomberg Government 1/1 — 캐비닛·밴리티 25→50% · 장식목재 가구 25→30% · 침엽수재 10% · UK 10% / EU·JP·KR·TW 15% all-in · CBP 2027 지침 [미확인]). 恒大地产 파산 선고: 2026-12-31 广州中院 (2026)粤01破395-1호(中新网 1/1 16:03 · 观点网 · 联合早报 · Reuters/Investing 12/31 · BBC中文 · DW · 同花顺) — 2026-08-21 受理 · 채권 신고 약 1.2조 위안(11,961.45억 위안 · 3,356호·5,471건) · 화폐자금 약 3.8억 위안 · 대외채권 3,707.6억 위안(비관계사 67.2억 위안) · 부동산 5,350건 · 지분 179개사 · 회생·화해 신청 0. 碧桂园 해외채무 지급 중단: 12/31 공시 — 2026-12-30부터 · 원금 $120억 초과 · 9개 수단($75억 제로쿠폰 강제전환사채 2종 · 우선어음 $26.5억/$10.9억/$10.4억 · 대출 4건 56,733,969+27,991,906+456,630,656+88,999,979 USD) · 총차입 1,426.6억 위안(824억 위안 디폴트) · 현금 57.4억 위안(Caixin 12/31 21:30 · Business Times 1/1 · 联合早报 · 新浪财经). 중국 부동산→건자재·알루미늄 수요 파급은 방향성 추정(직접 수치 [미확인]) · 恒大深圳案 0.027236%는 다른 법인 · 2026-12 중앙경제공작회의 表述 이동 · 项目制融资新政."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-meta-creative-supply §4.68 + M-agent-loop-graph §70 + M-b2b-reels 성과 필터 57번 — Fortune 1/1(Hillary Remy · 07:01 ET): Amazon이 12/21부터 Instinct의 텍스트 상품 추천 허용(초대제 · 링크 문자 → Amazon 앱·웹 구매 · 스폰서는 클릭 후 · 건별 승인/지출 한도) ↔ 9월 Muse 차단 · Walmart는 11/24부터 Muse 체크아웃 · 기존 §4.60 Amazon×Instinct 정리와 같은 거래(새 조각은 초대제·승인/지출 한도·스폰서 위치). 파이낸셜뉴스 1/1 13:01 — 쿠팡 AI 이용 정책 개정: 사전 승인 없는 외부 AI 에이전트·봇·크롤러의 접속·이용 금지(접속 단계부터 제한). Hookpair 12/31 «Meta Andromeda and your landing pages» — Meta 엔지니어링 글(2024-12-02)은 Andromeda를 리트리벌 단계 설명일 뿐 랜딩페이지 채점 내용 없음(«페이지 점수» 주장 미지원). AI Tamer 1/1 — Grok Bot 머천트 포털(Signature-Agent·키 디렉터리). Notes from the Terminal 1/1 — JCB×Google Cloud 의도 검증 PoC 후속. @Stellakjbk X Article(2138612156136656896 · 12/31 13:12Z · 조회 1.5만+) — GameAnalytics 2026 Mobile & PC Benchmarks(16,262 게임 · 중앙값 D1 22% · D7 <4% · D30 0.68~0.79% · 상위 1% D1 64~68% · D7 25%+ · D30 13~15% · PC D1 9%/D7 1.7~1.8%/D30 0.3%, Gamigion 1/15 · gameindustrylibrary 6/4 · InvestGame PDF 교차확인) · SDT(PENS · Ryan·Rigby·Przybylski 2006) · Andersen 2012 CHI 4.5만 명·3게임·8설계(복잡 +29%) · 가변 보상·«보스 피 1%» 아까운 실패·미완성 훅·STEPPS 6요소 — 미확인 수치 분리(AppsFlyer Q3 2026 원문 미열람)."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-crazygames-html5-sdk-20261216 §10 — @GeekCatX X Article(2137228302607929344 · 2026-12-27 16:58Z · 조회 245만+ · blocks 179 · fxtwitter API 직접 열람 · waytoagi 12/28 전재) «2027 春节 AI 轻游戏赛道实战拆解» 교차검증: 5개 플랫폼 타임라인(21jingji 12/23 — 12/15 抖音小站 · 12/18 B站 Toy 누적 2억+ · 12/19 快手 Yoola 全员公测(11/17 내측) · GeekCatX의 12/7 小红书 小工具 全量 1~500元 买断制 · 12/15~23 抖音 小站 竖屏→横屏→PC · 12/18 TapTap Play · 小红书×阿里云 Meoo 12/15 · 11월 초 1.2만 创作者·6만 作品·4.54억 회 사용 · 小红书 ±50% 调价) · 春节 2/5~13 9일(国办发明电〔2026〕10号 · 1/31·2/14 上班). 글의 eCPM 15~30→30~60元 · DAU 3,000·人均 3회·35元 → 하루 315元 · 9일 2,800~4,800元 · 小红书 14.1元→净 12.7元 · 抖音 커미션 20~35% · BIP 220万元 · Yoola 10万元은 글쓴이 자체 산수·미검증. 刷广告/打金 리스크 — 기기 지문·동일 IP·동시 접속·전환 미달·행동 엔트로피 → 익월 28일 정산 전 단가 하락·차감·영구 정지. 반대 증거(21jingji) — B站 Toy 12/21 13,411 作品 · 최근 30일 上线 ~7,500 중 체험 1만+ 7.5% · 10만+ 1.6% · 100만+ 5개 · 中位 98회 · 2026 小程序 게임 시장 720.12亿元(+34.51%)."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-2026-gov-furniture-procurement §9 — 수의계약 법령 원문 교차확인(국가법령정보센터 [시행 2027-01-01]): 국가계약법 시행령(대통령령 제36927호 · 2026-12-10 개정) 제26조①5호가목 — 2) 2,000만 원 이하 물품 제조·구매·임차·용역 · 3) 2,000만 원 초과 1억 원 이하 소기업·소상공인 · 5) 같은 구간 여성기업·장애인기업·사회적기업 등 · 7) 5,000만 원 이하 청년창업기업(중소기업창업 지원법 제2조⑪: 대표자 39세 이하) · 8) 5,000만 원 이하 인구감소지역 본점 기업 · 9) 5,000만 원 이하 국가연구개발사업 연구시설·장비. 제30조①2호 — 2,000만 원 이하 1인 견적 · 단서 여성기업·장애인기업·사회적기업 5,000만 원 이하 1인 견적. 지방계약법 시행령(대통령령 제37050호 · 2026-12-31 타법개정) 제25조①5호 — 나) 2,000만 원 이하 · 다) 2,000만 원 초과 5,000만 원 이하 청년창업기업 · 라) 바) 2,000만 원 초과 1억 원 이하 소기업·소상공인 / 여성기업 등 · 사) 5,000만 원 이하 임대차 등 · 제30조①2호 단서 청년창업기업·여성기업 등 5,000만 원 이하. «1인 창업» 특례 조문 없음 · 여성기업 정의(여성기업법 시행령 제2조) · 국립창원대(남해캠퍼스)는 2026-03-01 통합 이후 국가계약법 적용."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads-branding-benchmark §4-46 + R-local-ai-stack §77 + R-3d-configurator-architecture §4.57 + TASK §65 + 00-index 70회차 절 + 05-raw 기준일 + STATE·HANDOFF·BUSINESS_MASTER + run JSON — @marc_oschoi 6,625(+10) · 새 글 4건+답글 2건(DhpJ7c3Iym0 조회 296·5 · DhpKIKmo3M8 조회 50 · DhpEveuI_l_ 조회 528·11 · Dho4wi7I0ww 조회 354·5·댓글 2 · Dho4yn8I-F2 조회 36 · «질문 20개»). GitHub API(1/1 21:0x KST): llama.cpp b13877·b13879·b13880 3빌드 4커밋(2dfe4b4a #36408 OpenCL FA decode GQA2 · 87e4d57f #36367 OpenCL UTF-8 · 9965d267 #31156 graph arenas per topology · 2836c22f #36357 Adreno A6x fix · Metal 0) · MLX +0(v0.33.0) · ComfyUI +1(0aa03ca6 Tencent Hy3D UV 4.0 #18794) · Codex +0(0.181.0-alpha.34) · three dev +12(r188 유지 · SMAA RG8 #36226/#36230/#36231 · floor() #36217 · LDrawLoader #36223). 새 레퍼런스: BACKSTOCK(Contra 12/28 · 77→84→87 · 313.2→284.7cm 치수 검산 · 도면 저장) · 알루퍼스 alendless_modular system S01(29CM 12/29 · 알루미늄+유리 · 2724×424×1660mm · 6,578,000원 · 4~6주) · FORMAÉ · Shipka · HAY Pier System 12."
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2027-01-01-crawl-70.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "fc45162fc915dfeb8db4547107b4562e81219ee125b5d57532200db05a28c032"
+  },
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "6b35bd89845c6a4ecdf2a729836a7f2edf812d39e133b29b1ed5a8c571401ba7"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "a8ae0f31b0cfe31b8febb02742430780716b2ebf5866461cb4424ee75ce51983"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "bb96ba1981b4d4644014c17dae5c153bc73b71bff233160914c9781aa25f34b4"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "d76a3b490948bb168a59e391632c15ffe98b5c745df5238fc98584da30c7c671"
+  },
+  {
+   "path": "vault/70-research/R-crazygames-html5-sdk-20261216.md",
+   "sha256": "274bbe46589652fa7b5becbaa1cd0f395dd20569ad5ce241e3a0a838cebfed51"
+  },
+  {
+   "path": "vault/70-research/R-2026-gov-furniture-procurement.md",
+   "sha256": "17dceb2da2b4196d8481c4213bef23c5588f7d4a3eb4b818f641fe397e15ac1f"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "4db295cdc886de96a768e36eadc5ab24f92a5ce7c21092d1d89a1b25886ed8ff"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "a40b3399a10a5f370f50ea18e7e26ac17cf926c8294433e28a1f9cafc04e683c"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "3db29b9aa286fdaadc88a9c0d87bd1c2f40356a3e306214ba2d9509c7ba0c68c"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "a699a7515739b804e59189ab3b3e631df922d5043fd068e80232d452b678bcbd"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "27089476cfb0f4a75ca88cb6f7022fcca7b01f335990ce992dda61be49cf4181"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "4f7fe43d45e8ae0bc473816810991a6c59a0b3d8cded2f9d8f59568f64548dad"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "3efd654af10c09265864e6eb418fe949d6351391da1bc390bd0008ed03927871"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "b41441e550413e400c6164ea97e2882578c56b6483879efae3d4b9152723e42e"
+  },
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "694df0e6193d8da7b24c9de3bc9867c6c51fdb9e002d80a80076e086a6c011ca"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "70회차는 신규 노트 0 + 기존 노트 § 보강(R-aluminum §4.84 · R-meta §4.68 · R-threads §4-46 · R-local-ai §77 · R-3d §4.57 · R-crazygames §10 · R-2026-gov-furniture-procurement §9) + 모듈 3곳(M-agent-loop §70 · M-b2b-reels 성과 필터 57번 · M-gov 61) + TASK §65. 유진 님 1/1 대화 발굴 3건(@GeekCatX X Article · @Stellakjbk X Article · 공공 소액 수의계약 법령)을 각각 교차검증해 반영(미확인 수치 분리). V3/V5는 파일 단위 검사라 이번 회차가 새로 쓴 구간만 따로 확인했다 — 새 불렛마다 [확인·1차/2차/기관/공식/시세/학술/열람·자기서술/아티클 인용/대화/법령/미확인/설계] 태그를 붙였고, BUSINESS_MASTER·HANDOFF·STATE·00-index·05-raw/00-raw-inbox의 요약/상태 줄은 49~69회차와 같은 이유로 제외했다. numbers_paths/phrase_paths는 49~69회차와 같은 이유로 빈 배열(not_checked 정직 표기). 외부 발송·결제·계정·설치·게시 0건 · 0원. 시각: 2027-01-01 21:0x~21:4x KST. 원자재 — CBP CSMS #70789607(govdelivery · 12/31 16:46 EST) · White House Fact Sheet/Annex(12/30) · The Company Chronicle 12/30 · Peacock Tariff Consulting 12/31 16:48 · Bloomberg Government 1/1 · Forwarder News 12/30 · Traverse Intel 12/24 · 中国新闻网 1/1 16:03 · 观点网 1/1 · 联合早报 1/1 · Reuters(Investing 12/31 21:15 ET) · BBC中文 · DW 1/1 · 同花顺 1/1 2건 · 财新 12/31 21:30 · Caixin Global 1/1 · Business Times 1/1(Reuters) · 新浪财经 1/1 · aastocks 공시 PDF(12/31) · hket 12/31 · LME Notice 26/231 · LME trading times 페이지 · marketsopen.today · 上期所(69회차 확인 유지). AI 커머스 — Fortune 1/1 07:01 ET(Hillary Remy) · 파이낸셜뉴스 1/1 13:01 · Hookpair 12/31 · AI Tamer 1/1 · Notes from the Terminal 1/1. 대화 발굴 — @GeekCatX X Article 2137228302607929344(fxtwitter API 본문 179 blocks · 12/27 16:58Z · 조회 245만+) · 21jingji(AI价值官) 12/23 · 国务院 国办发明电〔2026〕10号(11/5) · waytoagi 12/28 · devs.you 12/26 · NexV 12/8 · @Stellakjbk X Article 2138612156136656896(fxtwitter API 본문 168 blocks · 12/31 13:12Z · 조회 1.5만+) · GameAnalytics 2026 Mobile & PC Gaming Benchmarks(Gamigion 1/15 · gameindustrylibrary 6/4 · InvestGame PDF) · 국가법령정보센터: 국가계약법 시행령(대통령령 제36927호 · [시행 2027-01-01]) 제26조·제30조 · 지방계약법 시행령(대통령령 제37050호 · [시행 2027-01-01]) 제25조·제30조 · 중소기업창업 지원법 제2조⑪(39세 이하) · 여성기업지원에 관한 법률 시행령 제2조. 스레드 — threads.com/@marc_oschoi 프로필(팔로워 6,625) + 개별 글 5건 페이지(조회 296·50·528·354·36). 스택 — GitHub API: ggml-org/llama.cpp·ml-explore/mlx·comfyanonymous/ComfyUI·openai/codex·mrdoob/three.js(commits/releases/tags/compare). 3D — Contra 12/28·12/29 · 29CM 12/29 · ThemeForest 12/30 · Finnish Design Shop 12/31. 반영 목록: vault/70-research/R-aluminum-acrylic-actual-20261123.md §4.84 · R-meta-creative-supply-20261122.md §4.68 · R-threads-branding-benchmark-20261121.md §4-46 · R-local-ai-stack.md §77 · R-3d-configurator-architecture-20261123.md §4.57 · R-crazygames-html5-sdk-20261216.md §10 · R-2026-gov-furniture-procurement.md §9 · vault/10-modules/M-agent-loop-graph.md §70 · M-b2b-reels.md 성과 필터 57번 · M-gov-modular-furniture.md 61 · tasks/inbox/TASK-20261122-001.md §65 · vault/00-index.md 70회차 절 · vault/05-raw/00-raw-inbox.md 기준일 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

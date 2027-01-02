@@ -1,0 +1,129 @@
+{
+ "run": "2027-01-02-crawl-71",
+ "loop": "crawl",
+ "node": "verify",
+ "nodes_done": [
+  "ingest",
+  "classify",
+  "build",
+  "verify"
+ ],
+ "actions": [
+  {
+   "type": "file_write",
+   "detail": "R-aluminum-acrylic-actual §4.85 + M-gov-modular-furniture 62 — 1/1~1/2 휴장(1/4 재개 · 上期所 1/4 08:55~09:00 집합경매 · LME 1/4 정산은 1/5 KST 표시) · 财新/RatingDog 12월 제조업 PMI 1/4 09:45 CST [미발표] · 12/31 확정 유지(长江 17,850 · 南储 17,790 · 加工費 Φ120 佛山 500 · 无锡 500 · 南昌 700 · LME Cash 2,485.00 · 3M 2,465.50 · 재고 221,425). 트럼프 12/31 Mar-a-Lago «Nothing imminent, but Iran is misbehaving» (12/30 NYT·Axios·WSJ 국가안보팀 검토 보도 뒤) · 이란 외무 Araghchi «ready for war» · 카타르 국왕 중재 · 1/1 폭발설 부인(IRIB·Tasnim·미 당국자 fake news). 12/31 종가 브렌트 +7.1% $90.33(2026 +48%) · WTI +5.9% $80.87 · Reuters 설문 29명 2027 브렌트 평균 $82.33 · 에너지가 유일 상승 섹터. 휴장 중 24/7 무기한 선물 — 1/2 05:42 SGT 바이낸스 WTI $82.96(+2.7% · 고 $84.54 · Ainance·1/2 경제 브리핑) ↔ 09:07 KST CoinGlass $85.53(+5.48% · 24h 고 $87.18 · OI $472.73M +26.39%) ↔ Investing.com 1/1 종가 81.37 — 거래소·시각 차 병기 [미확인·집계 차]. 미 CVSA(Connected Vehicle Security Act of 2026 · 12/30 서명 · 중국·러시아·이란·북한 연계 차량·부품·SW 수입·제조·판매 최소 15년→2042 · HW 2030~ · 상무부 연장 가능 · 중국 지분 25%→2030년 20%)에 중국 상무부 1/1 «resolutely take countermeasures … in due course» · «extremely egregious» · WTO 위반 주장 · 지난달 GM 등 소환. 캐나다산 승용차·핵심 부품 25→35% 포고(12/31 · 8월 50% 위협보다 낮음 · USMCA 적격은 미국산 내용 제외 가치에만 · 상무부 Federal Register 고시 후 1주일 이내 발효 — 1/1 오후까지 미고시 · 캐나다 소식통 «2주 뒤쯤» · 대형 트럭 25% 유지) · Carney «entirely unjustified»·USMCA 위반·보복 경고(125,000 캐나다 · 800,000 멕시코 · 100만 미국 노동자) · Scotiabank 실효 관세율 ~17.5%(현행 ~12.5%) · 부품 목록 C$29B→~C$8B · 승용차 C$38B 35% + C$6B 25% [확인·2차·기관 코멘트]. 우리에게 [설계]: 1/4까지 견적 기준일 12/31 유지 · 유가 리스크=운임·에너지 상방 → 유효기간 짧게 · CVSA·캐나다 35%는 알루미늄 관세 아님 · 무기한 선물을 월요일 시세로 쓰지 않기."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-meta-creative-supply §4.69 + M-agent-loop-graph §71 + M-b2b-reels 성과 필터 58번 — Cafe24(조선비즈 1/1 · 카페24 제공): 2026 H2(7/1~12/20) 생성형 AI 경유 일평균 방문 약 76,000(+189.6% vs H1) · 네이버·구글 기존 검색 −7.5% · AI 경유 일평균 주문 250→741 · AI 유입 상위 30몰 51.7%가 상품 상세페이지 직행(네이버 22.7% · 구글 28.9%) · Adobe Cyber Monday AI 유입 +1373%(2년) · 카페24 자사 제공·자기보고 · 대상 몰 수·판정 기준·전체 비중 미공개 · 전환율 0.95%→0.98%(자체 계산)=유입 증가가 주문 증가 · 전자신문 12/29 별도(6.3배·전환율 0.60→0.91%·상위 200몰 60% PDP) 병기. Target 12/30 테크 리뷰(corporate.target.com): AI 유입 +800% YoY(비중 미공개 · CEO 8월 still small) · Ask Target 사용자 구매율 전체 디지털 대비 2배+(선택 편향) · Jul~Sep ChatGPT 쇼핑 응답 22% 등장(2위) · UCP 공동 개발. Parloa×Dynata 홀리데이 설문(WWD Sourcing Journal · Agentic Commerce Daily 1/2): AI 비서 최신뢰 22% · 리뷰 18% · 지인 15% · 판매자 자체 사이트 10% · 직감 33% · 57% AI 쇼핑 사용(GenZ 76%↔Boomer 31%) · 46% 개인 에이전트(Muse·Dot·Instinct)에 질문 · 주문·배송 20% · 반품·환불 18% · 정확성 확인 13% · 1/5 AI 때문에 구매 포기 · Parloa 의뢰·표본 미확인. PYMNTS Gen X(1/1 요약 · 2026-10 보고서): Google 50% · Walmart 40% · Amazon 39% · ChatGPT 21% · YouTube 21% · AI 도구 18% · 매장 비교 53%. Coupa 1월 GA(FF News 12/31): Autonomous Negotiation Agent · Payment Batch Approval Agent(100시간+ 절감 추정) · 정책 컴플라이언스 · 조사 72% 개방 ↔ 1% 미만 사용. Google AI Mode 쇼핑 광고 «Store pickup»/«Pickup tomorrow» 라벨 1/1 목격(Search Engine Watch · 미발표). WhatScales Creative Index Jan 2027(1/1 갱신 · 벤더 집계): 160,323 위닝 광고 · 30일 신규 544,597 · 43 포맷 · Unboxing 4,094(1,939 브랜드 · 승률 19%) · ASMR 승률 24% · Product in the Trash 154개(점유 1.4× 최고 상승) · Offer 훅 14.7%(+9.2pt · 신규 21.4% vs 기존 12.2%) · Callout 25.2%(−2.4) · Bold claim 23.5%(−4.3) · Excitement 27.1%(+7.0pt) · «승률»=브랜드 상위 10위(Ad Library 노출 순) 비율=매출 아님. Volume(tryvolume.app 1/1 갱신): 2,371 라이브 광고 · 587 브랜드 · 116일 · product demo 34% · static 15% · talking head 13% · 1인칭 스토리 훅 11% · 오가닉 75개(28 계정)."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-threads-branding-benchmark §4-47 + R-local-ai-stack §78 + R-3d-configurator-architecture §4.58 — @marc_oschoi 프로필 직접 열람(1/2 09:1x KST): 팔로워 6,625(±0) · 새 글 6건 · 7h 3건(≈1/2 01:5x KST): DhqPj0YksFs 조회 210(일본 큐텐 진출 단순 견적 비교·브랜딩 선) · DhqNg3aEvIe 조회 172·댓글 1(일본 표현·억대매출 사례·상위노출·소비자 구매행태·판로·백화점·팝업·메가데뷔) · DhqNvb5Ejoe 조회 19(수출바우처보다 플랫폼 특성·구매옵션·메가와리·트래픽 경로·알고리즘·주력 가격대) · 11h 3건(≈1/1 22:0x KST): Dhp2dfGo0H4 조회 560·좋아요 5·리포스트 1(«똑같은 목소리» 3개월 매출 10배) · DhpxlHyI3cO 조회 402·좋아요 5·댓글 1·공유 1(비주얼 10% vs 신뢰/차별성/브랜딩 관점 90%) · DhpyA5Io8QL 조회 72·좋아요 1(대놓고 영업/홍보는 하수·간접 어필). GitHub API(1/2 09:1x KST): llama.cpp b13880→b13895 10빌드(16커밋 · Metal 0 · CUDA MXFP4 정렬 로드 #36172 · CUDA Q4_K/Q5_K MoE MMQ #36297 · Vulkan rms_norm 융합 제거 #35720 · Vulkan Intel split-k #36411 · WebGPU FA f16 스케일 #35064 · Jinja 6건 #36493/#36421/#36479/#36455/#36454/#36396 · gguf-py #36525/#36465 · chat #36520 · HIP/CUDA get_rows #36253 · CUDA Q8_1 #36369 · mtmd 오디오 #36168) · MLX +0(dc57a469 · v0.33.0) · ComfyUI +1(619d70d5 MAGI-2.5 nodes #18804) · Codex +0(alpha.34) · three dev +1(1872dc4a LOD update one level #36237 · r188 유지). Claude Marketplace «3D Product Configurator Design» Pagespool Verified v1.0.0(1/1 · Listed Dec 2026) + Connector Pagespool 3D Website and Game Maker for three.js · Zephro 3D E-Scooter Store v2.0.3(1/1 · 색상·소재→SKU→실카트) · BoothTailor 3D Studio(1/18 예정 · 360° 테이블커버·DPI 프리플라이트·PDF)."
+  },
+  {
+   "type": "file_write",
+   "detail": "R-bauhaus-retro-desk §7 신설 + M-opaline-editorial-commerce §12 신설 — PCB 아트·금박 NFC 명함 레퍼런스(배경: 유진 님 1/2 새벽 downloads/pcb-art-starter/launch-pack.md — 00:52~01:30 KST JLCPCB·嘉立创 즉시견적 실측: 85.6×54·2층·1.6mm·검정+ENIG 1u·5장 JLCPCB $19.10+E-POST $1.50=$20.60(≈₩27,391) · 嘉立创 ¥133.24(≈₩26,536) · 금박 4.11%+1.62%=5.73% · 검정+풀컬러 실크 양 공장 불가 · 주문·결제·계정 0). Derock PCB Business Card(2026-09-21 · nRF52840 2.4GHz 스펙트럼 분석기 · 앞면 NFC 코일 · 뒷면 ruler·SMD·고양이 · 검정+흰 실크 · ENIG 이름 · Inkscape→KiCad SVG) · Wilson Harper(21 LED NFC 에너지 하베스팅 · 얇게 · 고정밀 실크+ENIG) · Sealflux(NT3H1101W0FHKH · 4 LED · 220nF · 85.6×54 · 검정+ENIG) · kj101dis(ATtiny402+CR2032 · 6 LED · 흰+ENIG · ST25DV04KC-IE6S3 C3304276 5개 $4.63) · manji-0(89×51 · 0.8mm · 검정+흰 실크+ENIG · NT3H2111W0FHKH C710403 · 안테나 29×45mm 5턴 0.25/0.30mm · 이름=ENIG 구리 · C1 10pF NP0 C301961) · wjat2333(嘉立创EDA Pro 4.1.71 · 66.7×99.8mm · R4 · 양면 컬러 실크+沉金 · NT3H2111 C710403 · 10Ω 0402 C2906862 · LED 0603 C965799 · 온보드 코일 · NFC 工具箱) · Michael Cutler(2026-10-26 · AI 보조 KiCad 3리비전 · 제작·실측 0 정직 · 1536×1024→847 실크 사각형 · QR 0.48mm · 2026-10 공장 옵션 변화 → 견적 화면이 정본). 우리 결정(제안) [설계]: 1호 샘플은 launch-pack 그대로(뒷면 Ø20mm NTAG213 스티커) · 2호는 온보드 코일+NT3H2111 · 금박=ENIG 노출 구리/글자=흰 실크 유지 · 발주 3택은 유진 님 미결."
+  },
+  {
+   "type": "file_write",
+   "detail": "TASK §66 + 00-index 71회차 절 + 05-raw/00-raw-inbox 기준일 + STATE · HANDOFF · BUSINESS_MASTER + data/agent_loop/runs/2027-01-02-crawl-71.json — 판정 0건(raw 0 · promoted 44 · held 2) · 신규 노트 0 · 외부 발송·결제·계정·설치·게시 0건 · 0원 · 기존 확정 덮어쓰기 0건."
+  }
+ ],
+ "commands": [
+  {
+   "cmd": "python3 scripts/vault_index.py --strict",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/golden_check.py",
+   "exit": 0
+  },
+  {
+   "cmd": "python3 scripts/gate_check.py data/agent_loop/runs/2027-01-02-crawl-71.json --strict-numbers",
+   "exit": 0
+  }
+ ],
+ "artifacts": [
+  {
+   "path": "BUSINESS_MASTER.md",
+   "sha256": "bdec11e4d3ca940f1ccb9a31cc0c8e7c4460c4654378d98eb96f7fb0d3b42f2b"
+  },
+  {
+   "path": "HANDOFF.md",
+   "sha256": "5f9a037840f61843d075b8a87843e9377491c1fa625e1f6bebe11eb374e5f874"
+  },
+  {
+   "path": "STATE.md",
+   "sha256": "fdfe729d06e48883c8b923b1a40ab29f82d5df40910a7f445860c315dd8265f0"
+  },
+  {
+   "path": "tasks/inbox/TASK-20261122-001.md",
+   "sha256": "0f9cd912746d357cf93b79dadb312565d121c2e429e4b54f09a166514780769d"
+  },
+  {
+   "path": "vault/00-index.md",
+   "sha256": "e14676ae22b6d8d69aa9f25be6b2a36ec452586d39535c06e0d1a10295350d0d"
+  },
+  {
+   "path": "vault/05-raw/00-raw-inbox.md",
+   "sha256": "f269f97b1ace114389e247d2e04b0691fafff39f4c97e146b6e46780f1411564"
+  },
+  {
+   "path": "vault/10-modules/M-agent-loop-graph.md",
+   "sha256": "58ddcbb3e357c8bb784fda7de36afc1836675e4b32ab225079fd28f6b567bd49"
+  },
+  {
+   "path": "vault/10-modules/M-b2b-reels.md",
+   "sha256": "39cf79aab3aad044d23fb7195da2e4edf796f1e8bfcffe32f1c8d7ee7eb96fcd"
+  },
+  {
+   "path": "vault/10-modules/M-gov-modular-furniture.md",
+   "sha256": "fc0867d2d0da9990ce23e10616b2a8e1261c4e8dc35184ce79c4cdb0f116243f"
+  },
+  {
+   "path": "vault/10-modules/M-opaline-editorial-commerce.md",
+   "sha256": "7ab234a017c60500d808e4bd48af96c4ab4bca2d831044cd24ff17b881bdfcfa"
+  },
+  {
+   "path": "vault/70-research/R-3d-configurator-architecture-20261123.md",
+   "sha256": "928b5698c2c7607b0d0adb5917181eeedbab1d17196e9ab73bc30607643c7981"
+  },
+  {
+   "path": "vault/70-research/R-aluminum-acrylic-actual-20261123.md",
+   "sha256": "5a9ebb2481aa002cbef334bb5b20f645975407fa8e4812ca5486c413df73b825"
+  },
+  {
+   "path": "vault/70-research/R-bauhaus-retro-desk-20261123.md",
+   "sha256": "a89d5592dc721740e1f537e3935195230df92170eaad1731b51f94aec8650abf"
+  },
+  {
+   "path": "vault/70-research/R-local-ai-stack.md",
+   "sha256": "e1aafe6eb88a46bfc5ad014b8c6cd72da2721f7737f290a00b1ca04b561a6ee8"
+  },
+  {
+   "path": "vault/70-research/R-meta-creative-supply-20261122.md",
+   "sha256": "11b5a7aea4b3307f39bf833be6ec7a2ccafddaa30f90eeb5749b4f549d4b2a36"
+  },
+  {
+   "path": "vault/70-research/R-threads-branding-benchmark-20261121.md",
+   "sha256": "503560f543bed925bbd9210ae6faf3846d0e8ca7252fd80317a0fc1ef483df6d"
+  }
+ ],
+ "numbers_paths": [],
+ "phrase_paths": [],
+ "scope_notes": "71회차는 신규 노트 0 + 기존 노트 § 보강(R-aluminum §4.85 · R-meta §4.69 · R-threads §4-47 · R-local-ai §78 · R-3d §4.58) + R-bauhaus-retro-desk §7 신설 · M-opaline-editorial-commerce §12 신설 + 모듈 M-agent-loop §71 · M-b2b-reels 성과 필터 58번 · M-gov 62 + TASK §66. 새 불렛마다 [확인·1차/2차/자사 제공(자기보고)/업체 의뢰 조사/기관 코멘트/개인 프로젝트/벤더 집계/열람·자기서술/미확인·집계 차/설계] 태그를 붙였다. numbers_paths/phrase_paths는 49~70회차와 같은 이유로 빈 배열(not_checked 정직 표기). 외부 발송·결제·계정·설치·게시 0건 · 0원. 시각: 2027-01-02 09:0x~09:2x KST. 원자재 — Arab News/Reuters 1/1 · BBC 1/1 · ynetnews 1/1 · Euronews/CrudeQuant 1/1 · CEO Economy 1/1 · Ainance 1/2 05:42 SGT · CoinGlass 09:07 KST · Investing.com · AFP 1/1 · Reuters/NBC 1/1 · 联合早报 1/1 · CBS 1/1 · WaPo 12/31 · Axios 12/31 · ABC 12/31 · CBC 12/31 · Quartz 1/1 · Scotiabank 1/1. AI 커머스 — 조선비즈 1/1 06:00(변지희) · corporate.target.com 12/30 · Agentic Commerce Daily 1/2 · Agentic Commerce 1/1 · PYMNTS 1/1 · FF News 12/31 · Search Engine Watch 1/1(pickedbyrobots 1/1) · WhatScales Creative Index January 2027(1/1 갱신) · tryvolume.app(1/1 측정). 스레드 — threads.com/@marc_oschoi 프로필 + 개별 글 6건 페이지. 스택 — GitHub API: ggml-org/llama.cpp(commits/releases) · ml-explore/mlx · comfyanonymous/ComfyUI · openai/codex · mrdoob/three.js. 3D — claude.com 마켓플레이스(Pagespool) · dev3.tech(Zephro) · tinylaunch.com(BoothTailor). PCB — derock.blog · wilsonharper.net · github(Sealflux·kj101dis·manji-0·wjat2333) · cutler.sg. 반영 목록: vault/70-research/R-aluminum-acrylic-actual-20261123.md §4.85 · R-meta-creative-supply-20261122.md §4.69 · R-threads-branding-benchmark-20261121.md §4-47 · R-local-ai-stack.md §78 · R-3d-configurator-architecture-20261123.md §4.58 · R-bauhaus-retro-desk-20261123.md §7 · vault/10-modules/M-agent-loop-graph.md §71 · M-b2b-reels.md 성과 필터 58번 · M-gov-modular-furniture.md 62 · M-opaline-editorial-commerce.md §12 · tasks/inbox/TASK-20261122-001.md §66 · vault/00-index.md 71회차 절 · vault/05-raw/00-raw-inbox.md 기준일 · STATE.md · HANDOFF.md · BUSINESS_MASTER.md.",
+ "verifier": {
+  "blocks_consecutive": 0,
+  "block_ids": []
+ },
+ "gates": {
+  "f1_gyeopup": "confirmed"
+ },
+ "budget": {
+  "krw_used": 0,
+  "krw_limit": 0,
+  "api_calls": 0,
+  "api_limit": 0
+ }
+}

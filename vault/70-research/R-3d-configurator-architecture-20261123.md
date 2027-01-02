@@ -1140,3 +1140,13 @@ created: 2026-11-23
 - **참고 `[확인·2차·개인 프로젝트]`/`[확인·1열람·판매사]`:** **FORMAÉ**(Contra 12/29 — Next.js+React Three Fiber 모듈 소파 · 패브릭 교체 · 치수 · 실시간 가격 · 공유 링크) · **Shipka**(ThemeForest 12/30 — Three.js 360° 의자 스튜디오 템플릿 · B2B BOQ 견적 추정 · 27페이지) · **HAY Pier System 12**(Finnish Design Shop 12/31 — 압출 아노다이징 알루미늄 프레임 + 강판 · 162×46×209cm · $1,808 · 선반 15kg·캐비닛 30kg) — 기존 HAY Pier 반영분과 다른 «12 조합 치수·가격».
 - **우리에게 `[설계]`:** ⑴ **«다음에 붙일 수 있는 모듈만 노출»(Cozey §4.20) + «치수 초과를 그 자리에서 보여주는»(BACKSTOCK)** — 3D 뷰어 규칙 후보 두 개를 한 세트로 ⑵ «도면 저장»은 관공서 납품 제안 단계의 «사양서 첨부»와 같다 ⑶ 알루퍼스 6,578,000원은 **국내 경쟁 가격대의 한 점** — 우리 가격 변경 근거 아님(견적은 LME·가공비 기준) ⑷ FORMAÉ·Shipka는 «흔한 구현» 확인용 — 차별점은 재료·공법·BOM.
 - **가져오지 않을 것 `[설계]`:** BACKSTOCK을 «판매 제품»으로(가상 브랜드·개인 프로젝트) · 알루퍼스 가격을 «우리 견적»으로 · Shipka 템플릿을 «경쟁 컨피규레이터»로(판매용 템플릿) · HAY Pier 가격을 «국내 가격»으로(핀란드 판매 $).
+
+
+## §4.58 1/2 아침 — three dev **+1**(LOD #36237 · r188 유지) · **Anthropic Claude Marketplace «3D Product Configurator Design» 플러그인(Pagespool · v1.0.0 1/1)** · **Zephro 3D E-Scooter Store v2.0.3(DEV3 · 1/1)** · **BoothTailor 3D Studio(1/18 출시 예정)**
+
+- **스택 `[확인·1차·공식]`:** three.js dev **+1** — `1872dc4a`(2027-01-01 16:29Z) «LOD: Improve update() with just one level. (#36237)» · **r188 유지** · 납품본 핀 r187 유지. (상세 [[R-local-ai-stack]] §78)
+- **Claude Marketplace «3D Product Configurator Design» — Pagespool `[확인·1차·마켓 페이지]`:** claude.com 마켓플레이스 Verified 플러그인 · **v1.0.0(2027-01-01)** · Listed Dec 2026 · 구성 — Connector «Pagespool 3D Website and Game Maker for three.js»(api.pagespool.com) + Skill `3d-product-configurator-design`(«turn it, look inside, choose colors, materials, sizes or parts, see the price change…»). **의미:** «3D 제품 컨피규레이터»가 에이전트 빌더 플러그인으로 상품화되는 흐름 — 우리 컨피규레이터 비교 표에 «에이전트 빌더 플러그인» 줄 추가(가격·성능 미확인).
+- **Zephro: 3D E-Scooter Store — DEV3 `[확인·1차·마켓 페이지]`:** v2.0.3(2027-01-01 갱신) · Next.js·React·TypeScript · **색상·소재 스와치가 카탈로그 상품과 연결 → 가격 실시간 · Add to cart가 실제 카트·체크아웃으로** · 3D 전자상거래의 «색상 → SKU → 카트» 연결 패턴(우리 2020 프로파일 옵션에 그대로).
+- **BoothTailor 3D Studio — TinyLaunch(1/18 정식 예정) `[확인·1차·런치 페이지]`:** 무료 브라우저 3D 컨피규레이터 — 전시 테이블커버·러너(US 4/6/8ft · UK 180cm) 360° 드레이프 미리보기 · 로고·전면 그래픽·벡터 QR 업로드 + 150+ DPI 프리플라이트 + 3인치 세이프존 오버레이 · PDF 증거본 즉시 · 240g/m² 난연 폴리에스터 · 최소 1장 · 미국 DDP 항공. **시사:** «천+프린트»에서도 3D 컨피규레이터가 컨버전 도구로 나옴 — 우리는 «알루미늄 프로파일+아크릴»로 같은 흐름.
+- **우리에게 `[설계]`:** ⑴ **색상/소재 → SKU/가격 → 장바구니**의 연결을 컨피규레이터 UX 체크리스트에 추가(Zephro형) ⑵ 3D 컨피규레이터가 «빌더 플러그인»으로 상품화되는 흐름 — 우리 오퍼(3D 쇼룸+릴스 패키지)의 비교군에 «Claude 플러그인·템플릿»을 넣지 않는다(우리는 제작 대행) ⑶ BoothTailor형 «프리플라이트·세이프존·PDF 증거» 기능은 우리 3D 쇼룸 견적서 PDF에 차용.
+- **가져오지 않을 것 `[설계]`:** Zephro·BoothTailor를 «검증된 매출 사례»로 · Pagespool 플러그인을 «우리 도구»로 · 마켓 «v1.0.0»을 «성숙한 제품»으로.

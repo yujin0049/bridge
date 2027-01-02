@@ -1775,3 +1775,14 @@ created: 2026-11-21
 - **three.js `[확인·1차·공식]`:** dev **+12**(1/1 06:52~10:54Z) — SMAA edge flag RG8 텍스처(#36226·#36230·#36231) · WebGLRenderer `floor()` vs `round()` #36217 · LDrawLoader 반복 부품 중복 처리 #36223 · copyright 2027 · builds 갱신. **r188이 최신 태그**(12/21) — 우리 핀 r187 유지.
 - **우리에게 `[설계]`:** ⑴ **#31156 graph arenas(토폴로지별 arena · scheduler가 compute buffer 공유)** — 로컬 멀티 scheduler 서버 메모리 구조 변경, self-host·로컬 서버 계획에 직접 관련(우리 실측은 아직 0) ⑵ **ComfyUI Hy3D UV 4.0** — 3D 에셋 UV 자동화 후보(설치 0) ⑶ three dev는 추적만 — r188 승격 판단 유지(핀 r187).
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0 · #31156 성능 수치(벤치 미열람) · Codex alpha.34 이후 릴리스 · three r188 승격 여부.
+
+
+## §78 1/2 아침 — llama.cpp **b13880→b13895 10빌드**(16커밋 · **Metal 0**: CUDA MXFP4 정렬 로드 #36172 · Q4_K/Q5_K MoE MMQ #36297 · Vulkan rms_norm 융합 제거 #35720 · Vulkan Intel split-k #36411 · WebGPU FA f16 오버플로 스케일 #35064 · Jinja 수정 6건) · MLX +0 · ComfyUI **+1**(MAGI-2.5 노드 #18804) · Codex +0 · three dev **+1**(LOD #36237 · r188 유지)
+
+- **llama.cpp `[확인·1차·공식]`:** GitHub API(1/2 09:1x KST) — 빌드 **b13882·b13883·b13884·b13885·b13886·b13887·b13888·b13893·b13894·b13895 10빌드**(2027-01-01 14:06Z~21:49Z · b13889~92 없음) · **이 구간 커밋 16건 · Metal 0**: `1642219b` gguf-py PTQ1_0 CLI 4차원 검사 #36525 · `3a497dc9` gguf-py safetensors 재시도 #36465 · `af9545a5` chat add_generation_prompt Jinja #36520 · `bc6574f2` CUDA MXFP4 MMVQ/MMQ 32비트 정렬 로드 #36172 · `afa3a906` CUDA Q4_K/Q5_K MoE experts MMQ 커널 #36297 · `1eaa3059` HIP/CUDA get_rows #36253 · `f12b6463` CUDA Q8_1 tile scale FP32 #36369 · `f36c8ea8` WebGPU FA Q 선스케일 #35064 · `6515fc4b` Vulkan Intel split-k #36411 · `96af9c8e` Vulkan rms_norm 수동 융합 제거 #35720 · `7f5d6806` mtmd 오디오 길이 제한 #36168 · Jinja 6건(`02c61cb3` #36493 · `cd7ebf3f` #36421 · `6dcf5fbd` #36479 · `5d06e3bc` #36455 · `71cbdb96` #36454 · `b44d81dd` #36396 문자 수 vs 바이트). 빌드 뒤 main +2(`1642219b`·`3a497dc9`). **기준선 v1.3.0(12/31) 유지 · 설치 0(G1)**.
+- **MLX `[확인·1차·공식]`:** +0 — 최신 `dc57a469`(2026-12-29 CUDA mxfp4/mxfp8 최적화 #5270) · v0.33.0.
+- **ComfyUI `[확인·1차·공식]`:** **+1** — `619d70d5`(2027-01-01 15:29Z) «[Partner Nodes] feat(MAGI): add MAGI-2.5 nodes (#18804)» · 최신 릴리스 v0.50.0(12/23).
+- **Codex `[확인·1차·공식]`:** +0 — rust-v0.181.0-alpha.34(12/28).
+- **three.js `[확인·1차·공식]`:** dev **+1** — `1872dc4a`(2027-01-01 16:29Z) «LOD: Improve update() with just one level. (#36237)» · **r188(ef8cc643) 유지** · 납품본 핀 r187 유지([[R-3d-configurator-architecture-20261123]] §4.58).
+- **우리에게 `[설계]`:** ⑴ 1/2 신규는 **CUDA·Vulkan·WebGPU·Jinja**뿐 — **Metal 변경 0** → 우리 맥 실측·설치 여전히 0(G1) ⑵ Jinja 수정은 로컬 모델 채팅 템플릿 호환에 직접 유리(문자 수·join 순서·매크로 인자) → 나중에 테스트할 때 확인 항목 ⑶ ComfyUI MAGI-2.5는 파트너 노드(유료 크레딧) — 우리 파이프라인 채택은 보류 ⑷ three r188 승격은 여전히 보류(핀 r187).
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0(G1) · three r188 승격 검증 · MAGI-2.5 가격·요건.

@@ -2417,3 +2417,26 @@ H1~H4 전부 없음 → 판정 PROCEED (verdict pass, exit 0)
 5. **남은 `[미확인]`:** 财新/RatingDog PMI(1/4) · 1/4 중국 첫 고시 · 1/5 LME 정산 표시 · CVSA 중국 보복 구체 조치 · 캐나다 35% Federal Register 고시 · Cafe24 전체 대비 비중·매출 · Target AI 유입 절대량 · Parloa 표본 세부 · WhatScales·Volume의 매출 상관 · three r188 승격(핀 r187 유지) · 우리 24GB 맥 실측 0.
 
 **검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2027-01-02-crawl-71.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).
+
+---
+
+## 2027-01-02 21:4x KST — Pickle (피클) — 72회차 크롤링 — 1/1~1/2 휴장 → 1/4 재개 · 财新 PMI 1/4 09:45 CST `[미발표]`(컨센서스 51.3~51.1) · 미·이스라엘 1/1 밤 대이란 대규모 공습 재개(«True Alliance» · MOAB · IDF «나탄즈 핵시설 대규모 공습 중» 1/2 20:22 KST 연합 속보 · 하메네이 타깃 미확정) → 이란 «걸프·오만만 유조선 접안 금지» · 카타르에너지 라스 라판·메사이ED 중단 · 전쟁위험보험료 3~10% · 주말 프록시 브렌트 ~$97·WTI ~$88 · 캐나다 35% 미고시 · CVSA 보복 구체안 없음 · eMarketer 2027 · Forter 1/1 7일 Muse 47% · Triple Whale BFCM 에이전트 0.018% · @marc_oschoi 6,624(−1) 새 글 7건 · llama.cpp 새 빌드 0(b13895) · ComfyUI +1 · three dev +4 · partforge · interdimensional3JS · ShadowLampMaker · Nemo Untitled Linear · FrankAngle Kubrin · Eunchong Park · 유진 님 대화: 일본 틈새 7선 · ESP32-S3 아이폰 에이전트 팩트체크 → R-ai-agent §17 신설
+
+**계기:** `🕷️ 사업 실전 정보 자동 크롤링` **2027-01-02 21:00 KST 정기 실행(72회차)**. `05-raw` 판정 0건(`raw` 0 · `promoted` 44 · `held` 2 무손상) · **신규 노트 0**(전부 기존 노트 § 보강 · R-ai-agent §17 신설 · R-bauhaus §8 신설) · **0원 · 계정·결제·게시·설치·외부 발송 0건** · 기존 확정 결정 덮어쓰기 0건.
+
+**한 것 (같은 커밋)**
+- [[R-aluminum-acrylic-actual-20261123]] **§4.86** · [[M-gov-modular-furniture]] **63** — 1/4 재개 · 财新/RatingDog 1/4 09:45 CST `[미발표]`(컨센서스 51.3~51.1) · 12/31 확정 유지(长江 17,850 · 加工費 Φ120 500/500/700 · LME 2,485.00/2,465.50/221,425) · 미·이스라엘 «True Alliance» 공습(27~28개 주 · MOAB · Fordow · 나탄즈 핵시설 대규모 공습(1/2 20:22 KST 연합 속보) · 이스파한 · IAEA «방사선 증가 없음» · 97명 사망·389명 부상 · 하메네이 타깃 미확정) · 이란 IRGC «걸프·오만만 유조선 접안 금지» · 카타르에너지 라스 라판·메사이ED 중단 · 전쟁위험보험료 3~10% · 견적 24시간 · 12/31 브렌트 $90.33·WTI $80.87 → 주말 프록시 브렌트 ~$97·WTI ~$88 · Kpler «월요일 ~$98·Q1 $95» · 금 $3,578.50(−17.4% YoY) · 캐나다 35% 연방관보 미고시 · CVSA 보복 구체안 없음 · SMM 12월 铝水比例 72.4%(−4.6pt) · 1월 71.1% 전망.
+- [[R-meta-creative-supply-20261122]] **§4.70** · [[M-agent-loop-graph]] **§72** · [[M-b2b-reels]] **성과 필터 59번** — eMarketer 1/2 3대 전망(대화형 광고 · CMN $17.21B · TikTok Shop ~$300억) · Forter 1/1 갱신(7일 Muse 47%·ChatGPT 21%·Grok 20% · 90일 49%/46% · AOV $219 ↔ $233 · 스크래퍼 82%) · Triple Whale BFCM 2026(2,471개 브랜드 · 6,288건 · $927K · 0.018% · Meta AI 87% · 77% 인챗 · ChatGPT 광고 10,809건) · MHI 1/2(프로스펙팅 2.46% · 리타게팅 2.90%) · TikTok Shop EU·베트남·태국 1/1 규제.
+- [[R-threads-branding-benchmark-20261121]] **§4-48** — @marc_oschoi **6,624(−1)** · 새 글 7건(7h 2건: 조회 273·28 · 4h 1건: 187 · 3h 2건: 100·24 · 1h 2건: 42·7) — «일본 큐텐·라쿠텐: 인플루언서 시딩만으론 안 팔린다» · ① «스킨텔렉추얼»(PDRN·글루타치온) · «조회수 1만은 안 되지만 저장수 104개» · «1개월 팔로워 1만·매출 2,000만 원» · «일본 큐텐 상세페이지 서비스 2026년 3월 런칭».
+- [[R-local-ai-stack]] **§79** · [[R-3d-configurator-architecture-20261123]] **§4.59** — llama.cpp **새 빌드 0(b13895 유지) · b13895 이후 커밋 18개(Metal 0 · Vulkan graph_optimize 재작성 #35644 · CUDA radix TOP_K #36394)** · MLX +0 · ComfyUI **+1**(NVIDIA portable cu135·Python 3.14 #18809) · Codex +0 · three dev **+4**(#36232·#36233·#36235·#36249 · r188 유지) · **partforge v0.251.0(1/2 · MIT · 선언적 파라메트릭 CAD · three.js+Manifold/Replicad · STL/STEP/3MF)** · **interdimensional3JS 대형 업데이트(1/1 · CCD IK · MCP)** · **ShadowLampMaker(1/1 · Three.js+manifold-3d WASM · 실루엣→3MF/STL 벽 그림자 조명 · $3.99~$199)**.
+- [[R-bauhaus-retro-desk-20261123]] **§8 신설** · [[R-ai-agent-startups-blueprint-20261122]] **§17 신설** — Nemo «Untitled Linear»(₩544,000) · FrankAngle «Kubrin lighting 160»(₩300,000) · Eunchong Park(Wallpaper 1/1 · 창살→교차 금속) · Ambientec «Xtal Acrux» · 일본 틈새 7선(무재고 «찾기·연결·설명» · 출처 미확인) · ESP32-S3 아이폰 에이전트 팩트체크(잠금 해제+세로 고정 필수 · 화면 480×1040 5fps · ScreenSpot-v2 96.81% vs iOSWorld 완수 26.3% · 독립 재현 0).
+- `vault/00-index.md` 72회차 절 + 수집함 기준일 · `vault/05-raw/00-raw-inbox.md` 기준일 · `tasks/inbox/TASK-20261122-001.md` **§67** · `STATE.md` · `BUSINESS_MASTER.md` · `data/agent_loop/runs/2027-01-02-crawl-72.json`
+
+**핵심 (다음 에이전트가 이어받을 것)**
+1. **원자재·통상 `[확인·1차·공식]`/`[확인·2차·통신]`:** 1/4 개장 전 12/31 기준 유지 · 미·이스라엘 공습 재개(나탄즈·이스파한·포르도 · 하메네이 타깃 미확정) · 이란 유조선 접안 금지 · 카타르에너지 항만 중단 · 전쟁위험보험료 3~10% · 주말 프록시 브렌트 ~$97 · 캐나다 35% 미고시 · CVSA 보복 구체안 없음.
+2. **AI 커머스 `[확인·2차·매체]`/`[확인·1차·업계 데이터]`:** eMarketer 3대 전망 · Forter 1/1 7일 분할 · Triple Whale BFCM 0.018% · MHI 분할 · TikTok Shop 1/1 규제.
+3. **스레드·스택 `[확인·열람·자기서술]`/`[확인·1차·공식]`:** @marc_oschoi 6,624(−1) 새 글 7건 · llama.cpp 새 빌드 0(커밋 18) · ComfyUI +1 · three dev +4 · partforge · interdimensional3JS · ShadowLampMaker.
+4. **디자인·유진 님 대화 `[확인·1열람·판매사]`/`[확인·1차·공식]`:** R-bauhaus §8(4건) · R-ai-agent §17(일본 틈새 7선 · ESP32-S3 아이폰 에이전트).
+5. **남은 `[미확인]`:** 财新/RatingDog PMI(1/4) · 1/4 중국 첫 고시 · 1/5 LME 정산 표시 · 캐나다 35% 고시 · CVSA 보복 구체안 · 주말 유가 피드 차 · 하메네이 생존 · 나탄즈 타격 피해 · Forter 7일 표본 · Triple Whale Shopify 편중 · ESP32 에이전트 독립 재현 · 일본 틈새 7선 원출처 · three r188 승격(핀 r187 유지) · 우리 24GB 맥 실측 0(G1).
+
+**검증:** `python3 scripts/vault_index.py --strict` exit 0 · `python3 scripts/golden_check.py` 10/10 · `python3 scripts/gate_check.py data/agent_loop/runs/2027-01-02-crawl-72.json --strict-numbers` exit 0(PROCEED · V3·V5 not_checked).

@@ -1786,3 +1786,13 @@ created: 2026-11-21
 - **three.js `[확인·1차·공식]`:** dev **+1** — `1872dc4a`(2027-01-01 16:29Z) «LOD: Improve update() with just one level. (#36237)» · **r188(ef8cc643) 유지** · 납품본 핀 r187 유지([[R-3d-configurator-architecture-20261123]] §4.58).
 - **우리에게 `[설계]`:** ⑴ 1/2 신규는 **CUDA·Vulkan·WebGPU·Jinja**뿐 — **Metal 변경 0** → 우리 맥 실측·설치 여전히 0(G1) ⑵ Jinja 수정은 로컬 모델 채팅 템플릿 호환에 직접 유리(문자 수·join 순서·매크로 인자) → 나중에 테스트할 때 확인 항목 ⑶ ComfyUI MAGI-2.5는 파트너 노드(유료 크레딧) — 우리 파이프라인 채택은 보류 ⑷ three r188 승격은 여전히 보류(핀 r187).
 - **남은 `[미확인]`:** 우리 24GB 맥 실측 0(G1) · three r188 승격 검증 · MAGI-2.5 가격·요건.
+
+## §79 1/2 저녁 — llama.cpp **새 빌드 0(최신 b13895 유지)** · b13895 이후 커밋 **18개**(Metal 0 · Vulkan graph_optimize 재작성 #35644 · CUDA fused radix TOP_K #36394) · MLX +0 · ComfyUI **+1**(NVIDIA portable cu135·Python 3.14 #18809) · Codex +0 · three dev **+4** (2027-01-02 21:1x KST · GitHub API)
+
+- **llama.cpp `[확인·1차·공식]`:** GitHub API(1/2 21:1x KST) — 새 빌드 태그 없음 · **최신 b13895**(2027-01-01 21:49Z · 71회차) 그대로 · b13895 이후 커밋 **18개**(2027-01-01 22:43Z~2027-01-02 10:59Z) · **Metal 0** · Vulkan: graph_optimize를 fusion group + wave scheduler로 재작성 #35644 · SSM_SCAN·GDN anchor node #36244 · small-K matmul vec4 행 #36229 · attention tile 상수 head ratio #35990 · multi-pass softmax max 소실 수정 #35434 · non-contiguous F32 SUM #35828 · BK=32 lightning indexer #35078 · DMMV MSVC 매크로 #36444 · Imagination coopmat1 #36230 · CUDA: fused single-block radix TOP_K #36394 · non-contiguous I64 copy #35454 · ggml-alloc broadcast src in-place 금지 #35455 · convert CogVLM #36549 · gguf-py bracketed chat template #36522 · tensor alignment reset #36523 · safetensors 재시도 #36465 · PTQ1_0 #36525 · tests OUT_PROD #36569.
+- **MLX `[확인·1차·공식]`:** +0 — `dc57a469`(2026-12-29 · v0.33.0) 그대로.
+- **ComfyUI `[확인·1차·공식]`:** **+1** — `756a14f7`(2027-01-02 00:36Z) «Update nvidia portable to cu135 + python 3.14 and remove torchaudio (#18809)».
+- **Codex `[확인·1차·공식]`:** +0 — rust-v0.181.0-alpha.34(2026-12-28) 그대로.
+- **three.js `[확인·1차·공식]`:** dev **+4** — `631b2cba` MDDLoader 메모리·onError #36232 · `58cb7e6b` Loaders 느린 정규식 회피 #36233 · `e09e3bb0` Quaternion slerpQuaternions alias-safe #36235 · `268da9e4` WebGLRenderer getDepthMaterial #36249 · **r188 유지** · 납품본 핀 r187 유지([[R-3d-configurator-architecture-20261123]] §4.59).
+- **우리에게 `[설계]`:** ⑴ **«빌드가 올랐다»와 «우리 24GB 맥에서 빨라졌다»는 다른 말** — 실측 0(G1) 유지 · 이번 구간도 Metal 0이라 우리 장비 관련 변화 없음 ⑵ ComfyUI +1은 Windows NVIDIA portable 패키지 이야기 — 맥·설치와 무관 ⑶ Vulkan 재작성(#35644)은 Windows·Linux GPU 사용자 쪽 큰 변화 후보 — 나중에 Windows PC 클로드 환경에서 볼 항목.
+- **남은 `[미확인]`:** 우리 24GB 맥 실측 0(G1) · b13895 이후 빌드 번호(아직 미게시) · Vulkan 재작성 성능 수치.
